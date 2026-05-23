@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001624",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Alafiarou",
+    "en": "Alafiarou",
+    "slug": "alafiarou-001624"
+  },
+  "code": {
+    "id": "BJ-A001624",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0408",
+    "level": 2,
+    "name": {
+      "local": "Tchaourou",
+      "en": "Tchaourou",
+      "slug": "tchaourou-bj0408"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0408",
+      "level": 2,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-bj0408"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.317",
+    "lon": "3.233"
+  },
+  "metadata": {},
+  "source": {}
+}

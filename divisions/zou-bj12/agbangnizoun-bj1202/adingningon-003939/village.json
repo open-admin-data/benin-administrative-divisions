@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V003940",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adingningon",
+      "en": "Adingningon",
+      "slug": "adingningon-003940"
+    },
+    "code": {
+      "id": "BJ-V003940",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003939",
+      "level": 3,
+      "name": {
+        "local": "Adingningon",
+        "en": "Adingningon",
+        "slug": "adingningon-003939"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003939",
+        "level": 3,
+        "name": {
+          "local": "Adingningon",
+          "en": "Adingningon",
+          "slug": "adingningon-003939"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003941",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouanzoun(makpehogon)",
+      "en": "Ahouanzoun(makpehogon)",
+      "slug": "ahouanzounmakpehogon-003941"
+    },
+    "code": {
+      "id": "BJ-V003941",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003939",
+      "level": 3,
+      "name": {
+        "local": "Adingningon",
+        "en": "Adingningon",
+        "slug": "adingningon-003939"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003939",
+        "level": 3,
+        "name": {
+          "local": "Adingningon",
+          "en": "Adingningon",
+          "slug": "adingningon-003939"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003942",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tossota",
+      "en": "Tossota",
+      "slug": "tossota-003942"
+    },
+    "code": {
+      "id": "BJ-V003942",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003939",
+      "level": 3,
+      "name": {
+        "local": "Adingningon",
+        "en": "Adingningon",
+        "slug": "adingningon-003939"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003939",
+        "level": 3,
+        "name": {
+          "local": "Adingningon",
+          "en": "Adingningon",
+          "slug": "adingningon-003939"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

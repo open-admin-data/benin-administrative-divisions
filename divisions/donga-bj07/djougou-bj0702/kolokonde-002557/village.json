@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002558",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foumbea",
+      "en": "Foumbea",
+      "slug": "foumbea-002558"
+    },
+    "code": {
+      "id": "BJ-V002558",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002557",
+      "level": 3,
+      "name": {
+        "local": "Kolokonde",
+        "en": "Kolokonde",
+        "slug": "kolokonde-002557"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002557",
+        "level": 3,
+        "name": {
+          "local": "Kolokonde",
+          "en": "Kolokonde",
+          "slug": "kolokonde-002557"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002559",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gangamou",
+      "en": "Gangamou",
+      "slug": "gangamou-002559"
+    },
+    "code": {
+      "id": "BJ-V002559",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002557",
+      "level": 3,
+      "name": {
+        "local": "Kolokonde",
+        "en": "Kolokonde",
+        "slug": "kolokonde-002557"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002557",
+        "level": 3,
+        "name": {
+          "local": "Kolokonde",
+          "en": "Kolokonde",
+          "slug": "kolokonde-002557"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002560",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kolokonde",
+      "en": "Kolokonde",
+      "slug": "kolokonde-002560"
+    },
+    "code": {
+      "id": "BJ-V002560",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002557",
+      "level": 3,
+      "name": {
+        "local": "Kolokonde",
+        "en": "Kolokonde",
+        "slug": "kolokonde-002557"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002557",
+        "level": 3,
+        "name": {
+          "local": "Kolokonde",
+          "en": "Kolokonde",
+          "slug": "kolokonde-002557"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002561",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpebouko",
+      "en": "Kpebouko",
+      "slug": "kpebouko-002561"
+    },
+    "code": {
+      "id": "BJ-V002561",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002557",
+      "level": 3,
+      "name": {
+        "local": "Kolokonde",
+        "en": "Kolokonde",
+        "slug": "kolokonde-002557"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002557",
+        "level": 3,
+        "name": {
+          "local": "Kolokonde",
+          "en": "Kolokonde",
+          "slug": "kolokonde-002557"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002562",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tebou",
+      "en": "Tebou",
+      "slug": "tebou-002562"
+    },
+    "code": {
+      "id": "BJ-V002562",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002557",
+      "level": 3,
+      "name": {
+        "local": "Kolokonde",
+        "en": "Kolokonde",
+        "slug": "kolokonde-002557"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002557",
+        "level": 3,
+        "name": {
+          "local": "Kolokonde",
+          "en": "Kolokonde",
+          "slug": "kolokonde-002557"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002563",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yorossonga",
+      "en": "Yorossonga",
+      "slug": "yorossonga-002563"
+    },
+    "code": {
+      "id": "BJ-V002563",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002557",
+      "level": 3,
+      "name": {
+        "local": "Kolokonde",
+        "en": "Kolokonde",
+        "slug": "kolokonde-002557"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002557",
+        "level": 3,
+        "name": {
+          "local": "Kolokonde",
+          "en": "Kolokonde",
+          "slug": "kolokonde-002557"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

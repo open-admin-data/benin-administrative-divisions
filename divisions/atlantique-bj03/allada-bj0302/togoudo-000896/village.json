@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000897",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Govie",
+      "en": "Govie",
+      "slug": "govie-000897"
+    },
+    "code": {
+      "id": "BJ-V000897",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000896",
+      "level": 3,
+      "name": {
+        "local": "Togoudo",
+        "en": "Togoudo",
+        "slug": "togoudo-000896"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000896",
+        "level": 3,
+        "name": {
+          "local": "Togoudo",
+          "en": "Togoudo",
+          "slug": "togoudo-000896"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000898",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togo",
+      "en": "Togo",
+      "slug": "togo-000898"
+    },
+    "code": {
+      "id": "BJ-V000898",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000896",
+      "level": 3,
+      "name": {
+        "local": "Togoudo",
+        "en": "Togoudo",
+        "slug": "togoudo-000896"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000896",
+        "level": 3,
+        "name": {
+          "local": "Togoudo",
+          "en": "Togoudo",
+          "slug": "togoudo-000896"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000899",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zebou",
+      "en": "Zebou",
+      "slug": "zebou-000899"
+    },
+    "code": {
+      "id": "BJ-V000899",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000896",
+      "level": 3,
+      "name": {
+        "local": "Togoudo",
+        "en": "Togoudo",
+        "slug": "togoudo-000896"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000896",
+        "level": 3,
+        "name": {
+          "local": "Togoudo",
+          "en": "Togoudo",
+          "slug": "togoudo-000896"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

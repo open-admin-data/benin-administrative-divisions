@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V004146",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amakpa",
+      "en": "Amakpa",
+      "slug": "amakpa-004146"
+    },
+    "code": {
+      "id": "BJ-V004146",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004145",
+      "level": 3,
+      "name": {
+        "local": "Monsourou",
+        "en": "Monsourou",
+        "slug": "monsourou-004145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004145",
+        "level": 3,
+        "name": {
+          "local": "Monsourou",
+          "en": "Monsourou",
+          "slug": "monsourou-004145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004147",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gounoukoui",
+      "en": "Gounoukoui",
+      "slug": "gounoukoui-004147"
+    },
+    "code": {
+      "id": "BJ-V004147",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004145",
+      "level": 3,
+      "name": {
+        "local": "Monsourou",
+        "en": "Monsourou",
+        "slug": "monsourou-004145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004145",
+        "level": 3,
+        "name": {
+          "local": "Monsourou",
+          "en": "Monsourou",
+          "slug": "monsourou-004145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004148",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kaka Tehou",
+      "en": "Kaka Tehou",
+      "slug": "kaka-tehou-004148"
+    },
+    "code": {
+      "id": "BJ-V004148",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004145",
+      "level": 3,
+      "name": {
+        "local": "Monsourou",
+        "en": "Monsourou",
+        "slug": "monsourou-004145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004145",
+        "level": 3,
+        "name": {
+          "local": "Monsourou",
+          "en": "Monsourou",
+          "slug": "monsourou-004145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004150",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kohougan",
+      "en": "Kohougan",
+      "slug": "kohougan-004150"
+    },
+    "code": {
+      "id": "BJ-V004150",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004145",
+      "level": 3,
+      "name": {
+        "local": "Monsourou",
+        "en": "Monsourou",
+        "slug": "monsourou-004145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004145",
+        "level": 3,
+        "name": {
+          "local": "Monsourou",
+          "en": "Monsourou",
+          "slug": "monsourou-004145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004149",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kougbadji",
+      "en": "Kougbadji",
+      "slug": "kougbadji-004149"
+    },
+    "code": {
+      "id": "BJ-V004149",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004145",
+      "level": 3,
+      "name": {
+        "local": "Monsourou",
+        "en": "Monsourou",
+        "slug": "monsourou-004145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004145",
+        "level": 3,
+        "name": {
+          "local": "Monsourou",
+          "en": "Monsourou",
+          "slug": "monsourou-004145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004151",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lobeta",
+      "en": "Lobeta",
+      "slug": "lobeta-004151"
+    },
+    "code": {
+      "id": "BJ-V004151",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004145",
+      "level": 3,
+      "name": {
+        "local": "Monsourou",
+        "en": "Monsourou",
+        "slug": "monsourou-004145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004145",
+        "level": 3,
+        "name": {
+          "local": "Monsourou",
+          "en": "Monsourou",
+          "slug": "monsourou-004145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004152",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Monsourou",
+      "en": "Monsourou",
+      "slug": "monsourou-004152"
+    },
+    "code": {
+      "id": "BJ-V004152",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004145",
+      "level": 3,
+      "name": {
+        "local": "Monsourou",
+        "en": "Monsourou",
+        "slug": "monsourou-004145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004145",
+        "level": 3,
+        "name": {
+          "local": "Monsourou",
+          "en": "Monsourou",
+          "slug": "monsourou-004145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

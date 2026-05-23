@@ -1,0 +1,31 @@
+{
+  "id": "BJ11",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Plateau",
+    "en": "Plateau",
+    "slug": "plateau-bj11"
+  },
+  "code": {
+    "id": "BJ11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 5,
+    "village": 223,
+    "arrondissement": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.099",
+    "lon": "2.641"
+  },
+  "metadata": {},
+  "source": {}
+}

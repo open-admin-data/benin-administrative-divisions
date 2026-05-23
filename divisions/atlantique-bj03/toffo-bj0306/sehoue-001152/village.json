@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001153",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aclonme",
+      "en": "Aclonme",
+      "slug": "aclonme-001153"
+    },
+    "code": {
+      "id": "BJ-V001153",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001152",
+      "level": 3,
+      "name": {
+        "local": "Sehoue",
+        "en": "Sehoue",
+        "slug": "sehoue-001152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001152",
+        "level": 3,
+        "name": {
+          "local": "Sehoue",
+          "en": "Sehoue",
+          "slug": "sehoue-001152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001154",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agaga",
+      "en": "Agaga",
+      "slug": "agaga-001154"
+    },
+    "code": {
+      "id": "BJ-V001154",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001152",
+      "level": 3,
+      "name": {
+        "local": "Sehoue",
+        "en": "Sehoue",
+        "slug": "sehoue-001152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001152",
+        "level": 3,
+        "name": {
+          "local": "Sehoue",
+          "en": "Sehoue",
+          "slug": "sehoue-001152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001155",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbozounkpa",
+      "en": "Agbozounkpa",
+      "slug": "agbozounkpa-001155"
+    },
+    "code": {
+      "id": "BJ-V001155",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001152",
+      "level": 3,
+      "name": {
+        "local": "Sehoue",
+        "en": "Sehoue",
+        "slug": "sehoue-001152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001152",
+        "level": 3,
+        "name": {
+          "local": "Sehoue",
+          "en": "Sehoue",
+          "slug": "sehoue-001152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001156",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aklissa",
+      "en": "Aklissa",
+      "slug": "aklissa-001156"
+    },
+    "code": {
+      "id": "BJ-V001156",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001152",
+      "level": 3,
+      "name": {
+        "local": "Sehoue",
+        "en": "Sehoue",
+        "slug": "sehoue-001152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001152",
+        "level": 3,
+        "name": {
+          "local": "Sehoue",
+          "en": "Sehoue",
+          "slug": "sehoue-001152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001157",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fandji",
+      "en": "Fandji",
+      "slug": "fandji-001157"
+    },
+    "code": {
+      "id": "BJ-V001157",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001152",
+      "level": 3,
+      "name": {
+        "local": "Sehoue",
+        "en": "Sehoue",
+        "slug": "sehoue-001152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001152",
+        "level": 3,
+        "name": {
+          "local": "Sehoue",
+          "en": "Sehoue",
+          "slug": "sehoue-001152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001158",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Some (codjiahoue)",
+      "en": "Some (codjiahoue)",
+      "slug": "some-codjiahoue-001158"
+    },
+    "code": {
+      "id": "BJ-V001158",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001152",
+      "level": 3,
+      "name": {
+        "local": "Sehoue",
+        "en": "Sehoue",
+        "slug": "sehoue-001152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001152",
+        "level": 3,
+        "name": {
+          "local": "Sehoue",
+          "en": "Sehoue",
+          "slug": "sehoue-001152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000425",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Birni Maro",
+      "en": "Birni Maro",
+      "slug": "birni-maro-000425"
+    },
+    "code": {
+      "id": "BJ-V000425",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000424",
+      "level": 3,
+      "name": {
+        "local": "Birni",
+        "en": "Birni",
+        "slug": "birni-000424"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000424",
+        "level": 3,
+        "name": {
+          "local": "Birni",
+          "en": "Birni",
+          "slug": "birni-000424"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000426",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Birni Pebirou",
+      "en": "Birni Pebirou",
+      "slug": "birni-pebirou-000426"
+    },
+    "code": {
+      "id": "BJ-V000426",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000424",
+      "level": 3,
+      "name": {
+        "local": "Birni",
+        "en": "Birni",
+        "slug": "birni-000424"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000424",
+        "level": 3,
+        "name": {
+          "local": "Birni",
+          "en": "Birni",
+          "slug": "birni-000424"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000427",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gorgoba",
+      "en": "Gorgoba",
+      "slug": "gorgoba-000427"
+    },
+    "code": {
+      "id": "BJ-V000427",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000424",
+      "level": 3,
+      "name": {
+        "local": "Birni",
+        "en": "Birni",
+        "slug": "birni-000424"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000424",
+        "level": 3,
+        "name": {
+          "local": "Birni",
+          "en": "Birni",
+          "slug": "birni-000424"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000429",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hongon",
+      "en": "Hongon",
+      "slug": "hongon-000429"
+    },
+    "code": {
+      "id": "BJ-V000429",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000424",
+      "level": 3,
+      "name": {
+        "local": "Birni",
+        "en": "Birni",
+        "slug": "birni-000424"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000424",
+        "level": 3,
+        "name": {
+          "local": "Birni",
+          "en": "Birni",
+          "slug": "birni-000424"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000428",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouboro",
+      "en": "Kouboro",
+      "slug": "kouboro-000428"
+    },
+    "code": {
+      "id": "BJ-V000428",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000424",
+      "level": 3,
+      "name": {
+        "local": "Birni",
+        "en": "Birni",
+        "slug": "birni-000424"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000424",
+        "level": 3,
+        "name": {
+          "local": "Birni",
+          "en": "Birni",
+          "slug": "birni-000424"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000430",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tamande",
+      "en": "Tamande",
+      "slug": "tamande-000430"
+    },
+    "code": {
+      "id": "BJ-V000430",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000424",
+      "level": 3,
+      "name": {
+        "local": "Birni",
+        "en": "Birni",
+        "slug": "birni-000424"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000424",
+        "level": 3,
+        "name": {
+          "local": "Birni",
+          "en": "Birni",
+          "slug": "birni-000424"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000431",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tassigourou",
+      "en": "Tassigourou",
+      "slug": "tassigourou-000431"
+    },
+    "code": {
+      "id": "BJ-V000431",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000424",
+      "level": 3,
+      "name": {
+        "local": "Birni",
+        "en": "Birni",
+        "slug": "birni-000424"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000424",
+        "level": 3,
+        "name": {
+          "local": "Birni",
+          "en": "Birni",
+          "slug": "birni-000424"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

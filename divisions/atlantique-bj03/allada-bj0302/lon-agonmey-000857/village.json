@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000863",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpita Zomayi(togo)",
+      "en": "Akpita Zomayi(togo)",
+      "slug": "akpita-zomayitogo-000863"
+    },
+    "code": {
+      "id": "BJ-V000863",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000857",
+      "level": 3,
+      "name": {
+        "local": "Lon Agonmey",
+        "en": "Lon Agonmey",
+        "slug": "lon-agonmey-000857"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000857",
+        "level": 3,
+        "name": {
+          "local": "Lon Agonmey",
+          "en": "Lon Agonmey",
+          "slug": "lon-agonmey-000857"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000858",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayakpata",
+      "en": "Ayakpata",
+      "slug": "ayakpata-000858"
+    },
+    "code": {
+      "id": "BJ-V000858",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000857",
+      "level": 3,
+      "name": {
+        "local": "Lon Agonmey",
+        "en": "Lon Agonmey",
+        "slug": "lon-agonmey-000857"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000857",
+        "level": 3,
+        "name": {
+          "local": "Lon Agonmey",
+          "en": "Lon Agonmey",
+          "slug": "lon-agonmey-000857"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000859",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayame",
+      "en": "Ayame",
+      "slug": "ayame-000859"
+    },
+    "code": {
+      "id": "BJ-V000859",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000857",
+      "level": 3,
+      "name": {
+        "local": "Lon Agonmey",
+        "en": "Lon Agonmey",
+        "slug": "lon-agonmey-000857"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000857",
+        "level": 3,
+        "name": {
+          "local": "Lon Agonmey",
+          "en": "Lon Agonmey",
+          "slug": "lon-agonmey-000857"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000860",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji",
+      "en": "Kpodji",
+      "slug": "kpodji-000860"
+    },
+    "code": {
+      "id": "BJ-V000860",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000857",
+      "level": 3,
+      "name": {
+        "local": "Lon Agonmey",
+        "en": "Lon Agonmey",
+        "slug": "lon-agonmey-000857"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000857",
+        "level": 3,
+        "name": {
+          "local": "Lon Agonmey",
+          "en": "Lon Agonmey",
+          "slug": "lon-agonmey-000857"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000861",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sehounsa",
+      "en": "Sehounsa",
+      "slug": "sehounsa-000861"
+    },
+    "code": {
+      "id": "BJ-V000861",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000857",
+      "level": 3,
+      "name": {
+        "local": "Lon Agonmey",
+        "en": "Lon Agonmey",
+        "slug": "lon-agonmey-000857"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000857",
+        "level": 3,
+        "name": {
+          "local": "Lon Agonmey",
+          "en": "Lon Agonmey",
+          "slug": "lon-agonmey-000857"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000862",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togazoun",
+      "en": "Togazoun",
+      "slug": "togazoun-000862"
+    },
+    "code": {
+      "id": "BJ-V000862",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000857",
+      "level": 3,
+      "name": {
+        "local": "Lon Agonmey",
+        "en": "Lon Agonmey",
+        "slug": "lon-agonmey-000857"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000857",
+        "level": 3,
+        "name": {
+          "local": "Lon Agonmey",
+          "en": "Lon Agonmey",
+          "slug": "lon-agonmey-000857"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000864",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wingnikpa",
+      "en": "Wingnikpa",
+      "slug": "wingnikpa-000864"
+    },
+    "code": {
+      "id": "BJ-V000864",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000857",
+      "level": 3,
+      "name": {
+        "local": "Lon Agonmey",
+        "en": "Lon Agonmey",
+        "slug": "lon-agonmey-000857"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000857",
+        "level": 3,
+        "name": {
+          "local": "Lon Agonmey",
+          "en": "Lon Agonmey",
+          "slug": "lon-agonmey-000857"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003076",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Devedji",
+      "en": "Devedji",
+      "slug": "devedji-003076"
+    },
+    "code": {
+      "id": "BJ-V003076",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003075",
+      "level": 3,
+      "name": {
+        "local": "Honhoue",
+        "en": "Honhoue",
+        "slug": "honhoue-003075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003075",
+        "level": 3,
+        "name": {
+          "local": "Honhoue",
+          "en": "Honhoue",
+          "slug": "honhoue-003075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.552",
+      "lon": "1.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003077",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gave",
+      "en": "Gave",
+      "slug": "gave-003077"
+    },
+    "code": {
+      "id": "BJ-V003077",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003075",
+      "level": 3,
+      "name": {
+        "local": "Honhoue",
+        "en": "Honhoue",
+        "slug": "honhoue-003075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003075",
+        "level": 3,
+        "name": {
+          "local": "Honhoue",
+          "en": "Honhoue",
+          "slug": "honhoue-003075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.552",
+      "lon": "1.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003078",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honhoue Agle",
+      "en": "Honhoue Agle",
+      "slug": "honhoue-agle-003078"
+    },
+    "code": {
+      "id": "BJ-V003078",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003075",
+      "level": 3,
+      "name": {
+        "local": "Honhoue",
+        "en": "Honhoue",
+        "slug": "honhoue-003075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003075",
+        "level": 3,
+        "name": {
+          "local": "Honhoue",
+          "en": "Honhoue",
+          "slug": "honhoue-003075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.552",
+      "lon": "1.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003079",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honhoue Aklo",
+      "en": "Honhoue Aklo",
+      "slug": "honhoue-aklo-003079"
+    },
+    "code": {
+      "id": "BJ-V003079",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003075",
+      "level": 3,
+      "name": {
+        "local": "Honhoue",
+        "en": "Honhoue",
+        "slug": "honhoue-003075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003075",
+        "level": 3,
+        "name": {
+          "local": "Honhoue",
+          "en": "Honhoue",
+          "slug": "honhoue-003075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.552",
+      "lon": "1.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003080",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpetou Gbadji",
+      "en": "Kpetou Gbadji",
+      "slug": "kpetou-gbadji-003080"
+    },
+    "code": {
+      "id": "BJ-V003080",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003075",
+      "level": 3,
+      "name": {
+        "local": "Honhoue",
+        "en": "Honhoue",
+        "slug": "honhoue-003075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003075",
+        "level": 3,
+        "name": {
+          "local": "Honhoue",
+          "en": "Honhoue",
+          "slug": "honhoue-003075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.552",
+      "lon": "1.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003081",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togbonou",
+      "en": "Togbonou",
+      "slug": "togbonou-003081"
+    },
+    "code": {
+      "id": "BJ-V003081",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003075",
+      "level": 3,
+      "name": {
+        "local": "Honhoue",
+        "en": "Honhoue",
+        "slug": "honhoue-003075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003075",
+        "level": 3,
+        "name": {
+          "local": "Honhoue",
+          "en": "Honhoue",
+          "slug": "honhoue-003075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.552",
+      "lon": "1.916"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

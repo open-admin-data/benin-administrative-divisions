@@ -1,0 +1,450 @@
+[
+  {
+    "id": "BJ-A004062",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adogbe",
+      "en": "Adogbe",
+      "slug": "adogbe-004062"
+    },
+    "code": {
+      "id": "BJ-A004062",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.223",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004066",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gounli",
+      "en": "Gounli",
+      "slug": "gounli-004066"
+    },
+    "code": {
+      "id": "BJ-A004066",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.219",
+      "lon": "2.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004057",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Houeko",
+      "en": "Houeko",
+      "slug": "houeko-004057"
+    },
+    "code": {
+      "id": "BJ-A004057",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.218",
+      "lon": "2.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004071",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Houen Hounso",
+      "en": "Houen Hounso",
+      "slug": "houen-hounso-004071"
+    },
+    "code": {
+      "id": "BJ-A004071",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.322",
+      "lon": "2.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004079",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lainta Cogbe",
+      "en": "Lainta Cogbe",
+      "slug": "lainta-cogbe-004079"
+    },
+    "code": {
+      "id": "BJ-A004079",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.171",
+      "lon": "2.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004085",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Naogon",
+      "en": "Naogon",
+      "slug": "naogon-004085"
+    },
+    "code": {
+      "id": "BJ-A004085",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.25",
+      "lon": "2.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004091",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Soli",
+      "en": "Soli",
+      "slug": "soli-004091"
+    },
+    "code": {
+      "id": "BJ-A004091",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.214",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004096",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zogba",
+      "en": "Zogba",
+      "slug": "zogba-004096"
+    },
+    "code": {
+      "id": "BJ-A004096",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.22",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000282",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dikounmini",
+      "en": "Dikounmini",
+      "slug": "dikounmini-000282"
+    },
+    "code": {
+      "id": "BJ-V000282",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000281",
+      "level": 3,
+      "name": {
+        "local": "Dipoli",
+        "en": "Dipoli",
+        "slug": "dipoli-000281"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000281",
+        "level": 3,
+        "name": {
+          "local": "Dipoli",
+          "en": "Dipoli",
+          "slug": "dipoli-000281"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.323",
+      "lon": "0.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000283",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dimansouri",
+      "en": "Dimansouri",
+      "slug": "dimansouri-000283"
+    },
+    "code": {
+      "id": "BJ-V000283",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000281",
+      "level": 3,
+      "name": {
+        "local": "Dipoli",
+        "en": "Dipoli",
+        "slug": "dipoli-000281"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000281",
+        "level": 3,
+        "name": {
+          "local": "Dipoli",
+          "en": "Dipoli",
+          "slug": "dipoli-000281"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.323",
+      "lon": "0.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000284",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dipoli",
+      "en": "Dipoli",
+      "slug": "dipoli-000284"
+    },
+    "code": {
+      "id": "BJ-V000284",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000281",
+      "level": 3,
+      "name": {
+        "local": "Dipoli",
+        "en": "Dipoli",
+        "slug": "dipoli-000281"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000281",
+        "level": 3,
+        "name": {
+          "local": "Dipoli",
+          "en": "Dipoli",
+          "slug": "dipoli-000281"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.323",
+      "lon": "0.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000285",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dissapoli",
+      "en": "Dissapoli",
+      "slug": "dissapoli-000285"
+    },
+    "code": {
+      "id": "BJ-V000285",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000281",
+      "level": 3,
+      "name": {
+        "local": "Dipoli",
+        "en": "Dipoli",
+        "slug": "dipoli-000281"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000281",
+        "level": 3,
+        "name": {
+          "local": "Dipoli",
+          "en": "Dipoli",
+          "slug": "dipoli-000281"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.323",
+      "lon": "0.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000286",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mantchari",
+      "en": "Mantchari",
+      "slug": "mantchari-000286"
+    },
+    "code": {
+      "id": "BJ-V000286",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000281",
+      "level": 3,
+      "name": {
+        "local": "Dipoli",
+        "en": "Dipoli",
+        "slug": "dipoli-000281"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000281",
+        "level": 3,
+        "name": {
+          "local": "Dipoli",
+          "en": "Dipoli",
+          "slug": "dipoli-000281"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.323",
+      "lon": "0.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000287",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Otanongou",
+      "en": "Otanongou",
+      "slug": "otanongou-000287"
+    },
+    "code": {
+      "id": "BJ-V000287",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000281",
+      "level": 3,
+      "name": {
+        "local": "Dipoli",
+        "en": "Dipoli",
+        "slug": "dipoli-000281"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000281",
+        "level": 3,
+        "name": {
+          "local": "Dipoli",
+          "en": "Dipoli",
+          "slug": "dipoli-000281"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.323",
+      "lon": "0.989"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

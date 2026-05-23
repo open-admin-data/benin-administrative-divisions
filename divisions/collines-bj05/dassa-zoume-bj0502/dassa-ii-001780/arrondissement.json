@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001780",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Dassa Ii",
+    "en": "Dassa Ii",
+    "slug": "dassa-ii-001780"
+  },
+  "code": {
+    "id": "BJ-A001780",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0502",
+    "level": 2,
+    "name": {
+      "local": "Dassa-Zoume",
+      "en": "Dassa-Zoume",
+      "slug": "dassa-zoume-bj0502"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.774",
+    "lon": "2.192"
+  },
+  "metadata": {},
+  "source": {}
+}

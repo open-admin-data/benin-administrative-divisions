@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V003047",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aguehon",
+      "en": "Aguehon",
+      "slug": "aguehon-003047"
+    },
+    "code": {
+      "id": "BJ-V003047",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003048",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dahe Aklo",
+      "en": "Dahe Aklo",
+      "slug": "dahe-aklo-003048"
+    },
+    "code": {
+      "id": "BJ-V003048",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003049",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dahe Kpodji",
+      "en": "Dahe Kpodji",
+      "slug": "dahe-kpodji-003049"
+    },
+    "code": {
+      "id": "BJ-V003049",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003050",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danhoue",
+      "en": "Danhoue",
+      "slug": "danhoue-003050"
+    },
+    "code": {
+      "id": "BJ-V003050",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003051",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djetoe",
+      "en": "Djetoe",
+      "slug": "djetoe-003051"
+    },
+    "code": {
+      "id": "BJ-V003051",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003052",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djibio",
+      "en": "Djibio",
+      "slug": "djibio-003052"
+    },
+    "code": {
+      "id": "BJ-V003052",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003053",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnanmako",
+      "en": "Gnanmako",
+      "slug": "gnanmako-003053"
+    },
+    "code": {
+      "id": "BJ-V003053",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003054",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houankpa",
+      "en": "Houankpa",
+      "slug": "houankpa-003054"
+    },
+    "code": {
+      "id": "BJ-V003054",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003055",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpassakanme",
+      "en": "Kpassakanme",
+      "slug": "kpassakanme-003055"
+    },
+    "code": {
+      "id": "BJ-V003055",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003056",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohoin",
+      "en": "Tohoin",
+      "slug": "tohoin-003056"
+    },
+    "code": {
+      "id": "BJ-V003056",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003046",
+      "level": 3,
+      "name": {
+        "local": "Dahe",
+        "en": "Dahe",
+        "slug": "dahe-003046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003046",
+        "level": 3,
+        "name": {
+          "local": "Dahe",
+          "en": "Dahe",
+          "slug": "dahe-003046"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

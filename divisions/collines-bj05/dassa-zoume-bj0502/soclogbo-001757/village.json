@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001758",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agao",
+      "en": "Agao",
+      "slug": "agao-001758"
+    },
+    "code": {
+      "id": "BJ-V001758",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001757",
+      "level": 3,
+      "name": {
+        "local": "Soclogbo",
+        "en": "Soclogbo",
+        "slug": "soclogbo-001757"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001757",
+        "level": 3,
+        "name": {
+          "local": "Soclogbo",
+          "en": "Soclogbo",
+          "slug": "soclogbo-001757"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "2.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001759",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akoba",
+      "en": "Akoba",
+      "slug": "akoba-001759"
+    },
+    "code": {
+      "id": "BJ-V001759",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001757",
+      "level": 3,
+      "name": {
+        "local": "Soclogbo",
+        "en": "Soclogbo",
+        "slug": "soclogbo-001757"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001757",
+        "level": 3,
+        "name": {
+          "local": "Soclogbo",
+          "en": "Soclogbo",
+          "slug": "soclogbo-001757"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "2.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001760",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djigbe",
+      "en": "Djigbe",
+      "slug": "djigbe-001760"
+    },
+    "code": {
+      "id": "BJ-V001760",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001757",
+      "level": 3,
+      "name": {
+        "local": "Soclogbo",
+        "en": "Soclogbo",
+        "slug": "soclogbo-001757"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001757",
+        "level": 3,
+        "name": {
+          "local": "Soclogbo",
+          "en": "Soclogbo",
+          "slug": "soclogbo-001757"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "2.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001761",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogbo",
+      "en": "Dogbo",
+      "slug": "dogbo-001761"
+    },
+    "code": {
+      "id": "BJ-V001761",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001757",
+      "level": 3,
+      "name": {
+        "local": "Soclogbo",
+        "en": "Soclogbo",
+        "slug": "soclogbo-001757"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001757",
+        "level": 3,
+        "name": {
+          "local": "Soclogbo",
+          "en": "Soclogbo",
+          "slug": "soclogbo-001757"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "2.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001762",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbonou",
+      "en": "Gbonou",
+      "slug": "gbonou-001762"
+    },
+    "code": {
+      "id": "BJ-V001762",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001757",
+      "level": 3,
+      "name": {
+        "local": "Soclogbo",
+        "en": "Soclogbo",
+        "slug": "soclogbo-001757"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001757",
+        "level": 3,
+        "name": {
+          "local": "Soclogbo",
+          "en": "Soclogbo",
+          "slug": "soclogbo-001757"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "2.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001763",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Miniffi",
+      "en": "Miniffi",
+      "slug": "miniffi-001763"
+    },
+    "code": {
+      "id": "BJ-V001763",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001757",
+      "level": 3,
+      "name": {
+        "local": "Soclogbo",
+        "en": "Soclogbo",
+        "slug": "soclogbo-001757"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001757",
+        "level": 3,
+        "name": {
+          "local": "Soclogbo",
+          "en": "Soclogbo",
+          "slug": "soclogbo-001757"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "2.293"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001939",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bame",
+      "en": "Bame",
+      "slug": "bame-001939"
+    },
+    "code": {
+      "id": "BJ-V001939",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001938",
+      "level": 3,
+      "name": {
+        "local": "Logozohoue",
+        "en": "Logozohoue",
+        "slug": "logozohoue-001938"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001938",
+        "level": 3,
+        "name": {
+          "local": "Logozohoue",
+          "en": "Logozohoue",
+          "slug": "logozohoue-001938"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001940",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honnoukon",
+      "en": "Honnoukon",
+      "slug": "honnoukon-001940"
+    },
+    "code": {
+      "id": "BJ-V001940",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001938",
+      "level": 3,
+      "name": {
+        "local": "Logozohoue",
+        "en": "Logozohoue",
+        "slug": "logozohoue-001938"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001938",
+        "level": 3,
+        "name": {
+          "local": "Logozohoue",
+          "en": "Logozohoue",
+          "slug": "logozohoue-001938"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001941",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Klougo",
+      "en": "Klougo",
+      "slug": "klougo-001941"
+    },
+    "code": {
+      "id": "BJ-V001941",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001938",
+      "level": 3,
+      "name": {
+        "local": "Logozohoue",
+        "en": "Logozohoue",
+        "slug": "logozohoue-001938"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001938",
+        "level": 3,
+        "name": {
+          "local": "Logozohoue",
+          "en": "Logozohoue",
+          "slug": "logozohoue-001938"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001942",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Loukintowin",
+      "en": "Loukintowin",
+      "slug": "loukintowin-001942"
+    },
+    "code": {
+      "id": "BJ-V001942",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001938",
+      "level": 3,
+      "name": {
+        "local": "Logozohoue",
+        "en": "Logozohoue",
+        "slug": "logozohoue-001938"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001938",
+        "level": 3,
+        "name": {
+          "local": "Logozohoue",
+          "en": "Logozohoue",
+          "slug": "logozohoue-001938"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001943",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segui",
+      "en": "Segui",
+      "slug": "segui-001943"
+    },
+    "code": {
+      "id": "BJ-V001943",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001938",
+      "level": 3,
+      "name": {
+        "local": "Logozohoue",
+        "en": "Logozohoue",
+        "slug": "logozohoue-001938"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001938",
+        "level": 3,
+        "name": {
+          "local": "Logozohoue",
+          "en": "Logozohoue",
+          "slug": "logozohoue-001938"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001944",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sozoume",
+      "en": "Sozoume",
+      "slug": "sozoume-001944"
+    },
+    "code": {
+      "id": "BJ-V001944",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001938",
+      "level": 3,
+      "name": {
+        "local": "Logozohoue",
+        "en": "Logozohoue",
+        "slug": "logozohoue-001938"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001938",
+        "level": 3,
+        "name": {
+          "local": "Logozohoue",
+          "en": "Logozohoue",
+          "slug": "logozohoue-001938"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

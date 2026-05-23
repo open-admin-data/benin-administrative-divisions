@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003598",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbalilame",
+      "en": "Agbalilame",
+      "slug": "agbalilame-003598"
+    },
+    "code": {
+      "id": "BJ-V003598",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003599",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agblangandan",
+      "en": "Agblangandan",
+      "slug": "agblangandan-003599"
+    },
+    "code": {
+      "id": "BJ-V003599",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003600",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpokpota",
+      "en": "Akpokpota",
+      "slug": "akpokpota-003600"
+    },
+    "code": {
+      "id": "BJ-V003600",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003601",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Davatin",
+      "en": "Davatin",
+      "slug": "davatin-003601"
+    },
+    "code": {
+      "id": "BJ-V003601",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003602",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbakpodji",
+      "en": "Gbakpodji",
+      "slug": "gbakpodji-003602"
+    },
+    "code": {
+      "id": "BJ-V003602",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003603",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kadjakome",
+      "en": "Kadjakome",
+      "slug": "kadjakome-003603"
+    },
+    "code": {
+      "id": "BJ-V003603",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003604",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokokoucoume",
+      "en": "Lokokoucoume",
+      "slug": "lokokoucoume-003604"
+    },
+    "code": {
+      "id": "BJ-V003604",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003605",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Moudokome",
+      "en": "Moudokome",
+      "slug": "moudokome-003605"
+    },
+    "code": {
+      "id": "BJ-V003605",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003606",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekandji",
+      "en": "Sekandji",
+      "slug": "sekandji-003606"
+    },
+    "code": {
+      "id": "BJ-V003606",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003597",
+      "level": 3,
+      "name": {
+        "local": "Agblangandan",
+        "en": "Agblangandan",
+        "slug": "agblangandan-003597"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003597",
+        "level": 3,
+        "name": {
+          "local": "Agblangandan",
+          "en": "Agblangandan",
+          "slug": "agblangandan-003597"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

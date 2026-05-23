@@ -1,0 +1,48 @@
+{
+  "id": "BJ0208",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Tanguieta",
+    "en": "Tanguieta",
+    "slug": "tanguieta-bj0208"
+  },
+  "code": {
+    "id": "BJ0208",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ02",
+    "level": 1,
+    "name": {
+      "local": "Atacora",
+      "en": "Atacora",
+      "slug": "atacora-bj02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 5,
+    "village": 39
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.949",
+    "lon": "1.397"
+  },
+  "metadata": {},
+  "source": {}
+}

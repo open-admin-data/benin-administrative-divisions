@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002658",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ouake",
+    "en": "Ouake",
+    "slug": "ouake-002658"
+  },
+  "code": {
+    "id": "BJ-A002658",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0704",
+    "level": 2,
+    "name": {
+      "local": "Ouake",
+      "en": "Ouake",
+      "slug": "ouake-bj0704"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ07",
+      "level": 1,
+      "name": {
+        "local": "Donga",
+        "en": "Donga",
+        "slug": "donga-bj07"
+      }
+    },
+    {
+      "id": "BJ0704",
+      "level": 2,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-bj0704"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.677",
+    "lon": "1.377"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-A000901",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Aganmalome",
+      "en": "Aganmalome",
+      "slug": "aganmalome-000901"
+    },
+    "code": {
+      "id": "BJ-A000901",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000908",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agbanto",
+      "en": "Agbanto",
+      "slug": "agbanto-000908"
+    },
+    "code": {
+      "id": "BJ-A000908",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.39",
+      "lon": "1.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000915",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agonkanme",
+      "en": "Agonkanme",
+      "slug": "agonkanme-000915"
+    },
+    "code": {
+      "id": "BJ-A000915",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000925",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dedome",
+      "en": "Dedome",
+      "slug": "dedome-000925"
+    },
+    "code": {
+      "id": "BJ-A000925",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.576",
+      "lon": "2.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000932",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dekanme",
+      "en": "Dekanme",
+      "slug": "dekanme-000932"
+    },
+    "code": {
+      "id": "BJ-A000932",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000968",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpomasse",
+      "en": "Kpomasse",
+      "slug": "kpomasse-000968"
+    },
+    "code": {
+      "id": "BJ-A000968",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000943",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Segbeya",
+      "en": "Segbeya",
+      "slug": "segbeya-000943"
+    },
+    "code": {
+      "id": "BJ-A000943",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000950",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Segbohoue",
+      "en": "Segbohoue",
+      "slug": "segbohoue-000950"
+    },
+    "code": {
+      "id": "BJ-A000950",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.406",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000956",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tokpa Dome",
+      "en": "Tokpa Dome",
+      "slug": "tokpa-dome-000956"
+    },
+    "code": {
+      "id": "BJ-A000956",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

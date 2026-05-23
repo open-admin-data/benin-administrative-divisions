@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004340",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Avlame",
+    "en": "Avlame",
+    "slug": "avlame-004340"
+  },
+  "code": {
+    "id": "BJ-A004340",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1209",
+    "level": 2,
+    "name": {
+      "local": "Zogbodomey",
+      "en": "Zogbodomey",
+      "slug": "zogbodomey-bj1209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1209",
+      "level": 2,
+      "name": {
+        "local": "Zogbodomey",
+        "en": "Zogbodomey",
+        "slug": "zogbodomey-bj1209"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.109",
+    "lon": "2.134"
+  },
+  "metadata": {},
+  "source": {}
+}

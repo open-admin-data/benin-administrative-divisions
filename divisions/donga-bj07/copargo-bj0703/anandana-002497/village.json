@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002498",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Anandana",
+      "en": "Anandana",
+      "slug": "anandana-002498"
+    },
+    "code": {
+      "id": "BJ-V002498",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002497",
+      "level": 3,
+      "name": {
+        "local": "Anandana",
+        "en": "Anandana",
+        "slug": "anandana-002497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002497",
+        "level": 3,
+        "name": {
+          "local": "Anandana",
+          "en": "Anandana",
+          "slug": "anandana-002497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002499",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foungou",
+      "en": "Foungou",
+      "slug": "foungou-002499"
+    },
+    "code": {
+      "id": "BJ-V002499",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002497",
+      "level": 3,
+      "name": {
+        "local": "Anandana",
+        "en": "Anandana",
+        "slug": "anandana-002497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002497",
+        "level": 3,
+        "name": {
+          "local": "Anandana",
+          "en": "Anandana",
+          "slug": "anandana-002497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002500",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koubenebene",
+      "en": "Koubenebene",
+      "slug": "koubenebene-002500"
+    },
+    "code": {
+      "id": "BJ-V002500",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002497",
+      "level": 3,
+      "name": {
+        "local": "Anandana",
+        "en": "Anandana",
+        "slug": "anandana-002497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002497",
+        "level": 3,
+        "name": {
+          "local": "Anandana",
+          "en": "Anandana",
+          "slug": "anandana-002497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002501",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukoulbendi",
+      "en": "Koukoulbendi",
+      "slug": "koukoulbendi-002501"
+    },
+    "code": {
+      "id": "BJ-V002501",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002497",
+      "level": 3,
+      "name": {
+        "local": "Anandana",
+        "en": "Anandana",
+        "slug": "anandana-002497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002497",
+        "level": 3,
+        "name": {
+          "local": "Anandana",
+          "en": "Anandana",
+          "slug": "anandana-002497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002502",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutchanti",
+      "en": "Koutchanti",
+      "slug": "koutchanti-002502"
+    },
+    "code": {
+      "id": "BJ-V002502",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002497",
+      "level": 3,
+      "name": {
+        "local": "Anandana",
+        "en": "Anandana",
+        "slug": "anandana-002497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002497",
+        "level": 3,
+        "name": {
+          "local": "Anandana",
+          "en": "Anandana",
+          "slug": "anandana-002497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002503",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pargoute",
+      "en": "Pargoute",
+      "slug": "pargoute-002503"
+    },
+    "code": {
+      "id": "BJ-V002503",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002497",
+      "level": 3,
+      "name": {
+        "local": "Anandana",
+        "en": "Anandana",
+        "slug": "anandana-002497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002497",
+        "level": 3,
+        "name": {
+          "local": "Anandana",
+          "en": "Anandana",
+          "slug": "anandana-002497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002504",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Setrah",
+      "en": "Setrah",
+      "slug": "setrah-002504"
+    },
+    "code": {
+      "id": "BJ-V002504",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002497",
+      "level": 3,
+      "name": {
+        "local": "Anandana",
+        "en": "Anandana",
+        "slug": "anandana-002497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002497",
+        "level": 3,
+        "name": {
+          "local": "Anandana",
+          "en": "Anandana",
+          "slug": "anandana-002497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

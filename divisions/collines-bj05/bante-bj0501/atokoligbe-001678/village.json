@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001679",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbon",
+      "en": "Agbon",
+      "slug": "agbon-001679"
+    },
+    "code": {
+      "id": "BJ-V001679",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001678",
+      "level": 3,
+      "name": {
+        "local": "Atokoligbe",
+        "en": "Atokoligbe",
+        "slug": "atokoligbe-001678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001678",
+        "level": 3,
+        "name": {
+          "local": "Atokoligbe",
+          "en": "Atokoligbe",
+          "slug": "atokoligbe-001678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "1.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001680",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aloba",
+      "en": "Aloba",
+      "slug": "aloba-001680"
+    },
+    "code": {
+      "id": "BJ-V001680",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001678",
+      "level": 3,
+      "name": {
+        "local": "Atokoligbe",
+        "en": "Atokoligbe",
+        "slug": "atokoligbe-001678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001678",
+        "level": 3,
+        "name": {
+          "local": "Atokoligbe",
+          "en": "Atokoligbe",
+          "slug": "atokoligbe-001678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "1.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001681",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atokolibe",
+      "en": "Atokolibe",
+      "slug": "atokolibe-001681"
+    },
+    "code": {
+      "id": "BJ-V001681",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001678",
+      "level": 3,
+      "name": {
+        "local": "Atokoligbe",
+        "en": "Atokoligbe",
+        "slug": "atokoligbe-001678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001678",
+        "level": 3,
+        "name": {
+          "local": "Atokoligbe",
+          "en": "Atokoligbe",
+          "slug": "atokoligbe-001678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "1.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001682",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Malomi",
+      "en": "Malomi",
+      "slug": "malomi-001682"
+    },
+    "code": {
+      "id": "BJ-V001682",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001678",
+      "level": 3,
+      "name": {
+        "local": "Atokoligbe",
+        "en": "Atokoligbe",
+        "slug": "atokoligbe-001678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001678",
+        "level": 3,
+        "name": {
+          "local": "Atokoligbe",
+          "en": "Atokoligbe",
+          "slug": "atokoligbe-001678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "1.865"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

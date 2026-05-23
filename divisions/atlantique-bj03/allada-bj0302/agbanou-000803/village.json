@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000804",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aclohoue",
+      "en": "Aclohoue",
+      "slug": "aclohoue-000804"
+    },
+    "code": {
+      "id": "BJ-V000804",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000805",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbanou",
+      "en": "Agbanou",
+      "slug": "agbanou-000805"
+    },
+    "code": {
+      "id": "BJ-V000805",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000806",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agondokpoe",
+      "en": "Agondokpoe",
+      "slug": "agondokpoe-000806"
+    },
+    "code": {
+      "id": "BJ-V000806",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000807",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agongblame",
+      "en": "Agongblame",
+      "slug": "agongblame-000807"
+    },
+    "code": {
+      "id": "BJ-V000807",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000808",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Attotinga",
+      "en": "Attotinga",
+      "slug": "attotinga-000808"
+    },
+    "code": {
+      "id": "BJ-V000808",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000809",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeta",
+      "en": "Gbeta",
+      "slug": "gbeta-000809"
+    },
+    "code": {
+      "id": "BJ-V000809",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000810",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goussi Kpota",
+      "en": "Goussi Kpota",
+      "slug": "goussi-kpota-000810"
+    },
+    "code": {
+      "id": "BJ-V000810",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000811",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tegbo",
+      "en": "Tegbo",
+      "slug": "tegbo-000811"
+    },
+    "code": {
+      "id": "BJ-V000811",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000812",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpa Avagoudo",
+      "en": "Tokpa Avagoudo",
+      "slug": "tokpa-avagoudo-000812"
+    },
+    "code": {
+      "id": "BJ-V000812",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000813",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wadon",
+      "en": "Wadon",
+      "slug": "wadon-000813"
+    },
+    "code": {
+      "id": "BJ-V000813",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000814",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounta",
+      "en": "Zounta",
+      "slug": "zounta-000814"
+    },
+    "code": {
+      "id": "BJ-V000814",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000803",
+      "level": 3,
+      "name": {
+        "local": "Agbanou",
+        "en": "Agbanou",
+        "slug": "agbanou-000803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000803",
+        "level": 3,
+        "name": {
+          "local": "Agbanou",
+          "en": "Agbanou",
+          "slug": "agbanou-000803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

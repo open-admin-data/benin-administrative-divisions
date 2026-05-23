@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001167",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avame Centre (gbato)",
+      "en": "Avame Centre (gbato)",
+      "slug": "avame-centre-gbato-001167"
+    },
+    "code": {
+      "id": "BJ-V001167",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001166",
+      "level": 3,
+      "name": {
+        "local": "Avame",
+        "en": "Avame",
+        "slug": "avame-001166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001166",
+        "level": 3,
+        "name": {
+          "local": "Avame",
+          "en": "Avame",
+          "slug": "avame-001166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.506",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001168",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedjougo",
+      "en": "Gbedjougo",
+      "slug": "gbedjougo-001168"
+    },
+    "code": {
+      "id": "BJ-V001168",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001166",
+      "level": 3,
+      "name": {
+        "local": "Avame",
+        "en": "Avame",
+        "slug": "avame-001166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001166",
+        "level": 3,
+        "name": {
+          "local": "Avame",
+          "en": "Avame",
+          "slug": "avame-001166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.506",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001169",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hla",
+      "en": "Hla",
+      "slug": "hla-001169"
+    },
+    "code": {
+      "id": "BJ-V001169",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001166",
+      "level": 3,
+      "name": {
+        "local": "Avame",
+        "en": "Avame",
+        "slug": "avame-001166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001166",
+        "level": 3,
+        "name": {
+          "local": "Avame",
+          "en": "Avame",
+          "slug": "avame-001166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.506",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001170",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngo",
+      "en": "Houngo",
+      "slug": "houngo-001170"
+    },
+    "code": {
+      "id": "BJ-V001170",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001166",
+      "level": 3,
+      "name": {
+        "local": "Avame",
+        "en": "Avame",
+        "slug": "avame-001166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001166",
+        "level": 3,
+        "name": {
+          "local": "Avame",
+          "en": "Avame",
+          "slug": "avame-001166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.506",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

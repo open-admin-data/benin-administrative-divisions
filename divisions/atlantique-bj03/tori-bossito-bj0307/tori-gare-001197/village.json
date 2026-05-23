@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001198",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agazoun",
+      "en": "Agazoun",
+      "slug": "agazoun-001198"
+    },
+    "code": {
+      "id": "BJ-V001198",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001197",
+      "level": 3,
+      "name": {
+        "local": "Tori Gare",
+        "en": "Tori Gare",
+        "slug": "tori-gare-001197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001197",
+        "level": 3,
+        "name": {
+          "local": "Tori Gare",
+          "en": "Tori Gare",
+          "slug": "tori-gare-001197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001199",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agouako",
+      "en": "Agouako",
+      "slug": "agouako-001199"
+    },
+    "code": {
+      "id": "BJ-V001199",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001197",
+      "level": 3,
+      "name": {
+        "local": "Tori Gare",
+        "en": "Tori Gare",
+        "slug": "tori-gare-001197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001197",
+        "level": 3,
+        "name": {
+          "local": "Tori Gare",
+          "en": "Tori Gare",
+          "slug": "tori-gare-001197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001200",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akadjame",
+      "en": "Akadjame",
+      "slug": "akadjame-001200"
+    },
+    "code": {
+      "id": "BJ-V001200",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001197",
+      "level": 3,
+      "name": {
+        "local": "Tori Gare",
+        "en": "Tori Gare",
+        "slug": "tori-gare-001197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001197",
+        "level": 3,
+        "name": {
+          "local": "Tori Gare",
+          "en": "Tori Gare",
+          "slug": "tori-gare-001197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001201",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayikinko",
+      "en": "Ayikinko",
+      "slug": "ayikinko-001201"
+    },
+    "code": {
+      "id": "BJ-V001201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001197",
+      "level": 3,
+      "name": {
+        "local": "Tori Gare",
+        "en": "Tori Gare",
+        "slug": "tori-gare-001197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001197",
+        "level": 3,
+        "name": {
+          "local": "Tori Gare",
+          "en": "Tori Gare",
+          "slug": "tori-gare-001197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001202",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dossou Some",
+      "en": "Dossou Some",
+      "slug": "dossou-some-001202"
+    },
+    "code": {
+      "id": "BJ-V001202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001197",
+      "level": 3,
+      "name": {
+        "local": "Tori Gare",
+        "en": "Tori Gare",
+        "slug": "tori-gare-001197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001197",
+        "level": 3,
+        "name": {
+          "local": "Tori Gare",
+          "en": "Tori Gare",
+          "slug": "tori-gare-001197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001203",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegoudo",
+      "en": "Gbegoudo",
+      "slug": "gbegoudo-001203"
+    },
+    "code": {
+      "id": "BJ-V001203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001197",
+      "level": 3,
+      "name": {
+        "local": "Tori Gare",
+        "en": "Tori Gare",
+        "slug": "tori-gare-001197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001197",
+        "level": 3,
+        "name": {
+          "local": "Tori Gare",
+          "en": "Tori Gare",
+          "slug": "tori-gare-001197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001204",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tori Gare",
+      "en": "Tori Gare",
+      "slug": "tori-gare-001204"
+    },
+    "code": {
+      "id": "BJ-V001204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001197",
+      "level": 3,
+      "name": {
+        "local": "Tori Gare",
+        "en": "Tori Gare",
+        "slug": "tori-gare-001197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001197",
+        "level": 3,
+        "name": {
+          "local": "Tori Gare",
+          "en": "Tori Gare",
+          "slug": "tori-gare-001197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

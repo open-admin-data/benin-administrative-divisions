@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001872",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kilibo Adjougou",
+      "en": "Kilibo Adjougou",
+      "slug": "kilibo-adjougou-001872"
+    },
+    "code": {
+      "id": "BJ-V001872",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001871",
+      "level": 3,
+      "name": {
+        "local": "Kilibo",
+        "en": "Kilibo",
+        "slug": "kilibo-001871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001871",
+        "level": 3,
+        "name": {
+          "local": "Kilibo",
+          "en": "Kilibo",
+          "slug": "kilibo-001871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.567",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001873",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kilibo Gare",
+      "en": "Kilibo Gare",
+      "slug": "kilibo-gare-001873"
+    },
+    "code": {
+      "id": "BJ-V001873",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001871",
+      "level": 3,
+      "name": {
+        "local": "Kilibo",
+        "en": "Kilibo",
+        "slug": "kilibo-001871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001871",
+        "level": 3,
+        "name": {
+          "local": "Kilibo",
+          "en": "Kilibo",
+          "slug": "kilibo-001871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.567",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001874",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kilibo Olata",
+      "en": "Kilibo Olata",
+      "slug": "kilibo-olata-001874"
+    },
+    "code": {
+      "id": "BJ-V001874",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001871",
+      "level": 3,
+      "name": {
+        "local": "Kilibo",
+        "en": "Kilibo",
+        "slug": "kilibo-001871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001871",
+        "level": 3,
+        "name": {
+          "local": "Kilibo",
+          "en": "Kilibo",
+          "slug": "kilibo-001871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.567",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001875",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yaoui",
+      "en": "Yaoui",
+      "slug": "yaoui-001875"
+    },
+    "code": {
+      "id": "BJ-V001875",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001871",
+      "level": 3,
+      "name": {
+        "local": "Kilibo",
+        "en": "Kilibo",
+        "slug": "kilibo-001871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001871",
+        "level": 3,
+        "name": {
+          "local": "Kilibo",
+          "en": "Kilibo",
+          "slug": "kilibo-001871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.567",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

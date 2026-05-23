@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001901",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Attakplakanme",
+      "en": "Attakplakanme",
+      "slug": "attakplakanme-001901"
+    },
+    "code": {
+      "id": "BJ-V001901",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001900",
+      "level": 3,
+      "name": {
+        "local": "Djaloukou",
+        "en": "Djaloukou",
+        "slug": "djaloukou-001900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001900",
+        "level": 3,
+        "name": {
+          "local": "Djaloukou",
+          "en": "Djaloukou",
+          "slug": "djaloukou-001900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001902",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djaloukou",
+      "en": "Djaloukou",
+      "slug": "djaloukou-001902"
+    },
+    "code": {
+      "id": "BJ-V001902",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001900",
+      "level": 3,
+      "name": {
+        "local": "Djaloukou",
+        "en": "Djaloukou",
+        "slug": "djaloukou-001900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001900",
+        "level": 3,
+        "name": {
+          "local": "Djaloukou",
+          "en": "Djaloukou",
+          "slug": "djaloukou-001900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001903",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djalouma",
+      "en": "Djalouma",
+      "slug": "djalouma-001903"
+    },
+    "code": {
+      "id": "BJ-V001903",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001900",
+      "level": 3,
+      "name": {
+        "local": "Djaloukou",
+        "en": "Djaloukou",
+        "slug": "djaloukou-001900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001900",
+        "level": 3,
+        "name": {
+          "local": "Djaloukou",
+          "en": "Djaloukou",
+          "slug": "djaloukou-001900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001904",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Konkondji",
+      "en": "Konkondji",
+      "slug": "konkondji-001904"
+    },
+    "code": {
+      "id": "BJ-V001904",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001900",
+      "level": 3,
+      "name": {
+        "local": "Djaloukou",
+        "en": "Djaloukou",
+        "slug": "djaloukou-001900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001900",
+        "level": 3,
+        "name": {
+          "local": "Djaloukou",
+          "en": "Djaloukou",
+          "slug": "djaloukou-001900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

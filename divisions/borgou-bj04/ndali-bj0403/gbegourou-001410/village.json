@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001411",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alafiarou",
+      "en": "Alafiarou",
+      "slug": "alafiarou-001411"
+    },
+    "code": {
+      "id": "BJ-V001411",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001410",
+      "level": 3,
+      "name": {
+        "local": "Gbegourou",
+        "en": "Gbegourou",
+        "slug": "gbegourou-001410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001410",
+        "level": 3,
+        "name": {
+          "local": "Gbegourou",
+          "en": "Gbegourou",
+          "slug": "gbegourou-001410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001412",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Binassi",
+      "en": "Binassi",
+      "slug": "binassi-001412"
+    },
+    "code": {
+      "id": "BJ-V001412",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001410",
+      "level": 3,
+      "name": {
+        "local": "Gbegourou",
+        "en": "Gbegourou",
+        "slug": "gbegourou-001410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001410",
+        "level": 3,
+        "name": {
+          "local": "Gbegourou",
+          "en": "Gbegourou",
+          "slug": "gbegourou-001410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001413",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Darnon",
+      "en": "Darnon",
+      "slug": "darnon-001413"
+    },
+    "code": {
+      "id": "BJ-V001413",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001410",
+      "level": 3,
+      "name": {
+        "local": "Gbegourou",
+        "en": "Gbegourou",
+        "slug": "gbegourou-001410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001410",
+        "level": 3,
+        "name": {
+          "local": "Gbegourou",
+          "en": "Gbegourou",
+          "slug": "gbegourou-001410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001414",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Douroube",
+      "en": "Douroube",
+      "slug": "douroube-001414"
+    },
+    "code": {
+      "id": "BJ-V001414",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001410",
+      "level": 3,
+      "name": {
+        "local": "Gbegourou",
+        "en": "Gbegourou",
+        "slug": "gbegourou-001410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001410",
+        "level": 3,
+        "name": {
+          "local": "Gbegourou",
+          "en": "Gbegourou",
+          "slug": "gbegourou-001410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001415",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegourou",
+      "en": "Gbegourou",
+      "slug": "gbegourou-001415"
+    },
+    "code": {
+      "id": "BJ-V001415",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001410",
+      "level": 3,
+      "name": {
+        "local": "Gbegourou",
+        "en": "Gbegourou",
+        "slug": "gbegourou-001410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001410",
+        "level": 3,
+        "name": {
+          "local": "Gbegourou",
+          "en": "Gbegourou",
+          "slug": "gbegourou-001410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

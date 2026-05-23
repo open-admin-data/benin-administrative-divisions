@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002950",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Agatogbo",
+    "en": "Agatogbo",
+    "slug": "agatogbo-002950"
+  },
+  "code": {
+    "id": "BJ-A002950",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0903",
+    "level": 2,
+    "name": {
+      "local": "Come",
+      "en": "Come",
+      "slug": "come-bj0903"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0903",
+      "level": 2,
+      "name": {
+        "local": "Come",
+        "en": "Come",
+        "slug": "come-bj0903"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.402",
+    "lon": "1.922"
+  },
+  "metadata": {},
+  "source": {}
+}

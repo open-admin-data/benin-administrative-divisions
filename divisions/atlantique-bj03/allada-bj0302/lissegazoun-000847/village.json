@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000848",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjadji Bata",
+      "en": "Adjadji Bata",
+      "slug": "adjadji-bata-000848"
+    },
+    "code": {
+      "id": "BJ-V000848",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000849",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjadji Cossoe",
+      "en": "Adjadji Cossoe",
+      "slug": "adjadji-cossoe-000849"
+    },
+    "code": {
+      "id": "BJ-V000849",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000850",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjadji Zoungbome",
+      "en": "Adjadji Zoungbome",
+      "slug": "adjadji-zoungbome-000850"
+    },
+    "code": {
+      "id": "BJ-V000850",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000851",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aota",
+      "en": "Aota",
+      "slug": "aota-000851"
+    },
+    "code": {
+      "id": "BJ-V000851",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000852",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atouhonou",
+      "en": "Atouhonou",
+      "slug": "atouhonou-000852"
+    },
+    "code": {
+      "id": "BJ-V000852",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000853",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azohoue Gbedjicome",
+      "en": "Azohoue Gbedjicome",
+      "slug": "azohoue-gbedjicome-000853"
+    },
+    "code": {
+      "id": "BJ-V000853",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000854",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeto",
+      "en": "Gbeto",
+      "slug": "gbeto-000854"
+    },
+    "code": {
+      "id": "BJ-V000854",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000855",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hongbo",
+      "en": "Hongbo",
+      "slug": "hongbo-000855"
+    },
+    "code": {
+      "id": "BJ-V000855",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000856",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lissegazoun Centre(lokoli)",
+      "en": "Lissegazoun Centre(lokoli)",
+      "slug": "lissegazoun-centrelokoli-000856"
+    },
+    "code": {
+      "id": "BJ-V000856",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000847",
+      "level": 3,
+      "name": {
+        "local": "Lissegazoun",
+        "en": "Lissegazoun",
+        "slug": "lissegazoun-000847"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000847",
+        "level": 3,
+        "name": {
+          "local": "Lissegazoun",
+          "en": "Lissegazoun",
+          "slug": "lissegazoun-000847"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

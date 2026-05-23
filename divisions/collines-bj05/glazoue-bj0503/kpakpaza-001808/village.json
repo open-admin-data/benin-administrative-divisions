@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001809",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpaza",
+      "en": "Kpakpaza",
+      "slug": "kpakpaza-001809"
+    },
+    "code": {
+      "id": "BJ-V001809",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001808",
+      "level": 3,
+      "name": {
+        "local": "Kpakpaza",
+        "en": "Kpakpaza",
+        "slug": "kpakpaza-001808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001808",
+        "level": 3,
+        "name": {
+          "local": "Kpakpaza",
+          "en": "Kpakpaza",
+          "slug": "kpakpaza-001808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.943",
+      "lon": "2.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001810",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sowe I",
+      "en": "Sowe I",
+      "slug": "sowe-i-001810"
+    },
+    "code": {
+      "id": "BJ-V001810",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001808",
+      "level": 3,
+      "name": {
+        "local": "Kpakpaza",
+        "en": "Kpakpaza",
+        "slug": "kpakpaza-001808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001808",
+        "level": 3,
+        "name": {
+          "local": "Kpakpaza",
+          "en": "Kpakpaza",
+          "slug": "kpakpaza-001808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.943",
+      "lon": "2.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001811",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sowe Ii",
+      "en": "Sowe Ii",
+      "slug": "sowe-ii-001811"
+    },
+    "code": {
+      "id": "BJ-V001811",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001808",
+      "level": 3,
+      "name": {
+        "local": "Kpakpaza",
+        "en": "Kpakpaza",
+        "slug": "kpakpaza-001808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001808",
+        "level": 3,
+        "name": {
+          "local": "Kpakpaza",
+          "en": "Kpakpaza",
+          "slug": "kpakpaza-001808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.943",
+      "lon": "2.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001812",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yawa",
+      "en": "Yawa",
+      "slug": "yawa-001812"
+    },
+    "code": {
+      "id": "BJ-V001812",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001808",
+      "level": 3,
+      "name": {
+        "local": "Kpakpaza",
+        "en": "Kpakpaza",
+        "slug": "kpakpaza-001808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001808",
+        "level": 3,
+        "name": {
+          "local": "Kpakpaza",
+          "en": "Kpakpaza",
+          "slug": "kpakpaza-001808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.943",
+      "lon": "2.196"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

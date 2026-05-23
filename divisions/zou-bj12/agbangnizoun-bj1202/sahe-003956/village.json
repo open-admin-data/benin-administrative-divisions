@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003957",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abigo",
+      "en": "Abigo",
+      "slug": "abigo-003957"
+    },
+    "code": {
+      "id": "BJ-V003957",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003956",
+      "level": 3,
+      "name": {
+        "local": "Sahe",
+        "en": "Sahe",
+        "slug": "sahe-003956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003956",
+        "level": 3,
+        "name": {
+          "local": "Sahe",
+          "en": "Sahe",
+          "slug": "sahe-003956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003958",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dovota",
+      "en": "Dovota",
+      "slug": "dovota-003958"
+    },
+    "code": {
+      "id": "BJ-V003958",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003956",
+      "level": 3,
+      "name": {
+        "local": "Sahe",
+        "en": "Sahe",
+        "slug": "sahe-003956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003956",
+        "level": 3,
+        "name": {
+          "local": "Sahe",
+          "en": "Sahe",
+          "slug": "sahe-003956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003959",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fonli",
+      "en": "Fonli",
+      "slug": "fonli-003959"
+    },
+    "code": {
+      "id": "BJ-V003959",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003956",
+      "level": 3,
+      "name": {
+        "local": "Sahe",
+        "en": "Sahe",
+        "slug": "sahe-003956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003956",
+        "level": 3,
+        "name": {
+          "local": "Sahe",
+          "en": "Sahe",
+          "slug": "sahe-003956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003960",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbozoun I",
+      "en": "Gbozoun I",
+      "slug": "gbozoun-i-003960"
+    },
+    "code": {
+      "id": "BJ-V003960",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003956",
+      "level": 3,
+      "name": {
+        "local": "Sahe",
+        "en": "Sahe",
+        "slug": "sahe-003956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003956",
+        "level": 3,
+        "name": {
+          "local": "Sahe",
+          "en": "Sahe",
+          "slug": "sahe-003956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003961",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbozoun Ii",
+      "en": "Gbozoun Ii",
+      "slug": "gbozoun-ii-003961"
+    },
+    "code": {
+      "id": "BJ-V003961",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003956",
+      "level": 3,
+      "name": {
+        "local": "Sahe",
+        "en": "Sahe",
+        "slug": "sahe-003956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003956",
+        "level": 3,
+        "name": {
+          "local": "Sahe",
+          "en": "Sahe",
+          "slug": "sahe-003956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003962",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Loukpe",
+      "en": "Loukpe",
+      "slug": "loukpe-003962"
+    },
+    "code": {
+      "id": "BJ-V003962",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003956",
+      "level": 3,
+      "name": {
+        "local": "Sahe",
+        "en": "Sahe",
+        "slug": "sahe-003956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003956",
+        "level": 3,
+        "name": {
+          "local": "Sahe",
+          "en": "Sahe",
+          "slug": "sahe-003956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

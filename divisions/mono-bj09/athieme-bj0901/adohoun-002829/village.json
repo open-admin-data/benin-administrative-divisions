@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V002830",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame",
+      "en": "Adame",
+      "slug": "adame-002830"
+    },
+    "code": {
+      "id": "BJ-V002830",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002833",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbogbome",
+      "en": "Agbogbome",
+      "slug": "agbogbome-002833"
+    },
+    "code": {
+      "id": "BJ-V002833",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002834",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aguidahoue",
+      "en": "Aguidahoue",
+      "slug": "aguidahoue-002834"
+    },
+    "code": {
+      "id": "BJ-V002834",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002835",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayoucome",
+      "en": "Ayoucome",
+      "slug": "ayoucome-002835"
+    },
+    "code": {
+      "id": "BJ-V002835",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002837",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Devedodji",
+      "en": "Devedodji",
+      "slug": "devedodji-002837"
+    },
+    "code": {
+      "id": "BJ-V002837",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002838",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gleta",
+      "en": "Gleta",
+      "slug": "gleta-002838"
+    },
+    "code": {
+      "id": "BJ-V002838",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002836",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kodji",
+      "en": "Kodji",
+      "slug": "kodji-002836"
+    },
+    "code": {
+      "id": "BJ-V002836",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002831",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji",
+      "en": "Kpodji",
+      "slug": "kpodji-002831"
+    },
+    "code": {
+      "id": "BJ-V002831",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002839",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sevotinou",
+      "en": "Sevotinou",
+      "slug": "sevotinou-002839"
+    },
+    "code": {
+      "id": "BJ-V002839",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002832",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchicomey",
+      "en": "Tchicomey",
+      "slug": "tchicomey-002832"
+    },
+    "code": {
+      "id": "BJ-V002832",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002840",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toguido",
+      "en": "Toguido",
+      "slug": "toguido-002840"
+    },
+    "code": {
+      "id": "BJ-V002840",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002829",
+      "level": 3,
+      "name": {
+        "local": "Adohoun",
+        "en": "Adohoun",
+        "slug": "adohoun-002829"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002829",
+        "level": 3,
+        "name": {
+          "local": "Adohoun",
+          "en": "Adohoun",
+          "slug": "adohoun-002829"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

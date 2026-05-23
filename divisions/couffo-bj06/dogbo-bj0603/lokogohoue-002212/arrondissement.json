@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002212",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Lokogohoue",
+    "en": "Lokogohoue",
+    "slug": "lokogohoue-002212"
+  },
+  "code": {
+    "id": "BJ-A002212",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0603",
+    "level": 2,
+    "name": {
+      "local": "Dogbo",
+      "en": "Dogbo",
+      "slug": "dogbo-bj0603"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.783",
+    "lon": "1.775"
+  },
+  "metadata": {},
+  "source": {}
+}

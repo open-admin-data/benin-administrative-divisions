@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002433",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbedoume",
+      "en": "Agbedoume",
+      "slug": "agbedoume-002433"
+    },
+    "code": {
+      "id": "BJ-V002433",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002432",
+      "level": 3,
+      "name": {
+        "local": "Missinko",
+        "en": "Missinko",
+        "slug": "missinko-002432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002432",
+        "level": 3,
+        "name": {
+          "local": "Missinko",
+          "en": "Missinko",
+          "slug": "missinko-002432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.926",
+      "lon": "1.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002434",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agome",
+      "en": "Agome",
+      "slug": "agome-002434"
+    },
+    "code": {
+      "id": "BJ-V002434",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002432",
+      "level": 3,
+      "name": {
+        "local": "Missinko",
+        "en": "Missinko",
+        "slug": "missinko-002432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002432",
+        "level": 3,
+        "name": {
+          "local": "Missinko",
+          "en": "Missinko",
+          "slug": "missinko-002432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.926",
+      "lon": "1.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002435",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayidjedo",
+      "en": "Ayidjedo",
+      "slug": "ayidjedo-002435"
+    },
+    "code": {
+      "id": "BJ-V002435",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002432",
+      "level": 3,
+      "name": {
+        "local": "Missinko",
+        "en": "Missinko",
+        "slug": "missinko-002432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002432",
+        "level": 3,
+        "name": {
+          "local": "Missinko",
+          "en": "Missinko",
+          "slug": "missinko-002432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.926",
+      "lon": "1.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002436",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djoudome",
+      "en": "Djoudome",
+      "slug": "djoudome-002436"
+    },
+    "code": {
+      "id": "BJ-V002436",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002432",
+      "level": 3,
+      "name": {
+        "local": "Missinko",
+        "en": "Missinko",
+        "slug": "missinko-002432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002432",
+        "level": 3,
+        "name": {
+          "local": "Missinko",
+          "en": "Missinko",
+          "slug": "missinko-002432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.926",
+      "lon": "1.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002437",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missinko",
+      "en": "Missinko",
+      "slug": "missinko-002437"
+    },
+    "code": {
+      "id": "BJ-V002437",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002432",
+      "level": 3,
+      "name": {
+        "local": "Missinko",
+        "en": "Missinko",
+        "slug": "missinko-002432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002432",
+        "level": 3,
+        "name": {
+          "local": "Missinko",
+          "en": "Missinko",
+          "slug": "missinko-002432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.926",
+      "lon": "1.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002438",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zaffi",
+      "en": "Zaffi",
+      "slug": "zaffi-002438"
+    },
+    "code": {
+      "id": "BJ-V002438",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002432",
+      "level": 3,
+      "name": {
+        "local": "Missinko",
+        "en": "Missinko",
+        "slug": "missinko-002432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002432",
+        "level": 3,
+        "name": {
+          "local": "Missinko",
+          "en": "Missinko",
+          "slug": "missinko-002432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.926",
+      "lon": "1.846"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

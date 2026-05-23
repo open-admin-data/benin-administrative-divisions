@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003752",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Efehounte",
+      "en": "Efehounte",
+      "slug": "efehounte-003752"
+    },
+    "code": {
+      "id": "BJ-V003752",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003753",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idigny Centre",
+      "en": "Idigny Centre",
+      "slug": "idigny-centre-003753"
+    },
+    "code": {
+      "id": "BJ-V003753",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003754",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illadji",
+      "en": "Illadji",
+      "slug": "illadji-003754"
+    },
+    "code": {
+      "id": "BJ-V003754",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003755",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illara",
+      "en": "Illara",
+      "slug": "illara-003755"
+    },
+    "code": {
+      "id": "BJ-V003755",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003756",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illechin",
+      "en": "Illechin",
+      "slug": "illechin-003756"
+    },
+    "code": {
+      "id": "BJ-V003756",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003757",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illikimou",
+      "en": "Illikimou",
+      "slug": "illikimou-003757"
+    },
+    "code": {
+      "id": "BJ-V003757",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003758",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Isselou",
+      "en": "Isselou",
+      "slug": "isselou-003758"
+    },
+    "code": {
+      "id": "BJ-V003758",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003759",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oba Tedo",
+      "en": "Oba Tedo",
+      "slug": "oba-tedo-003759"
+    },
+    "code": {
+      "id": "BJ-V003759",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003751",
+      "level": 3,
+      "name": {
+        "local": "Idigny",
+        "en": "Idigny",
+        "slug": "idigny-003751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003751",
+        "level": 3,
+        "name": {
+          "local": "Idigny",
+          "en": "Idigny",
+          "slug": "idigny-003751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

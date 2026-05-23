@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002919",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akokponawa",
+      "en": "Akokponawa",
+      "slug": "akokponawa-002919"
+    },
+    "code": {
+      "id": "BJ-V002919",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002918",
+      "level": 3,
+      "name": {
+        "local": "Possotome",
+        "en": "Possotome",
+        "slug": "possotome-002918"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002918",
+        "level": 3,
+        "name": {
+          "local": "Possotome",
+          "en": "Possotome",
+          "slug": "possotome-002918"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002920",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouassa Kpodji",
+      "en": "Ouassa Kpodji",
+      "slug": "ouassa-kpodji-002920"
+    },
+    "code": {
+      "id": "BJ-V002920",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002918",
+      "level": 3,
+      "name": {
+        "local": "Possotome",
+        "en": "Possotome",
+        "slug": "possotome-002918"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002918",
+        "level": 3,
+        "name": {
+          "local": "Possotome",
+          "en": "Possotome",
+          "slug": "possotome-002918"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002921",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouassa Tokpa",
+      "en": "Ouassa Tokpa",
+      "slug": "ouassa-tokpa-002921"
+    },
+    "code": {
+      "id": "BJ-V002921",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002918",
+      "level": 3,
+      "name": {
+        "local": "Possotome",
+        "en": "Possotome",
+        "slug": "possotome-002918"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002918",
+        "level": 3,
+        "name": {
+          "local": "Possotome",
+          "en": "Possotome",
+          "slug": "possotome-002918"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002922",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouocome",
+      "en": "Ouocome",
+      "slug": "ouocome-002922"
+    },
+    "code": {
+      "id": "BJ-V002922",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002918",
+      "level": 3,
+      "name": {
+        "local": "Possotome",
+        "en": "Possotome",
+        "slug": "possotome-002918"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002918",
+        "level": 3,
+        "name": {
+          "local": "Possotome",
+          "en": "Possotome",
+          "slug": "possotome-002918"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002923",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Possotome",
+      "en": "Possotome",
+      "slug": "possotome-002923"
+    },
+    "code": {
+      "id": "BJ-V002923",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002918",
+      "level": 3,
+      "name": {
+        "local": "Possotome",
+        "en": "Possotome",
+        "slug": "possotome-002918"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002918",
+        "level": 3,
+        "name": {
+          "local": "Possotome",
+          "en": "Possotome",
+          "slug": "possotome-002918"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002924",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sehomi Dato",
+      "en": "Sehomi Dato",
+      "slug": "sehomi-dato-002924"
+    },
+    "code": {
+      "id": "BJ-V002924",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002918",
+      "level": 3,
+      "name": {
+        "local": "Possotome",
+        "en": "Possotome",
+        "slug": "possotome-002918"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002918",
+        "level": 3,
+        "name": {
+          "local": "Possotome",
+          "en": "Possotome",
+          "slug": "possotome-002918"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002925",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sehomi Kogbome",
+      "en": "Sehomi Kogbome",
+      "slug": "sehomi-kogbome-002925"
+    },
+    "code": {
+      "id": "BJ-V002925",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002918",
+      "level": 3,
+      "name": {
+        "local": "Possotome",
+        "en": "Possotome",
+        "slug": "possotome-002918"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002918",
+        "level": 3,
+        "name": {
+          "local": "Possotome",
+          "en": "Possotome",
+          "slug": "possotome-002918"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

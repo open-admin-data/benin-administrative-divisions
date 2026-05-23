@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002406",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Avedjin",
+    "en": "Avedjin",
+    "slug": "avedjin-002406"
+  },
+  "code": {
+    "id": "BJ-A002406",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0606",
+    "level": 2,
+    "name": {
+      "local": "Toviklin",
+      "en": "Toviklin",
+      "slug": "toviklin-bj0606"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0606",
+      "level": 2,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-bj0606"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.9",
+    "lon": "1.815"
+  },
+  "metadata": {},
+  "source": {}
+}

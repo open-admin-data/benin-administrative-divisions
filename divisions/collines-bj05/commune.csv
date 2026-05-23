@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ0501,Bante,Bante,bante-bj0501,BJ0501,9,34,8.347,1.865
+BJ0502,Dassa-Zoume,Dassa-Zoume,dassa-zoume-bj0502,BJ0502,10,64,7.691,2.264
+BJ0503,Glazoue,Glazoue,glazoue-bj0503,BJ0503,10,44,8.164,2.238
+BJ0504,Ouesse,Ouesse,ouesse-bj0504,BJ0504,9,31,8.448,2.533
+BJ0505,Savalou,Savalou,savalou-bj0505,BJ0505,14,79,7.885,1.866
+BJ0506,Save,Save,save-bj0506,BJ0506,8,38,8.008,2.543

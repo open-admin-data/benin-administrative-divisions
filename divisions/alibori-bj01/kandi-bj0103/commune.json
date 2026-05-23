@@ -1,0 +1,48 @@
+{
+  "id": "BJ0103",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Kandi",
+    "en": "Kandi",
+    "slug": "kandi-bj0103"
+  },
+  "code": {
+    "id": "BJ0103",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ01",
+    "level": 1,
+    "name": {
+      "local": "Alibori",
+      "en": "Alibori",
+      "slug": "alibori-bj01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 10,
+    "village": 48
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.279",
+    "lon": "3.04"
+  },
+  "metadata": {},
+  "source": {}
+}

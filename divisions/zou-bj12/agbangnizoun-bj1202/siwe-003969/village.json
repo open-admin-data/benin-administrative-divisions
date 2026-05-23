@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003970",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjido",
+      "en": "Adjido",
+      "slug": "adjido-003970"
+    },
+    "code": {
+      "id": "BJ-V003970",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003969",
+      "level": 3,
+      "name": {
+        "local": "Siwe",
+        "en": "Siwe",
+        "slug": "siwe-003969"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003969",
+        "level": 3,
+        "name": {
+          "local": "Siwe",
+          "en": "Siwe",
+          "slug": "siwe-003969"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003971",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodome",
+      "en": "Dodome",
+      "slug": "dodome-003971"
+    },
+    "code": {
+      "id": "BJ-V003971",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003969",
+      "level": 3,
+      "name": {
+        "local": "Siwe",
+        "en": "Siwe",
+        "slug": "siwe-003969"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003969",
+        "level": 3,
+        "name": {
+          "local": "Siwe",
+          "en": "Siwe",
+          "slug": "siwe-003969"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003972",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounto",
+      "en": "Hounto",
+      "slug": "hounto-003972"
+    },
+    "code": {
+      "id": "BJ-V003972",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003969",
+      "level": 3,
+      "name": {
+        "local": "Siwe",
+        "en": "Siwe",
+        "slug": "siwe-003969"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003969",
+        "level": 3,
+        "name": {
+          "local": "Siwe",
+          "en": "Siwe",
+          "slug": "siwe-003969"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003973",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lego",
+      "en": "Lego",
+      "slug": "lego-003973"
+    },
+    "code": {
+      "id": "BJ-V003973",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003969",
+      "level": 3,
+      "name": {
+        "local": "Siwe",
+        "en": "Siwe",
+        "slug": "siwe-003969"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003969",
+        "level": 3,
+        "name": {
+          "local": "Siwe",
+          "en": "Siwe",
+          "slug": "siwe-003969"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

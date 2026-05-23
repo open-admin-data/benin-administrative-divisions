@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001108",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbame",
+      "en": "Agbame",
+      "slug": "agbame-001108"
+    },
+    "code": {
+      "id": "BJ-V001108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001107",
+      "level": 3,
+      "name": {
+        "local": "Colli Agbame",
+        "en": "Colli Agbame",
+        "slug": "colli-agbame-001107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001107",
+        "level": 3,
+        "name": {
+          "local": "Colli Agbame",
+          "en": "Colli Agbame",
+          "slug": "colli-agbame-001107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001109",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bossouvi",
+      "en": "Bossouvi",
+      "slug": "bossouvi-001109"
+    },
+    "code": {
+      "id": "BJ-V001109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001107",
+      "level": 3,
+      "name": {
+        "local": "Colli Agbame",
+        "en": "Colli Agbame",
+        "slug": "colli-agbame-001107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001107",
+        "level": 3,
+        "name": {
+          "local": "Colli Agbame",
+          "en": "Colli Agbame",
+          "slug": "colli-agbame-001107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001110",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogoudo",
+      "en": "Dogoudo",
+      "slug": "dogoudo-001110"
+    },
+    "code": {
+      "id": "BJ-V001110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001107",
+      "level": 3,
+      "name": {
+        "local": "Colli Agbame",
+        "en": "Colli Agbame",
+        "slug": "colli-agbame-001107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001107",
+        "level": 3,
+        "name": {
+          "local": "Colli Agbame",
+          "en": "Colli Agbame",
+          "slug": "colli-agbame-001107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

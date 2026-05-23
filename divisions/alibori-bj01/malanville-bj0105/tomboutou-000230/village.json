@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000231",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Degue Degue",
+      "en": "Degue Degue",
+      "slug": "degue-degue-000231"
+    },
+    "code": {
+      "id": "BJ-V000231",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000230",
+      "level": 3,
+      "name": {
+        "local": "Tomboutou",
+        "en": "Tomboutou",
+        "slug": "tomboutou-000230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000230",
+        "level": 3,
+        "name": {
+          "local": "Tomboutou",
+          "en": "Tomboutou",
+          "slug": "tomboutou-000230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000232",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Molla Centre",
+      "en": "Molla Centre",
+      "slug": "molla-centre-000232"
+    },
+    "code": {
+      "id": "BJ-V000232",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000230",
+      "level": 3,
+      "name": {
+        "local": "Tomboutou",
+        "en": "Tomboutou",
+        "slug": "tomboutou-000230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000230",
+        "level": 3,
+        "name": {
+          "local": "Tomboutou",
+          "en": "Tomboutou",
+          "slug": "tomboutou-000230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000233",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakawan Tegui",
+      "en": "Sakawan Tegui",
+      "slug": "sakawan-tegui-000233"
+    },
+    "code": {
+      "id": "BJ-V000233",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000230",
+      "level": 3,
+      "name": {
+        "local": "Tomboutou",
+        "en": "Tomboutou",
+        "slug": "tomboutou-000230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000230",
+        "level": 3,
+        "name": {
+          "local": "Tomboutou",
+          "en": "Tomboutou",
+          "slug": "tomboutou-000230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000235",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toumboutou",
+      "en": "Toumboutou",
+      "slug": "toumboutou-000235"
+    },
+    "code": {
+      "id": "BJ-V000235",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000230",
+      "level": 3,
+      "name": {
+        "local": "Tomboutou",
+        "en": "Tomboutou",
+        "slug": "tomboutou-000230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000230",
+        "level": 3,
+        "name": {
+          "local": "Tomboutou",
+          "en": "Tomboutou",
+          "slug": "tomboutou-000230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000234",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zenon",
+      "en": "Zenon",
+      "slug": "zenon-000234"
+    },
+    "code": {
+      "id": "BJ-V000234",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000230",
+      "level": 3,
+      "name": {
+        "local": "Tomboutou",
+        "en": "Tomboutou",
+        "slug": "tomboutou-000230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000230",
+        "level": 3,
+        "name": {
+          "local": "Tomboutou",
+          "en": "Tomboutou",
+          "slug": "tomboutou-000230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

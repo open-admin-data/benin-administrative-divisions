@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002213",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houndrome",
+      "en": "Houndrome",
+      "slug": "houndrome-002213"
+    },
+    "code": {
+      "id": "BJ-V002213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002212",
+      "level": 3,
+      "name": {
+        "local": "Lokogohoue",
+        "en": "Lokogohoue",
+        "slug": "lokogohoue-002212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002212",
+        "level": 3,
+        "name": {
+          "local": "Lokogohoue",
+          "en": "Lokogohoue",
+          "slug": "lokogohoue-002212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002214",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounsa",
+      "en": "Hounsa",
+      "slug": "hounsa-002214"
+    },
+    "code": {
+      "id": "BJ-V002214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002212",
+      "level": 3,
+      "name": {
+        "local": "Lokogohoue",
+        "en": "Lokogohoue",
+        "slug": "lokogohoue-002212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002212",
+        "level": 3,
+        "name": {
+          "local": "Lokogohoue",
+          "en": "Lokogohoue",
+          "slug": "lokogohoue-002212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002215",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokogohoue",
+      "en": "Lokogohoue",
+      "slug": "lokogohoue-002215"
+    },
+    "code": {
+      "id": "BJ-V002215",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002212",
+      "level": 3,
+      "name": {
+        "local": "Lokogohoue",
+        "en": "Lokogohoue",
+        "slug": "lokogohoue-002212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002212",
+        "level": 3,
+        "name": {
+          "local": "Lokogohoue",
+          "en": "Lokogohoue",
+          "slug": "lokogohoue-002212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002216",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Midangbe",
+      "en": "Midangbe",
+      "slug": "midangbe-002216"
+    },
+    "code": {
+      "id": "BJ-V002216",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002212",
+      "level": 3,
+      "name": {
+        "local": "Lokogohoue",
+        "en": "Lokogohoue",
+        "slug": "lokogohoue-002212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002212",
+        "level": 3,
+        "name": {
+          "local": "Lokogohoue",
+          "en": "Lokogohoue",
+          "slug": "lokogohoue-002212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002217",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segba",
+      "en": "Segba",
+      "slug": "segba-002217"
+    },
+    "code": {
+      "id": "BJ-V002217",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002212",
+      "level": 3,
+      "name": {
+        "local": "Lokogohoue",
+        "en": "Lokogohoue",
+        "slug": "lokogohoue-002212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002212",
+        "level": 3,
+        "name": {
+          "local": "Lokogohoue",
+          "en": "Lokogohoue",
+          "slug": "lokogohoue-002212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002218",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toulehoudji",
+      "en": "Toulehoudji",
+      "slug": "toulehoudji-002218"
+    },
+    "code": {
+      "id": "BJ-V002218",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002212",
+      "level": 3,
+      "name": {
+        "local": "Lokogohoue",
+        "en": "Lokogohoue",
+        "slug": "lokogohoue-002212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002212",
+        "level": 3,
+        "name": {
+          "local": "Lokogohoue",
+          "en": "Lokogohoue",
+          "slug": "lokogohoue-002212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002219",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vehedji",
+      "en": "Vehedji",
+      "slug": "vehedji-002219"
+    },
+    "code": {
+      "id": "BJ-V002219",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002212",
+      "level": 3,
+      "name": {
+        "local": "Lokogohoue",
+        "en": "Lokogohoue",
+        "slug": "lokogohoue-002212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002212",
+        "level": 3,
+        "name": {
+          "local": "Lokogohoue",
+          "en": "Lokogohoue",
+          "slug": "lokogohoue-002212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

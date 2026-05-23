@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000017",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouhanrou",
+      "en": "Bouhanrou",
+      "slug": "bouhanrou-000017"
+    },
+    "code": {
+      "id": "BJ-V000017",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000018",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gomparou A",
+      "en": "Gomparou A",
+      "slug": "gomparou-a-000018"
+    },
+    "code": {
+      "id": "BJ-V000018",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000019",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gomparou B",
+      "en": "Gomparou B",
+      "slug": "gomparou-b-000019"
+    },
+    "code": {
+      "id": "BJ-V000019",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000020",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gomparou Peulh",
+      "en": "Gomparou Peulh",
+      "slug": "gomparou-peulh-000020"
+    },
+    "code": {
+      "id": "BJ-V000020",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000025",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gourouede",
+      "en": "Gourouede",
+      "slug": "gourouede-000025"
+    },
+    "code": {
+      "id": "BJ-V000025",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000021",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpessanrou",
+      "en": "Kpessanrou",
+      "slug": "kpessanrou-000021"
+    },
+    "code": {
+      "id": "BJ-V000021",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000022",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Niekoubanta",
+      "en": "Niekoubanta",
+      "slug": "niekoubanta-000022"
+    },
+    "code": {
+      "id": "BJ-V000022",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000023",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pampime",
+      "en": "Pampime",
+      "slug": "pampime-000023"
+    },
+    "code": {
+      "id": "BJ-V000023",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000024",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tigassounon",
+      "en": "Tigassounon",
+      "slug": "tigassounon-000024"
+    },
+    "code": {
+      "id": "BJ-V000024",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000016",
+      "level": 3,
+      "name": {
+        "local": "Gomparou",
+        "en": "Gomparou",
+        "slug": "gomparou-000016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000016",
+        "level": 3,
+        "name": {
+          "local": "Gomparou",
+          "en": "Gomparou",
+          "slug": "gomparou-000016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003798",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbele",
+      "en": "Agbele",
+      "slug": "agbele-003798"
+    },
+    "code": {
+      "id": "BJ-V003798",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003797",
+      "level": 3,
+      "name": {
+        "local": "Igana",
+        "en": "Igana",
+        "slug": "igana-003797"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003797",
+        "level": 3,
+        "name": {
+          "local": "Igana",
+          "en": "Igana",
+          "slug": "igana-003797"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "2.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003799",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpate",
+      "en": "Akpate",
+      "slug": "akpate-003799"
+    },
+    "code": {
+      "id": "BJ-V003799",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003797",
+      "level": 3,
+      "name": {
+        "local": "Igana",
+        "en": "Igana",
+        "slug": "igana-003797"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003797",
+        "level": 3,
+        "name": {
+          "local": "Igana",
+          "en": "Igana",
+          "slug": "igana-003797"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "2.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003800",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Eguelou",
+      "en": "Eguelou",
+      "slug": "eguelou-003800"
+    },
+    "code": {
+      "id": "BJ-V003800",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003797",
+      "level": 3,
+      "name": {
+        "local": "Igana",
+        "en": "Igana",
+        "slug": "igana-003797"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003797",
+        "level": 3,
+        "name": {
+          "local": "Igana",
+          "en": "Igana",
+          "slug": "igana-003797"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "2.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003801",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igana",
+      "en": "Igana",
+      "slug": "igana-003801"
+    },
+    "code": {
+      "id": "BJ-V003801",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003797",
+      "level": 3,
+      "name": {
+        "local": "Igana",
+        "en": "Igana",
+        "slug": "igana-003797"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003797",
+        "level": 3,
+        "name": {
+          "local": "Igana",
+          "en": "Igana",
+          "slug": "igana-003797"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "2.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003802",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ihoro",
+      "en": "Ihoro",
+      "slug": "ihoro-003802"
+    },
+    "code": {
+      "id": "BJ-V003802",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003797",
+      "level": 3,
+      "name": {
+        "local": "Igana",
+        "en": "Igana",
+        "slug": "igana-003797"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003797",
+        "level": 3,
+        "name": {
+          "local": "Igana",
+          "en": "Igana",
+          "slug": "igana-003797"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "2.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003803",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illemon",
+      "en": "Illemon",
+      "slug": "illemon-003803"
+    },
+    "code": {
+      "id": "BJ-V003803",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003797",
+      "level": 3,
+      "name": {
+        "local": "Igana",
+        "en": "Igana",
+        "slug": "igana-003797"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003797",
+        "level": 3,
+        "name": {
+          "local": "Igana",
+          "en": "Igana",
+          "slug": "igana-003797"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "2.717"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

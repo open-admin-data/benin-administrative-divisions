@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003791",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahoyeye",
+      "en": "Ahoyeye",
+      "slug": "ahoyeye-003791"
+    },
+    "code": {
+      "id": "BJ-V003791",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003790",
+      "level": 3,
+      "name": {
+        "local": "Ahoyeye",
+        "en": "Ahoyeye",
+        "slug": "ahoyeye-003790"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003790",
+        "level": 3,
+        "name": {
+          "local": "Ahoyeye",
+          "en": "Ahoyeye",
+          "slug": "ahoyeye-003790"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003792",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigbe",
+      "en": "Banigbe",
+      "slug": "banigbe-003792"
+    },
+    "code": {
+      "id": "BJ-V003792",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003790",
+      "level": 3,
+      "name": {
+        "local": "Ahoyeye",
+        "en": "Ahoyeye",
+        "slug": "ahoyeye-003790"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003790",
+        "level": 3,
+        "name": {
+          "local": "Ahoyeye",
+          "en": "Ahoyeye",
+          "slug": "ahoyeye-003790"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003793",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idi Oro",
+      "en": "Idi Oro",
+      "slug": "idi-oro-003793"
+    },
+    "code": {
+      "id": "BJ-V003793",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003790",
+      "level": 3,
+      "name": {
+        "local": "Ahoyeye",
+        "en": "Ahoyeye",
+        "slug": "ahoyeye-003790"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003790",
+        "level": 3,
+        "name": {
+          "local": "Ahoyeye",
+          "en": "Ahoyeye",
+          "slug": "ahoyeye-003790"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003794",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbidi",
+      "en": "Igbidi",
+      "slug": "igbidi-003794"
+    },
+    "code": {
+      "id": "BJ-V003794",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003790",
+      "level": 3,
+      "name": {
+        "local": "Ahoyeye",
+        "en": "Ahoyeye",
+        "slug": "ahoyeye-003790"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003790",
+        "level": 3,
+        "name": {
+          "local": "Ahoyeye",
+          "en": "Ahoyeye",
+          "slug": "ahoyeye-003790"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003795",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Issale Ibere",
+      "en": "Issale Ibere",
+      "slug": "issale-ibere-003795"
+    },
+    "code": {
+      "id": "BJ-V003795",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003790",
+      "level": 3,
+      "name": {
+        "local": "Ahoyeye",
+        "en": "Ahoyeye",
+        "slug": "ahoyeye-003790"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003790",
+        "level": 3,
+        "name": {
+          "local": "Ahoyeye",
+          "en": "Ahoyeye",
+          "slug": "ahoyeye-003790"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003796",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okeita",
+      "en": "Okeita",
+      "slug": "okeita-003796"
+    },
+    "code": {
+      "id": "BJ-V003796",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003790",
+      "level": 3,
+      "name": {
+        "local": "Ahoyeye",
+        "en": "Ahoyeye",
+        "slug": "ahoyeye-003790"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003790",
+        "level": 3,
+        "name": {
+          "local": "Ahoyeye",
+          "en": "Ahoyeye",
+          "slug": "ahoyeye-003790"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

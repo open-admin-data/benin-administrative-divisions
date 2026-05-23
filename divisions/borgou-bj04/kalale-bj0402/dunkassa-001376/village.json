@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V001377",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alafiarou",
+      "en": "Alafiarou",
+      "slug": "alafiarou-001377"
+    },
+    "code": {
+      "id": "BJ-V001377",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001379",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dangorou",
+      "en": "Dangorou",
+      "slug": "dangorou-001379"
+    },
+    "code": {
+      "id": "BJ-V001379",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001380",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djega I",
+      "en": "Djega I",
+      "slug": "djega-i-001380"
+    },
+    "code": {
+      "id": "BJ-V001380",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001381",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dunkassa",
+      "en": "Dunkassa",
+      "slug": "dunkassa-001381"
+    },
+    "code": {
+      "id": "BJ-V001381",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001382",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dunkassa Peulh",
+      "en": "Dunkassa Peulh",
+      "slug": "dunkassa-peulh-001382"
+    },
+    "code": {
+      "id": "BJ-V001382",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001378",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbessakperou",
+      "en": "Gbessakperou",
+      "slug": "gbessakperou-001378"
+    },
+    "code": {
+      "id": "BJ-V001378",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001383",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kirikoube",
+      "en": "Kirikoube",
+      "slug": "kirikoube-001383"
+    },
+    "code": {
+      "id": "BJ-V001383",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001384",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouenagourou",
+      "en": "Ouenagourou",
+      "slug": "ouenagourou-001384"
+    },
+    "code": {
+      "id": "BJ-V001384",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001376",
+      "level": 3,
+      "name": {
+        "local": "Dunkassa",
+        "en": "Dunkassa",
+        "slug": "dunkassa-001376"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001376",
+        "level": 3,
+        "name": {
+          "local": "Dunkassa",
+          "en": "Dunkassa",
+          "slug": "dunkassa-001376"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "3.15"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

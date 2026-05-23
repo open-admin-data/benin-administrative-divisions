@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003608",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonsa Gbo",
+      "en": "Agonsa Gbo",
+      "slug": "agonsa-gbo-003608"
+    },
+    "code": {
+      "id": "BJ-V003608",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003607",
+      "level": 3,
+      "name": {
+        "local": "Aholouyeme",
+        "en": "Aholouyeme",
+        "slug": "aholouyeme-003607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003607",
+        "level": 3,
+        "name": {
+          "local": "Aholouyeme",
+          "en": "Aholouyeme",
+          "slug": "aholouyeme-003607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.429",
+      "lon": "2.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003609",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djeho",
+      "en": "Djeho",
+      "slug": "djeho-003609"
+    },
+    "code": {
+      "id": "BJ-V003609",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003607",
+      "level": 3,
+      "name": {
+        "local": "Aholouyeme",
+        "en": "Aholouyeme",
+        "slug": "aholouyeme-003607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003607",
+        "level": 3,
+        "name": {
+          "local": "Aholouyeme",
+          "en": "Aholouyeme",
+          "slug": "aholouyeme-003607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.429",
+      "lon": "2.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003610",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goho",
+      "en": "Goho",
+      "slug": "goho-003610"
+    },
+    "code": {
+      "id": "BJ-V003610",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003607",
+      "level": 3,
+      "name": {
+        "local": "Aholouyeme",
+        "en": "Aholouyeme",
+        "slug": "aholouyeme-003607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003607",
+        "level": 3,
+        "name": {
+          "local": "Aholouyeme",
+          "en": "Aholouyeme",
+          "slug": "aholouyeme-003607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.429",
+      "lon": "2.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003611",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ketonou",
+      "en": "Ketonou",
+      "slug": "ketonou-003611"
+    },
+    "code": {
+      "id": "BJ-V003611",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003607",
+      "level": 3,
+      "name": {
+        "local": "Aholouyeme",
+        "en": "Aholouyeme",
+        "slug": "aholouyeme-003607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003607",
+        "level": 3,
+        "name": {
+          "local": "Aholouyeme",
+          "en": "Aholouyeme",
+          "slug": "aholouyeme-003607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.429",
+      "lon": "2.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003612",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Torri Agonsa",
+      "en": "Torri Agonsa",
+      "slug": "torri-agonsa-003612"
+    },
+    "code": {
+      "id": "BJ-V003612",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003607",
+      "level": 3,
+      "name": {
+        "local": "Aholouyeme",
+        "en": "Aholouyeme",
+        "slug": "aholouyeme-003607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003607",
+        "level": 3,
+        "name": {
+          "local": "Aholouyeme",
+          "en": "Aholouyeme",
+          "slug": "aholouyeme-003607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.429",
+      "lon": "2.565"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

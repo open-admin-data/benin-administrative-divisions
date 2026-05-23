@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V004116",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbohoutogon",
+      "en": "Agbohoutogon",
+      "slug": "agbohoutogon-004116"
+    },
+    "code": {
+      "id": "BJ-V004116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004117",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Asssantoun",
+      "en": "Asssantoun",
+      "slug": "asssantoun-004117"
+    },
+    "code": {
+      "id": "BJ-V004117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004118",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dan",
+      "en": "Dan",
+      "slug": "dan-004118"
+    },
+    "code": {
+      "id": "BJ-V004118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004119",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dridji",
+      "en": "Dridji",
+      "slug": "dridji-004119"
+    },
+    "code": {
+      "id": "BJ-V004119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004120",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hannagbo",
+      "en": "Hannagbo",
+      "slug": "hannagbo-004120"
+    },
+    "code": {
+      "id": "BJ-V004120",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004121",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lalo",
+      "en": "Lalo",
+      "slug": "lalo-004121"
+    },
+    "code": {
+      "id": "BJ-V004121",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004122",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Linsinlin",
+      "en": "Linsinlin",
+      "slug": "linsinlin-004122"
+    },
+    "code": {
+      "id": "BJ-V004122",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004123",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wokon",
+      "en": "Wokon",
+      "slug": "wokon-004123"
+    },
+    "code": {
+      "id": "BJ-V004123",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004115",
+      "level": 3,
+      "name": {
+        "local": "Dan",
+        "en": "Dan",
+        "slug": "dan-004115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004115",
+        "level": 3,
+        "name": {
+          "local": "Dan",
+          "en": "Dan",
+          "slug": "dan-004115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

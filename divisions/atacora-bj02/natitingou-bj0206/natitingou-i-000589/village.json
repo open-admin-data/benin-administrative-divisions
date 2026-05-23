@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000590",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bagri",
+      "en": "Bagri",
+      "slug": "bagri-000590"
+    },
+    "code": {
+      "id": "BJ-V000590",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000589",
+      "level": 3,
+      "name": {
+        "local": "Natitingou I",
+        "en": "Natitingou I",
+        "slug": "natitingou-i-000589"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000589",
+        "level": 3,
+        "name": {
+          "local": "Natitingou I",
+          "en": "Natitingou I",
+          "slug": "natitingou-i-000589"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000591",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djindjire Beri",
+      "en": "Djindjire Beri",
+      "slug": "djindjire-beri-000591"
+    },
+    "code": {
+      "id": "BJ-V000591",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000589",
+      "level": 3,
+      "name": {
+        "local": "Natitingou I",
+        "en": "Natitingou I",
+        "slug": "natitingou-i-000589"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000589",
+        "level": 3,
+        "name": {
+          "local": "Natitingou I",
+          "en": "Natitingou I",
+          "slug": "natitingou-i-000589"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000592",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kanchagou Tamou",
+      "en": "Kanchagou Tamou",
+      "slug": "kanchagou-tamou-000592"
+    },
+    "code": {
+      "id": "BJ-V000592",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000589",
+      "level": 3,
+      "name": {
+        "local": "Natitingou I",
+        "en": "Natitingou I",
+        "slug": "natitingou-i-000589"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000589",
+        "level": 3,
+        "name": {
+          "local": "Natitingou I",
+          "en": "Natitingou I",
+          "slug": "natitingou-i-000589"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000593",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sotchirentinkou",
+      "en": "Sotchirentinkou",
+      "slug": "sotchirentinkou-000593"
+    },
+    "code": {
+      "id": "BJ-V000593",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000589",
+      "level": 3,
+      "name": {
+        "local": "Natitingou I",
+        "en": "Natitingou I",
+        "slug": "natitingou-i-000589"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000589",
+        "level": 3,
+        "name": {
+          "local": "Natitingou I",
+          "en": "Natitingou I",
+          "slug": "natitingou-i-000589"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000594",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchirima",
+      "en": "Tchirima",
+      "slug": "tchirima-000594"
+    },
+    "code": {
+      "id": "BJ-V000594",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000589",
+      "level": 3,
+      "name": {
+        "local": "Natitingou I",
+        "en": "Natitingou I",
+        "slug": "natitingou-i-000589"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000589",
+        "level": 3,
+        "name": {
+          "local": "Natitingou I",
+          "en": "Natitingou I",
+          "slug": "natitingou-i-000589"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000595",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yokossi",
+      "en": "Yokossi",
+      "slug": "yokossi-000595"
+    },
+    "code": {
+      "id": "BJ-V000595",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000589",
+      "level": 3,
+      "name": {
+        "local": "Natitingou I",
+        "en": "Natitingou I",
+        "slug": "natitingou-i-000589"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000589",
+        "level": 3,
+        "name": {
+          "local": "Natitingou I",
+          "en": "Natitingou I",
+          "slug": "natitingou-i-000589"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

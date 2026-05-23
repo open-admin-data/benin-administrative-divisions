@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000084",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Bagou",
+    "en": "Bagou",
+    "slug": "bagou-000084"
+  },
+  "code": {
+    "id": "BJ-A000084",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0102",
+    "level": 2,
+    "name": {
+      "local": "Gogounou",
+      "en": "Gogounou",
+      "slug": "gogounou-bj0102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0102",
+      "level": 2,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-bj0102"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.815",
+    "lon": "2.716"
+  },
+  "metadata": {},
+  "source": {}
+}

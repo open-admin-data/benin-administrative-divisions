@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001959",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjoya",
+      "en": "Adjoya",
+      "slug": "adjoya-001959"
+    },
+    "code": {
+      "id": "BJ-V001959",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001958",
+      "level": 3,
+      "name": {
+        "local": "Tchetti",
+        "en": "Tchetti",
+        "slug": "tchetti-001958"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001958",
+        "level": 3,
+        "name": {
+          "local": "Tchetti",
+          "en": "Tchetti",
+          "slug": "tchetti-001958"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.828",
+      "lon": "1.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001960",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koffodoua",
+      "en": "Koffodoua",
+      "slug": "koffodoua-001960"
+    },
+    "code": {
+      "id": "BJ-V001960",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001958",
+      "level": 3,
+      "name": {
+        "local": "Tchetti",
+        "en": "Tchetti",
+        "slug": "tchetti-001958"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001958",
+        "level": 3,
+        "name": {
+          "local": "Tchetti",
+          "en": "Tchetti",
+          "slug": "tchetti-001958"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.828",
+      "lon": "1.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001961",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Obicro",
+      "en": "Obicro",
+      "slug": "obicro-001961"
+    },
+    "code": {
+      "id": "BJ-V001961",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001958",
+      "level": 3,
+      "name": {
+        "local": "Tchetti",
+        "en": "Tchetti",
+        "slug": "tchetti-001958"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001958",
+        "level": 3,
+        "name": {
+          "local": "Tchetti",
+          "en": "Tchetti",
+          "slug": "tchetti-001958"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.828",
+      "lon": "1.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001962",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Odo Agbon",
+      "en": "Odo Agbon",
+      "slug": "odo-agbon-001962"
+    },
+    "code": {
+      "id": "BJ-V001962",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001958",
+      "level": 3,
+      "name": {
+        "local": "Tchetti",
+        "en": "Tchetti",
+        "slug": "tchetti-001958"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001958",
+        "level": 3,
+        "name": {
+          "local": "Tchetti",
+          "en": "Tchetti",
+          "slug": "tchetti-001958"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.828",
+      "lon": "1.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001963",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchetti",
+      "en": "Tchetti",
+      "slug": "tchetti-001963"
+    },
+    "code": {
+      "id": "BJ-V001963",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001958",
+      "level": 3,
+      "name": {
+        "local": "Tchetti",
+        "en": "Tchetti",
+        "slug": "tchetti-001958"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001958",
+        "level": 3,
+        "name": {
+          "local": "Tchetti",
+          "en": "Tchetti",
+          "slug": "tchetti-001958"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.828",
+      "lon": "1.663"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

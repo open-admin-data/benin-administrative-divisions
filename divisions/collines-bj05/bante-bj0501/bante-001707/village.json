@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001708",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjante",
+      "en": "Adjante",
+      "slug": "adjante-001708"
+    },
+    "code": {
+      "id": "BJ-V001708",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001707",
+      "level": 3,
+      "name": {
+        "local": "Bante",
+        "en": "Bante",
+        "slug": "bante-001707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001707",
+        "level": 3,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-001707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.411",
+      "lon": "1.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001709",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Basson",
+      "en": "Basson",
+      "slug": "basson-001709"
+    },
+    "code": {
+      "id": "BJ-V001709",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001707",
+      "level": 3,
+      "name": {
+        "local": "Bante",
+        "en": "Bante",
+        "slug": "bante-001707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001707",
+        "level": 3,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-001707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.411",
+      "lon": "1.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001710",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegamey",
+      "en": "Gbegamey",
+      "slug": "gbegamey-001710"
+    },
+    "code": {
+      "id": "BJ-V001710",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001707",
+      "level": 3,
+      "name": {
+        "local": "Bante",
+        "en": "Bante",
+        "slug": "bante-001707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001707",
+        "level": 3,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-001707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.411",
+      "lon": "1.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001711",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ilelakoun",
+      "en": "Ilelakoun",
+      "slug": "ilelakoun-001711"
+    },
+    "code": {
+      "id": "BJ-V001711",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001707",
+      "level": 3,
+      "name": {
+        "local": "Bante",
+        "en": "Bante",
+        "slug": "bante-001707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001707",
+        "level": 3,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-001707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.411",
+      "lon": "1.887"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

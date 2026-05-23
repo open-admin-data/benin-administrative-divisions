@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001800",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assante",
+      "en": "Assante",
+      "slug": "assante-001800"
+    },
+    "code": {
+      "id": "BJ-V001800",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001799",
+      "level": 3,
+      "name": {
+        "local": "Assante",
+        "en": "Assante",
+        "slug": "assante-001799"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001799",
+        "level": 3,
+        "name": {
+          "local": "Assante",
+          "en": "Assante",
+          "slug": "assante-001799"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.131",
+      "lon": "2.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001801",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbanlin Hansoe",
+      "en": "Gbanlin Hansoe",
+      "slug": "gbanlin-hansoe-001801"
+    },
+    "code": {
+      "id": "BJ-V001801",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001799",
+      "level": 3,
+      "name": {
+        "local": "Assante",
+        "en": "Assante",
+        "slug": "assante-001799"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001799",
+        "level": 3,
+        "name": {
+          "local": "Assante",
+          "en": "Assante",
+          "slug": "assante-001799"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.131",
+      "lon": "2.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001802",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houin",
+      "en": "Houin",
+      "slug": "houin-001802"
+    },
+    "code": {
+      "id": "BJ-V001802",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001799",
+      "level": 3,
+      "name": {
+        "local": "Assante",
+        "en": "Assante",
+        "slug": "assante-001799"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001799",
+        "level": 3,
+        "name": {
+          "local": "Assante",
+          "en": "Assante",
+          "slug": "assante-001799"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.131",
+      "lon": "2.255"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

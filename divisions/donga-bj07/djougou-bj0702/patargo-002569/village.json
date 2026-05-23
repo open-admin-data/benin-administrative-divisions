@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002570",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dabagou",
+      "en": "Dabagou",
+      "slug": "dabagou-002570"
+    },
+    "code": {
+      "id": "BJ-V002570",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002569",
+      "level": 3,
+      "name": {
+        "local": "Patargo",
+        "en": "Patargo",
+        "slug": "patargo-002569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002569",
+        "level": 3,
+        "name": {
+          "local": "Patargo",
+          "en": "Patargo",
+          "slug": "patargo-002569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002571",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Demsirou",
+      "en": "Demsirou",
+      "slug": "demsirou-002571"
+    },
+    "code": {
+      "id": "BJ-V002571",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002569",
+      "level": 3,
+      "name": {
+        "local": "Patargo",
+        "en": "Patargo",
+        "slug": "patargo-002569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002569",
+        "level": 3,
+        "name": {
+          "local": "Patargo",
+          "en": "Patargo",
+          "slug": "patargo-002569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002572",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Partago",
+      "en": "Partago",
+      "slug": "partago-002572"
+    },
+    "code": {
+      "id": "BJ-V002572",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002569",
+      "level": 3,
+      "name": {
+        "local": "Patargo",
+        "en": "Patargo",
+        "slug": "patargo-002569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002569",
+        "level": 3,
+        "name": {
+          "local": "Patargo",
+          "en": "Patargo",
+          "slug": "patargo-002569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002573",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tepredjissi",
+      "en": "Tepredjissi",
+      "slug": "tepredjissi-002573"
+    },
+    "code": {
+      "id": "BJ-V002573",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002569",
+      "level": 3,
+      "name": {
+        "local": "Patargo",
+        "en": "Patargo",
+        "slug": "patargo-002569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002569",
+        "level": 3,
+        "name": {
+          "local": "Patargo",
+          "en": "Patargo",
+          "slug": "patargo-002569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002574",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vanhoui",
+      "en": "Vanhoui",
+      "slug": "vanhoui-002574"
+    },
+    "code": {
+      "id": "BJ-V002574",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002569",
+      "level": 3,
+      "name": {
+        "local": "Patargo",
+        "en": "Patargo",
+        "slug": "patargo-002569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002569",
+        "level": 3,
+        "name": {
+          "local": "Patargo",
+          "en": "Patargo",
+          "slug": "patargo-002569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

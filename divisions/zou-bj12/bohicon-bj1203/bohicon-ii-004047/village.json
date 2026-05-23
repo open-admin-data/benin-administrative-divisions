@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V004048",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame Ahito",
+      "en": "Adame Ahito",
+      "slug": "adame-ahito-004048"
+    },
+    "code": {
+      "id": "BJ-V004048",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004049",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonvezoun",
+      "en": "Agonvezoun",
+      "slug": "agonvezoun-004049"
+    },
+    "code": {
+      "id": "BJ-V004049",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004050",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouame Ahito",
+      "en": "Ahouame Ahito",
+      "slug": "ahouame-ahito-004050"
+    },
+    "code": {
+      "id": "BJ-V004050",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004051",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gankon Ponsa",
+      "en": "Gankon Ponsa",
+      "slug": "gankon-ponsa-004051"
+    },
+    "code": {
+      "id": "BJ-V004051",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004052",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbanhicon",
+      "en": "Gbanhicon",
+      "slug": "gbanhicon-004052"
+    },
+    "code": {
+      "id": "BJ-V004052",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004053",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honmeho",
+      "en": "Honmeho",
+      "slug": "honmeho-004053"
+    },
+    "code": {
+      "id": "BJ-V004053",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004054",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpokon",
+      "en": "Kpokon",
+      "slug": "kpokon-004054"
+    },
+    "code": {
+      "id": "BJ-V004054",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004055",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sogba",
+      "en": "Sogba",
+      "slug": "sogba-004055"
+    },
+    "code": {
+      "id": "BJ-V004055",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004047",
+      "level": 3,
+      "name": {
+        "local": "Bohicon Ii",
+        "en": "Bohicon Ii",
+        "slug": "bohicon-ii-004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004047",
+        "level": 3,
+        "name": {
+          "local": "Bohicon Ii",
+          "en": "Bohicon Ii",
+          "slug": "bohicon-ii-004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000289",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbonte",
+      "en": "Agbonte",
+      "slug": "agbonte-000289"
+    },
+    "code": {
+      "id": "BJ-V000289",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000288",
+      "level": 3,
+      "name": {
+        "local": "Korontiere",
+        "en": "Korontiere",
+        "slug": "korontiere-000288"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000288",
+        "level": 3,
+        "name": {
+          "local": "Korontiere",
+          "en": "Korontiere",
+          "slug": "korontiere-000288"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "0.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000290",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukongou",
+      "en": "Koukongou",
+      "slug": "koukongou-000290"
+    },
+    "code": {
+      "id": "BJ-V000290",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000288",
+      "level": 3,
+      "name": {
+        "local": "Korontiere",
+        "en": "Korontiere",
+        "slug": "korontiere-000288"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000288",
+        "level": 3,
+        "name": {
+          "local": "Korontiere",
+          "en": "Korontiere",
+          "slug": "korontiere-000288"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "0.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000291",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koupagou",
+      "en": "Koupagou",
+      "slug": "koupagou-000291"
+    },
+    "code": {
+      "id": "BJ-V000291",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000288",
+      "level": 3,
+      "name": {
+        "local": "Korontiere",
+        "en": "Korontiere",
+        "slug": "korontiere-000288"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000288",
+        "level": 3,
+        "name": {
+          "local": "Korontiere",
+          "en": "Korontiere",
+          "slug": "korontiere-000288"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "0.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000292",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutchatie",
+      "en": "Koutchatie",
+      "slug": "koutchatie-000292"
+    },
+    "code": {
+      "id": "BJ-V000292",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000288",
+      "level": 3,
+      "name": {
+        "local": "Korontiere",
+        "en": "Korontiere",
+        "slug": "korontiere-000288"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000288",
+        "level": 3,
+        "name": {
+          "local": "Korontiere",
+          "en": "Korontiere",
+          "slug": "korontiere-000288"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "0.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000293",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouya",
+      "en": "Kouya",
+      "slug": "kouya-000293"
+    },
+    "code": {
+      "id": "BJ-V000293",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000288",
+      "level": 3,
+      "name": {
+        "local": "Korontiere",
+        "en": "Korontiere",
+        "slug": "korontiere-000288"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000288",
+        "level": 3,
+        "name": {
+          "local": "Korontiere",
+          "en": "Korontiere",
+          "slug": "korontiere-000288"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "0.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000294",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okouaro",
+      "en": "Okouaro",
+      "slug": "okouaro-000294"
+    },
+    "code": {
+      "id": "BJ-V000294",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000288",
+      "level": 3,
+      "name": {
+        "local": "Korontiere",
+        "en": "Korontiere",
+        "slug": "korontiere-000288"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000288",
+        "level": 3,
+        "name": {
+          "local": "Korontiere",
+          "en": "Korontiere",
+          "slug": "korontiere-000288"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "0.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000295",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tassayota",
+      "en": "Tassayota",
+      "slug": "tassayota-000295"
+    },
+    "code": {
+      "id": "BJ-V000295",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000288",
+      "level": 3,
+      "name": {
+        "local": "Korontiere",
+        "en": "Korontiere",
+        "slug": "korontiere-000288"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000288",
+        "level": 3,
+        "name": {
+          "local": "Korontiere",
+          "en": "Korontiere",
+          "slug": "korontiere-000288"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "0.996"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

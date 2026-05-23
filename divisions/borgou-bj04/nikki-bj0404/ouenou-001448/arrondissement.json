@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001448",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ouenou",
+    "en": "Ouenou",
+    "slug": "ouenou-001448"
+  },
+  "code": {
+    "id": "BJ-A001448",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0404",
+    "level": 2,
+    "name": {
+      "local": "Nikki",
+      "en": "Nikki",
+      "slug": "nikki-bj0404"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.941",
+    "lon": "3.218"
+  },
+  "metadata": {},
+  "source": {}
+}

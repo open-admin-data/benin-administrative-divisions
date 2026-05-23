@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003340",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allagba",
+      "en": "Allagba",
+      "slug": "allagba-003340"
+    },
+    "code": {
+      "id": "BJ-V003340",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003339",
+      "level": 3,
+      "name": {
+        "local": "Zoungbome",
+        "en": "Zoungbome",
+        "slug": "zoungbome-003339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003339",
+        "level": 3,
+        "name": {
+          "local": "Zoungbome",
+          "en": "Zoungbome",
+          "slug": "zoungbome-003339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003341",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houezounme Kpevi",
+      "en": "Houezounme Kpevi",
+      "slug": "houezounme-kpevi-003341"
+    },
+    "code": {
+      "id": "BJ-V003341",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003339",
+      "level": 3,
+      "name": {
+        "local": "Zoungbome",
+        "en": "Zoungbome",
+        "slug": "zoungbome-003339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003339",
+        "level": 3,
+        "name": {
+          "local": "Zoungbome",
+          "en": "Zoungbome",
+          "slug": "zoungbome-003339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003342",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koudjananda",
+      "en": "Koudjananda",
+      "slug": "koudjananda-003342"
+    },
+    "code": {
+      "id": "BJ-V003342",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003339",
+      "level": 3,
+      "name": {
+        "local": "Zoungbome",
+        "en": "Zoungbome",
+        "slug": "zoungbome-003339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003339",
+        "level": 3,
+        "name": {
+          "local": "Zoungbome",
+          "en": "Zoungbome",
+          "slug": "zoungbome-003339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003343",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpanoukpade",
+      "en": "Kpanoukpade",
+      "slug": "kpanoukpade-003343"
+    },
+    "code": {
+      "id": "BJ-V003343",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003339",
+      "level": 3,
+      "name": {
+        "local": "Zoungbome",
+        "en": "Zoungbome",
+        "slug": "zoungbome-003339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003339",
+        "level": 3,
+        "name": {
+          "local": "Zoungbome",
+          "en": "Zoungbome",
+          "slug": "zoungbome-003339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003344",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpole",
+      "en": "Kpole",
+      "slug": "kpole-003344"
+    },
+    "code": {
+      "id": "BJ-V003344",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003339",
+      "level": 3,
+      "name": {
+        "local": "Zoungbome",
+        "en": "Zoungbome",
+        "slug": "zoungbome-003339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003339",
+        "level": 3,
+        "name": {
+          "local": "Zoungbome",
+          "en": "Zoungbome",
+          "slug": "zoungbome-003339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003345",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbome",
+      "en": "Zoungbome",
+      "slug": "zoungbome-003345"
+    },
+    "code": {
+      "id": "BJ-V003345",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003339",
+      "level": 3,
+      "name": {
+        "local": "Zoungbome",
+        "en": "Zoungbome",
+        "slug": "zoungbome-003339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003339",
+        "level": 3,
+        "name": {
+          "local": "Zoungbome",
+          "en": "Zoungbome",
+          "slug": "zoungbome-003339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

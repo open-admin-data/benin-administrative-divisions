@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001965",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodome",
+      "en": "Dodome",
+      "slug": "dodome-001965"
+    },
+    "code": {
+      "id": "BJ-V001965",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001964",
+      "level": 3,
+      "name": {
+        "local": "Savalou Aga",
+        "en": "Savalou Aga",
+        "slug": "savalou-aga-001964"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001964",
+        "level": 3,
+        "name": {
+          "local": "Savalou Aga",
+          "en": "Savalou Aga",
+          "slug": "savalou-aga-001964"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001966",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honnoukon",
+      "en": "Honnoukon",
+      "slug": "honnoukon-001966"
+    },
+    "code": {
+      "id": "BJ-V001966",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001964",
+      "level": 3,
+      "name": {
+        "local": "Savalou Aga",
+        "en": "Savalou Aga",
+        "slug": "savalou-aga-001964"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001964",
+        "level": 3,
+        "name": {
+          "local": "Savalou Aga",
+          "en": "Savalou Aga",
+          "slug": "savalou-aga-001964"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001967",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpassa",
+      "en": "Kpakpassa",
+      "slug": "kpakpassa-001967"
+    },
+    "code": {
+      "id": "BJ-V001967",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001964",
+      "level": 3,
+      "name": {
+        "local": "Savalou Aga",
+        "en": "Savalou Aga",
+        "slug": "savalou-aga-001964"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001964",
+        "level": 3,
+        "name": {
+          "local": "Savalou Aga",
+          "en": "Savalou Aga",
+          "slug": "savalou-aga-001964"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001968",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lowo",
+      "en": "Lowo",
+      "slug": "lowo-001968"
+    },
+    "code": {
+      "id": "BJ-V001968",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001964",
+      "level": 3,
+      "name": {
+        "local": "Savalou Aga",
+        "en": "Savalou Aga",
+        "slug": "savalou-aga-001964"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001964",
+        "level": 3,
+        "name": {
+          "local": "Savalou Aga",
+          "en": "Savalou Aga",
+          "slug": "savalou-aga-001964"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001969",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Misse",
+      "en": "Misse",
+      "slug": "misse-001969"
+    },
+    "code": {
+      "id": "BJ-V001969",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001964",
+      "level": 3,
+      "name": {
+        "local": "Savalou Aga",
+        "en": "Savalou Aga",
+        "slug": "savalou-aga-001964"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001964",
+        "level": 3,
+        "name": {
+          "local": "Savalou Aga",
+          "en": "Savalou Aga",
+          "slug": "savalou-aga-001964"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001970",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoudji",
+      "en": "Zoudji",
+      "slug": "zoudji-001970"
+    },
+    "code": {
+      "id": "BJ-V001970",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001964",
+      "level": 3,
+      "name": {
+        "local": "Savalou Aga",
+        "en": "Savalou Aga",
+        "slug": "savalou-aga-001964"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001964",
+        "level": 3,
+        "name": {
+          "local": "Savalou Aga",
+          "en": "Savalou Aga",
+          "slug": "savalou-aga-001964"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

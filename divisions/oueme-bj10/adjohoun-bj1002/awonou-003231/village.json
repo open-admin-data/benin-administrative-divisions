@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003232",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abidomey",
+      "en": "Abidomey",
+      "slug": "abidomey-003232"
+    },
+    "code": {
+      "id": "BJ-V003232",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003231",
+      "level": 3,
+      "name": {
+        "local": "Awonou",
+        "en": "Awonou",
+        "slug": "awonou-003231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003231",
+        "level": 3,
+        "name": {
+          "local": "Awonou",
+          "en": "Awonou",
+          "slug": "awonou-003231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003233",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assigui",
+      "en": "Assigui",
+      "slug": "assigui-003233"
+    },
+    "code": {
+      "id": "BJ-V003233",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003231",
+      "level": 3,
+      "name": {
+        "local": "Awonou",
+        "en": "Awonou",
+        "slug": "awonou-003231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003231",
+        "level": 3,
+        "name": {
+          "local": "Awonou",
+          "en": "Awonou",
+          "slug": "awonou-003231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003234",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awonou",
+      "en": "Awonou",
+      "slug": "awonou-003234"
+    },
+    "code": {
+      "id": "BJ-V003234",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003231",
+      "level": 3,
+      "name": {
+        "local": "Awonou",
+        "en": "Awonou",
+        "slug": "awonou-003231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003231",
+        "level": 3,
+        "name": {
+          "local": "Awonou",
+          "en": "Awonou",
+          "slug": "awonou-003231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003235",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Siliko",
+      "en": "Siliko",
+      "slug": "siliko-003235"
+    },
+    "code": {
+      "id": "BJ-V003235",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003231",
+      "level": 3,
+      "name": {
+        "local": "Awonou",
+        "en": "Awonou",
+        "slug": "awonou-003231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003231",
+        "level": 3,
+        "name": {
+          "local": "Awonou",
+          "en": "Awonou",
+          "slug": "awonou-003231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

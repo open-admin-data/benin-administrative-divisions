@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000085",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Badou",
+      "en": "Badou",
+      "slug": "badou-000085"
+    },
+    "code": {
+      "id": "BJ-V000085",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000087",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bagou I",
+      "en": "Bagou I",
+      "slug": "bagou-i-000087"
+    },
+    "code": {
+      "id": "BJ-V000087",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000088",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bagou Ii",
+      "en": "Bagou Ii",
+      "slug": "bagou-ii-000088"
+    },
+    "code": {
+      "id": "BJ-V000088",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000089",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bagou Peulh",
+      "en": "Bagou Peulh",
+      "slug": "bagou-peulh-000089"
+    },
+    "code": {
+      "id": "BJ-V000089",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000086",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigoure",
+      "en": "Banigoure",
+      "slug": "banigoure-000086"
+    },
+    "code": {
+      "id": "BJ-V000086",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000090",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diadia",
+      "en": "Diadia",
+      "slug": "diadia-000090"
+    },
+    "code": {
+      "id": "BJ-V000090",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000091",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gandobou",
+      "en": "Gandobou",
+      "slug": "gandobou-000091"
+    },
+    "code": {
+      "id": "BJ-V000091",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000092",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kali",
+      "en": "Kali",
+      "slug": "kali-000092"
+    },
+    "code": {
+      "id": "BJ-V000092",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000093",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kerou",
+      "en": "Kerou",
+      "slug": "kerou-000093"
+    },
+    "code": {
+      "id": "BJ-V000093",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000094",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nafarou",
+      "en": "Nafarou",
+      "slug": "nafarou-000094"
+    },
+    "code": {
+      "id": "BJ-V000094",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000084",
+      "level": 3,
+      "name": {
+        "local": "Bagou",
+        "en": "Bagou",
+        "slug": "bagou-000084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000084",
+        "level": 3,
+        "name": {
+          "local": "Bagou",
+          "en": "Bagou",
+          "slug": "bagou-000084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

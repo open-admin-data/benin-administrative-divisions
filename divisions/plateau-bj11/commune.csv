@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ1101,Adja-Ouere,Adja-Ouere,adja-ouere-bj1101,BJ1101,6,47,7.015,2.595
+BJ1102,Ifangni,Ifangni,ifangni-bj1102,BJ1102,6,45,6.638,2.699
+BJ1103,Ketou,Ketou,ketou-bj1103,BJ1103,6,38,7.433,2.606
+BJ1104,Pobe,Pobe,pobe-bj1104,BJ1104,5,44,7.08,2.673
+BJ1105,Sakete,Sakete,sakete-bj1105,BJ1105,6,49,6.771,2.658

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003187",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agaougbeta",
+      "en": "Agaougbeta",
+      "slug": "agaougbeta-003187"
+    },
+    "code": {
+      "id": "BJ-V003187",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003188",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agata",
+      "en": "Agata",
+      "slug": "agata-003188"
+    },
+    "code": {
+      "id": "BJ-V003188",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003189",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Anangbo",
+      "en": "Anangbo",
+      "slug": "anangbo-003189"
+    },
+    "code": {
+      "id": "BJ-V003189",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003190",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpota",
+      "en": "Kpota",
+      "slug": "kpota-003190"
+    },
+    "code": {
+      "id": "BJ-V003190",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003191",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Malanhoui",
+      "en": "Malanhoui",
+      "slug": "malanhoui-003191"
+    },
+    "code": {
+      "id": "BJ-V003191",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003192",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oueke",
+      "en": "Oueke",
+      "slug": "oueke-003192"
+    },
+    "code": {
+      "id": "BJ-V003192",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003193",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanme",
+      "en": "Tanme",
+      "slug": "tanme-003193"
+    },
+    "code": {
+      "id": "BJ-V003193",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003194",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yevie",
+      "en": "Yevie",
+      "slug": "yevie-003194"
+    },
+    "code": {
+      "id": "BJ-V003194",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003186",
+      "level": 3,
+      "name": {
+        "local": "Malanhoui",
+        "en": "Malanhoui",
+        "slug": "malanhoui-003186"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003186",
+        "level": 3,
+        "name": {
+          "local": "Malanhoui",
+          "en": "Malanhoui",
+          "slug": "malanhoui-003186"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

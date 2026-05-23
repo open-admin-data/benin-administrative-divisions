@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000446",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boro",
+      "en": "Boro",
+      "slug": "boro-000446"
+    },
+    "code": {
+      "id": "BJ-V000446",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000447",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Damouti",
+      "en": "Damouti",
+      "slug": "damouti-000447"
+    },
+    "code": {
+      "id": "BJ-V000447",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000448",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fo Mama",
+      "en": "Fo Mama",
+      "slug": "fo-mama-000448"
+    },
+    "code": {
+      "id": "BJ-V000448",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000450",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Garakousson",
+      "en": "Garakousson",
+      "slug": "garakousson-000450"
+    },
+    "code": {
+      "id": "BJ-V000450",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000449",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gora Peulh",
+      "en": "Gora Peulh",
+      "slug": "gora-peulh-000449"
+    },
+    "code": {
+      "id": "BJ-V000449",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000451",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guimaro Sinakpagourou",
+      "en": "Guimaro Sinakpagourou",
+      "slug": "guimaro-sinakpagourou-000451"
+    },
+    "code": {
+      "id": "BJ-V000451",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000452",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kedekou",
+      "en": "Kedekou",
+      "slug": "kedekou-000452"
+    },
+    "code": {
+      "id": "BJ-V000452",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000453",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakou",
+      "en": "Kpakou",
+      "slug": "kpakou-000453"
+    },
+    "code": {
+      "id": "BJ-V000453",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000454",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nassoukou",
+      "en": "Nassoukou",
+      "slug": "nassoukou-000454"
+    },
+    "code": {
+      "id": "BJ-V000454",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000455",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouroufinan",
+      "en": "Ouroufinan",
+      "slug": "ouroufinan-000455"
+    },
+    "code": {
+      "id": "BJ-V000455",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000456",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seri",
+      "en": "Seri",
+      "slug": "seri-000456"
+    },
+    "code": {
+      "id": "BJ-V000456",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000445",
+      "level": 3,
+      "name": {
+        "local": "Guilmaro",
+        "en": "Guilmaro",
+        "slug": "guilmaro-000445"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000445",
+        "level": 3,
+        "name": {
+          "local": "Guilmaro",
+          "en": "Guilmaro",
+          "slug": "guilmaro-000445"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

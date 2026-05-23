@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001661",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Borone",
+      "en": "Borone",
+      "slug": "borone-001661"
+    },
+    "code": {
+      "id": "BJ-V001661",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001660",
+      "level": 3,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-001660"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001660",
+        "level": 3,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-001660"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.883",
+      "lon": "2.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001662",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guinirou",
+      "en": "Guinirou",
+      "slug": "guinirou-001662"
+    },
+    "code": {
+      "id": "BJ-V001662",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001660",
+      "level": 3,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-001660"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001660",
+        "level": 3,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-001660"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.883",
+      "lon": "2.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001663",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Kagba",
+      "en": "Oke Kagba",
+      "slug": "oke-kagba-001663"
+    },
+    "code": {
+      "id": "BJ-V001663",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001660",
+      "level": 3,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-001660"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001660",
+        "level": 3,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-001660"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.883",
+      "lon": "2.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001664",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Papane",
+      "en": "Papane",
+      "slug": "papane-001664"
+    },
+    "code": {
+      "id": "BJ-V001664",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001660",
+      "level": 3,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-001660"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001660",
+        "level": 3,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-001660"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.883",
+      "lon": "2.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001665",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchaourou",
+      "en": "Tchaourou",
+      "slug": "tchaourou-001665"
+    },
+    "code": {
+      "id": "BJ-V001665",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001660",
+      "level": 3,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-001660"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001660",
+        "level": 3,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-001660"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.883",
+      "lon": "2.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001666",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Worogui",
+      "en": "Worogui",
+      "slug": "worogui-001666"
+    },
+    "code": {
+      "id": "BJ-V001666",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001660",
+      "level": 3,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-001660"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001660",
+        "level": 3,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-001660"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.883",
+      "lon": "2.602"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

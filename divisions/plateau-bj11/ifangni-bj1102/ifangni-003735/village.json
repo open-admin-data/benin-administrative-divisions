@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003736",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayetedjou",
+      "en": "Ayetedjou",
+      "slug": "ayetedjou-003736"
+    },
+    "code": {
+      "id": "BJ-V003736",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003737",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Baodjo",
+      "en": "Baodjo",
+      "slug": "baodjo-003737"
+    },
+    "code": {
+      "id": "BJ-V003737",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003738",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganmi",
+      "en": "Ganmi",
+      "slug": "ganmi-003738"
+    },
+    "code": {
+      "id": "BJ-V003738",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003739",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbokoutou",
+      "en": "Gbokoutou",
+      "slug": "gbokoutou-003739"
+    },
+    "code": {
+      "id": "BJ-V003739",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003743",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ifangni",
+      "en": "Ifangni",
+      "slug": "ifangni-003743"
+    },
+    "code": {
+      "id": "BJ-V003743",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003740",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igolo",
+      "en": "Igolo",
+      "slug": "igolo-003740"
+    },
+    "code": {
+      "id": "BJ-V003740",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003741",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Iguignanhoun",
+      "en": "Iguignanhoun",
+      "slug": "iguignanhoun-003741"
+    },
+    "code": {
+      "id": "BJ-V003741",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003742",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ita Soumba",
+      "en": "Ita Soumba",
+      "slug": "ita-soumba-003742"
+    },
+    "code": {
+      "id": "BJ-V003742",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003735",
+      "level": 3,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-003735"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003735",
+        "level": 3,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-003735"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.592",
+      "lon": "2.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

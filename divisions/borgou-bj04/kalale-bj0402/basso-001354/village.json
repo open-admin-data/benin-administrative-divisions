@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001355",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Basso Centre",
+      "en": "Basso Centre",
+      "slug": "basso-centre-001355"
+    },
+    "code": {
+      "id": "BJ-V001355",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001354",
+      "level": 3,
+      "name": {
+        "local": "Basso",
+        "en": "Basso",
+        "slug": "basso-001354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001354",
+        "level": 3,
+        "name": {
+          "local": "Basso",
+          "en": "Basso",
+          "slug": "basso-001354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.496",
+      "lon": "3.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001356",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gawezi",
+      "en": "Gawezi",
+      "slug": "gawezi-001356"
+    },
+    "code": {
+      "id": "BJ-V001356",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001354",
+      "level": 3,
+      "name": {
+        "local": "Basso",
+        "en": "Basso",
+        "slug": "basso-001354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001354",
+        "level": 3,
+        "name": {
+          "local": "Basso",
+          "en": "Basso",
+          "slug": "basso-001354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.496",
+      "lon": "3.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001357",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gorogaou",
+      "en": "Gorogaou",
+      "slug": "gorogaou-001357"
+    },
+    "code": {
+      "id": "BJ-V001357",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001354",
+      "level": 3,
+      "name": {
+        "local": "Basso",
+        "en": "Basso",
+        "slug": "basso-001354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001354",
+        "level": 3,
+        "name": {
+          "local": "Basso",
+          "en": "Basso",
+          "slug": "basso-001354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.496",
+      "lon": "3.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001358",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Neganzi",
+      "en": "Neganzi",
+      "slug": "neganzi-001358"
+    },
+    "code": {
+      "id": "BJ-V001358",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001354",
+      "level": 3,
+      "name": {
+        "local": "Basso",
+        "en": "Basso",
+        "slug": "basso-001354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001354",
+        "level": 3,
+        "name": {
+          "local": "Basso",
+          "en": "Basso",
+          "slug": "basso-001354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.496",
+      "lon": "3.689"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

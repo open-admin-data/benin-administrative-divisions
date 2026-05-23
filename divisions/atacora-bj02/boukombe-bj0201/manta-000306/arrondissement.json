@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000306",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Manta",
+    "en": "Manta",
+    "slug": "manta-000306"
+  },
+  "code": {
+    "id": "BJ-A000306",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0201",
+    "level": 2,
+    "name": {
+      "local": "Boukombe",
+      "en": "Boukombe",
+      "slug": "boukombe-bj0201"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0201",
+      "level": 2,
+      "name": {
+        "local": "Boukombe",
+        "en": "Boukombe",
+        "slug": "boukombe-bj0201"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.356",
+    "lon": "1.106"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002290",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hondjin Akpahoue",
+      "en": "Hondjin Akpahoue",
+      "slug": "hondjin-akpahoue-002290"
+    },
+    "code": {
+      "id": "BJ-V002290",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002289",
+      "level": 3,
+      "name": {
+        "local": "Hondji",
+        "en": "Hondji",
+        "slug": "hondji-002289"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002289",
+        "level": 3,
+        "name": {
+          "local": "Hondji",
+          "en": "Hondji",
+          "slug": "hondji-002289"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002291",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hondjingan",
+      "en": "Hondjingan",
+      "slug": "hondjingan-002291"
+    },
+    "code": {
+      "id": "BJ-V002291",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002289",
+      "level": 3,
+      "name": {
+        "local": "Hondji",
+        "en": "Hondji",
+        "slug": "hondji-002289"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002289",
+        "level": 3,
+        "name": {
+          "local": "Hondji",
+          "en": "Hondji",
+          "slug": "hondji-002289"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002292",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kogbetohoue",
+      "en": "Kogbetohoue",
+      "slug": "kogbetohoue-002292"
+    },
+    "code": {
+      "id": "BJ-V002292",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002289",
+      "level": 3,
+      "name": {
+        "local": "Hondji",
+        "en": "Hondji",
+        "slug": "hondji-002289"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002289",
+        "level": 3,
+        "name": {
+          "local": "Hondji",
+          "en": "Hondji",
+          "slug": "hondji-002289"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002293",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kome",
+      "en": "Kome",
+      "slug": "kome-002293"
+    },
+    "code": {
+      "id": "BJ-V002293",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002289",
+      "level": 3,
+      "name": {
+        "local": "Hondji",
+        "en": "Hondji",
+        "slug": "hondji-002289"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002289",
+        "level": 3,
+        "name": {
+          "local": "Hondji",
+          "en": "Hondji",
+          "slug": "hondji-002289"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002294",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soglonouhoue",
+      "en": "Soglonouhoue",
+      "slug": "soglonouhoue-002294"
+    },
+    "code": {
+      "id": "BJ-V002294",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002289",
+      "level": 3,
+      "name": {
+        "local": "Hondji",
+        "en": "Hondji",
+        "slug": "hondji-002289"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002289",
+        "level": 3,
+        "name": {
+          "local": "Hondji",
+          "en": "Hondji",
+          "slug": "hondji-002289"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

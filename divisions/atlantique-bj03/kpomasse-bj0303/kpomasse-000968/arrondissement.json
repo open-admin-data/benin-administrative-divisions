@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000968",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kpomasse",
+    "en": "Kpomasse",
+    "slug": "kpomasse-000968"
+  },
+  "code": {
+    "id": "BJ-A000968",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0303",
+    "level": 2,
+    "name": {
+      "local": "Kpomasse",
+      "en": "Kpomasse",
+      "slug": "kpomasse-bj0303"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.445",
+    "lon": "2.014"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002190",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ayomi",
+    "en": "Ayomi",
+    "slug": "ayomi-002190"
+  },
+  "code": {
+    "id": "BJ-A002190",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0603",
+    "level": 2,
+    "name": {
+      "local": "Dogbo",
+      "en": "Dogbo",
+      "slug": "dogbo-bj0603"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.783",
+    "lon": "1.717"
+  },
+  "metadata": {},
+  "source": {}
+}

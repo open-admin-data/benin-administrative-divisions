@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000744",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agongbe",
+      "en": "Agongbe",
+      "slug": "agongbe-000744"
+    },
+    "code": {
+      "id": "BJ-V000744",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000745",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djissoukpa",
+      "en": "Djissoukpa",
+      "slug": "djissoukpa-000745"
+    },
+    "code": {
+      "id": "BJ-V000745",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000746",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Domegbo",
+      "en": "Domegbo",
+      "slug": "domegbo-000746"
+    },
+    "code": {
+      "id": "BJ-V000746",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000747",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glo Djigbe(yovozinsa)",
+      "en": "Glo Djigbe(yovozinsa)",
+      "slug": "glo-djigbeyovozinsa-000747"
+    },
+    "code": {
+      "id": "BJ-V000747",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000748",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glo Fanto",
+      "en": "Glo Fanto",
+      "slug": "glo-fanto-000748"
+    },
+    "code": {
+      "id": "BJ-V000748",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000752",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glo Missebo",
+      "en": "Glo Missebo",
+      "slug": "glo-missebo-000752"
+    },
+    "code": {
+      "id": "BJ-V000752",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000749",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lohoussa",
+      "en": "Lohoussa",
+      "slug": "lohoussa-000749"
+    },
+    "code": {
+      "id": "BJ-V000749",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000750",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yekon Aga",
+      "en": "Yekon Aga",
+      "slug": "yekon-aga-000750"
+    },
+    "code": {
+      "id": "BJ-V000750",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000751",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yekon Do",
+      "en": "Yekon Do",
+      "slug": "yekon-do-000751"
+    },
+    "code": {
+      "id": "BJ-V000751",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000743",
+      "level": 3,
+      "name": {
+        "local": "Glo Djigbe",
+        "en": "Glo Djigbe",
+        "slug": "glo-djigbe-000743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000743",
+        "level": 3,
+        "name": {
+          "local": "Glo Djigbe",
+          "en": "Glo Djigbe",
+          "slug": "glo-djigbe-000743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

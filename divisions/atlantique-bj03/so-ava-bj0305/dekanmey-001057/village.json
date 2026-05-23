@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001058",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpafe",
+      "en": "Akpafe",
+      "slug": "akpafe-001058"
+    },
+    "code": {
+      "id": "BJ-V001058",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001057",
+      "level": 3,
+      "name": {
+        "local": "Dekanmey",
+        "en": "Dekanmey",
+        "slug": "dekanmey-001057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001057",
+        "level": 3,
+        "name": {
+          "local": "Dekanmey",
+          "en": "Dekanmey",
+          "slug": "dekanmey-001057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001059",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assakomey",
+      "en": "Assakomey",
+      "slug": "assakomey-001059"
+    },
+    "code": {
+      "id": "BJ-V001059",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001057",
+      "level": 3,
+      "name": {
+        "local": "Dekanmey",
+        "en": "Dekanmey",
+        "slug": "dekanmey-001057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001057",
+        "level": 3,
+        "name": {
+          "local": "Dekanmey",
+          "en": "Dekanmey",
+          "slug": "dekanmey-001057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001060",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djekpe",
+      "en": "Djekpe",
+      "slug": "djekpe-001060"
+    },
+    "code": {
+      "id": "BJ-V001060",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001057",
+      "level": 3,
+      "name": {
+        "local": "Dekanmey",
+        "en": "Dekanmey",
+        "slug": "dekanmey-001057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001057",
+        "level": 3,
+        "name": {
+          "local": "Dekanmey",
+          "en": "Dekanmey",
+          "slug": "dekanmey-001057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

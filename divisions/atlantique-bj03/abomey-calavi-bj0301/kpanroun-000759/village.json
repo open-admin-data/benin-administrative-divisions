@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V000760",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Anagbo",
+      "en": "Anagbo",
+      "slug": "anagbo-000760"
+    },
+    "code": {
+      "id": "BJ-V000760",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000761",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avagbe",
+      "en": "Avagbe",
+      "slug": "avagbe-000761"
+    },
+    "code": {
+      "id": "BJ-V000761",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000764",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avogniko",
+      "en": "Avogniko",
+      "slug": "avogniko-000764"
+    },
+    "code": {
+      "id": "BJ-V000764",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000763",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djigbo",
+      "en": "Djigbo",
+      "slug": "djigbo-000763"
+    },
+    "code": {
+      "id": "BJ-V000763",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000765",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpanroun Centre",
+      "en": "Kpanroun Centre",
+      "slug": "kpanroun-centre-000765"
+    },
+    "code": {
+      "id": "BJ-V000765",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000766",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpaviedja",
+      "en": "Kpaviedja",
+      "slug": "kpaviedja-000766"
+    },
+    "code": {
+      "id": "BJ-V000766",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000762",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wagnizoun",
+      "en": "Wagnizoun",
+      "slug": "wagnizoun-000762"
+    },
+    "code": {
+      "id": "BJ-V000762",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000767",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbo",
+      "en": "Zoungbo",
+      "slug": "zoungbo-000767"
+    },
+    "code": {
+      "id": "BJ-V000767",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000759",
+      "level": 3,
+      "name": {
+        "local": "Kpanroun",
+        "en": "Kpanroun",
+        "slug": "kpanroun-000759"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000759",
+        "level": 3,
+        "name": {
+          "local": "Kpanroun",
+          "en": "Kpanroun",
+          "slug": "kpanroun-000759"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

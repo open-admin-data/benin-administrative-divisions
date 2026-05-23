@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000556",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dikouan",
+      "en": "Dikouan",
+      "slug": "dikouan-000556"
+    },
+    "code": {
+      "id": "BJ-V000556",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000557",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Katangnika",
+      "en": "Katangnika",
+      "slug": "katangnika-000557"
+    },
+    "code": {
+      "id": "BJ-V000557",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000558",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouaba",
+      "en": "Kouaba",
+      "slug": "kouaba-000558"
+    },
+    "code": {
+      "id": "BJ-V000558",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000559",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukouabirgou",
+      "en": "Koukouabirgou",
+      "slug": "koukouabirgou-000559"
+    },
+    "code": {
+      "id": "BJ-V000559",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000560",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kounitchangou",
+      "en": "Kounitchangou",
+      "slug": "kounitchangou-000560"
+    },
+    "code": {
+      "id": "BJ-V000560",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000561",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutannongou",
+      "en": "Koutannongou",
+      "slug": "koutannongou-000561"
+    },
+    "code": {
+      "id": "BJ-V000561",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000562",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouwanwangou",
+      "en": "Kouwanwangou",
+      "slug": "kouwanwangou-000562"
+    },
+    "code": {
+      "id": "BJ-V000562",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000563",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Moussansammou",
+      "en": "Moussansammou",
+      "slug": "moussansammou-000563"
+    },
+    "code": {
+      "id": "BJ-V000563",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000564",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tagaye",
+      "en": "Tagaye",
+      "slug": "tagaye-000564"
+    },
+    "code": {
+      "id": "BJ-V000564",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000565",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tedonte",
+      "en": "Tedonte",
+      "slug": "tedonte-000565"
+    },
+    "code": {
+      "id": "BJ-V000565",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000566",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tipeti",
+      "en": "Tipeti",
+      "slug": "tipeti-000566"
+    },
+    "code": {
+      "id": "BJ-V000566",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000555",
+      "level": 3,
+      "name": {
+        "local": "Kouaba",
+        "en": "Kouaba",
+        "slug": "kouaba-000555"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000555",
+        "level": 3,
+        "name": {
+          "local": "Kouaba",
+          "en": "Kouaba",
+          "slug": "kouaba-000555"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

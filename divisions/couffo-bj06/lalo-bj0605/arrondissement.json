@@ -1,0 +1,618 @@
+[
+  {
+    "id": "BJ-A002322",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adoukandji",
+      "en": "Adoukandji",
+      "slug": "adoukandji-002322"
+    },
+    "code": {
+      "id": "BJ-A002322",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002329",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ahodjinnako",
+      "en": "Ahodjinnako",
+      "slug": "ahodjinnako-002329"
+    },
+    "code": {
+      "id": "BJ-A002329",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002335",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ahomadegbe",
+      "en": "Ahomadegbe",
+      "slug": "ahomadegbe-002335"
+    },
+    "code": {
+      "id": "BJ-A002335",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002340",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Banigbe",
+      "en": "Banigbe",
+      "slug": "banigbe-002340"
+    },
+    "code": {
+      "id": "BJ-A002340",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002345",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gnizounme",
+      "en": "Gnizounme",
+      "slug": "gnizounme-002345"
+    },
+    "code": {
+      "id": "BJ-A002345",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002351",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Hlassame",
+      "en": "Hlassame",
+      "slug": "hlassame-002351"
+    },
+    "code": {
+      "id": "BJ-A002351",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002388",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lalo",
+      "en": "Lalo",
+      "slug": "lalo-002388"
+    },
+    "code": {
+      "id": "BJ-A002388",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.93",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002360",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lokogba",
+      "en": "Lokogba",
+      "slug": "lokogba-002360"
+    },
+    "code": {
+      "id": "BJ-A002360",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002368",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tchito",
+      "en": "Tchito",
+      "slug": "tchito-002368"
+    },
+    "code": {
+      "id": "BJ-A002368",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.917",
+      "lon": "2.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002374",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tohou",
+      "en": "Tohou",
+      "slug": "tohou-002374"
+    },
+    "code": {
+      "id": "BJ-A002374",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002381",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zalli",
+      "en": "Zalli",
+      "slug": "zalli-002381"
+    },
+    "code": {
+      "id": "BJ-A002381",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

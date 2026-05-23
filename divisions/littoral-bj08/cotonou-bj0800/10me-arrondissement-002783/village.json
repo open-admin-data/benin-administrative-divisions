@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002784",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbenonkpo",
+      "en": "Gbenonkpo",
+      "slug": "gbenonkpo-002784"
+    },
+    "code": {
+      "id": "BJ-V002784",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002783",
+      "level": 3,
+      "name": {
+        "local": "10ème Arrondissement",
+        "en": "10ème Arrondissement",
+        "slug": "10me-arrondissement-002783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002783",
+        "level": 3,
+        "name": {
+          "local": "10ème Arrondissement",
+          "en": "10ème Arrondissement",
+          "slug": "10me-arrondissement-002783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002785",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouhounou",
+      "en": "Kouhounou",
+      "slug": "kouhounou-002785"
+    },
+    "code": {
+      "id": "BJ-V002785",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002783",
+      "level": 3,
+      "name": {
+        "local": "10ème Arrondissement",
+        "en": "10ème Arrondissement",
+        "slug": "10me-arrondissement-002783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002783",
+        "level": 3,
+        "name": {
+          "local": "10ème Arrondissement",
+          "en": "10ème Arrondissement",
+          "slug": "10me-arrondissement-002783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002786",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Midedji",
+      "en": "Midedji",
+      "slug": "midedji-002786"
+    },
+    "code": {
+      "id": "BJ-V002786",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002783",
+      "level": 3,
+      "name": {
+        "local": "10ème Arrondissement",
+        "en": "10ème Arrondissement",
+        "slug": "10me-arrondissement-002783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002783",
+        "level": 3,
+        "name": {
+          "local": "10ème Arrondissement",
+          "en": "10ème Arrondissement",
+          "slug": "10me-arrondissement-002783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002787",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missekple",
+      "en": "Missekple",
+      "slug": "missekple-002787"
+    },
+    "code": {
+      "id": "BJ-V002787",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002783",
+      "level": 3,
+      "name": {
+        "local": "10ème Arrondissement",
+        "en": "10ème Arrondissement",
+        "slug": "10me-arrondissement-002783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002783",
+        "level": 3,
+        "name": {
+          "local": "10ème Arrondissement",
+          "en": "10ème Arrondissement",
+          "slug": "10me-arrondissement-002783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002788",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missogbe",
+      "en": "Missogbe",
+      "slug": "missogbe-002788"
+    },
+    "code": {
+      "id": "BJ-V002788",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002783",
+      "level": 3,
+      "name": {
+        "local": "10ème Arrondissement",
+        "en": "10ème Arrondissement",
+        "slug": "10me-arrondissement-002783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002783",
+        "level": 3,
+        "name": {
+          "local": "10ème Arrondissement",
+          "en": "10ème Arrondissement",
+          "slug": "10me-arrondissement-002783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002789",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vedoko",
+      "en": "Vedoko",
+      "slug": "vedoko-002789"
+    },
+    "code": {
+      "id": "BJ-V002789",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002783",
+      "level": 3,
+      "name": {
+        "local": "10ème Arrondissement",
+        "en": "10ème Arrondissement",
+        "slug": "10me-arrondissement-002783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002783",
+        "level": 3,
+        "name": {
+          "local": "10ème Arrondissement",
+          "en": "10ème Arrondissement",
+          "slug": "10me-arrondissement-002783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002790",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yenawa",
+      "en": "Yenawa",
+      "slug": "yenawa-002790"
+    },
+    "code": {
+      "id": "BJ-V002790",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002783",
+      "level": 3,
+      "name": {
+        "local": "10ème Arrondissement",
+        "en": "10ème Arrondissement",
+        "slug": "10me-arrondissement-002783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002783",
+        "level": 3,
+        "name": {
+          "local": "10ème Arrondissement",
+          "en": "10ème Arrondissement",
+          "slug": "10me-arrondissement-002783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000145",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kassakou",
+      "en": "Kassakou",
+      "slug": "kassakou-000145"
+    },
+    "code": {
+      "id": "BJ-V000145",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000144",
+      "level": 3,
+      "name": {
+        "local": "Kassakou",
+        "en": "Kassakou",
+        "slug": "kassakou-000144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000144",
+        "level": 3,
+        "name": {
+          "local": "Kassakou",
+          "en": "Kassakou",
+          "slug": "kassakou-000144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.08",
+      "lon": "2.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000146",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pade",
+      "en": "Pade",
+      "slug": "pade-000146"
+    },
+    "code": {
+      "id": "BJ-V000146",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000144",
+      "level": 3,
+      "name": {
+        "local": "Kassakou",
+        "en": "Kassakou",
+        "slug": "kassakou-000144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000144",
+        "level": 3,
+        "name": {
+          "local": "Kassakou",
+          "en": "Kassakou",
+          "slug": "kassakou-000144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.08",
+      "lon": "2.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000147",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pegon",
+      "en": "Pegon",
+      "slug": "pegon-000147"
+    },
+    "code": {
+      "id": "BJ-V000147",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000144",
+      "level": 3,
+      "name": {
+        "local": "Kassakou",
+        "en": "Kassakou",
+        "slug": "kassakou-000144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000144",
+        "level": 3,
+        "name": {
+          "local": "Kassakou",
+          "en": "Kassakou",
+          "slug": "kassakou-000144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.08",
+      "lon": "2.904"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000160",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pedigui",
+      "en": "Pedigui",
+      "slug": "pedigui-000160"
+    },
+    "code": {
+      "id": "BJ-V000160",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000159",
+      "level": 3,
+      "name": {
+        "local": "Sonsoro",
+        "en": "Sonsoro",
+        "slug": "sonsoro-000159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000159",
+        "level": 3,
+        "name": {
+          "local": "Sonsoro",
+          "en": "Sonsoro",
+          "slug": "sonsoro-000159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.086",
+      "lon": "2.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000161",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinanwongourou Bariba",
+      "en": "Sinanwongourou Bariba",
+      "slug": "sinanwongourou-bariba-000161"
+    },
+    "code": {
+      "id": "BJ-V000161",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000159",
+      "level": 3,
+      "name": {
+        "local": "Sonsoro",
+        "en": "Sonsoro",
+        "slug": "sonsoro-000159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000159",
+        "level": 3,
+        "name": {
+          "local": "Sonsoro",
+          "en": "Sonsoro",
+          "slug": "sonsoro-000159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.086",
+      "lon": "2.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000162",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinanwougourou Peulh",
+      "en": "Sinanwougourou Peulh",
+      "slug": "sinanwougourou-peulh-000162"
+    },
+    "code": {
+      "id": "BJ-V000162",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000159",
+      "level": 3,
+      "name": {
+        "local": "Sonsoro",
+        "en": "Sonsoro",
+        "slug": "sonsoro-000159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000159",
+        "level": 3,
+        "name": {
+          "local": "Sonsoro",
+          "en": "Sonsoro",
+          "slug": "sonsoro-000159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.086",
+      "lon": "2.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000163",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonsoro Bariba",
+      "en": "Sonsoro Bariba",
+      "slug": "sonsoro-bariba-000163"
+    },
+    "code": {
+      "id": "BJ-V000163",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000159",
+      "level": 3,
+      "name": {
+        "local": "Sonsoro",
+        "en": "Sonsoro",
+        "slug": "sonsoro-000159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000159",
+        "level": 3,
+        "name": {
+          "local": "Sonsoro",
+          "en": "Sonsoro",
+          "slug": "sonsoro-000159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.086",
+      "lon": "2.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000164",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonsoro Peulh",
+      "en": "Sonsoro Peulh",
+      "slug": "sonsoro-peulh-000164"
+    },
+    "code": {
+      "id": "BJ-V000164",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000159",
+      "level": 3,
+      "name": {
+        "local": "Sonsoro",
+        "en": "Sonsoro",
+        "slug": "sonsoro-000159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000159",
+        "level": 3,
+        "name": {
+          "local": "Sonsoro",
+          "en": "Sonsoro",
+          "slug": "sonsoro-000159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.086",
+      "lon": "2.759"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

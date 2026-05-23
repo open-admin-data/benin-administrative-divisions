@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001269",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbohounsou",
+      "en": "Agbohounsou",
+      "slug": "agbohounsou-001269"
+    },
+    "code": {
+      "id": "BJ-V001269",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001263",
+      "level": 3,
+      "name": {
+        "local": "Sedje Denou",
+        "en": "Sedje Denou",
+        "slug": "sedje-denou-001263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001263",
+        "level": 3,
+        "name": {
+          "local": "Sedje Denou",
+          "en": "Sedje Denou",
+          "slug": "sedje-denou-001263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "2.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001264",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agodenou",
+      "en": "Agodenou",
+      "slug": "agodenou-001264"
+    },
+    "code": {
+      "id": "BJ-V001264",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001263",
+      "level": 3,
+      "name": {
+        "local": "Sedje Denou",
+        "en": "Sedje Denou",
+        "slug": "sedje-denou-001263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001263",
+        "level": 3,
+        "name": {
+          "local": "Sedje Denou",
+          "en": "Sedje Denou",
+          "slug": "sedje-denou-001263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "2.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001265",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aguiakpa",
+      "en": "Aguiakpa",
+      "slug": "aguiakpa-001265"
+    },
+    "code": {
+      "id": "BJ-V001265",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001263",
+      "level": 3,
+      "name": {
+        "local": "Sedje Denou",
+        "en": "Sedje Denou",
+        "slug": "sedje-denou-001263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001263",
+        "level": 3,
+        "name": {
+          "local": "Sedje Denou",
+          "en": "Sedje Denou",
+          "slug": "sedje-denou-001263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "2.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001268",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje 2",
+      "en": "Sedje 2",
+      "slug": "sedje-2-001268"
+    },
+    "code": {
+      "id": "BJ-V001268",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001263",
+      "level": 3,
+      "name": {
+        "local": "Sedje Denou",
+        "en": "Sedje Denou",
+        "slug": "sedje-denou-001263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001263",
+        "level": 3,
+        "name": {
+          "local": "Sedje Denou",
+          "en": "Sedje Denou",
+          "slug": "sedje-denou-001263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "2.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001267",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje Denou",
+      "en": "Sedje Denou",
+      "slug": "sedje-denou-001267"
+    },
+    "code": {
+      "id": "BJ-V001267",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001263",
+      "level": 3,
+      "name": {
+        "local": "Sedje Denou",
+        "en": "Sedje Denou",
+        "slug": "sedje-denou-001263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001263",
+        "level": 3,
+        "name": {
+          "local": "Sedje Denou",
+          "en": "Sedje Denou",
+          "slug": "sedje-denou-001263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "2.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001266",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje Kpota Dodji",
+      "en": "Sedje Kpota Dodji",
+      "slug": "sedje-kpota-dodji-001266"
+    },
+    "code": {
+      "id": "BJ-V001266",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001263",
+      "level": 3,
+      "name": {
+        "local": "Sedje Denou",
+        "en": "Sedje Denou",
+        "slug": "sedje-denou-001263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001263",
+        "level": 3,
+        "name": {
+          "local": "Sedje Denou",
+          "en": "Sedje Denou",
+          "slug": "sedje-denou-001263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "2.379"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

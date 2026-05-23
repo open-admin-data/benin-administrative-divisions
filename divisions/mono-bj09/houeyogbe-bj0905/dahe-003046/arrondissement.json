@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003046",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Dahe",
+    "en": "Dahe",
+    "slug": "dahe-003046"
+  },
+  "code": {
+    "id": "BJ-A003046",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0905",
+    "level": 2,
+    "name": {
+      "local": "Houeyogbe",
+      "en": "Houeyogbe",
+      "slug": "houeyogbe-bj0905"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0905",
+      "level": 2,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-bj0905"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.516",
+    "lon": "1.943"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001584",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Fo Boure",
+    "en": "Fo Boure",
+    "slug": "fo-boure-001584"
+  },
+  "code": {
+    "id": "BJ-A001584",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0407",
+    "level": 2,
+    "name": {
+      "local": "Sinende",
+      "en": "Sinende",
+      "slug": "sinende-bj0407"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0407",
+      "level": 2,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-bj0407"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.113",
+    "lon": "2.402"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V001393",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bessassi",
+      "en": "Bessassi",
+      "slug": "bessassi-001393"
+    },
+    "code": {
+      "id": "BJ-V001393",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001394",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bessassi Gando",
+      "en": "Bessassi Gando",
+      "slug": "bessassi-gando-001394"
+    },
+    "code": {
+      "id": "BJ-V001394",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001395",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danganzi",
+      "en": "Danganzi",
+      "slug": "danganzi-001395"
+    },
+    "code": {
+      "id": "BJ-V001395",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001396",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djega Ii",
+      "en": "Djega Ii",
+      "slug": "djega-ii-001396"
+    },
+    "code": {
+      "id": "BJ-V001396",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001397",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kalale Centre",
+      "en": "Kalale Centre",
+      "slug": "kalale-centre-001397"
+    },
+    "code": {
+      "id": "BJ-V001397",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001398",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kalale Peulh",
+      "en": "Kalale Peulh",
+      "slug": "kalale-peulh-001398"
+    },
+    "code": {
+      "id": "BJ-V001398",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001399",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kidaroukperou",
+      "en": "Kidaroukperou",
+      "slug": "kidaroukperou-001399"
+    },
+    "code": {
+      "id": "BJ-V001399",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001400",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lou",
+      "en": "Lou",
+      "slug": "lou-001400"
+    },
+    "code": {
+      "id": "BJ-V001400",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001401",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nassikonzi",
+      "en": "Nassikonzi",
+      "slug": "nassikonzi-001401"
+    },
+    "code": {
+      "id": "BJ-V001401",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001402",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zambara",
+      "en": "Zambara",
+      "slug": "zambara-001402"
+    },
+    "code": {
+      "id": "BJ-V001402",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001392",
+      "level": 3,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-001392"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001392",
+        "level": 3,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-001392"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "3.332"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

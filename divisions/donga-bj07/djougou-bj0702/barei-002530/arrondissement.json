@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002530",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Barei",
+    "en": "Barei",
+    "slug": "barei-002530"
+  },
+  "code": {
+    "id": "BJ-A002530",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0702",
+    "level": 2,
+    "name": {
+      "local": "Djougou",
+      "en": "Djougou",
+      "slug": "djougou-bj0702"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ07",
+      "level": 1,
+      "name": {
+        "local": "Donga",
+        "en": "Donga",
+        "slug": "donga-bj07"
+      }
+    },
+    {
+      "id": "BJ0702",
+      "level": 2,
+      "name": {
+        "local": "Djougou",
+        "en": "Djougou",
+        "slug": "djougou-bj0702"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.683",
+    "lon": "1.567"
+  },
+  "metadata": {},
+  "source": {}
+}

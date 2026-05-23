@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003855",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Takon",
+    "en": "Takon",
+    "slug": "takon-003855"
+  },
+  "code": {
+    "id": "BJ-A003855",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1105",
+    "level": 2,
+    "name": {
+      "local": "Sakete",
+      "en": "Sakete",
+      "slug": "sakete-bj1105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.65",
+    "lon": "2.617"
+  },
+  "metadata": {},
+  "source": {}
+}

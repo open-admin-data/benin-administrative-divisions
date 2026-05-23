@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003935",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adanhondjigon",
+      "en": "Adanhondjigon",
+      "slug": "adanhondjigon-003935"
+    },
+    "code": {
+      "id": "BJ-V003935",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003934",
+      "level": 3,
+      "name": {
+        "local": "Adahondjigon",
+        "en": "Adahondjigon",
+        "slug": "adahondjigon-003934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003934",
+        "level": 3,
+        "name": {
+          "local": "Adahondjigon",
+          "en": "Adahondjigon",
+          "slug": "adahondjigon-003934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003937",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azozoundji",
+      "en": "Azozoundji",
+      "slug": "azozoundji-003937"
+    },
+    "code": {
+      "id": "BJ-V003937",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003934",
+      "level": 3,
+      "name": {
+        "local": "Adahondjigon",
+        "en": "Adahondjigon",
+        "slug": "adahondjigon-003934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003934",
+        "level": 3,
+        "name": {
+          "local": "Adahondjigon",
+          "en": "Adahondjigon",
+          "slug": "adahondjigon-003934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003936",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnizinta",
+      "en": "Gnizinta",
+      "slug": "gnizinta-003936"
+    },
+    "code": {
+      "id": "BJ-V003936",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003934",
+      "level": 3,
+      "name": {
+        "local": "Adahondjigon",
+        "en": "Adahondjigon",
+        "slug": "adahondjigon-003934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003934",
+        "level": 3,
+        "name": {
+          "local": "Adahondjigon",
+          "en": "Adahondjigon",
+          "slug": "adahondjigon-003934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003938",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpatime",
+      "en": "Kpatime",
+      "slug": "kpatime-003938"
+    },
+    "code": {
+      "id": "BJ-V003938",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003934",
+      "level": 3,
+      "name": {
+        "local": "Adahondjigon",
+        "en": "Adahondjigon",
+        "slug": "adahondjigon-003934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003934",
+        "level": 3,
+        "name": {
+          "local": "Adahondjigon",
+          "en": "Adahondjigon",
+          "slug": "adahondjigon-003934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

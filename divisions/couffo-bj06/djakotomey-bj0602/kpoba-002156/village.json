@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002157",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fantchoutchehoue",
+      "en": "Fantchoutchehoue",
+      "slug": "fantchoutchehoue-002157"
+    },
+    "code": {
+      "id": "BJ-V002157",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002156",
+      "level": 3,
+      "name": {
+        "local": "Kpoba",
+        "en": "Kpoba",
+        "slug": "kpoba-002156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002156",
+        "level": 3,
+        "name": {
+          "local": "Kpoba",
+          "en": "Kpoba",
+          "slug": "kpoba-002156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.817",
+      "lon": "1.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002158",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoba",
+      "en": "Kpoba",
+      "slug": "kpoba-002158"
+    },
+    "code": {
+      "id": "BJ-V002158",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002156",
+      "level": 3,
+      "name": {
+        "local": "Kpoba",
+        "en": "Kpoba",
+        "slug": "kpoba-002156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002156",
+        "level": 3,
+        "name": {
+          "local": "Kpoba",
+          "en": "Kpoba",
+          "slug": "kpoba-002156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.817",
+      "lon": "1.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002159",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mekpohoue",
+      "en": "Mekpohoue",
+      "slug": "mekpohoue-002159"
+    },
+    "code": {
+      "id": "BJ-V002159",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002156",
+      "level": 3,
+      "name": {
+        "local": "Kpoba",
+        "en": "Kpoba",
+        "slug": "kpoba-002156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002156",
+        "level": 3,
+        "name": {
+          "local": "Kpoba",
+          "en": "Kpoba",
+          "slug": "kpoba-002156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.817",
+      "lon": "1.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002160",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nakidahohoue",
+      "en": "Nakidahohoue",
+      "slug": "nakidahohoue-002160"
+    },
+    "code": {
+      "id": "BJ-V002160",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002156",
+      "level": 3,
+      "name": {
+        "local": "Kpoba",
+        "en": "Kpoba",
+        "slug": "kpoba-002156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002156",
+        "level": 3,
+        "name": {
+          "local": "Kpoba",
+          "en": "Kpoba",
+          "slug": "kpoba-002156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.817",
+      "lon": "1.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002161",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohoudji",
+      "en": "Zohoudji",
+      "slug": "zohoudji-002161"
+    },
+    "code": {
+      "id": "BJ-V002161",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002156",
+      "level": 3,
+      "name": {
+        "local": "Kpoba",
+        "en": "Kpoba",
+        "slug": "kpoba-002156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002156",
+        "level": 3,
+        "name": {
+          "local": "Kpoba",
+          "en": "Kpoba",
+          "slug": "kpoba-002156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.817",
+      "lon": "1.633"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

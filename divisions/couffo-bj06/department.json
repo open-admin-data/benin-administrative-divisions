@@ -1,0 +1,31 @@
+{
+  "id": "BJ06",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Couffo",
+    "en": "Couffo",
+    "slug": "couffo-bj06"
+  },
+  "code": {
+    "id": "BJ06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 6,
+    "village": 372,
+    "arrondissement": 51
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.098",
+    "lon": "1.758"
+  },
+  "metadata": {},
+  "source": {}
+}

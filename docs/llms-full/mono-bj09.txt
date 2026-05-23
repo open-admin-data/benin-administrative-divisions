@@ -1,0 +1,554 @@
+# Mono — Benin Administrative Divisions
+
+> 6 communes, 35 arrondissements, 305 villages
+> Code: BJ09
+> Coordinates: 6.502, 1.839
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Communes
+
+### Athieme
+
+Code: BJ0901, Coordinates: 6.562, 1.717
+Arrondissements: 5, Villages: 47
+
+#### Adohoun
+
+Code: BJ-A002829, Coordinates: 6.633, 1.667
+
+Villages:
+- Adame [BJ-V002830]
+- Agbogbome [BJ-V002833]
+- Aguidahoue [BJ-V002834]
+- Ayoucome [BJ-V002835]
+- Devedodji [BJ-V002837]
+- Gleta [BJ-V002838]
+- Kodji [BJ-V002836]
+- Kpodji [BJ-V002831]
+- Sevotinou [BJ-V002839]
+- Tchicomey [BJ-V002832]
+- Toguido [BJ-V002840]
+
+#### Atchannou
+
+Code: BJ-A002841, Coordinates: 6.545, 1.756
+
+Villages:
+- Akonana [BJ-V002842]
+- Allounkoui [BJ-V002843]
+- Atchannou [BJ-V002844]
+- Avegodoe [BJ-V002845]
+- Goudon [BJ-V002846]
+- Hokpame [BJ-V002847]
+- Houegle [BJ-V002848]
+- Hounkpon [BJ-V002849]
+- Konouhoue [BJ-V002850]
+- Tadokome [BJ-V002851]
+
+#### Athieme
+
+Code: BJ-A002867, Coordinates: 6.581, 1.668
+
+Villages:
+- Adanlokpe [BJ-V002868]
+- Adjove [BJ-V002869]
+- Agbobada [BJ-V002870]
+- Agniwedji [BJ-V002871]
+- Assedji [BJ-V002872]
+- Atchontoe [BJ-V002873]
+- Athiemegan [BJ-V002874]
+- Awame I [BJ-V002875]
+- Awame Ii [BJ-V002876]
+- Gbedji [BJ-V002877]
+- Koudohounhoue [BJ-V002878]
+- Sazue Kpota [BJ-V002879]
+- Zounhoue Kpakpassa [BJ-V002880]
+
+#### Dedekpoe
+
+Code: BJ-A002852, Coordinates: 6.562, 1.717
+
+Villages:
+- Abloganme [BJ-V002853]
+- Ahoho [BJ-V002854]
+- Deveme [BJ-V002855]
+- Madebui [BJ-V002856]
+- Zedonou [BJ-V002857]
+
+#### Kpinnou
+
+Code: BJ-A002858, Coordinates: 6.584, 1.771
+
+Villages:
+- Avedji [BJ-V002859]
+- Azonlihoue [BJ-V002860]
+- Bocohoue [BJ-V002861]
+- Condji Agnanme [BJ-V002862]
+- Don Agbodougbe [BJ-V002863]
+- Don Condji [BJ-V002864]
+- Hahame [BJ-V002865]
+- Kpinnou [BJ-V002866]
+
+### Bopa
+
+Code: BJ0902, Coordinates: 6.583, 1.983
+Arrondissements: 7, Villages: 60
+
+#### Agbodji
+
+Code: BJ-A002882, Coordinates: 6.633, 1.967
+
+Villages:
+- Agbodji [BJ-V002883]
+- Djidjozoun [BJ-V002884]
+- Houegbo [BJ-V002885]
+- Hounviatouin [BJ-V002886]
+- Logloe [BJ-V002887]
+- Medetogbo [BJ-V002888]
+- Zizague [BJ-V002889]
+
+#### Badazoui
+
+Code: BJ-A002890, Coordinates: 6.632, 1.929
+
+Villages:
+- Aplenou [BJ-V002891]
+- Atoe [BJ-V002892]
+- Badazouin [BJ-V002893]
+- Gnidonou [BJ-V002894]
+- Honbete [BJ-V002895]
+- Honhoui [BJ-V002896]
+- Kpave [BJ-V002897]
+- Medessedji [BJ-V002898]
+- Zoungbo [BJ-V002899]
+
+#### Bopa
+
+Code: BJ-A002935, Coordinates: 6.593, 1.96
+
+Villages:
+- Agonsa [BJ-V002936]
+- Bopa Gbedji [BJ-V002937]
+- Bopatchanhoue [BJ-V002938]
+- Dado [BJ-V002939]
+- Dansatigo [BJ-V002940]
+- Doguia [BJ-V002941]
+- Gantitomey [BJ-V002942]
+- Kpindjicome [BJ-V002943]
+- Kpindjigbedji [BJ-V002944]
+- Masse [BJ-V002945]
+- Sehougbato [BJ-V002946]
+- Tohonou [BJ-V002947]
+- Tokpoe [BJ-V002948]
+
+#### Gbakpodji
+
+Code: BJ-A002900, Coordinates: 6.667, 1.867
+
+Villages:
+- Ahloume [BJ-V002901]
+- Bolime [BJ-V002902]
+- Gbakpodji [BJ-V002903]
+- Houeganmey [BJ-V002904]
+- Kplatoe [BJ-V002905]
+
+#### Lobogo
+
+Code: BJ-A002906, Coordinates: 6.633, 1.9
+
+Villages:
+- Adjame [BJ-V002907]
+- Atohoue [BJ-V002915]
+- Devedji [BJ-V002908]
+- Dhodho [BJ-V002910]
+- Djofoun [BJ-V002909]
+- Gbozehoue [BJ-V002913]
+- Hangnanmee [BJ-V002914]
+- Lobogo Gbede Come [BJ-V002911]
+- Lobogo Gbetocome [BJ-V002912]
+- Tanve [BJ-V002917]
+- Yonouhoue [BJ-V002916]
+
+#### Possotome
+
+Code: BJ-A002918, Coordinates: 6.632, 1.929
+
+Villages:
+- Akokponawa [BJ-V002919]
+- Ouassa Kpodji [BJ-V002920]
+- Ouassa Tokpa [BJ-V002921]
+- Ouocome [BJ-V002922]
+- Possotome [BJ-V002923]
+- Sehomi Dato [BJ-V002924]
+- Sehomi Kogbome [BJ-V002925]
+
+#### Yegodoe
+
+Code: BJ-A002926, Coordinates: 6.632, 1.929
+
+Villages:
+- Avegame [BJ-V002927]
+- Djekian [BJ-V002928]
+- Fandinwin [BJ-V002929]
+- Lonfin [BJ-V002930]
+- Tchantchankpo [BJ-V002931]
+- Tekozouin [BJ-V002932]
+- Tohoueta [BJ-V002933]
+- Yegodoe [BJ-V002934]
+
+### Come
+
+Code: BJ0903, Coordinates: 6.421, 1.885
+Arrondissements: 5, Villages: 38
+
+#### Agatogbo
+
+Code: BJ-A002950, Coordinates: 6.402, 1.922
+
+Villages:
+- Agatogbo [BJ-V002951]
+- Ahouandjigo [BJ-V002953]
+- Ahouandjigo Condji [BJ-V002952]
+- Dohi [BJ-V002954]
+- Donhouinnou [BJ-V002955]
+- Gbadou [BJ-V002956]
+- Gondguekpe [BJ-V002958]
+- Gonguegbo [BJ-V002957]
+- Kokou Condji [BJ-V002959]
+- Kpetou [BJ-V002960]
+- Zinkpanou [BJ-V002961]
+
+#### Akodeha
+
+Code: BJ-A002962, Coordinates: 6.459, 1.918
+
+Villages:
+- Aklome [BJ-V002963]
+- Bowoue Gbedji [BJ-V002964]
+- Degoue [BJ-V002965]
+- Kpodji [BJ-V002966]
+- Medemahoue [BJ-V002967]
+- Mongnonwi [BJ-V002968]
+- Tokan [BJ-V002969]
+- Tossouhon [BJ-V002970]
+
+#### Come
+
+Code: BJ-A002982, Coordinates: 6.404, 1.884
+
+Villages:
+- Agoutome [BJ-V002983]
+- Azannou [BJ-V002984]
+- Djacote [BJ-V002985]
+- Gadome I [BJ-V002986]
+- Gadome Ii [BJ-V002987]
+- Hongode [BJ-V002988]
+- Honve Come [BJ-V002989]
+- Kande [BJ-V002990]
+- Nongo [BJ-V002991]
+- Soukpotome [BJ-V002992]
+
+#### Ouedeme Pedah
+
+Code: BJ-A002971, Coordinates: 6.487, 1.95
+
+Villages:
+- Honnougbo [BJ-V002972]
+- Kpetekan [BJ-V002973]
+- Kpodji [BJ-V002974]
+- Pedah Come [BJ-V002975]
+- Totchon Agni [BJ-V002976]
+- Zounta [BJ-V002977]
+
+#### Oumako
+
+Code: BJ-A002978, Coordinates: 6.434, 1.842
+
+Villages:
+- Djakote [BJ-V002979]
+- Sivame [BJ-V002980]
+- Tove [BJ-V002981]
+
+### Grand-Popo
+
+Code: BJ0904, Coordinates: 6.354, 1.868
+Arrondissements: 7, Villages: 44
+
+#### Adjaha
+
+Code: BJ-A002994, Coordinates: 6.333, 1.85
+
+Villages:
+- Adjaha [BJ-V002995]
+- Conho [BJ-V002997]
+- Cotocoli [BJ-V002996]
+- Kpovidji [BJ-V002998]
+- Seho Condji [BJ-V002999]
+- Todjonoukoin [BJ-V003000]
+- Tokpa Aizo [BJ-V003001]
+
+#### Agoue
+
+Code: BJ-A003002, Coordinates: 6.25, 1.682
+
+Villages:
+- Agoue I [BJ-V003003]
+- Agoue Ii [BJ-V003004]
+- Ayiguinnou [BJ-V003005]
+- Hilacondji [BJ-V003006]
+- Nikoue Condji [BJ-V003007]
+- Zogbedji [BJ-V003008]
+
+#### Avloh
+
+Code: BJ-A003009, Coordinates: 6.295, 1.895
+
+Villages:
+- Allongo [BJ-V003010]
+- Avloh Centre [BJ-V003011]
+- Avloh Plage [BJ-V003012]
+- Hakoue [BJ-V003013]
+- Koueta [BJ-V003014]
+- Kpeko [BJ-V003015]
+
+#### Djanglanmey
+
+Code: BJ-A003016, Coordinates: 6.413, 1.813
+
+Villages:
+- Devicanmey [BJ-V003017]
+- Djanglanmey [BJ-V003018]
+- Gountoeto [BJ-V003020]
+- Hanmlangni [BJ-V003019]
+- Kpatcha Condji [BJ-V003021]
+- Tolebekpa [BJ-V003022]
+- Tomadjihoue [BJ-V003023]
+
+#### Gbehoue
+
+Code: BJ-A003024, Coordinates: 6.355, 1.895
+
+Villages:
+- Adimado [BJ-V003025]
+- Gbehoue Ouatchi [BJ-V003026]
+- Gbehoue Pedah [BJ-V003027]
+- Kpable [BJ-V003028]
+- Sohon [BJ-V003029]
+- Zogbedji [BJ-V003030]
+
+#### Grand Popo
+
+Code: BJ-A003036, Coordinates: 6.24, 1.629
+
+Villages:
+- Agonnekanme [BJ-V003037]
+- Apoutagbo [BJ-V003039]
+- Ewe Condji [BJ-V003038]
+- Heve [BJ-V003040]
+- Houndjohoundji [BJ-V003041]
+- Houssoukoue [BJ-V003042]
+- Onkouihoue [BJ-V003043]
+- Yodo Condji [BJ-V003044]
+
+#### Sazoue
+
+Code: BJ-A003031, Coordinates: 6.354, 1.868
+
+Villages:
+- Adankpe [BJ-V003032]
+- Gnito [BJ-V003033]
+- Sazue [BJ-V003034]
+- Vodome [BJ-V003035]
+
+### Houeyogbe
+
+Code: BJ0905, Coordinates: 6.554, 1.848
+Arrondissements: 6, Villages: 66
+
+#### Dahe
+
+Code: BJ-A003046, Coordinates: 6.516, 1.943
+
+Villages:
+- Aguehon [BJ-V003047]
+- Dahe Aklo [BJ-V003048]
+- Dahe Kpodji [BJ-V003049]
+- Danhoue [BJ-V003050]
+- Djetoe [BJ-V003051]
+- Djibio [BJ-V003052]
+- Gnanmako [BJ-V003053]
+- Houankpa [BJ-V003054]
+- Kpassakanme [BJ-V003055]
+- Tohoin [BJ-V003056]
+
+#### Doutou
+
+Code: BJ-A003057, Coordinates: 6.55, 1.883
+
+Villages:
+- Adjame [BJ-V003058]
+- Adrome Gbeto [BJ-V003059]
+- Adrome Kpovidji [BJ-V003060]
+- Ahouloume [BJ-V003062]
+- Didongbodo [BJ-V003063]
+- Dodji [BJ-V003064]
+- Doutou [BJ-V003065]
+- Doutou Agongo [BJ-V003061]
+- Gahoue [BJ-V003066]
+- Gbagbonou [BJ-V003067]
+- Gboho [BJ-V003068]
+- Gogohondji [BJ-V003069]
+- Hlassigoume [BJ-V003070]
+- Hounvi Atchago [BJ-V003071]
+- Kowenou [BJ-V003072]
+- Maiboui [BJ-V003073]
+- Tokpa [BJ-V003074]
+
+#### Honhoue
+
+Code: BJ-A003075, Coordinates: 6.552, 1.916
+
+Villages:
+- Devedji [BJ-V003076]
+- Gave [BJ-V003077]
+- Honhoue Agle [BJ-V003078]
+- Honhoue Aklo [BJ-V003079]
+- Kpetou Gbadji [BJ-V003080]
+- Togbonou [BJ-V003081]
+
+#### Houeyogbe
+
+Code: BJ-A003089, Coordinates: 6.564, 1.852
+
+Villages:
+- Dincome [BJ-V003090]
+- Hounvi [BJ-V003091]
+- Kedji [BJ-V003092]
+- Kpodji [BJ-V003093]
+- Tohon [BJ-V003094]
+- Vegodoe [BJ-V003095]
+- Zindjihoue [BJ-V003096]
+
+#### Se
+
+Code: BJ-A003097, Coordinates: 6.517, 1.823
+
+Villages:
+- Adjigo [BJ-V003098]
+- Agahounkpokon [BJ-V001146]
+- Ahlankpa [BJ-V001147]
+- Allogo [BJ-V003099]
+- Avissa [BJ-V001148]
+- Ayahonou [BJ-V001149]
+- Azonsa [BJ-V001150]
+- Dre [BJ-V003100]
+- Gbadagli [BJ-V003101]
+- Gbedji [BJ-V003102]
+- Gonfiocome 1 [BJ-V003103]
+- Gonfiocome 2 [BJ-V003104]
+- Hinde [BJ-V003105]
+- Honnougbo [BJ-V003106]
+- Lanwonnou [BJ-V001151]
+- Logohoue [BJ-V003107]
+- Lokohoue [BJ-V003108]
+- Sebo [BJ-V003109]
+- Sohounme [BJ-V003110]
+- Zounme [BJ-V003111]
+
+#### Zoungbonou
+
+Code: BJ-A003082, Coordinates: 6.565, 1.818
+
+Villages:
+- Dave [BJ-V003083]
+- Houinga Houegbe [BJ-V003084]
+- Hounga Salahoue [BJ-V003085]
+- Manonkpon [BJ-V003086]
+- Tohonou [BJ-V003087]
+- Zoungbonou [BJ-V003088]
+
+### Lokossa
+
+Code: BJ0906, Coordinates: 6.691, 1.699
+Arrondissements: 5, Villages: 50
+
+#### Agame
+
+Code: BJ-A003113, Coordinates: 6.726, 1.766
+
+Villages:
+- Adrogbo [BJ-V003114]
+- Agame [BJ-V003115]
+- Agnigbavedji [BJ-V003116]
+- Ahotinsa [BJ-V003117]
+- Aligoudo [BJ-V003118]
+- Azizonsa [BJ-V003119]
+
+#### Houin
+
+Code: BJ-A003120, Coordinates: 6.617, 1.75
+
+Villages:
+- Dessa [BJ-V003121]
+- Houedaho [BJ-V003122]
+- Houin Tokpa [BJ-V003123]
+- Kessawe [BJ-V003124]
+- Logbo [BJ-V003125]
+- Veha [BJ-V003126]
+
+#### Koudo
+
+Code: BJ-A003127, Coordinates: 6.714, 1.793
+
+Villages:
+- Adrodji [BJ-V003128]
+- Agnito [BJ-V003129]
+- Koudo [BJ-V003130]
+- Kplogodome [BJ-V003131]
+- Tinou [BJ-V003132]
+- Tozoume [BJ-V003133]
+
+#### Lokossa
+
+Code: BJ-A003147, Coordinates: 6.676, 1.777
+
+Villages:
+- Adjakome [BJ-V003163]
+- Agnivedji [BJ-V003148]
+- Agonve [BJ-V003149]
+- Ahoume Dekame [BJ-V003150]
+- Atikpeta [BJ-V003151]
+- Djehadji [BJ-V003152]
+- Doukonta [BJ-V003153]
+- Fongba [BJ-V003154]
+- Glo Guincome [BJ-V003155]
+- Guenoukon [BJ-V003156]
+- Sague Zounhoue [BJ-V003157]
+- Takon Zongo [BJ-V003158]
+- Tchicome [BJ-V003159]
+- Todoga [BJ-V003160]
+- Togueme [BJ-V003161]
+- Zoungame [BJ-V003162]
+
+#### Ouedeme
+
+Code: BJ-A003134, Coordinates: 6.71, 1.677
+
+Villages:
+- Adjigo Kpodave [BJ-V003135]
+- Adjohoue [BJ-V003136]
+- Agonkanme [BJ-V003137]
+- Dansihoue [BJ-V003138]
+- Djondjizoume [BJ-V003139]
+- Goto [BJ-V001820]
+- Hlodo [BJ-V003140]
+- Kinwedji [BJ-V003141]
+- Kpota [BJ-V001821]
+- Medehounta [BJ-V003142]
+- Monkpa Sedji [BJ-V003143]
+- Ouedeme [BJ-V001822]
+- Ouedeme Cada [BJ-V003144]
+- Ouedeme Djanglanmey [BJ-V003145]
+- Totinga [BJ-V003146]
+- Yagbo [BJ-V001823]
+

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004331",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Akiza",
+    "en": "Akiza",
+    "slug": "akiza-004331"
+  },
+  "code": {
+    "id": "BJ-A004331",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1209",
+    "level": 2,
+    "name": {
+      "local": "Zogbodomey",
+      "en": "Zogbodomey",
+      "slug": "zogbodomey-bj1209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1209",
+      "level": 2,
+      "name": {
+        "local": "Zogbodomey",
+        "en": "Zogbodomey",
+        "slug": "zogbodomey-bj1209"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.95",
+    "lon": "2.017"
+  },
+  "metadata": {},
+  "source": {}
+}

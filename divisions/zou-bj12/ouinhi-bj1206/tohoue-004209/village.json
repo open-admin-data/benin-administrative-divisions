@@ -1,0 +1,884 @@
+[
+  {
+    "id": "BJ-V003627",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahlome",
+      "en": "Ahlome",
+      "slug": "ahlome-003627"
+    },
+    "code": {
+      "id": "BJ-V003627",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004210",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akassa",
+      "en": "Akassa",
+      "slug": "akassa-004210"
+    },
+    "code": {
+      "id": "BJ-V004210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004211",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allanbande",
+      "en": "Allanbande",
+      "slug": "allanbande-004211"
+    },
+    "code": {
+      "id": "BJ-V004211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003628",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayokpo",
+      "en": "Ayokpo",
+      "slug": "ayokpo-003628"
+    },
+    "code": {
+      "id": "BJ-V003628",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003629",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dja",
+      "en": "Dja",
+      "slug": "dja-003629"
+    },
+    "code": {
+      "id": "BJ-V003629",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004212",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gangban",
+      "en": "Gangban",
+      "slug": "gangban-004212"
+    },
+    "code": {
+      "id": "BJ-V004212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003630",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glogbo",
+      "en": "Glogbo",
+      "slug": "glogbo-003630"
+    },
+    "code": {
+      "id": "BJ-V003630",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004214",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounnoume",
+      "en": "Hounnoume",
+      "slug": "hounnoume-004214"
+    },
+    "code": {
+      "id": "BJ-V004214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003631",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hovidokpo",
+      "en": "Hovidokpo",
+      "slug": "hovidokpo-003631"
+    },
+    "code": {
+      "id": "BJ-V003631",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003632",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoguidi",
+      "en": "Kpoguidi",
+      "slug": "kpoguidi-003632"
+    },
+    "code": {
+      "id": "BJ-V003632",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003633",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Krake Daho",
+      "en": "Krake Daho",
+      "slug": "krake-daho-003633"
+    },
+    "code": {
+      "id": "BJ-V003633",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004213",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Midjannangan",
+      "en": "Midjannangan",
+      "slug": "midjannangan-004213"
+    },
+    "code": {
+      "id": "BJ-V004213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003634",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohoue",
+      "en": "Tohoue",
+      "slug": "tohoue-003634"
+    },
+    "code": {
+      "id": "BJ-V003634",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003635",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wegbedo Adieme",
+      "en": "Wegbedo Adieme",
+      "slug": "wegbedo-adieme-003635"
+    },
+    "code": {
+      "id": "BJ-V003635",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004209",
+      "level": 3,
+      "name": {
+        "local": "Tohoue",
+        "en": "Tohoue",
+        "slug": "tohoue-004209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004209",
+        "level": 3,
+        "name": {
+          "local": "Tohoue",
+          "en": "Tohoue",
+          "slug": "tohoue-004209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

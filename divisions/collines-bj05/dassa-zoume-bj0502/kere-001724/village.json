@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001725",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Erokowari",
+      "en": "Erokowari",
+      "slug": "erokowari-001725"
+    },
+    "code": {
+      "id": "BJ-V001725",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001724",
+      "level": 3,
+      "name": {
+        "local": "Kere",
+        "en": "Kere",
+        "slug": "kere-001724"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001724",
+        "level": 3,
+        "name": {
+          "local": "Kere",
+          "en": "Kere",
+          "slug": "kere-001724"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001726",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igoho",
+      "en": "Igoho",
+      "slug": "igoho-001726"
+    },
+    "code": {
+      "id": "BJ-V001726",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001724",
+      "level": 3,
+      "name": {
+        "local": "Kere",
+        "en": "Kere",
+        "slug": "kere-001724"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001724",
+        "level": 3,
+        "name": {
+          "local": "Kere",
+          "en": "Kere",
+          "slug": "kere-001724"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001727",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itagui",
+      "en": "Itagui",
+      "slug": "itagui-001727"
+    },
+    "code": {
+      "id": "BJ-V001727",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001724",
+      "level": 3,
+      "name": {
+        "local": "Kere",
+        "en": "Kere",
+        "slug": "kere-001724"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001724",
+        "level": 3,
+        "name": {
+          "local": "Kere",
+          "en": "Kere",
+          "slug": "kere-001724"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001728",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kere",
+      "en": "Kere",
+      "slug": "kere-001728"
+    },
+    "code": {
+      "id": "BJ-V001728",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001724",
+      "level": 3,
+      "name": {
+        "local": "Kere",
+        "en": "Kere",
+        "slug": "kere-001724"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001724",
+        "level": 3,
+        "name": {
+          "local": "Kere",
+          "en": "Kere",
+          "slug": "kere-001724"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001729",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpada Agbakossare",
+      "en": "Kpakpada Agbakossare",
+      "slug": "kpakpada-agbakossare-001729"
+    },
+    "code": {
+      "id": "BJ-V001729",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001724",
+      "level": 3,
+      "name": {
+        "local": "Kere",
+        "en": "Kere",
+        "slug": "kere-001724"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001724",
+        "level": 3,
+        "name": {
+          "local": "Kere",
+          "en": "Kere",
+          "slug": "kere-001724"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001730",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okemere",
+      "en": "Okemere",
+      "slug": "okemere-001730"
+    },
+    "code": {
+      "id": "BJ-V001730",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001724",
+      "level": 3,
+      "name": {
+        "local": "Kere",
+        "en": "Kere",
+        "slug": "kere-001724"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001724",
+        "level": 3,
+        "name": {
+          "local": "Kere",
+          "en": "Kere",
+          "slug": "kere-001724"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001731",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tangbe",
+      "en": "Tangbe",
+      "slug": "tangbe-001731"
+    },
+    "code": {
+      "id": "BJ-V001731",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001724",
+      "level": 3,
+      "name": {
+        "local": "Kere",
+        "en": "Kere",
+        "slug": "kere-001724"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001724",
+        "level": 3,
+        "name": {
+          "local": "Kere",
+          "en": "Kere",
+          "slug": "kere-001724"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

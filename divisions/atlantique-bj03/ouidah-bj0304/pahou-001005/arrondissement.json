@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001005",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Pahou",
+    "en": "Pahou",
+    "slug": "pahou-001005"
+  },
+  "code": {
+    "id": "BJ-A001005",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0304",
+    "level": 2,
+    "name": {
+      "local": "Ouidah",
+      "en": "Ouidah",
+      "slug": "ouidah-bj0304"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0304",
+      "level": 2,
+      "name": {
+        "local": "Ouidah",
+        "en": "Ouidah",
+        "slug": "ouidah-bj0304"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.383",
+    "lon": "2.217"
+  },
+  "metadata": {},
+  "source": {}
+}

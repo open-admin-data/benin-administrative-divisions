@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000684",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tanguieta",
+    "en": "Tanguieta",
+    "slug": "tanguieta-000684"
+  },
+  "code": {
+    "id": "BJ-A000684",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0208",
+    "level": 2,
+    "name": {
+      "local": "Tanguieta",
+      "en": "Tanguieta",
+      "slug": "tanguieta-bj0208"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0208",
+      "level": 2,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-bj0208"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.63",
+    "lon": "1.271"
+  },
+  "metadata": {},
+  "source": {}
+}

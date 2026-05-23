@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003031",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Sazoue",
+    "en": "Sazoue",
+    "slug": "sazoue-003031"
+  },
+  "code": {
+    "id": "BJ-A003031",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0904",
+    "level": 2,
+    "name": {
+      "local": "Grand-Popo",
+      "en": "Grand-Popo",
+      "slug": "grand-popo-bj0904"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0904",
+      "level": 2,
+      "name": {
+        "local": "Grand-Popo",
+        "en": "Grand-Popo",
+        "slug": "grand-popo-bj0904"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.354",
+    "lon": "1.868"
+  },
+  "metadata": {},
+  "source": {}
+}

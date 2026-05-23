@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001038",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbanou",
+      "en": "Agbanou",
+      "slug": "agbanou-001038"
+    },
+    "code": {
+      "id": "BJ-V001038",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001037",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iii",
+        "en": "Ouidah Iii",
+        "slug": "ouidah-iii-001037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001037",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iii",
+          "en": "Ouidah Iii",
+          "slug": "ouidah-iii-001037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001039",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fonsrame I",
+      "en": "Fonsrame I",
+      "slug": "fonsrame-i-001039"
+    },
+    "code": {
+      "id": "BJ-V001039",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001037",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iii",
+        "en": "Ouidah Iii",
+        "slug": "ouidah-iii-001037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001037",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iii",
+          "en": "Ouidah Iii",
+          "slug": "ouidah-iii-001037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001040",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fonsrame Ii",
+      "en": "Fonsrame Ii",
+      "slug": "fonsrame-ii-001040"
+    },
+    "code": {
+      "id": "BJ-V001040",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001037",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iii",
+        "en": "Ouidah Iii",
+        "slug": "ouidah-iii-001037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001037",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iii",
+          "en": "Ouidah Iii",
+          "slug": "ouidah-iii-001037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001041",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gomey",
+      "en": "Gomey",
+      "slug": "gomey-001041"
+    },
+    "code": {
+      "id": "BJ-V001041",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001037",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iii",
+        "en": "Ouidah Iii",
+        "slug": "ouidah-iii-001037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001037",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iii",
+          "en": "Ouidah Iii",
+          "slug": "ouidah-iii-001037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001042",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Minantinkpon",
+      "en": "Minantinkpon",
+      "slug": "minantinkpon-001042"
+    },
+    "code": {
+      "id": "BJ-V001042",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001037",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iii",
+        "en": "Ouidah Iii",
+        "slug": "ouidah-iii-001037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001037",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iii",
+          "en": "Ouidah Iii",
+          "slug": "ouidah-iii-001037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001043",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohoungo",
+      "en": "Zohoungo",
+      "slug": "zohoungo-001043"
+    },
+    "code": {
+      "id": "BJ-V001043",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001037",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iii",
+        "en": "Ouidah Iii",
+        "slug": "ouidah-iii-001037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001037",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iii",
+          "en": "Ouidah Iii",
+          "slug": "ouidah-iii-001037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000237",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bodjecali",
+      "en": "Bodjecali",
+      "slug": "bodjecali-000237"
+    },
+    "code": {
+      "id": "BJ-V000237",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000236",
+      "level": 3,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-000236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000236",
+        "level": 3,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-000236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000238",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Galiel",
+      "en": "Galiel",
+      "slug": "galiel-000238"
+    },
+    "code": {
+      "id": "BJ-V000238",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000236",
+      "level": 3,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-000236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000236",
+        "level": 3,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-000236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000239",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koki",
+      "en": "Koki",
+      "slug": "koki-000239"
+    },
+    "code": {
+      "id": "BJ-V000239",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000236",
+      "level": 3,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-000236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000236",
+        "level": 3,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-000236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000240",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tassi Tedji",
+      "en": "Tassi Tedji",
+      "slug": "tassi-tedji-000240"
+    },
+    "code": {
+      "id": "BJ-V000240",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000236",
+      "level": 3,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-000236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000236",
+        "level": 3,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-000236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000241",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tassi Zenon",
+      "en": "Tassi Zenon",
+      "slug": "tassi-zenon-000241"
+    },
+    "code": {
+      "id": "BJ-V000241",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000236",
+      "level": 3,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-000236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000236",
+        "level": 3,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-000236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000242",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wollo",
+      "en": "Wollo",
+      "slug": "wollo-000242"
+    },
+    "code": {
+      "id": "BJ-V000242",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000236",
+      "level": 3,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-000236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000236",
+        "level": 3,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-000236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000243",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wouro Hesso",
+      "en": "Wouro Hesso",
+      "slug": "wouro-hesso-000243"
+    },
+    "code": {
+      "id": "BJ-V000243",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000236",
+      "level": 3,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-000236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000236",
+        "level": 3,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-000236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

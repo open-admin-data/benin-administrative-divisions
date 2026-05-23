@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V002659",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awanla",
+      "en": "Awanla",
+      "slug": "awanla-002659"
+    },
+    "code": {
+      "id": "BJ-V002659",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002660",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kante",
+      "en": "Kante",
+      "slug": "kante-002660"
+    },
+    "code": {
+      "id": "BJ-V002660",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002661",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kassua Alla",
+      "en": "Kassua Alla",
+      "slug": "kassua-alla-002661"
+    },
+    "code": {
+      "id": "BJ-V002661",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002662",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukoulounda",
+      "en": "Koukoulounda",
+      "slug": "koukoulounda-002662"
+    },
+    "code": {
+      "id": "BJ-V002662",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002663",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpeloude",
+      "en": "Kpeloude",
+      "slug": "kpeloude-002663"
+    },
+    "code": {
+      "id": "BJ-V002663",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002664",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sobite",
+      "en": "Sobite",
+      "slug": "sobite-002664"
+    },
+    "code": {
+      "id": "BJ-V002664",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002665",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonaholou",
+      "en": "Sonaholou",
+      "slug": "sonaholou-002665"
+    },
+    "code": {
+      "id": "BJ-V002665",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002666",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonate",
+      "en": "Sonate",
+      "slug": "sonate-002666"
+    },
+    "code": {
+      "id": "BJ-V002666",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002667",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchalade",
+      "en": "Tchalade",
+      "slug": "tchalade-002667"
+    },
+    "code": {
+      "id": "BJ-V002667",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002668",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wakite",
+      "en": "Wakite",
+      "slug": "wakite-002668"
+    },
+    "code": {
+      "id": "BJ-V002668",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002658",
+      "level": 3,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-002658"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002658",
+        "level": 3,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-002658"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

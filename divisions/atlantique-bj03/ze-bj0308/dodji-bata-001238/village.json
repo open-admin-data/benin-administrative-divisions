@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001239",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjame",
+      "en": "Adjame",
+      "slug": "adjame-001239"
+    },
+    "code": {
+      "id": "BJ-V001239",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001240",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adohounsa",
+      "en": "Adohounsa",
+      "slug": "adohounsa-001240"
+    },
+    "code": {
+      "id": "BJ-V001240",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001241",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djoko",
+      "en": "Djoko",
+      "slug": "djoko-001241"
+    },
+    "code": {
+      "id": "BJ-V001241",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001243",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gandaho",
+      "en": "Gandaho",
+      "slug": "gandaho-001243"
+    },
+    "code": {
+      "id": "BJ-V001243",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001242",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeto Fongbo",
+      "en": "Gbeto Fongbo",
+      "slug": "gbeto-fongbo-001242"
+    },
+    "code": {
+      "id": "BJ-V001242",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001244",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gonfandji",
+      "en": "Gonfandji",
+      "slug": "gonfandji-001244"
+    },
+    "code": {
+      "id": "BJ-V001244",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001245",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hountakon",
+      "en": "Hountakon",
+      "slug": "hountakon-001245"
+    },
+    "code": {
+      "id": "BJ-V001245",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001246",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpatchame",
+      "en": "Kpatchame",
+      "slug": "kpatchame-001246"
+    },
+    "code": {
+      "id": "BJ-V001246",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001247",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wancon",
+      "en": "Wancon",
+      "slug": "wancon-001247"
+    },
+    "code": {
+      "id": "BJ-V001247",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001238",
+      "level": 3,
+      "name": {
+        "local": "Dodji Bata",
+        "en": "Dodji Bata",
+        "slug": "dodji-bata-001238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001238",
+        "level": 3,
+        "name": {
+          "local": "Dodji Bata",
+          "en": "Dodji Bata",
+          "slug": "dodji-bata-001238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

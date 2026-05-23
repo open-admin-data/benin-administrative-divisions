@@ -1,0 +1,386 @@
+[
+  {
+    "id": "BJ0301",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Abomey-Calavi",
+      "en": "Abomey-Calavi",
+      "slug": "abomey-calavi-bj0301"
+    },
+    "code": {
+      "id": "BJ0301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 9,
+      "village": 71
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0302",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Allada",
+      "en": "Allada",
+      "slug": "allada-bj0302"
+    },
+    "code": {
+      "id": "BJ0302",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 12,
+      "village": 85
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0303",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Kpomasse",
+      "en": "Kpomasse",
+      "slug": "kpomasse-bj0303"
+    },
+    "code": {
+      "id": "BJ0303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 9,
+      "village": 68
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0304",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ouidah",
+      "en": "Ouidah",
+      "slug": "ouidah-bj0304"
+    },
+    "code": {
+      "id": "BJ0304",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 10,
+      "village": 60
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0305",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "So-Ava",
+      "en": "So-Ava",
+      "slug": "so-ava-bj0305"
+    },
+    "code": {
+      "id": "BJ0305",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 42
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0306",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Toffo",
+      "en": "Toffo",
+      "slug": "toffo-bj0306"
+    },
+    "code": {
+      "id": "BJ0306",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 10,
+      "village": 49
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.85",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0307",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Tori-Bossito",
+      "en": "Tori-Bossito",
+      "slug": "tori-bossito-bj0307"
+    },
+    "code": {
+      "id": "BJ0307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 47
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.53",
+      "lon": "2.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0308",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ze",
+      "en": "Ze",
+      "slug": "ze-bj0308"
+    },
+    "code": {
+      "id": "BJ0308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 11,
+      "village": 73
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.763",
+      "lon": "2.322"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

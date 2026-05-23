@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000198",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Loumbou Loumbou",
+      "en": "Loumbou Loumbou",
+      "slug": "loumbou-loumbou-000198"
+    },
+    "code": {
+      "id": "BJ-V000198",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000197",
+      "level": 3,
+      "name": {
+        "local": "Monsey",
+        "en": "Monsey",
+        "slug": "monsey-000197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000197",
+        "level": 3,
+        "name": {
+          "local": "Monsey",
+          "en": "Monsey",
+          "slug": "monsey-000197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000199",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mossey Dendi",
+      "en": "Mossey Dendi",
+      "slug": "mossey-dendi-000199"
+    },
+    "code": {
+      "id": "BJ-V000199",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000197",
+      "level": 3,
+      "name": {
+        "local": "Monsey",
+        "en": "Monsey",
+        "slug": "monsey-000197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000197",
+        "level": 3,
+        "name": {
+          "local": "Monsey",
+          "en": "Monsey",
+          "slug": "monsey-000197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000200",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mossey Haoussa",
+      "en": "Mossey Haoussa",
+      "slug": "mossey-haoussa-000200"
+    },
+    "code": {
+      "id": "BJ-V000200",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000197",
+      "level": 3,
+      "name": {
+        "local": "Monsey",
+        "en": "Monsey",
+        "slug": "monsey-000197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000197",
+        "level": 3,
+        "name": {
+          "local": "Monsey",
+          "en": "Monsey",
+          "slug": "monsey-000197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000201",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Petchinga",
+      "en": "Petchinga",
+      "slug": "petchinga-000201"
+    },
+    "code": {
+      "id": "BJ-V000201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000197",
+      "level": 3,
+      "name": {
+        "local": "Monsey",
+        "en": "Monsey",
+        "slug": "monsey-000197"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000197",
+        "level": 3,
+        "name": {
+          "local": "Monsey",
+          "en": "Monsey",
+          "slug": "monsey-000197"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

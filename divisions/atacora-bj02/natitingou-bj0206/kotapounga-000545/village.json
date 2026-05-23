@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000546",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bagre Tamou",
+      "en": "Bagre Tamou",
+      "slug": "bagre-tamou-000546"
+    },
+    "code": {
+      "id": "BJ-V000546",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000547",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dokonde",
+      "en": "Dokonde",
+      "slug": "dokonde-000547"
+    },
+    "code": {
+      "id": "BJ-V000547",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000548",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kota Monongou",
+      "en": "Kota Monongou",
+      "slug": "kota-monongou-000548"
+    },
+    "code": {
+      "id": "BJ-V000548",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000549",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kotopounga",
+      "en": "Kotopounga",
+      "slug": "kotopounga-000549"
+    },
+    "code": {
+      "id": "BJ-V000549",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000550",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Onsikoto",
+      "en": "Onsikoto",
+      "slug": "onsikoto-000550"
+    },
+    "code": {
+      "id": "BJ-V000550",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000551",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pouya",
+      "en": "Pouya",
+      "slug": "pouya-000551"
+    },
+    "code": {
+      "id": "BJ-V000551",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000552",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wettipounga",
+      "en": "Wettipounga",
+      "slug": "wettipounga-000552"
+    },
+    "code": {
+      "id": "BJ-V000552",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000553",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yakpangou Tinsou",
+      "en": "Yakpangou Tinsou",
+      "slug": "yakpangou-tinsou-000553"
+    },
+    "code": {
+      "id": "BJ-V000553",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000554",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yarikou",
+      "en": "Yarikou",
+      "slug": "yarikou-000554"
+    },
+    "code": {
+      "id": "BJ-V000554",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000545",
+      "level": 3,
+      "name": {
+        "local": "Kotapounga",
+        "en": "Kotapounga",
+        "slug": "kotapounga-000545"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000545",
+        "level": 3,
+        "name": {
+          "local": "Kotapounga",
+          "en": "Kotapounga",
+          "slug": "kotapounga-000545"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

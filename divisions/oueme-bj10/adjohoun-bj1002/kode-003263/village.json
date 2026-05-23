@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003265",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbannan",
+      "en": "Gbannan",
+      "slug": "gbannan-003265"
+    },
+    "code": {
+      "id": "BJ-V003265",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003263",
+      "level": 3,
+      "name": {
+        "local": "Kode",
+        "en": "Kode",
+        "slug": "kode-003263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003263",
+        "level": 3,
+        "name": {
+          "local": "Kode",
+          "en": "Kode",
+          "slug": "kode-003263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003269",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gouke",
+      "en": "Gouke",
+      "slug": "gouke-003269"
+    },
+    "code": {
+      "id": "BJ-V003269",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003263",
+      "level": 3,
+      "name": {
+        "local": "Kode",
+        "en": "Kode",
+        "slug": "kode-003263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003263",
+        "level": 3,
+        "name": {
+          "local": "Kode",
+          "en": "Kode",
+          "slug": "kode-003263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003266",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlankpa",
+      "en": "Hlankpa",
+      "slug": "hlankpa-003266"
+    },
+    "code": {
+      "id": "BJ-V003266",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003263",
+      "level": 3,
+      "name": {
+        "local": "Kode",
+        "en": "Kode",
+        "slug": "kode-003263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003263",
+        "level": 3,
+        "name": {
+          "local": "Kode",
+          "en": "Kode",
+          "slug": "kode-003263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003267",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kakanitchoe",
+      "en": "Kakanitchoe",
+      "slug": "kakanitchoe-003267"
+    },
+    "code": {
+      "id": "BJ-V003267",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003263",
+      "level": 3,
+      "name": {
+        "local": "Kode",
+        "en": "Kode",
+        "slug": "kode-003263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003263",
+        "level": 3,
+        "name": {
+          "local": "Kode",
+          "en": "Kode",
+          "slug": "kode-003263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003268",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kode Ague",
+      "en": "Kode Ague",
+      "slug": "kode-ague-003268"
+    },
+    "code": {
+      "id": "BJ-V003268",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003263",
+      "level": 3,
+      "name": {
+        "local": "Kode",
+        "en": "Kode",
+        "slug": "kode-003263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003263",
+        "level": 3,
+        "name": {
+          "local": "Kode",
+          "en": "Kode",
+          "slug": "kode-003263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003264",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kode Akpo",
+      "en": "Kode Akpo",
+      "slug": "kode-akpo-003264"
+    },
+    "code": {
+      "id": "BJ-V003264",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003263",
+      "level": 3,
+      "name": {
+        "local": "Kode",
+        "en": "Kode",
+        "slug": "kode-003263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003263",
+        "level": 3,
+        "name": {
+          "local": "Kode",
+          "en": "Kode",
+          "slug": "kode-003263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

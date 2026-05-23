@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003083",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dave",
+      "en": "Dave",
+      "slug": "dave-003083"
+    },
+    "code": {
+      "id": "BJ-V003083",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003082",
+      "level": 3,
+      "name": {
+        "local": "Zoungbonou",
+        "en": "Zoungbonou",
+        "slug": "zoungbonou-003082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003082",
+        "level": 3,
+        "name": {
+          "local": "Zoungbonou",
+          "en": "Zoungbonou",
+          "slug": "zoungbonou-003082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "1.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003084",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houinga Houegbe",
+      "en": "Houinga Houegbe",
+      "slug": "houinga-houegbe-003084"
+    },
+    "code": {
+      "id": "BJ-V003084",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003082",
+      "level": 3,
+      "name": {
+        "local": "Zoungbonou",
+        "en": "Zoungbonou",
+        "slug": "zoungbonou-003082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003082",
+        "level": 3,
+        "name": {
+          "local": "Zoungbonou",
+          "en": "Zoungbonou",
+          "slug": "zoungbonou-003082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "1.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003085",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounga Salahoue",
+      "en": "Hounga Salahoue",
+      "slug": "hounga-salahoue-003085"
+    },
+    "code": {
+      "id": "BJ-V003085",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003082",
+      "level": 3,
+      "name": {
+        "local": "Zoungbonou",
+        "en": "Zoungbonou",
+        "slug": "zoungbonou-003082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003082",
+        "level": 3,
+        "name": {
+          "local": "Zoungbonou",
+          "en": "Zoungbonou",
+          "slug": "zoungbonou-003082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "1.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003086",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Manonkpon",
+      "en": "Manonkpon",
+      "slug": "manonkpon-003086"
+    },
+    "code": {
+      "id": "BJ-V003086",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003082",
+      "level": 3,
+      "name": {
+        "local": "Zoungbonou",
+        "en": "Zoungbonou",
+        "slug": "zoungbonou-003082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003082",
+        "level": 3,
+        "name": {
+          "local": "Zoungbonou",
+          "en": "Zoungbonou",
+          "slug": "zoungbonou-003082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "1.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003087",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohonou",
+      "en": "Tohonou",
+      "slug": "tohonou-003087"
+    },
+    "code": {
+      "id": "BJ-V003087",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003082",
+      "level": 3,
+      "name": {
+        "local": "Zoungbonou",
+        "en": "Zoungbonou",
+        "slug": "zoungbonou-003082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003082",
+        "level": 3,
+        "name": {
+          "local": "Zoungbonou",
+          "en": "Zoungbonou",
+          "slug": "zoungbonou-003082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "1.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003088",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbonou",
+      "en": "Zoungbonou",
+      "slug": "zoungbonou-003088"
+    },
+    "code": {
+      "id": "BJ-V003088",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003082",
+      "level": 3,
+      "name": {
+        "local": "Zoungbonou",
+        "en": "Zoungbonou",
+        "slug": "zoungbonou-003082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003082",
+        "level": 3,
+        "name": {
+          "local": "Zoungbonou",
+          "en": "Zoungbonou",
+          "slug": "zoungbonou-003082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "1.818"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

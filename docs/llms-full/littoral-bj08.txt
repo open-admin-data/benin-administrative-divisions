@@ -1,0 +1,169 @@
+# Littoral — Benin Administrative Divisions
+
+> 1 communes, 13 arrondissements, 82 villages
+> Code: BJ08
+> Coordinates: 6.372, 2.425
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Communes
+
+### Cotonou
+
+Code: BJ0800, Coordinates: 6.372, 2.425
+Arrondissements: 13, Villages: 82
+
+#### 10ème Arrondissement
+
+Code: BJ-A002783, Coordinates: 6.384, 2.392
+
+Villages:
+- Gbenonkpo [BJ-V002784]
+- Kouhounou [BJ-V002785]
+- Midedji [BJ-V002786]
+- Missekple [BJ-V002787]
+- Missogbe [BJ-V002788]
+- Vedoko [BJ-V002789]
+- Yenawa [BJ-V002790]
+
+#### 11ème Arrondissement
+
+Code: BJ-A002791, Coordinates: 6.367, 2.41
+
+Villages:
+- Allobatin [BJ-V002799]
+- Ayidote [BJ-V002800]
+- Finagnon [BJ-V002801]
+- Gbediga I [BJ-V002792]
+- Gbediga Ii [BJ-V002793]
+- Gbegamey I [BJ-V002794]
+- Gbegamey Ii [BJ-V002795]
+- Gbegamey Iii [BJ-V002796]
+- Gbegamey Iv [BJ-V002797]
+- Houeyiho I [BJ-V002802]
+- Houeyiho Ii [BJ-V002803]
+- St Jean (miffongou) [BJ-V002798]
+- Vodje Centre [BJ-V002804]
+
+#### 12ème Arrondissement
+
+Code: BJ-A002805, Coordinates: 6.372, 2.425
+
+Villages:
+- Ahouanleko [BJ-V002813]
+- Aibatin I [BJ-V002806]
+- Cadjehoun 2 [BJ-V002814]
+- Cadjehoun 3 [BJ-V002815]
+- Cadjehoun 4 [BJ-V002816]
+- Cadjehoun 5 [BJ-V002817]
+- Cadjehoun I [BJ-V002807]
+- Cadjehoun Kpota [BJ-V002818]
+- Cocotier [BJ-V002808]
+- Fidjrosse Centre [BJ-V002809]
+- Fidjrosse Kpota [BJ-V002810]
+- Fiyegnon I [BJ-V002811]
+- Fiyegnon Ii [BJ-V002812]
+- Vodje Kpota [BJ-V002819]
+
+#### 13ème Arrondissement
+
+Code: BJ-A002820, Coordinates: 6.372, 2.425
+
+Villages:
+- Agla [BJ-V002821]
+- Ahogbohoue [BJ-V002822]
+- Aibatin Ii [BJ-V002823]
+- Gbedegbe [BJ-V002824]
+- Houenoussou [BJ-V002825]
+- Missite [BJ-V002826]
+
+#### 1er Arrondissement
+
+Code: BJ-A002671, Coordinates: 6.368, 2.478
+No village data.
+
+#### 2ème Arrondissement
+
+Code: BJ-A002682, Coordinates: 6.384, 2.467
+No village data.
+
+#### 3ème Arrondissement
+
+Code: BJ-A002695, Coordinates: 6.384, 2.444
+No village data.
+
+#### 4ème Arrondissement
+
+Code: BJ-A002709, Coordinates: 6.363, 2.451
+No village data.
+
+#### 5ème Arrondissement
+
+Code: BJ-A002721, Coordinates: 6.354, 2.43
+No village data.
+
+#### 6ème Arrondissement
+
+Code: BJ-A002737, Coordinates: 6.38, 2.427
+
+Villages:
+- Ahouansori Agata [BJ-V002742]
+- Ahouansori Ague [BJ-V002751]
+- Ahouansori Toweta I [BJ-V002743]
+- Ahouansori Toweta Ii [BJ-V002744]
+- Aidjedo I [BJ-V002738]
+- Aidjedo Ii [BJ-V002739]
+- Aidjedo Iii [BJ-V002740]
+- Aidjedo Iv [BJ-V002741]
+- Dantokpa [BJ-V002747]
+- Djidje 2 [BJ-V002754]
+- Djidje I [BJ-V002753]
+- Gbedjromede [BJ-V002745]
+- Gbedjromede Ii [BJ-V002755]
+- Hinde I [BJ-V002748]
+- Hinde Ii [BJ-V002749]
+- Jericho [BJ-V002750]
+- Ladji [BJ-V002746]
+- Vossa [BJ-V002752]
+
+#### 7ème Arrondissement
+
+Code: BJ-A002756, Coordinates: 6.37, 2.419
+
+Villages:
+- Dagbedji [BJ-V002764]
+- Enagnon [BJ-V002765]
+- Fignon [BJ-V002766]
+- Gbedomidji (maro Militaire) [BJ-V002757]
+- Gbenan [BJ-V002758]
+- Gbewa (batito) [BJ-V002759]
+- Missite [BJ-V002767]
+- Sedami [BJ-V002760]
+- Sedjro [BJ-V002761]
+- Sehogan [BJ-V002768]
+- Todote [BJ-V002762]
+- Yevedo [BJ-V002763]
+
+#### 8ème Arrondissement
+
+Code: BJ-A002769, Coordinates: 6.378, 2.408
+
+Villages:
+- Agbodjedo [BJ-V002770]
+- Agontikon [BJ-V002771]
+- Gbedagba [BJ-V002772]
+- Houehoun [BJ-V002773]
+- Houenoussou [BJ-V002774]
+- Mededjro [BJ-V002775]
+- Minonkpo [BJ-V002777]
+- Tonato [BJ-V002776]
+
+#### 9ème Arrondissement
+
+Code: BJ-A002778, Coordinates: 6.391, 2.386
+
+Villages:
+- Fifadji [BJ-V002779]
+- Vossa Kpodji [BJ-V002780]
+- Zogbo [BJ-V002781]
+- Zogbohoue [BJ-V002782]
+

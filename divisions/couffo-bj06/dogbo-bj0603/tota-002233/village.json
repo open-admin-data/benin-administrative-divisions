@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "BJ-V002234",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahomey",
+      "en": "Ahomey",
+      "slug": "ahomey-002234"
+    },
+    "code": {
+      "id": "BJ-V002234",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002235",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dahoue",
+      "en": "Dahoue",
+      "slug": "dahoue-002235"
+    },
+    "code": {
+      "id": "BJ-V002235",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002236",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekandji",
+      "en": "Dekandji",
+      "slug": "dekandji-002236"
+    },
+    "code": {
+      "id": "BJ-V002236",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002237",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foncome I",
+      "en": "Foncome I",
+      "slug": "foncome-i-002237"
+    },
+    "code": {
+      "id": "BJ-V002237",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002238",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foncome Ii",
+      "en": "Foncome Ii",
+      "slug": "foncome-ii-002238"
+    },
+    "code": {
+      "id": "BJ-V002238",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002239",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gouhoun",
+      "en": "Gouhoun",
+      "slug": "gouhoun-002239"
+    },
+    "code": {
+      "id": "BJ-V002239",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002240",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedjame",
+      "en": "Houedjame",
+      "slug": "houedjame-002240"
+    },
+    "code": {
+      "id": "BJ-V002240",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002241",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngloui",
+      "en": "Houngloui",
+      "slug": "houngloui-002241"
+    },
+    "code": {
+      "id": "BJ-V002241",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002242",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kenouhoue",
+      "en": "Kenouhoue",
+      "slug": "kenouhoue-002242"
+    },
+    "code": {
+      "id": "BJ-V002242",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002243",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodave",
+      "en": "Kpodave",
+      "slug": "kpodave-002243"
+    },
+    "code": {
+      "id": "BJ-V002243",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002244",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpogodou",
+      "en": "Kpogodou",
+      "slug": "kpogodou-002244"
+    },
+    "code": {
+      "id": "BJ-V002244",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002245",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokogba",
+      "en": "Lokogba",
+      "slug": "lokogba-002245"
+    },
+    "code": {
+      "id": "BJ-V002245",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002246",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madankanme",
+      "en": "Madankanme",
+      "slug": "madankanme-002246"
+    },
+    "code": {
+      "id": "BJ-V002246",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002247",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tota",
+      "en": "Tota",
+      "slug": "tota-002247"
+    },
+    "code": {
+      "id": "BJ-V002247",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002248",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zaffi I",
+      "en": "Zaffi I",
+      "slug": "zaffi-i-002248"
+    },
+    "code": {
+      "id": "BJ-V002248",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002249",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zaffi Ii",
+      "en": "Zaffi Ii",
+      "slug": "zaffi-ii-002249"
+    },
+    "code": {
+      "id": "BJ-V002249",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002233",
+      "level": 3,
+      "name": {
+        "local": "Tota",
+        "en": "Tota",
+        "slug": "tota-002233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002233",
+        "level": 3,
+        "name": {
+          "local": "Tota",
+          "en": "Tota",
+          "slug": "tota-002233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

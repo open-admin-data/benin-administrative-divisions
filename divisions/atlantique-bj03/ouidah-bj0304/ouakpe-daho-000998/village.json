@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000999",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azizakoue",
+      "en": "Azizakoue",
+      "slug": "azizakoue-000999"
+    },
+    "code": {
+      "id": "BJ-V000999",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000998",
+      "level": 3,
+      "name": {
+        "local": "Ouakpe Daho",
+        "en": "Ouakpe Daho",
+        "slug": "ouakpe-daho-000998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000998",
+        "level": 3,
+        "name": {
+          "local": "Ouakpe Daho",
+          "en": "Ouakpe Daho",
+          "slug": "ouakpe-daho-000998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001000",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djegbame",
+      "en": "Djegbame",
+      "slug": "djegbame-001000"
+    },
+    "code": {
+      "id": "BJ-V001000",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000998",
+      "level": 3,
+      "name": {
+        "local": "Ouakpe Daho",
+        "en": "Ouakpe Daho",
+        "slug": "ouakpe-daho-000998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000998",
+        "level": 3,
+        "name": {
+          "local": "Ouakpe Daho",
+          "en": "Ouakpe Daho",
+          "slug": "ouakpe-daho-000998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001001",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbehonou",
+      "en": "Gbehonou",
+      "slug": "gbehonou-001001"
+    },
+    "code": {
+      "id": "BJ-V001001",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000998",
+      "level": 3,
+      "name": {
+        "local": "Ouakpe Daho",
+        "en": "Ouakpe Daho",
+        "slug": "ouakpe-daho-000998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000998",
+        "level": 3,
+        "name": {
+          "local": "Ouakpe Daho",
+          "en": "Ouakpe Daho",
+          "slug": "ouakpe-daho-000998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001002",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbezoume",
+      "en": "Gbezoume",
+      "slug": "gbezoume-001002"
+    },
+    "code": {
+      "id": "BJ-V001002",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000998",
+      "level": 3,
+      "name": {
+        "local": "Ouakpe Daho",
+        "en": "Ouakpe Daho",
+        "slug": "ouakpe-daho-000998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000998",
+        "level": 3,
+        "name": {
+          "local": "Ouakpe Daho",
+          "en": "Ouakpe Daho",
+          "slug": "ouakpe-daho-000998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001003",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houakpe Daho",
+      "en": "Houakpe Daho",
+      "slug": "houakpe-daho-001003"
+    },
+    "code": {
+      "id": "BJ-V001003",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000998",
+      "level": 3,
+      "name": {
+        "local": "Ouakpe Daho",
+        "en": "Ouakpe Daho",
+        "slug": "ouakpe-daho-000998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000998",
+        "level": 3,
+        "name": {
+          "local": "Ouakpe Daho",
+          "en": "Ouakpe Daho",
+          "slug": "ouakpe-daho-000998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001004",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houakpe Kpevi",
+      "en": "Houakpe Kpevi",
+      "slug": "houakpe-kpevi-001004"
+    },
+    "code": {
+      "id": "BJ-V001004",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000998",
+      "level": 3,
+      "name": {
+        "local": "Ouakpe Daho",
+        "en": "Ouakpe Daho",
+        "slug": "ouakpe-daho-000998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000998",
+        "level": 3,
+        "name": {
+          "local": "Ouakpe Daho",
+          "en": "Ouakpe Daho",
+          "slug": "ouakpe-daho-000998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

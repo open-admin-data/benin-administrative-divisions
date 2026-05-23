@@ -1,0 +1,562 @@
+[
+  {
+    "id": "BJ-A001713",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Akofodjoule",
+      "en": "Akofodjoule",
+      "slug": "akofodjoule-001713"
+    },
+    "code": {
+      "id": "BJ-A001713",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.764",
+      "lon": "2.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001773",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dassa I",
+      "en": "Dassa I",
+      "slug": "dassa-i-001773"
+    },
+    "code": {
+      "id": "BJ-A001773",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "2.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001780",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dassa Ii",
+      "en": "Dassa Ii",
+      "slug": "dassa-ii-001780"
+    },
+    "code": {
+      "id": "BJ-A001780",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.774",
+      "lon": "2.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001719",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gbaffo",
+      "en": "Gbaffo",
+      "slug": "gbaffo-001719"
+    },
+    "code": {
+      "id": "BJ-A001719",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001724",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kere",
+      "en": "Kere",
+      "slug": "kere-001724"
+    },
+    "code": {
+      "id": "BJ-A001724",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.834",
+      "lon": "2.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001732",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpingni",
+      "en": "Kpingni",
+      "slug": "kpingni-001732"
+    },
+    "code": {
+      "id": "BJ-A001732",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "2.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001738",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lema",
+      "en": "Lema",
+      "slug": "lema-001738"
+    },
+    "code": {
+      "id": "BJ-A001738",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.744",
+      "lon": "2.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001743",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Paouingnan",
+      "en": "Paouingnan",
+      "slug": "paouingnan-001743"
+    },
+    "code": {
+      "id": "BJ-A001743",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001757",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Soclogbo",
+      "en": "Soclogbo",
+      "slug": "soclogbo-001757"
+    },
+    "code": {
+      "id": "BJ-A001757",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "2.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001764",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tre",
+      "en": "Tre",
+      "slug": "tre-001764"
+    },
+    "code": {
+      "id": "BJ-A001764",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

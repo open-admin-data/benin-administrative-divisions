@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002015",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djaloumon",
+      "en": "Djaloumon",
+      "slug": "djaloumon-002015"
+    },
+    "code": {
+      "id": "BJ-V002015",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002014",
+      "level": 3,
+      "name": {
+        "local": "Adido",
+        "en": "Adido",
+        "slug": "adido-002014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002014",
+        "level": 3,
+        "name": {
+          "local": "Adido",
+          "en": "Adido",
+          "slug": "adido-002014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002016",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Issale Otoun",
+      "en": "Issale Otoun",
+      "slug": "issale-otoun-002016"
+    },
+    "code": {
+      "id": "BJ-V002016",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002014",
+      "level": 3,
+      "name": {
+        "local": "Adido",
+        "en": "Adido",
+        "slug": "adido-002014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002014",
+        "level": 3,
+        "name": {
+          "local": "Adido",
+          "en": "Adido",
+          "slug": "adido-002014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002017",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kingou",
+      "en": "Kingou",
+      "slug": "kingou-002017"
+    },
+    "code": {
+      "id": "BJ-V002017",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002014",
+      "level": 3,
+      "name": {
+        "local": "Adido",
+        "en": "Adido",
+        "slug": "adido-002014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002014",
+        "level": 3,
+        "name": {
+          "local": "Adido",
+          "en": "Adido",
+          "slug": "adido-002014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002018",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchoui",
+      "en": "Tchoui",
+      "slug": "tchoui-002018"
+    },
+    "code": {
+      "id": "BJ-V002018",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002014",
+      "level": 3,
+      "name": {
+        "local": "Adido",
+        "en": "Adido",
+        "slug": "adido-002014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002014",
+        "level": 3,
+        "name": {
+          "local": "Adido",
+          "en": "Adido",
+          "slug": "adido-002014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

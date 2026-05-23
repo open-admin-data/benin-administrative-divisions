@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V000106",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gamagou",
+      "en": "Gamagou",
+      "slug": "gamagou-000106"
+    },
+    "code": {
+      "id": "BJ-V000106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000107",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kantakpara",
+      "en": "Kantakpara",
+      "slug": "kantakpara-000107"
+    },
+    "code": {
+      "id": "BJ-V000107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000108",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouessene Bariba",
+      "en": "Ouessene Bariba",
+      "slug": "ouessene-bariba-000108"
+    },
+    "code": {
+      "id": "BJ-V000108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000109",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouessene Peulh",
+      "en": "Ouessene Peulh",
+      "slug": "ouessene-peulh-000109"
+    },
+    "code": {
+      "id": "BJ-V000109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000110",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pigourou",
+      "en": "Pigourou",
+      "slug": "pigourou-000110"
+    },
+    "code": {
+      "id": "BJ-V000110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000111",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sori",
+      "en": "Sori",
+      "slug": "sori-000111"
+    },
+    "code": {
+      "id": "BJ-V000111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000112",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sori Peulh",
+      "en": "Sori Peulh",
+      "slug": "sori-peulh-000112"
+    },
+    "code": {
+      "id": "BJ-V000112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000113",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchoukounga",
+      "en": "Tchoukounga",
+      "slug": "tchoukounga-000113"
+    },
+    "code": {
+      "id": "BJ-V000113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000105",
+      "level": 3,
+      "name": {
+        "local": "Sori",
+        "en": "Sori",
+        "slug": "sori-000105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000105",
+        "level": 3,
+        "name": {
+          "local": "Sori",
+          "en": "Sori",
+          "slug": "sori-000105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

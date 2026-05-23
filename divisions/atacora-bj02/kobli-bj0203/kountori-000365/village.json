@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V000366",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kountori",
+      "en": "Kountori",
+      "slug": "kountori-000366"
+    },
+    "code": {
+      "id": "BJ-V000366",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000367",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpetissohoun",
+      "en": "Kpetissohoun",
+      "slug": "kpetissohoun-000367"
+    },
+    "code": {
+      "id": "BJ-V000367",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000368",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Namoutchaga",
+      "en": "Namoutchaga",
+      "slug": "namoutchaga-000368"
+    },
+    "code": {
+      "id": "BJ-V000368",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000369",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okpintouhoun",
+      "en": "Okpintouhoun",
+      "slug": "okpintouhoun-000369"
+    },
+    "code": {
+      "id": "BJ-V000369",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000370",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oroukouare",
+      "en": "Oroukouare",
+      "slug": "oroukouare-000370"
+    },
+    "code": {
+      "id": "BJ-V000370",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000371",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Otanonhoun",
+      "en": "Otanonhoun",
+      "slug": "otanonhoun-000371"
+    },
+    "code": {
+      "id": "BJ-V000371",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000372",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinni",
+      "en": "Sinni",
+      "slug": "sinni-000372"
+    },
+    "code": {
+      "id": "BJ-V000372",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000373",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tarpingou",
+      "en": "Tarpingou",
+      "slug": "tarpingou-000373"
+    },
+    "code": {
+      "id": "BJ-V000373",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000365",
+      "level": 3,
+      "name": {
+        "local": "Kountori",
+        "en": "Kountori",
+        "slug": "kountori-000365"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000365",
+        "level": 3,
+        "name": {
+          "local": "Kountori",
+          "en": "Kountori",
+          "slug": "kountori-000365"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.405",
+      "lon": "0.943"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

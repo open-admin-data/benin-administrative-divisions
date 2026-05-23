@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001101",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ague Centre",
+      "en": "Ague Centre",
+      "slug": "ague-centre-001101"
+    },
+    "code": {
+      "id": "BJ-V001101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001100",
+      "level": 3,
+      "name": {
+        "local": "Ague",
+        "en": "Ague",
+        "slug": "ague-001100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001100",
+        "level": 3,
+        "name": {
+          "local": "Ague",
+          "en": "Ague",
+          "slug": "ague-001100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001102",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegle",
+      "en": "Houegle",
+      "slug": "houegle-001102"
+    },
+    "code": {
+      "id": "BJ-V001102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001100",
+      "level": 3,
+      "name": {
+        "local": "Ague",
+        "en": "Ague",
+        "slug": "ague-001100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001100",
+        "level": 3,
+        "name": {
+          "local": "Ague",
+          "en": "Ague",
+          "slug": "ague-001100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001103",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kinzoun",
+      "en": "Kinzoun",
+      "slug": "kinzoun-001103"
+    },
+    "code": {
+      "id": "BJ-V001103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001100",
+      "level": 3,
+      "name": {
+        "local": "Ague",
+        "en": "Ague",
+        "slug": "ague-001100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001100",
+        "level": 3,
+        "name": {
+          "local": "Ague",
+          "en": "Ague",
+          "slug": "ague-001100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001104",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nianri",
+      "en": "Nianri",
+      "slug": "nianri-001104"
+    },
+    "code": {
+      "id": "BJ-V001104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001100",
+      "level": 3,
+      "name": {
+        "local": "Ague",
+        "en": "Ague",
+        "slug": "ague-001100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001100",
+        "level": 3,
+        "name": {
+          "local": "Ague",
+          "en": "Ague",
+          "slug": "ague-001100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001105",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje",
+      "en": "Sedje",
+      "slug": "sedje-001105"
+    },
+    "code": {
+      "id": "BJ-V001105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001100",
+      "level": 3,
+      "name": {
+        "local": "Ague",
+        "en": "Ague",
+        "slug": "ague-001100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001100",
+        "level": 3,
+        "name": {
+          "local": "Ague",
+          "en": "Ague",
+          "slug": "ague-001100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001106",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takon",
+      "en": "Takon",
+      "slug": "takon-001106"
+    },
+    "code": {
+      "id": "BJ-V001106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001100",
+      "level": 3,
+      "name": {
+        "local": "Ague",
+        "en": "Ague",
+        "slug": "ague-001100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001100",
+        "level": 3,
+        "name": {
+          "local": "Ague",
+          "en": "Ague",
+          "slug": "ague-001100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

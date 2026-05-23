@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002041",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Azove",
+    "en": "Azove",
+    "slug": "azove-002041"
+  },
+  "code": {
+    "id": "BJ-A002041",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0601",
+    "level": 2,
+    "name": {
+      "local": "Aplahoue",
+      "en": "Aplahoue",
+      "slug": "aplahoue-bj0601"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0601",
+      "level": 2,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-bj0601"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.947",
+    "lon": "1.704"
+  },
+  "metadata": {},
+  "source": {}
+}

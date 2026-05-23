@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001819",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ouedeme",
+    "en": "Ouedeme",
+    "slug": "ouedeme-001819"
+  },
+  "code": {
+    "id": "BJ-A001819",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0503",
+    "level": 2,
+    "name": {
+      "local": "Glazoue",
+      "en": "Glazoue",
+      "slug": "glazoue-bj0503"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0503",
+      "level": 2,
+      "name": {
+        "local": "Glazoue",
+        "en": "Glazoue",
+        "slug": "glazoue-bj0503"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.014",
+    "lon": "2.174"
+  },
+  "metadata": {},
+  "source": {}
+}

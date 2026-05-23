@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000307",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dikon Hein",
+      "en": "Dikon Hein",
+      "slug": "dikon-hein-000307"
+    },
+    "code": {
+      "id": "BJ-V000307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000308",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dikouteni",
+      "en": "Dikouteni",
+      "slug": "dikouteni-000308"
+    },
+    "code": {
+      "id": "BJ-V000308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000309",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dimatema",
+      "en": "Dimatema",
+      "slug": "dimatema-000309"
+    },
+    "code": {
+      "id": "BJ-V000309",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000310",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dipokor I",
+      "en": "Dipokor I",
+      "slug": "dipokor-i-000310"
+    },
+    "code": {
+      "id": "BJ-V000310",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000311",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dipokor Ii",
+      "en": "Dipokor Ii",
+      "slug": "dipokor-ii-000311"
+    },
+    "code": {
+      "id": "BJ-V000311",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000312",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouhingou",
+      "en": "Kouhingou",
+      "slug": "kouhingou-000312"
+    },
+    "code": {
+      "id": "BJ-V000312",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000313",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukouangou",
+      "en": "Koukouangou",
+      "slug": "koukouangou-000313"
+    },
+    "code": {
+      "id": "BJ-V000313",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000314",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koumadogou",
+      "en": "Koumadogou",
+      "slug": "koumadogou-000314"
+    },
+    "code": {
+      "id": "BJ-V000314",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000315",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutangou",
+      "en": "Koutangou",
+      "slug": "koutangou-000315"
+    },
+    "code": {
+      "id": "BJ-V000315",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000316",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takodieta",
+      "en": "Takodieta",
+      "slug": "takodieta-000316"
+    },
+    "code": {
+      "id": "BJ-V000316",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000317",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tatchadieta",
+      "en": "Tatchadieta",
+      "slug": "tatchadieta-000317"
+    },
+    "code": {
+      "id": "BJ-V000317",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000306",
+      "level": 3,
+      "name": {
+        "local": "Manta",
+        "en": "Manta",
+        "slug": "manta-000306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000306",
+        "level": 3,
+        "name": {
+          "local": "Manta",
+          "en": "Manta",
+          "slug": "manta-000306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "1.106"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001844",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Glazoue",
+    "en": "Glazoue",
+    "slug": "glazoue-001844"
+  },
+  "code": {
+    "id": "BJ-A001844",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0503",
+    "level": 2,
+    "name": {
+      "local": "Glazoue",
+      "en": "Glazoue",
+      "slug": "glazoue-bj0503"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0503",
+      "level": 2,
+      "name": {
+        "local": "Glazoue",
+        "en": "Glazoue",
+        "slug": "glazoue-bj0503"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.973",
+    "lon": "2.241"
+  },
+  "metadata": {},
+  "source": {}
+}

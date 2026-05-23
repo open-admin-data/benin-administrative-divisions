@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V002513",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bissinra",
+      "en": "Bissinra",
+      "slug": "bissinra-002513"
+    },
+    "code": {
+      "id": "BJ-V002513",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002514",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dakpera",
+      "en": "Dakpera",
+      "slug": "dakpera-002514"
+    },
+    "code": {
+      "id": "BJ-V002514",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002515",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Karhum Dora",
+      "en": "Karhum Dora",
+      "slug": "karhum-dora-002515"
+    },
+    "code": {
+      "id": "BJ-V002515",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002517",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Karhum Yaourou",
+      "en": "Karhum Yaourou",
+      "slug": "karhum-yaourou-002517"
+    },
+    "code": {
+      "id": "BJ-V002517",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002516",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Karhup Malero",
+      "en": "Karhup Malero",
+      "slug": "karhup-malero-002516"
+    },
+    "code": {
+      "id": "BJ-V002516",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002518",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maho",
+      "en": "Maho",
+      "slug": "maho-002518"
+    },
+    "code": {
+      "id": "BJ-V002518",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002519",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nimourou",
+      "en": "Nimourou",
+      "slug": "nimourou-002519"
+    },
+    "code": {
+      "id": "BJ-V002519",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002520",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Passangre",
+      "en": "Passangre",
+      "slug": "passangre-002520"
+    },
+    "code": {
+      "id": "BJ-V002520",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002521",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Singre",
+      "en": "Singre",
+      "slug": "singre-002521"
+    },
+    "code": {
+      "id": "BJ-V002521",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002522",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Taho",
+      "en": "Taho",
+      "slug": "taho-002522"
+    },
+    "code": {
+      "id": "BJ-V002522",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002512",
+      "level": 3,
+      "name": {
+        "local": "Singre",
+        "en": "Singre",
+        "slug": "singre-002512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002512",
+        "level": 3,
+        "name": {
+          "local": "Singre",
+          "en": "Singre",
+          "slug": "singre-002512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

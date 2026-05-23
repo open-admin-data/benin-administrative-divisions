@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003572",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "4ème Arrondissement",
+    "en": "4ème Arrondissement",
+    "slug": "4me-arrondissement-003572"
+  },
+  "code": {
+    "id": "BJ-A003572",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1008",
+    "level": 2,
+    "name": {
+      "local": "Porto-Novo",
+      "en": "Porto-Novo",
+      "slug": "porto-novo-bj1008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1008",
+      "level": 2,
+      "name": {
+        "local": "Porto-Novo",
+        "en": "Porto-Novo",
+        "slug": "porto-novo-bj1008"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.484",
+    "lon": "2.62"
+  },
+  "metadata": {},
+  "source": {}
+}

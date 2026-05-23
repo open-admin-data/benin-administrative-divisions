@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000208",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Garou",
+    "en": "Garou",
+    "slug": "garou-000208"
+  },
+  "code": {
+    "id": "BJ-A000208",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0105",
+    "level": 2,
+    "name": {
+      "local": "Malanville",
+      "en": "Malanville",
+      "slug": "malanville-bj0105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.4",
+    "lon": "2.817"
+  },
+  "metadata": {},
+  "source": {}
+}

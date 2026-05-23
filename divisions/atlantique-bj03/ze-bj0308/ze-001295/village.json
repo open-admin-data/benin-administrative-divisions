@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V001296",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpali",
+      "en": "Akpali",
+      "slug": "akpali-001296"
+    },
+    "code": {
+      "id": "BJ-V001296",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001297",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dokota",
+      "en": "Dokota",
+      "slug": "dokota-001297"
+    },
+    "code": {
+      "id": "BJ-V001297",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001298",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goulo",
+      "en": "Goulo",
+      "slug": "goulo-001298"
+    },
+    "code": {
+      "id": "BJ-V001298",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001300",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guekoumede",
+      "en": "Guekoumede",
+      "slug": "guekoumede-001300"
+    },
+    "code": {
+      "id": "BJ-V001300",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001299",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sodji",
+      "en": "Sodji",
+      "slug": "sodji-001299"
+    },
+    "code": {
+      "id": "BJ-V001299",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001301",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Waga",
+      "en": "Waga",
+      "slug": "waga-001301"
+    },
+    "code": {
+      "id": "BJ-V001301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001302",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ze Centre",
+      "en": "Ze Centre",
+      "slug": "ze-centre-001302"
+    },
+    "code": {
+      "id": "BJ-V001302",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001303",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbome",
+      "en": "Zoungbome",
+      "slug": "zoungbome-001303"
+    },
+    "code": {
+      "id": "BJ-V001303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001295",
+      "level": 3,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-001295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001295",
+        "level": 3,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-001295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

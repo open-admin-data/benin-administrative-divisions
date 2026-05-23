@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002524",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Copargo",
+      "en": "Copargo",
+      "slug": "copargo-002524"
+    },
+    "code": {
+      "id": "BJ-V002524",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002523",
+      "level": 3,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-002523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002523",
+        "level": 3,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-002523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.84",
+      "lon": "1.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002525",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Galora",
+      "en": "Galora",
+      "slug": "galora-002525"
+    },
+    "code": {
+      "id": "BJ-V002525",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002523",
+      "level": 3,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-002523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002523",
+        "level": 3,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-002523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.84",
+      "lon": "1.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002526",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Passabia",
+      "en": "Passabia",
+      "slug": "passabia-002526"
+    },
+    "code": {
+      "id": "BJ-V002526",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002523",
+      "level": 3,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-002523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002523",
+        "level": 3,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-002523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.84",
+      "lon": "1.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002527",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Satieka",
+      "en": "Satieka",
+      "slug": "satieka-002527"
+    },
+    "code": {
+      "id": "BJ-V002527",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002523",
+      "level": 3,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-002523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002523",
+        "level": 3,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-002523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.84",
+      "lon": "1.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002528",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchaklero Ii",
+      "en": "Tchaklero Ii",
+      "slug": "tchaklero-ii-002528"
+    },
+    "code": {
+      "id": "BJ-V002528",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002523",
+      "level": 3,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-002523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002523",
+        "level": 3,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-002523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.84",
+      "lon": "1.547"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

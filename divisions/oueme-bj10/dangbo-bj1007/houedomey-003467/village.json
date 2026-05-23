@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003468",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjido",
+      "en": "Adjido",
+      "slug": "adjido-003468"
+    },
+    "code": {
+      "id": "BJ-V003468",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003469",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbonou",
+      "en": "Agbonou",
+      "slug": "agbonou-003469"
+    },
+    "code": {
+      "id": "BJ-V003469",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003470",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agongue",
+      "en": "Agongue",
+      "slug": "agongue-003470"
+    },
+    "code": {
+      "id": "BJ-V003470",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003471",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dame",
+      "en": "Dame",
+      "slug": "dame-003471"
+    },
+    "code": {
+      "id": "BJ-V003471",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003472",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Deweme Daho",
+      "en": "Deweme Daho",
+      "slug": "deweme-daho-003472"
+    },
+    "code": {
+      "id": "BJ-V003472",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003473",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedomey",
+      "en": "Houedomey",
+      "slug": "houedomey-003473"
+    },
+    "code": {
+      "id": "BJ-V003473",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003474",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sodji",
+      "en": "Sodji",
+      "slug": "sodji-003474"
+    },
+    "code": {
+      "id": "BJ-V003474",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003475",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wozoumey",
+      "en": "Wozoumey",
+      "slug": "wozoumey-003475"
+    },
+    "code": {
+      "id": "BJ-V003475",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003467",
+      "level": 3,
+      "name": {
+        "local": "Houedomey",
+        "en": "Houedomey",
+        "slug": "houedomey-003467"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003467",
+        "level": 3,
+        "name": {
+          "local": "Houedomey",
+          "en": "Houedomey",
+          "slug": "houedomey-003467"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001435",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Biro",
+      "en": "Biro",
+      "slug": "biro-001435"
+    },
+    "code": {
+      "id": "BJ-V001435",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001434",
+      "level": 3,
+      "name": {
+        "local": "Biro",
+        "en": "Biro",
+        "slug": "biro-001434"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001434",
+        "level": 3,
+        "name": {
+          "local": "Biro",
+          "en": "Biro",
+          "slug": "biro-001434"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.906",
+      "lon": "2.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001436",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnanhoun",
+      "en": "Gnanhoun",
+      "slug": "gnanhoun-001436"
+    },
+    "code": {
+      "id": "BJ-V001436",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001434",
+      "level": 3,
+      "name": {
+        "local": "Biro",
+        "en": "Biro",
+        "slug": "biro-001434"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001434",
+        "level": 3,
+        "name": {
+          "local": "Biro",
+          "en": "Biro",
+          "slug": "biro-001434"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.906",
+      "lon": "2.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001437",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ourarou",
+      "en": "Ourarou",
+      "slug": "ourarou-001437"
+    },
+    "code": {
+      "id": "BJ-V001437",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001434",
+      "level": 3,
+      "name": {
+        "local": "Biro",
+        "en": "Biro",
+        "slug": "biro-001434"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001434",
+        "level": 3,
+        "name": {
+          "local": "Biro",
+          "en": "Biro",
+          "slug": "biro-001434"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.906",
+      "lon": "2.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001438",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonsonre",
+      "en": "Sonsonre",
+      "slug": "sonsonre-001438"
+    },
+    "code": {
+      "id": "BJ-V001438",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001434",
+      "level": 3,
+      "name": {
+        "local": "Biro",
+        "en": "Biro",
+        "slug": "biro-001434"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001434",
+        "level": 3,
+        "name": {
+          "local": "Biro",
+          "en": "Biro",
+          "slug": "biro-001434"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.906",
+      "lon": "2.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001439",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tebo",
+      "en": "Tebo",
+      "slug": "tebo-001439"
+    },
+    "code": {
+      "id": "BJ-V001439",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001434",
+      "level": 3,
+      "name": {
+        "local": "Biro",
+        "en": "Biro",
+        "slug": "biro-001434"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001434",
+        "level": 3,
+        "name": {
+          "local": "Biro",
+          "en": "Biro",
+          "slug": "biro-001434"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.906",
+      "lon": "2.947"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

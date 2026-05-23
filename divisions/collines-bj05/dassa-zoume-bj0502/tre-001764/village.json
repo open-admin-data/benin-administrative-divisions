@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V001765",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjokan",
+      "en": "Adjokan",
+      "slug": "adjokan-001765"
+    },
+    "code": {
+      "id": "BJ-V001765",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001766",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gankpetin",
+      "en": "Gankpetin",
+      "slug": "gankpetin-001766"
+    },
+    "code": {
+      "id": "BJ-V001766",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001767",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchegou Tre",
+      "en": "Itchegou Tre",
+      "slug": "itchegou-tre-001767"
+    },
+    "code": {
+      "id": "BJ-V001767",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001768",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchogue Sotre",
+      "en": "Itchogue Sotre",
+      "slug": "itchogue-sotre-001768"
+    },
+    "code": {
+      "id": "BJ-V001768",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001769",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpekpede",
+      "en": "Kpekpede",
+      "slug": "kpekpede-001769"
+    },
+    "code": {
+      "id": "BJ-V001769",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001770",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Laguema Tre",
+      "en": "Laguema Tre",
+      "slug": "laguema-tre-001770"
+    },
+    "code": {
+      "id": "BJ-V001770",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001771",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lema Tre",
+      "en": "Lema Tre",
+      "slug": "lema-tre-001771"
+    },
+    "code": {
+      "id": "BJ-V001771",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001772",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seme Tre",
+      "en": "Seme Tre",
+      "slug": "seme-tre-001772"
+    },
+    "code": {
+      "id": "BJ-V001772",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001764",
+      "level": 3,
+      "name": {
+        "local": "Tre",
+        "en": "Tre",
+        "slug": "tre-001764"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001764",
+        "level": 3,
+        "name": {
+          "local": "Tre",
+          "en": "Tre",
+          "slug": "tre-001764"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.733",
+      "lon": "2.2"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,10 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ1001,Adjarra,Adjarra,adjarra-bj1001,BJ1001,6,48,6.533,2.617
+BJ1002,Adjohoun,Adjohoun,adjohoun-bj1002,BJ1002,8,57,6.65,2.067
+BJ1003,Aguegues,Aguegues,aguegues-bj1003,BJ1003,3,21,6.476,2.54
+BJ1004,Akpo-Misserete,Akpo-Misserete,akpo-misserete-bj1004,BJ1004,4,34,6.572,2.591
+BJ1005,Avrankou,Avrankou,avrankou-bj1005,BJ1005,7,52,6.565,2.652
+BJ1006,Bonou,Bonou,bonou-bj1006,BJ1006,5,28,6.877,2.482
+BJ1007,Dangbo,Dangbo,dangbo-bj1007,BJ1007,7,45,6.5,2.683
+BJ1008,Porto-Novo,Porto-Novo,porto-novo-bj1008,BJ1008,5,189,6.483,2.617
+BJ1009,Seme-Kpodji,Seme-Kpodji,seme-kpodji-bj1009,BJ1009,6,29,6.403,2.599

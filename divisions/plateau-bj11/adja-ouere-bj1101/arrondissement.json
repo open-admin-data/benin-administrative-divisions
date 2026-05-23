@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A003685",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adja Ouere",
+      "en": "Adja Ouere",
+      "slug": "adja-ouere-003685"
+    },
+    "code": {
+      "id": "BJ-A003685",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003643",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ikpinle",
+      "en": "Ikpinle",
+      "slug": "ikpinle-003643"
+    },
+    "code": {
+      "id": "BJ-A003643",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003652",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpoulou",
+      "en": "Kpoulou",
+      "slug": "kpoulou-003652"
+    },
+    "code": {
+      "id": "BJ-A003652",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.997",
+      "lon": "2.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003659",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Masse",
+      "en": "Masse",
+      "slug": "masse-003659"
+    },
+    "code": {
+      "id": "BJ-A003659",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003669",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Oko Akare",
+      "en": "Oko Akare",
+      "slug": "oko-akare-003669"
+    },
+    "code": {
+      "id": "BJ-A003669",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003677",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tatonnoukon",
+      "en": "Tatonnoukon",
+      "slug": "tatonnoukon-003677"
+    },
+    "code": {
+      "id": "BJ-A003677",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

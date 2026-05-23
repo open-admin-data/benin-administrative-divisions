@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000568",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouandata",
+      "en": "Kouandata",
+      "slug": "kouandata-000568"
+    },
+    "code": {
+      "id": "BJ-V000568",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000567",
+      "level": 3,
+      "name": {
+        "local": "Kouandata",
+        "en": "Kouandata",
+        "slug": "kouandata-000567"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000567",
+        "level": 3,
+        "name": {
+          "local": "Kouandata",
+          "en": "Kouandata",
+          "slug": "kouandata-000567"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.1",
+      "lon": "1.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000569",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouatidabirgou",
+      "en": "Kouatidabirgou",
+      "slug": "kouatidabirgou-000569"
+    },
+    "code": {
+      "id": "BJ-V000569",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000567",
+      "level": 3,
+      "name": {
+        "local": "Kouandata",
+        "en": "Kouandata",
+        "slug": "kouandata-000567"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000567",
+        "level": 3,
+        "name": {
+          "local": "Kouandata",
+          "en": "Kouandata",
+          "slug": "kouandata-000567"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.1",
+      "lon": "1.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000570",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kounadorgou",
+      "en": "Kounadorgou",
+      "slug": "kounadorgou-000570"
+    },
+    "code": {
+      "id": "BJ-V000570",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000567",
+      "level": 3,
+      "name": {
+        "local": "Kouandata",
+        "en": "Kouandata",
+        "slug": "kouandata-000567"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000567",
+        "level": 3,
+        "name": {
+          "local": "Kouandata",
+          "en": "Kouandata",
+          "slug": "kouandata-000567"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.1",
+      "lon": "1.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000571",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutie",
+      "en": "Koutie",
+      "slug": "koutie-000571"
+    },
+    "code": {
+      "id": "BJ-V000571",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000567",
+      "level": 3,
+      "name": {
+        "local": "Kouandata",
+        "en": "Kouandata",
+        "slug": "kouandata-000567"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000567",
+        "level": 3,
+        "name": {
+          "local": "Kouandata",
+          "en": "Kouandata",
+          "slug": "kouandata-000567"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.1",
+      "lon": "1.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000572",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tiyinti",
+      "en": "Tiyinti",
+      "slug": "tiyinti-000572"
+    },
+    "code": {
+      "id": "BJ-V000572",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000567",
+      "level": 3,
+      "name": {
+        "local": "Kouandata",
+        "en": "Kouandata",
+        "slug": "kouandata-000567"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000567",
+        "level": 3,
+        "name": {
+          "local": "Kouandata",
+          "en": "Kouandata",
+          "slug": "kouandata-000567"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.1",
+      "lon": "1.333"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

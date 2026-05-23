@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002336",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjaigbonou",
+      "en": "Adjaigbonou",
+      "slug": "adjaigbonou-002336"
+    },
+    "code": {
+      "id": "BJ-V002336",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002335",
+      "level": 3,
+      "name": {
+        "local": "Ahomadegbe",
+        "en": "Ahomadegbe",
+        "slug": "ahomadegbe-002335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002335",
+        "level": 3,
+        "name": {
+          "local": "Ahomadegbe",
+          "en": "Ahomadegbe",
+          "slug": "ahomadegbe-002335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002337",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahomadegbe",
+      "en": "Ahomadegbe",
+      "slug": "ahomadegbe-002337"
+    },
+    "code": {
+      "id": "BJ-V002337",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002335",
+      "level": 3,
+      "name": {
+        "local": "Ahomadegbe",
+        "en": "Ahomadegbe",
+        "slug": "ahomadegbe-002335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002335",
+        "level": 3,
+        "name": {
+          "local": "Ahomadegbe",
+          "en": "Ahomadegbe",
+          "slug": "ahomadegbe-002335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002338",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aloya",
+      "en": "Aloya",
+      "slug": "aloya-002338"
+    },
+    "code": {
+      "id": "BJ-V002338",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002335",
+      "level": 3,
+      "name": {
+        "local": "Ahomadegbe",
+        "en": "Ahomadegbe",
+        "slug": "ahomadegbe-002335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002335",
+        "level": 3,
+        "name": {
+          "local": "Ahomadegbe",
+          "en": "Ahomadegbe",
+          "slug": "ahomadegbe-002335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002339",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hagnonhoue",
+      "en": "Hagnonhoue",
+      "slug": "hagnonhoue-002339"
+    },
+    "code": {
+      "id": "BJ-V002339",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002335",
+      "level": 3,
+      "name": {
+        "local": "Ahomadegbe",
+        "en": "Ahomadegbe",
+        "slug": "ahomadegbe-002335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002335",
+        "level": 3,
+        "name": {
+          "local": "Ahomadegbe",
+          "en": "Ahomadegbe",
+          "slug": "ahomadegbe-002335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

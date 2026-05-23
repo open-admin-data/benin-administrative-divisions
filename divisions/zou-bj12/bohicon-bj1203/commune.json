@@ -1,0 +1,48 @@
+{
+  "id": "BJ1203",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bohicon",
+    "en": "Bohicon",
+    "slug": "bohicon-bj1203"
+  },
+  "code": {
+    "id": "BJ1203",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ12",
+    "level": 1,
+    "name": {
+      "local": "Zou",
+      "en": "Zou",
+      "slug": "zou-bj12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 9,
+    "village": 51
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.2",
+    "lon": "2.067"
+  },
+  "metadata": {},
+  "source": {}
+}

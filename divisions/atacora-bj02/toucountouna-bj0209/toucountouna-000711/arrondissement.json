@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000711",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Toucountouna",
+    "en": "Toucountouna",
+    "slug": "toucountouna-000711"
+  },
+  "code": {
+    "id": "BJ-A000711",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0209",
+    "level": 2,
+    "name": {
+      "local": "Toucountouna",
+      "en": "Toucountouna",
+      "slug": "toucountouna-bj0209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0209",
+      "level": 2,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-bj0209"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.498",
+    "lon": "1.378"
+  },
+  "metadata": {},
+  "source": {}
+}

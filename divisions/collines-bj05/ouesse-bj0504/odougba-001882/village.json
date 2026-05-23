@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001883",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dokoundoho",
+      "en": "Dokoundoho",
+      "slug": "dokoundoho-001883"
+    },
+    "code": {
+      "id": "BJ-V001883",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001882",
+      "level": 3,
+      "name": {
+        "local": "Odougba",
+        "en": "Odougba",
+        "slug": "odougba-001882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001882",
+        "level": 3,
+        "name": {
+          "local": "Odougba",
+          "en": "Odougba",
+          "slug": "odougba-001882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001884",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "N'gbehouedo",
+      "en": "N'gbehouedo",
+      "slug": "ngbehouedo-001884"
+    },
+    "code": {
+      "id": "BJ-V001884",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001882",
+      "level": 3,
+      "name": {
+        "local": "Odougba",
+        "en": "Odougba",
+        "slug": "odougba-001882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001882",
+        "level": 3,
+        "name": {
+          "local": "Odougba",
+          "en": "Odougba",
+          "slug": "odougba-001882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001885",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Odougba",
+      "en": "Odougba",
+      "slug": "odougba-001885"
+    },
+    "code": {
+      "id": "BJ-V001885",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001882",
+      "level": 3,
+      "name": {
+        "local": "Odougba",
+        "en": "Odougba",
+        "slug": "odougba-001882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001882",
+        "level": 3,
+        "name": {
+          "local": "Odougba",
+          "en": "Odougba",
+          "slug": "odougba-001882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001886",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchedjinnagnon",
+      "en": "Tchedjinnagnon",
+      "slug": "tchedjinnagnon-001886"
+    },
+    "code": {
+      "id": "BJ-V001886",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001882",
+      "level": 3,
+      "name": {
+        "local": "Odougba",
+        "en": "Odougba",
+        "slug": "odougba-001882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001882",
+        "level": 3,
+        "name": {
+          "local": "Odougba",
+          "en": "Odougba",
+          "slug": "odougba-001882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001887",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zogba Trekou",
+      "en": "Zogba Trekou",
+      "slug": "zogba-trekou-001887"
+    },
+    "code": {
+      "id": "BJ-V001887",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001882",
+      "level": 3,
+      "name": {
+        "local": "Odougba",
+        "en": "Odougba",
+        "slug": "odougba-001882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001882",
+        "level": 3,
+        "name": {
+          "local": "Odougba",
+          "en": "Odougba",
+          "slug": "odougba-001882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

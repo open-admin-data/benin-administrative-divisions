@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001636",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Goro",
+    "en": "Goro",
+    "slug": "goro-001636"
+  },
+  "code": {
+    "id": "BJ-A001636",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0408",
+    "level": 2,
+    "name": {
+      "local": "Tchaourou",
+      "en": "Tchaourou",
+      "slug": "tchaourou-bj0408"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0408",
+      "level": 2,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-bj0408"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.967",
+    "lon": "2.5"
+  },
+  "metadata": {},
+  "source": {}
+}

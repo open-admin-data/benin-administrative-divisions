@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002883",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbodji",
+      "en": "Agbodji",
+      "slug": "agbodji-002883"
+    },
+    "code": {
+      "id": "BJ-V002883",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002882",
+      "level": 3,
+      "name": {
+        "local": "Agbodji",
+        "en": "Agbodji",
+        "slug": "agbodji-002882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002882",
+        "level": 3,
+        "name": {
+          "local": "Agbodji",
+          "en": "Agbodji",
+          "slug": "agbodji-002882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002884",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djidjozoun",
+      "en": "Djidjozoun",
+      "slug": "djidjozoun-002884"
+    },
+    "code": {
+      "id": "BJ-V002884",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002882",
+      "level": 3,
+      "name": {
+        "local": "Agbodji",
+        "en": "Agbodji",
+        "slug": "agbodji-002882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002882",
+        "level": 3,
+        "name": {
+          "local": "Agbodji",
+          "en": "Agbodji",
+          "slug": "agbodji-002882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002885",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegbo",
+      "en": "Houegbo",
+      "slug": "houegbo-002885"
+    },
+    "code": {
+      "id": "BJ-V002885",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002882",
+      "level": 3,
+      "name": {
+        "local": "Agbodji",
+        "en": "Agbodji",
+        "slug": "agbodji-002882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002882",
+        "level": 3,
+        "name": {
+          "local": "Agbodji",
+          "en": "Agbodji",
+          "slug": "agbodji-002882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002886",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounviatouin",
+      "en": "Hounviatouin",
+      "slug": "hounviatouin-002886"
+    },
+    "code": {
+      "id": "BJ-V002886",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002882",
+      "level": 3,
+      "name": {
+        "local": "Agbodji",
+        "en": "Agbodji",
+        "slug": "agbodji-002882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002882",
+        "level": 3,
+        "name": {
+          "local": "Agbodji",
+          "en": "Agbodji",
+          "slug": "agbodji-002882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002887",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Logloe",
+      "en": "Logloe",
+      "slug": "logloe-002887"
+    },
+    "code": {
+      "id": "BJ-V002887",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002882",
+      "level": 3,
+      "name": {
+        "local": "Agbodji",
+        "en": "Agbodji",
+        "slug": "agbodji-002882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002882",
+        "level": 3,
+        "name": {
+          "local": "Agbodji",
+          "en": "Agbodji",
+          "slug": "agbodji-002882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002888",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Medetogbo",
+      "en": "Medetogbo",
+      "slug": "medetogbo-002888"
+    },
+    "code": {
+      "id": "BJ-V002888",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002882",
+      "level": 3,
+      "name": {
+        "local": "Agbodji",
+        "en": "Agbodji",
+        "slug": "agbodji-002882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002882",
+        "level": 3,
+        "name": {
+          "local": "Agbodji",
+          "en": "Agbodji",
+          "slug": "agbodji-002882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002889",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zizague",
+      "en": "Zizague",
+      "slug": "zizague-002889"
+    },
+    "code": {
+      "id": "BJ-V002889",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002882",
+      "level": 3,
+      "name": {
+        "local": "Agbodji",
+        "en": "Agbodji",
+        "slug": "agbodji-002882"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002882",
+        "level": 3,
+        "name": {
+          "local": "Agbodji",
+          "en": "Agbodji",
+          "slug": "agbodji-002882"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

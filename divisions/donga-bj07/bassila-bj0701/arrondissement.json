@@ -1,0 +1,226 @@
+[
+  {
+    "id": "BJ-A002461",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Aledjo",
+      "en": "Aledjo",
+      "slug": "aledjo-002461"
+    },
+    "code": {
+      "id": "BJ-A002461",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0701",
+      "level": 2,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-bj0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002483",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Bassila",
+      "en": "Bassila",
+      "slug": "bassila-002483"
+    },
+    "code": {
+      "id": "BJ-A002483",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0701",
+      "level": 2,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-bj0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002469",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Manigri",
+      "en": "Manigri",
+      "slug": "manigri-002469"
+    },
+    "code": {
+      "id": "BJ-A002469",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0701",
+      "level": 2,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-bj0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002474",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Penessoulou",
+      "en": "Penessoulou",
+      "slug": "penessoulou-002474"
+    },
+    "code": {
+      "id": "BJ-A002474",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0701",
+      "level": 2,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-bj0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

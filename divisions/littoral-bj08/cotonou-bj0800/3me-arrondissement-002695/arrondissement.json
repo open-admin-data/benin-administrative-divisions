@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002695",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "3ème Arrondissement",
+    "en": "3ème Arrondissement",
+    "slug": "3me-arrondissement-002695"
+  },
+  "code": {
+    "id": "BJ-A002695",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0800",
+    "level": 2,
+    "name": {
+      "local": "Cotonou",
+      "en": "Cotonou",
+      "slug": "cotonou-bj0800"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ08",
+      "level": 1,
+      "name": {
+        "local": "Littoral",
+        "en": "Littoral",
+        "slug": "littoral-bj08"
+      }
+    },
+    {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.384",
+    "lon": "2.444"
+  },
+  "metadata": {},
+  "source": {}
+}

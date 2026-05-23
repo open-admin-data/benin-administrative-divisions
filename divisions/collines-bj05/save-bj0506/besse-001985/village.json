@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001986",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djabata",
+      "en": "Djabata",
+      "slug": "djabata-001986"
+    },
+    "code": {
+      "id": "BJ-V001986",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001985",
+      "level": 3,
+      "name": {
+        "local": "Besse",
+        "en": "Besse",
+        "slug": "besse-001985"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001985",
+        "level": 3,
+        "name": {
+          "local": "Besse",
+          "en": "Besse",
+          "slug": "besse-001985"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.033",
+      "lon": "2.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001987",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbodja",
+      "en": "Igbodja",
+      "slug": "igbodja-001987"
+    },
+    "code": {
+      "id": "BJ-V001987",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001985",
+      "level": 3,
+      "name": {
+        "local": "Besse",
+        "en": "Besse",
+        "slug": "besse-001985"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001985",
+        "level": 3,
+        "name": {
+          "local": "Besse",
+          "en": "Besse",
+          "slug": "besse-001985"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.033",
+      "lon": "2.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001988",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okpa",
+      "en": "Okpa",
+      "slug": "okpa-001988"
+    },
+    "code": {
+      "id": "BJ-V001988",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001985",
+      "level": 3,
+      "name": {
+        "local": "Besse",
+        "en": "Besse",
+        "slug": "besse-001985"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001985",
+        "level": 3,
+        "name": {
+          "local": "Besse",
+          "en": "Besse",
+          "slug": "besse-001985"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.033",
+      "lon": "2.491"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

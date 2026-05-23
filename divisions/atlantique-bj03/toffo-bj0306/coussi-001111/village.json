@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V001112",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abolou",
+      "en": "Abolou",
+      "slug": "abolou-001112"
+    },
+    "code": {
+      "id": "BJ-V001112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001113",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjaho",
+      "en": "Adjaho",
+      "slug": "adjaho-001113"
+    },
+    "code": {
+      "id": "BJ-V001113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001114",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agaga",
+      "en": "Agaga",
+      "slug": "agaga-001114"
+    },
+    "code": {
+      "id": "BJ-V001114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001115",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbaga",
+      "en": "Agbaga",
+      "slug": "agbaga-001115"
+    },
+    "code": {
+      "id": "BJ-V001115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001122",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agblome",
+      "en": "Agblome",
+      "slug": "agblome-001122"
+    },
+    "code": {
+      "id": "BJ-V001122",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001116",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahogbeme",
+      "en": "Ahogbeme",
+      "slug": "ahogbeme-001116"
+    },
+    "code": {
+      "id": "BJ-V001116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001117",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dowa",
+      "en": "Dowa",
+      "slug": "dowa-001117"
+    },
+    "code": {
+      "id": "BJ-V001117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001118",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honly",
+      "en": "Honly",
+      "slug": "honly-001118"
+    },
+    "code": {
+      "id": "BJ-V001118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001119",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kassagbo",
+      "en": "Kassagbo",
+      "slug": "kassagbo-001119"
+    },
+    "code": {
+      "id": "BJ-V001119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001120",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Za",
+      "en": "Za",
+      "slug": "za-001120"
+    },
+    "code": {
+      "id": "BJ-V001120",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001121",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zinbenou",
+      "en": "Zinbenou",
+      "slug": "zinbenou-001121"
+    },
+    "code": {
+      "id": "BJ-V001121",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001111",
+      "level": 3,
+      "name": {
+        "local": "Coussi",
+        "en": "Coussi",
+        "slug": "coussi-001111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001111",
+        "level": 3,
+        "name": {
+          "local": "Coussi",
+          "en": "Coussi",
+          "slug": "coussi-001111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

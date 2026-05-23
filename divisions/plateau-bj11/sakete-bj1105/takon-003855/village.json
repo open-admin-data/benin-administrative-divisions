@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003858",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjahoun Kolle",
+      "en": "Adjahoun Kolle",
+      "slug": "adjahoun-kolle-003858"
+    },
+    "code": {
+      "id": "BJ-V003858",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003855",
+      "level": 3,
+      "name": {
+        "local": "Takon",
+        "en": "Takon",
+        "slug": "takon-003855"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003855",
+        "level": 3,
+        "name": {
+          "local": "Takon",
+          "en": "Takon",
+          "slug": "takon-003855"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003857",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayidjedo",
+      "en": "Ayidjedo",
+      "slug": "ayidjedo-003857"
+    },
+    "code": {
+      "id": "BJ-V003857",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003855",
+      "level": 3,
+      "name": {
+        "local": "Takon",
+        "en": "Takon",
+        "slug": "takon-003855"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003855",
+        "level": 3,
+        "name": {
+          "local": "Takon",
+          "en": "Takon",
+          "slug": "takon-003855"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003856",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayita",
+      "en": "Ayita",
+      "slug": "ayita-003856"
+    },
+    "code": {
+      "id": "BJ-V003856",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003855",
+      "level": 3,
+      "name": {
+        "local": "Takon",
+        "en": "Takon",
+        "slug": "takon-003855"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003855",
+        "level": 3,
+        "name": {
+          "local": "Takon",
+          "en": "Takon",
+          "slug": "takon-003855"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003859",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dra",
+      "en": "Dra",
+      "slug": "dra-003859"
+    },
+    "code": {
+      "id": "BJ-V003859",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003855",
+      "level": 3,
+      "name": {
+        "local": "Takon",
+        "en": "Takon",
+        "slug": "takon-003855"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003855",
+        "level": 3,
+        "name": {
+          "local": "Takon",
+          "en": "Takon",
+          "slug": "takon-003855"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003860",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbagla Nounagnon",
+      "en": "Gbagla Nounagnon",
+      "slug": "gbagla-nounagnon-003860"
+    },
+    "code": {
+      "id": "BJ-V003860",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003855",
+      "level": 3,
+      "name": {
+        "local": "Takon",
+        "en": "Takon",
+        "slug": "takon-003855"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003855",
+        "level": 3,
+        "name": {
+          "local": "Takon",
+          "en": "Takon",
+          "slug": "takon-003855"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003862",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegbo",
+      "en": "Houegbo",
+      "slug": "houegbo-003862"
+    },
+    "code": {
+      "id": "BJ-V003862",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003855",
+      "level": 3,
+      "name": {
+        "local": "Takon",
+        "en": "Takon",
+        "slug": "takon-003855"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003855",
+        "level": 3,
+        "name": {
+          "local": "Takon",
+          "en": "Takon",
+          "slug": "takon-003855"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003861",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ita Ko (takon Centre)",
+      "en": "Ita Ko (takon Centre)",
+      "slug": "ita-ko-takon-centre-003861"
+    },
+    "code": {
+      "id": "BJ-V003861",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003855",
+      "level": 3,
+      "name": {
+        "local": "Takon",
+        "en": "Takon",
+        "slug": "takon-003855"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003855",
+        "level": 3,
+        "name": {
+          "local": "Takon",
+          "en": "Takon",
+          "slug": "takon-003855"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000203",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gorouberi",
+      "en": "Gorouberi",
+      "slug": "gorouberi-000203"
+    },
+    "code": {
+      "id": "BJ-V000203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000202",
+      "level": 3,
+      "name": {
+        "local": "Karimama",
+        "en": "Karimama",
+        "slug": "karimama-000202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000202",
+        "level": 3,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-000202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.068",
+      "lon": "3.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000204",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Karimama I",
+      "en": "Karimama I",
+      "slug": "karimama-i-000204"
+    },
+    "code": {
+      "id": "BJ-V000204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000202",
+      "level": 3,
+      "name": {
+        "local": "Karimama",
+        "en": "Karimama",
+        "slug": "karimama-000202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000202",
+        "level": 3,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-000202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.068",
+      "lon": "3.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000205",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Karimama Ii",
+      "en": "Karimama Ii",
+      "slug": "karimama-ii-000205"
+    },
+    "code": {
+      "id": "BJ-V000205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000202",
+      "level": 3,
+      "name": {
+        "local": "Karimama",
+        "en": "Karimama",
+        "slug": "karimama-000202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000202",
+        "level": 3,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-000202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.068",
+      "lon": "3.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000206",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mamassi Peulh",
+      "en": "Mamassi Peulh",
+      "slug": "mamassi-peulh-000206"
+    },
+    "code": {
+      "id": "BJ-V000206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000202",
+      "level": 3,
+      "name": {
+        "local": "Karimama",
+        "en": "Karimama",
+        "slug": "karimama-000202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000202",
+        "level": 3,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-000202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.068",
+      "lon": "3.184"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

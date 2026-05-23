@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000391",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Brignamaro",
+    "en": "Brignamaro",
+    "slug": "brignamaro-000391"
+  },
+  "code": {
+    "id": "BJ-A000391",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0202",
+    "level": 2,
+    "name": {
+      "local": "Kerou",
+      "en": "Kerou",
+      "slug": "kerou-bj0202"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0202",
+      "level": 2,
+      "name": {
+        "local": "Kerou",
+        "en": "Kerou",
+        "slug": "kerou-bj0202"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.741",
+    "lon": "2.072"
+  },
+  "metadata": {},
+  "source": {}
+}

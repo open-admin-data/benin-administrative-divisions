@@ -1,0 +1,48 @@
+{
+  "id": "BJ1009",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Seme-Kpodji",
+    "en": "Seme-Kpodji",
+    "slug": "seme-kpodji-bj1009"
+  },
+  "code": {
+    "id": "BJ1009",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ10",
+    "level": 1,
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-bj10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 6,
+    "village": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.403",
+    "lon": "2.599"
+  },
+  "metadata": {},
+  "source": {}
+}

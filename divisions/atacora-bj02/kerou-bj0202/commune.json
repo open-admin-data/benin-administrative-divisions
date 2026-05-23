@@ -1,0 +1,48 @@
+{
+  "id": "BJ0202",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Kerou",
+    "en": "Kerou",
+    "slug": "kerou-bj0202"
+  },
+  "code": {
+    "id": "BJ0202",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ02",
+    "level": 1,
+    "name": {
+      "local": "Atacora",
+      "en": "Atacora",
+      "slug": "atacora-bj02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 4,
+    "village": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.968",
+    "lon": "2.003"
+  },
+  "metadata": {},
+  "source": {}
+}

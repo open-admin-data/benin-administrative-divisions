@@ -1,0 +1,48 @@
+{
+  "id": "BJ0306",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Toffo",
+    "en": "Toffo",
+    "slug": "toffo-bj0306"
+  },
+  "code": {
+    "id": "BJ0306",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ03",
+    "level": 1,
+    "name": {
+      "local": "Atlantique",
+      "en": "Atlantique",
+      "slug": "atlantique-bj03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 10,
+    "village": 49
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.85",
+    "lon": "2.083"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002382",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjassagon",
+      "en": "Adjassagon",
+      "slug": "adjassagon-002382"
+    },
+    "code": {
+      "id": "BJ-V002382",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002381",
+      "level": 3,
+      "name": {
+        "local": "Zalli",
+        "en": "Zalli",
+        "slug": "zalli-002381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002381",
+        "level": 3,
+        "name": {
+          "local": "Zalli",
+          "en": "Zalli",
+          "slug": "zalli-002381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002383",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azangbe",
+      "en": "Azangbe",
+      "slug": "azangbe-002383"
+    },
+    "code": {
+      "id": "BJ-V002383",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002381",
+      "level": 3,
+      "name": {
+        "local": "Zalli",
+        "en": "Zalli",
+        "slug": "zalli-002381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002381",
+        "level": 3,
+        "name": {
+          "local": "Zalli",
+          "en": "Zalli",
+          "slug": "zalli-002381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002384",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kadebou",
+      "en": "Kadebou",
+      "slug": "kadebou-002384"
+    },
+    "code": {
+      "id": "BJ-V002384",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002381",
+      "level": 3,
+      "name": {
+        "local": "Zalli",
+        "en": "Zalli",
+        "slug": "zalli-002381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002381",
+        "level": 3,
+        "name": {
+          "local": "Zalli",
+          "en": "Zalli",
+          "slug": "zalli-002381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002385",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kindji",
+      "en": "Kindji",
+      "slug": "kindji-002385"
+    },
+    "code": {
+      "id": "BJ-V002385",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002381",
+      "level": 3,
+      "name": {
+        "local": "Zalli",
+        "en": "Zalli",
+        "slug": "zalli-002381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002381",
+        "level": 3,
+        "name": {
+          "local": "Zalli",
+          "en": "Zalli",
+          "slug": "zalli-002381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002386",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kowome",
+      "en": "Kowome",
+      "slug": "kowome-002386"
+    },
+    "code": {
+      "id": "BJ-V002386",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002381",
+      "level": 3,
+      "name": {
+        "local": "Zalli",
+        "en": "Zalli",
+        "slug": "zalli-002381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002381",
+        "level": 3,
+        "name": {
+          "local": "Zalli",
+          "en": "Zalli",
+          "slug": "zalli-002381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002387",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zalli",
+      "en": "Zalli",
+      "slug": "zalli-002387"
+    },
+    "code": {
+      "id": "BJ-V002387",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002381",
+      "level": 3,
+      "name": {
+        "local": "Zalli",
+        "en": "Zalli",
+        "slug": "zalli-002381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002381",
+        "level": 3,
+        "name": {
+          "local": "Zalli",
+          "en": "Zalli",
+          "slug": "zalli-002381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

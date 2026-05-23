@@ -1,0 +1,48 @@
+{
+  "id": "BJ1104",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Pobe",
+    "en": "Pobe",
+    "slug": "pobe-bj1104"
+  },
+  "code": {
+    "id": "BJ1104",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ11",
+    "level": 1,
+    "name": {
+      "local": "Plateau",
+      "en": "Plateau",
+      "slug": "plateau-bj11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 5,
+    "village": 44
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.08",
+    "lon": "2.673"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001570",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alafiarou",
+      "en": "Alafiarou",
+      "slug": "alafiarou-001570"
+    },
+    "code": {
+      "id": "BJ-V001570",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001569",
+      "level": 3,
+      "name": {
+        "local": "Sontou",
+        "en": "Sontou",
+        "slug": "sontou-001569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001569",
+        "level": 3,
+        "name": {
+          "local": "Sontou",
+          "en": "Sontou",
+          "slug": "sontou-001569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.718",
+      "lon": "2.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001571",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bani Peulh",
+      "en": "Bani Peulh",
+      "slug": "bani-peulh-001571"
+    },
+    "code": {
+      "id": "BJ-V001571",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001569",
+      "level": 3,
+      "name": {
+        "local": "Sontou",
+        "en": "Sontou",
+        "slug": "sontou-001569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001569",
+        "level": 3,
+        "name": {
+          "local": "Sontou",
+          "en": "Sontou",
+          "slug": "sontou-001569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.718",
+      "lon": "2.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001572",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bonrou",
+      "en": "Bonrou",
+      "slug": "bonrou-001572"
+    },
+    "code": {
+      "id": "BJ-V001572",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001569",
+      "level": 3,
+      "name": {
+        "local": "Sontou",
+        "en": "Sontou",
+        "slug": "sontou-001569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001569",
+        "level": 3,
+        "name": {
+          "local": "Sontou",
+          "en": "Sontou",
+          "slug": "sontou-001569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.718",
+      "lon": "2.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001573",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bonrou Gando",
+      "en": "Bonrou Gando",
+      "slug": "bonrou-gando-001573"
+    },
+    "code": {
+      "id": "BJ-V001573",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001569",
+      "level": 3,
+      "name": {
+        "local": "Sontou",
+        "en": "Sontou",
+        "slug": "sontou-001569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001569",
+        "level": 3,
+        "name": {
+          "local": "Sontou",
+          "en": "Sontou",
+          "slug": "sontou-001569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.718",
+      "lon": "2.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001574",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sontou",
+      "en": "Sontou",
+      "slug": "sontou-001574"
+    },
+    "code": {
+      "id": "BJ-V001574",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001569",
+      "level": 3,
+      "name": {
+        "local": "Sontou",
+        "en": "Sontou",
+        "slug": "sontou-001569"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001569",
+        "level": 3,
+        "name": {
+          "local": "Sontou",
+          "en": "Sontou",
+          "slug": "sontou-001569"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.718",
+      "lon": "2.85"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

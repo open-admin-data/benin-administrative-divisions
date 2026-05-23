@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002335",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ahomadegbe",
+    "en": "Ahomadegbe",
+    "slug": "ahomadegbe-002335"
+  },
+  "code": {
+    "id": "BJ-A002335",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0605",
+    "level": 2,
+    "name": {
+      "local": "Lalo",
+      "en": "Lalo",
+      "slug": "lalo-bj0605"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.873",
+    "lon": "1.966"
+  },
+  "metadata": {},
+  "source": {}
+}

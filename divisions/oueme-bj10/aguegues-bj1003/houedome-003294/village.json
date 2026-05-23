@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003295",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbodjedo",
+      "en": "Agbodjedo",
+      "slug": "agbodjedo-003295"
+    },
+    "code": {
+      "id": "BJ-V003295",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003294",
+      "level": 3,
+      "name": {
+        "local": "Houedome",
+        "en": "Houedome",
+        "slug": "houedome-003294"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003294",
+        "level": 3,
+        "name": {
+          "local": "Houedome",
+          "en": "Houedome",
+          "slug": "houedome-003294"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.482",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003296",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aholoukome",
+      "en": "Aholoukome",
+      "slug": "aholoukome-003296"
+    },
+    "code": {
+      "id": "BJ-V003296",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003294",
+      "level": 3,
+      "name": {
+        "local": "Houedome",
+        "en": "Houedome",
+        "slug": "houedome-003294"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003294",
+        "level": 3,
+        "name": {
+          "local": "Houedome",
+          "en": "Houedome",
+          "slug": "houedome-003294"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.482",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003297",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akodji",
+      "en": "Akodji",
+      "slug": "akodji-003297"
+    },
+    "code": {
+      "id": "BJ-V003297",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003294",
+      "level": 3,
+      "name": {
+        "local": "Houedome",
+        "en": "Houedome",
+        "slug": "houedome-003294"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003294",
+        "level": 3,
+        "name": {
+          "local": "Houedome",
+          "en": "Houedome",
+          "slug": "houedome-003294"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.482",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003298",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpoloukome",
+      "en": "Akpoloukome",
+      "slug": "akpoloukome-003298"
+    },
+    "code": {
+      "id": "BJ-V003298",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003294",
+      "level": 3,
+      "name": {
+        "local": "Houedome",
+        "en": "Houedome",
+        "slug": "houedome-003294"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003294",
+        "level": 3,
+        "name": {
+          "local": "Houedome",
+          "en": "Houedome",
+          "slug": "houedome-003294"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.482",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003299",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogodo",
+      "en": "Dogodo",
+      "slug": "dogodo-003299"
+    },
+    "code": {
+      "id": "BJ-V003299",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003294",
+      "level": 3,
+      "name": {
+        "local": "Houedome",
+        "en": "Houedome",
+        "slug": "houedome-003294"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003294",
+        "level": 3,
+        "name": {
+          "local": "Houedome",
+          "en": "Houedome",
+          "slug": "houedome-003294"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.482",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003300",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Somayi",
+      "en": "Somayi",
+      "slug": "somayi-003300"
+    },
+    "code": {
+      "id": "BJ-V003300",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003294",
+      "level": 3,
+      "name": {
+        "local": "Houedome",
+        "en": "Houedome",
+        "slug": "houedome-003294"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003294",
+        "level": 3,
+        "name": {
+          "local": "Houedome",
+          "en": "Houedome",
+          "slug": "houedome-003294"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.482",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003301",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zinviekome",
+      "en": "Zinviekome",
+      "slug": "zinviekome-003301"
+    },
+    "code": {
+      "id": "BJ-V003301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003294",
+      "level": 3,
+      "name": {
+        "local": "Houedome",
+        "en": "Houedome",
+        "slug": "houedome-003294"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003294",
+        "level": 3,
+        "name": {
+          "local": "Houedome",
+          "en": "Houedome",
+          "slug": "houedome-003294"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.482",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

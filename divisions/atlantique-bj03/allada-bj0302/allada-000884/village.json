@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000885",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahito",
+      "en": "Ahito",
+      "slug": "ahito-000885"
+    },
+    "code": {
+      "id": "BJ-V000885",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000886",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alomey",
+      "en": "Alomey",
+      "slug": "alomey-000886"
+    },
+    "code": {
+      "id": "BJ-V000886",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000887",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dagleta",
+      "en": "Dagleta",
+      "slug": "dagleta-000887"
+    },
+    "code": {
+      "id": "BJ-V000887",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000888",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodomey",
+      "en": "Dodomey",
+      "slug": "dodomey-000888"
+    },
+    "code": {
+      "id": "BJ-V000888",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000889",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogoudo",
+      "en": "Dogoudo",
+      "slug": "dogoudo-000889"
+    },
+    "code": {
+      "id": "BJ-V000889",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000890",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Donou",
+      "en": "Donou",
+      "slug": "donou-000890"
+    },
+    "code": {
+      "id": "BJ-V000890",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000891",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegamey",
+      "en": "Gbegamey",
+      "slug": "gbegamey-000891"
+    },
+    "code": {
+      "id": "BJ-V000891",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000892",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbowele",
+      "en": "Gbowele",
+      "slug": "gbowele-000892"
+    },
+    "code": {
+      "id": "BJ-V000892",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000893",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokou Denou",
+      "en": "Sokou Denou",
+      "slug": "sokou-denou-000893"
+    },
+    "code": {
+      "id": "BJ-V000893",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000894",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soyo",
+      "en": "Soyo",
+      "slug": "soyo-000894"
+    },
+    "code": {
+      "id": "BJ-V000894",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000895",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpota",
+      "en": "Tokpota",
+      "slug": "tokpota-000895"
+    },
+    "code": {
+      "id": "BJ-V000895",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000884",
+      "level": 3,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-000884"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000884",
+        "level": 3,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-000884"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

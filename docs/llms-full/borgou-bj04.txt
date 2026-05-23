@@ -1,0 +1,572 @@
+# Borgou — Benin Administrative Divisions
+
+> 8 communes, 43 arrondissements, 269 villages
+> Code: BJ04
+> Coordinates: 9.706, 2.761
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Communes
+
+### Bembereke
+
+Code: BJ0401, Coordinates: 10.243, 2.748
+Arrondissements: 5, Villages: 42
+
+#### Bembereke
+
+Code: BJ-A001343, Coordinates: 10.224, 2.668
+
+Villages:
+- Bembereke Est [BJ-V001344]
+- Bembereke Ouest [BJ-V001345]
+- Gando [BJ-V001346]
+- Guere [BJ-V001347]
+- Kokabo [BJ-V001348]
+- Kossou [BJ-V001349]
+- Pedarou [BJ-V001350]
+- Saore [BJ-V001351]
+- Wanrarou [BJ-V001352]
+
+#### Beroubouay
+
+Code: BJ-A001306, Coordinates: 10.535, 2.726
+
+Villages:
+- Beroubouay Est [BJ-V001307]
+- Beroubouay Ouest [BJ-V001308]
+- Beroubouay Peulh [BJ-V001309]
+- Kabanou [BJ-V001310]
+- Sombouan [BJ-V001311]
+
+#### Bouanri
+
+Code: BJ-A001312, Coordinates: 10.2, 2.867
+
+Villages:
+- Gando Borou [BJ-V001316]
+- Gberou Daba [BJ-V001318]
+- Gourou (bouanri Ii) [BJ-V001314]
+- Guerran Kali (gbekou) [BJ-V001317]
+- Kassarou [BJ-V001319]
+- Maro (bouari I) [BJ-V001313]
+- Sissigourou [BJ-V001320]
+- Songoura (bouanri Iii) [BJ-V001315]
+- Teme [BJ-V001321]
+
+#### Gamia
+
+Code: BJ-A001322, Coordinates: 10.389, 2.724
+
+Villages:
+- Bereke [BJ-V001325]
+- Bouay [BJ-V001323]
+- Bouri [BJ-V001324]
+- Gamia Est [BJ-V001326]
+- Gamia Ouest [BJ-V001327]
+- Ganro [BJ-V001328]
+- Guessou Nord [BJ-V001329]
+- Kpebera [BJ-V001330]
+- Mani Boke [BJ-V001331]
+- Tinhoule [BJ-V001332]
+
+#### Ina
+
+Code: BJ-A001333, Coordinates: 9.964, 2.726
+
+Villages:
+- Gando [BJ-V001334]
+- Goua [BJ-V001335]
+- Guessou Sud [BJ-V001336]
+- Guessou Sud Peulh [BJ-V001337]
+- Ina I [BJ-V001338]
+- Ina Ii [BJ-V001339]
+- Ina Iii [BJ-V001340]
+- Ina Peulh [BJ-V001341]
+- Konou [BJ-V001342]
+
+### Kalale
+
+Code: BJ0402, Coordinates: 10.363, 3.306
+Arrondissements: 6, Villages: 43
+
+#### Basso
+
+Code: BJ-A001354, Coordinates: 10.496, 3.689
+
+Villages:
+- Basso Centre [BJ-V001355]
+- Gawezi [BJ-V001356]
+- Gorogaou [BJ-V001357]
+- Neganzi [BJ-V001358]
+
+#### Bouka
+
+Code: BJ-A001359, Coordinates: 10.215, 3.137
+
+Villages:
+- Bouka [BJ-V001360]
+- Bouka Gando [BJ-V001361]
+- Bouka Peulh [BJ-V001362]
+- Gbassi [BJ-V001363]
+- Gberougbassi [BJ-V001364]
+- Gbessassi Bouka [BJ-V001365]
+- Gnelboukatou [BJ-V001366]
+- Kourei [BJ-V001367]
+- Seregourou [BJ-V001368]
+
+#### Derassi
+
+Code: BJ-A001369, Coordinates: 10.162, 3.262
+
+Villages:
+- Alafiarou Ii [BJ-V001370]
+- Derassi [BJ-V001371]
+- Guiri Gando [BJ-V001372]
+- Kakatenin [BJ-V001373]
+- Mareguita [BJ-V001374]
+- Matchore [BJ-V001375]
+
+#### Dunkassa
+
+Code: BJ-A001376, Coordinates: 10.356, 3.15
+
+Villages:
+- Alafiarou [BJ-V001377]
+- Dangorou [BJ-V001379]
+- Djega I [BJ-V001380]
+- Dunkassa [BJ-V001381]
+- Dunkassa Peulh [BJ-V001382]
+- Gbessakperou [BJ-V001378]
+- Kirikoube [BJ-V001383]
+- Ouenagourou [BJ-V001384]
+
+#### Kalale
+
+Code: BJ-A001392, Coordinates: 10.3, 3.332
+
+Villages:
+- Bessassi [BJ-V001393]
+- Bessassi Gando [BJ-V001394]
+- Danganzi [BJ-V001395]
+- Djega Ii [BJ-V001396]
+- Kalale Centre [BJ-V001397]
+- Kalale Peulh [BJ-V001398]
+- Kidaroukperou [BJ-V001399]
+- Lou [BJ-V001400]
+- Nassikonzi [BJ-V001401]
+- Zambara [BJ-V001402]
+
+#### Peonga
+
+Code: BJ-A001385, Coordinates: 10.34, 3.268
+
+Villages:
+- Angaradebou [BJ-V001386]
+- Bagaria [BJ-V001387]
+- Boa [BJ-V001388]
+- Boa Gando Centre [BJ-V001389]
+- Gando Baka [BJ-V001390]
+- Peonga [BJ-V001391]
+
+### N&#39;Dali
+
+Code: BJ0403, Coordinates: 9.861, 2.718
+Arrondissements: 5, Villages: 19
+
+#### Bori
+
+Code: BJ-A001404, Coordinates: 9.75, 2.434
+
+Villages:
+- Bori [BJ-V001405]
+- Kori [BJ-V001407]
+- Maregourou [BJ-V001406]
+- Sonnoumon [BJ-V001408]
+- Teme [BJ-V001409]
+
+#### Gbegourou
+
+Code: BJ-A001410, Coordinates: 9.684, 2.465
+
+Villages:
+- Alafiarou [BJ-V001411]
+- Binassi [BJ-V001412]
+- Darnon [BJ-V001413]
+- Douroube [BJ-V001414]
+- Gbegourou [BJ-V001415]
+
+#### N&#39;dali
+
+Code: BJ-A001426, Coordinates: 9.862, 2.719
+
+Villages:
+- Banhoun [BJ-V001427]
+- N&#39;dali Peulh [BJ-V001428]
+- Sakarou [BJ-V001429]
+- Suanin [BJ-V001430]
+- Wari [BJ-V001431]
+- Woba Karou [BJ-V001432]
+
+#### Ouenou
+
+Code: BJ-A001416, Coordinates: 9.684, 2.465
+No village data.
+
+#### Sirarou
+
+Code: BJ-A001422, Coordinates: 9.684, 2.465
+
+Villages:
+- Boko [BJ-V001423]
+- Komiguea [BJ-V001424]
+- Sirarou [BJ-V001425]
+
+### Nikki
+
+Code: BJ0404, Coordinates: 9.934, 3.204
+Arrondissements: 7, Villages: 59
+
+#### Biro
+
+Code: BJ-A001434, Coordinates: 9.906, 2.947
+
+Villages:
+- Biro [BJ-V001435]
+- Gnanhoun [BJ-V001436]
+- Ourarou [BJ-V001437]
+- Sonsonre [BJ-V001438]
+- Tebo [BJ-V001439]
+
+#### Gnonkourakali
+
+Code: BJ-A001440, Coordinates: 9.941, 3.218
+
+Villages:
+- Gbari [BJ-V001441]
+- Gnonkourakali [BJ-V001442]
+- Guema [BJ-V001445]
+- Guinrou [BJ-V001443]
+- Guinrou Peulh [BJ-V001444]
+- Soubo [BJ-V001446]
+- Woroumagassarou [BJ-V001447]
+
+#### Nikki
+
+Code: BJ-A001478, Coordinates: 9.936, 3.209
+
+Villages:
+- Bouassi [BJ-V001479]
+- Boukanere [BJ-V001480]
+- Danri [BJ-V001481]
+- Gah Maro Peulh [BJ-V001483]
+- Gan Maro [BJ-V001482]
+- Gori [BJ-V001484]
+- Gourou [BJ-V001485]
+- Kali [BJ-V001486]
+- Kpawolou [BJ-V001487]
+- Maro [BJ-V001488]
+- Monnon [BJ-V001489]
+- Sakabansi [BJ-V001491]
+- Takou [BJ-V001492]
+- Tontarou [BJ-V001493]
+- Tontarou Peulh [BJ-V001494]
+- Wonko [BJ-V001490]
+
+#### Ouenou
+
+Code: BJ-A001448, Coordinates: 9.941, 3.218
+
+Villages:
+- Bouyerou [BJ-V001417]
+- Fombaoui [BJ-V001449]
+- Gothe Centre [BJ-V001450]
+- Lafiarou [BJ-V001452]
+- Oroumon [BJ-V001453]
+- Oroumonsi Peulh [BJ-V001454]
+- Ouenou [BJ-V001418]
+- Ouenou Nikki [BJ-V001451]
+- Ouenou Peulh [BJ-V001419]
+- Sansi [BJ-V001456]
+- Tamarou [BJ-V001420]
+- Tchicandou [BJ-V001455]
+- Wereke [BJ-V001421]
+
+#### Serekale
+
+Code: BJ-A001457, Coordinates: 9.941, 3.218
+
+Villages:
+- Ganrou Bariba [BJ-V001458]
+- Ganrou Peulh [BJ-V001459]
+- Kassakpere [BJ-V001460]
+- Ouenra Peulh [BJ-V001461]
+- Serekale Centre [BJ-V001462]
+- Serewondirou [BJ-V001463]
+
+#### Suya
+
+Code: BJ-A001464, Coordinates: 9.941, 3.218
+
+Villages:
+- Chindaroukpara [BJ-V001465]
+- Daroukpara [BJ-V001466]
+- Ganchon [BJ-V001467]
+- Soumarou [BJ-V001468]
+- Suya [BJ-V001469]
+
+#### Tasso
+
+Code: BJ-A001470, Coordinates: 9.667, 3.233
+
+Villages:
+- Chein [BJ-V001471]
+- Dema [BJ-V001472]
+- Gbabire [BJ-V001473]
+- Gore [BJ-V001474]
+- Kpebourabou [BJ-V001475]
+- Tanakpe [BJ-V001476]
+- Tasso [BJ-V001477]
+
+### Parakou
+
+Code: BJ0405, Coordinates: 9.35, 2.617
+Arrondissements: 3, Villages: 0
+
+#### 1er Arrondissement
+
+Code: BJ-A001496, Coordinates: 9.351, 2.601
+No village data.
+
+#### 2ème Arrondissement
+
+Code: BJ-A001520, Coordinates: 9.351, 2.601
+No village data.
+
+#### 3ème Arrondissement
+
+Code: BJ-A001531, Coordinates: 9.351, 2.601
+No village data.
+
+### Perere
+
+Code: BJ0406, Coordinates: 9.596, 3.016
+Arrondissements: 6, Villages: 35
+
+#### Gninsy
+
+Code: BJ-A001542, Coordinates: 9.613, 3.053
+
+Villages:
+- Boro [BJ-V001543]
+- Diguidirou [BJ-V001544]
+- Diguidirou Peulh [BJ-V001545]
+- Gninsy [BJ-V001546]
+- Gninsy Gando [BJ-V001547]
+- Gninsy Peulh [BJ-V001548]
+- Sandilo [BJ-V001549]
+
+#### Guinagourou
+
+Code: BJ-A001550, Coordinates: 9.566, 2.95
+
+Villages:
+- Alafiarou [BJ-V001551]
+- Bougnakou [BJ-V001552]
+- Gommey [BJ-V001553]
+- Gounkpade [BJ-V001554]
+- Guinagourou [BJ-V001556]
+- Guinagourou Peulh [BJ-V001557]
+- Nassy [BJ-V001558]
+- Sonon [BJ-V001555]
+- Wondou [BJ-V001559]
+
+#### Kpane
+
+Code: BJ-A001560, Coordinates: 9.596, 3.016
+
+Villages:
+- Kpane Bougnerou [BJ-V001561]
+- Kpane Guea [BJ-V001562]
+- Taberou [BJ-V001563]
+
+#### Pebie
+
+Code: BJ-A001564, Coordinates: 9.596, 3.016
+
+Villages:
+- Guinro [BJ-V001565]
+- Kpebie [BJ-V001566]
+- Tchori [BJ-V001567]
+- Won [BJ-V001568]
+
+#### Perere
+
+Code: BJ-A001575, Coordinates: 9.798, 2.991
+
+Villages:
+- Bawera (perere I) [BJ-V001576]
+- Mima Bery (perere Ii) [BJ-V001577]
+- Ourarou [BJ-V001578]
+- Peregourou [BJ-V001579]
+- Perere Peulh [BJ-V001580]
+- Soubado [BJ-V001581]
+- Worokpo [BJ-V001582]
+
+#### Sontou
+
+Code: BJ-A001569, Coordinates: 9.718, 2.85
+
+Villages:
+- Alafiarou [BJ-V001570]
+- Bani Peulh [BJ-V001571]
+- Bonrou [BJ-V001572]
+- Bonrou Gando [BJ-V001573]
+- Sontou [BJ-V001574]
+
+### Sinende
+
+Code: BJ0407, Coordinates: 10.245, 2.36
+Arrondissements: 4, Villages: 35
+
+#### Fo Boure
+
+Code: BJ-A001584, Coordinates: 10.113, 2.402
+
+Villages:
+- Fo Bouko I [BJ-V001585]
+- Fo Boure [BJ-V001587]
+- Fo Boure Peulh [BJ-V001588]
+- Narerou [BJ-V001586]
+- Sakarou [BJ-V001589]
+- Serou [BJ-V001590]
+- Sokka [BJ-V001591]
+- Toume [BJ-V001592]
+
+#### Sereke
+
+Code: BJ-A001593, Coordinates: 10.245, 2.36
+
+Villages:
+- Kparo [BJ-V001594]
+- Sekere Gando [BJ-V001595]
+- Sekere Maro [BJ-V001596]
+- Sekokparou [BJ-V001597]
+- Yarra Bariba [BJ-V001598]
+- Yarra Gando [BJ-V001599]
+- Yarra Kouri [BJ-V001600]
+- Yarra Peulh [BJ-V001601]
+
+#### Sikki
+
+Code: BJ-A001602, Coordinates: 10.18, 2.388
+
+Villages:
+- Goro Bani [BJ-V001603]
+- Sikki Gando [BJ-V001606]
+- Sikki Gourou [BJ-V001604]
+- Sikki I Peulh [BJ-V001607]
+- Sikki Ii [BJ-V001605]
+- Sikki Peulh Ii [BJ-V001608]
+- Wari [BJ-V001609]
+- Wari Gando [BJ-V001610]
+- Wari Peulh [BJ-V001611]
+
+#### Sinende
+
+Code: BJ-A001612, Coordinates: 10.344, 2.382
+
+Villages:
+- Diadia [BJ-V001613]
+- Didi [BJ-V001614]
+- Gnanro Bariba [BJ-V001615]
+- Gnanro Gando [BJ-V001616]
+- Gouropu Kperou [BJ-V001618]
+- Gourou [BJ-V001617]
+- Guessou Bani [BJ-V001619]
+- Kossia [BJ-V001620]
+- Lemanou [BJ-V001621]
+- Sinende Peulh [BJ-V001622]
+
+### Tchaourou
+
+Code: BJ0408, Coordinates: 9.225, 2.548
+Arrondissements: 7, Villages: 36
+
+#### Alafiarou
+
+Code: BJ-A001624, Coordinates: 10.317, 3.233
+
+Villages:
+- Agbassa [BJ-V001625]
+- Alafiarou [BJ-V001626]
+- Koda [BJ-V001627]
+- Koko [BJ-V001628]
+
+#### Beterou
+
+Code: BJ-A001629, Coordinates: 9.202, 2.274
+
+Villages:
+- Banigri [BJ-V001630]
+- Beterou [BJ-V001631]
+- Kpessou [BJ-V001632]
+- Sinahou [BJ-V001633]
+- Wari Maro [BJ-V001634]
+- Yebessi [BJ-V001635]
+
+#### Goro
+
+Code: BJ-A001636, Coordinates: 8.967, 2.5
+
+Villages:
+- Goro I [BJ-V001637]
+- Goro Ii [BJ-V001638]
+- Goro Iii [BJ-V001639]
+
+#### Kika
+
+Code: BJ-A001640, Coordinates: 9.3, 2.267
+
+Villages:
+- Kabo [BJ-V001641]
+- Kika I [BJ-V001642]
+- Kika Ii [BJ-V001643]
+- Kpari [BJ-V001644]
+- Kpassa [BJ-V001646]
+- Monrawonkourou [BJ-V001645]
+- Tandou [BJ-V001647]
+
+#### Sanson
+
+Code: BJ-A001648, Coordinates: 9.267, 2.433
+
+Villages:
+- Barerou [BJ-V001649]
+- Kpassatona [BJ-V001650]
+- Sanson [BJ-V001651]
+- Sebou [BJ-V001652]
+
+#### Tchaourou
+
+Code: BJ-A001660, Coordinates: 8.883, 2.602
+
+Villages:
+- Borone [BJ-V001661]
+- Guinirou [BJ-V001662]
+- Oke Kagba [BJ-V001663]
+- Papane [BJ-V001664]
+- Tchaourou [BJ-V001665]
+- Worogui [BJ-V001666]
+
+#### Tchatchou
+
+Code: BJ-A001653, Coordinates: 9.127, 2.558
+
+Villages:
+- Badekparou [BJ-V001654]
+- Bah Maman Boni [BJ-V001655]
+- Kinnou Kpannou [BJ-V001656]
+- Koubou [BJ-V001657]
+- Tchatchou [BJ-V001658]
+- Tekparou [BJ-V001659]
+

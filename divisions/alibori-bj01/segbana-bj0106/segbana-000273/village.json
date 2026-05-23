@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000274",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbessare Peulh",
+      "en": "Gbessare Peulh",
+      "slug": "gbessare-peulh-000274"
+    },
+    "code": {
+      "id": "BJ-V000274",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000273",
+      "level": 3,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-000273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000273",
+        "level": 3,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-000273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.929",
+      "lon": "3.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000275",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Piami",
+      "en": "Piami",
+      "slug": "piami-000275"
+    },
+    "code": {
+      "id": "BJ-V000275",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000273",
+      "level": 3,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-000273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000273",
+        "level": 3,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-000273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.929",
+      "lon": "3.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000276",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Santimbara",
+      "en": "Santimbara",
+      "slug": "santimbara-000276"
+    },
+    "code": {
+      "id": "BJ-V000276",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000273",
+      "level": 3,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-000273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000273",
+        "level": 3,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-000273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.929",
+      "lon": "3.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000277",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbana I",
+      "en": "Segbana I",
+      "slug": "segbana-i-000277"
+    },
+    "code": {
+      "id": "BJ-V000277",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000273",
+      "level": 3,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-000273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000273",
+        "level": 3,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-000273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.929",
+      "lon": "3.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000278",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbana Ii",
+      "en": "Segbana Ii",
+      "slug": "segbana-ii-000278"
+    },
+    "code": {
+      "id": "BJ-V000278",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000273",
+      "level": 3,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-000273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000273",
+        "level": 3,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-000273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.929",
+      "lon": "3.695"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

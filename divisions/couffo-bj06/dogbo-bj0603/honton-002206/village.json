@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002207",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchanhoue",
+      "en": "Atchanhoue",
+      "slug": "atchanhoue-002207"
+    },
+    "code": {
+      "id": "BJ-V002207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002206",
+      "level": 3,
+      "name": {
+        "local": "Honton",
+        "en": "Honton",
+        "slug": "honton-002206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002206",
+        "level": 3,
+        "name": {
+          "local": "Honton",
+          "en": "Honton",
+          "slug": "honton-002206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002208",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avegodoe",
+      "en": "Avegodoe",
+      "slug": "avegodoe-002208"
+    },
+    "code": {
+      "id": "BJ-V002208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002206",
+      "level": 3,
+      "name": {
+        "local": "Honton",
+        "en": "Honton",
+        "slug": "honton-002206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002206",
+        "level": 3,
+        "name": {
+          "local": "Honton",
+          "en": "Honton",
+          "slug": "honton-002206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002209",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dadohoue",
+      "en": "Dadohoue",
+      "slug": "dadohoue-002209"
+    },
+    "code": {
+      "id": "BJ-V002209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002206",
+      "level": 3,
+      "name": {
+        "local": "Honton",
+        "en": "Honton",
+        "slug": "honton-002206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002206",
+        "level": 3,
+        "name": {
+          "local": "Honton",
+          "en": "Honton",
+          "slug": "honton-002206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002210",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutime",
+      "en": "Koutime",
+      "slug": "koutime-002210"
+    },
+    "code": {
+      "id": "BJ-V002210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002206",
+      "level": 3,
+      "name": {
+        "local": "Honton",
+        "en": "Honton",
+        "slug": "honton-002206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002206",
+        "level": 3,
+        "name": {
+          "local": "Honton",
+          "en": "Honton",
+          "slug": "honton-002206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002211",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoha",
+      "en": "Kpoha",
+      "slug": "kpoha-002211"
+    },
+    "code": {
+      "id": "BJ-V002211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002206",
+      "level": 3,
+      "name": {
+        "local": "Honton",
+        "en": "Honton",
+        "slug": "honton-002206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002206",
+        "level": 3,
+        "name": {
+          "local": "Honton",
+          "en": "Honton",
+          "slug": "honton-002206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002346",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assogbahoue",
+      "en": "Assogbahoue",
+      "slug": "assogbahoue-002346"
+    },
+    "code": {
+      "id": "BJ-V002346",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002345",
+      "level": 3,
+      "name": {
+        "local": "Gnizounme",
+        "en": "Gnizounme",
+        "slug": "gnizounme-002345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002345",
+        "level": 3,
+        "name": {
+          "local": "Gnizounme",
+          "en": "Gnizounme",
+          "slug": "gnizounme-002345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002347",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djibahoun",
+      "en": "Djibahoun",
+      "slug": "djibahoun-002347"
+    },
+    "code": {
+      "id": "BJ-V002347",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002345",
+      "level": 3,
+      "name": {
+        "local": "Gnizounme",
+        "en": "Gnizounme",
+        "slug": "gnizounme-002345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002345",
+        "level": 3,
+        "name": {
+          "local": "Gnizounme",
+          "en": "Gnizounme",
+          "slug": "gnizounme-002345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002348",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnizounme",
+      "en": "Gnizounme",
+      "slug": "gnizounme-002348"
+    },
+    "code": {
+      "id": "BJ-V002348",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002345",
+      "level": 3,
+      "name": {
+        "local": "Gnizounme",
+        "en": "Gnizounme",
+        "slug": "gnizounme-002345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002345",
+        "level": 3,
+        "name": {
+          "local": "Gnizounme",
+          "en": "Gnizounme",
+          "slug": "gnizounme-002345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002349",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hangbannou",
+      "en": "Hangbannou",
+      "slug": "hangbannou-002349"
+    },
+    "code": {
+      "id": "BJ-V002349",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002345",
+      "level": 3,
+      "name": {
+        "local": "Gnizounme",
+        "en": "Gnizounme",
+        "slug": "gnizounme-002345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002345",
+        "level": 3,
+        "name": {
+          "local": "Gnizounme",
+          "en": "Gnizounme",
+          "slug": "gnizounme-002345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002350",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tandji",
+      "en": "Tandji",
+      "slug": "tandji-002350"
+    },
+    "code": {
+      "id": "BJ-V002350",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002345",
+      "level": 3,
+      "name": {
+        "local": "Gnizounme",
+        "en": "Gnizounme",
+        "slug": "gnizounme-002345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002345",
+        "level": 3,
+        "name": {
+          "local": "Gnizounme",
+          "en": "Gnizounme",
+          "slug": "gnizounme-002345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

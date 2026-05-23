@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001561",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpane Bougnerou",
+      "en": "Kpane Bougnerou",
+      "slug": "kpane-bougnerou-001561"
+    },
+    "code": {
+      "id": "BJ-V001561",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001560",
+      "level": 3,
+      "name": {
+        "local": "Kpane",
+        "en": "Kpane",
+        "slug": "kpane-001560"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001560",
+        "level": 3,
+        "name": {
+          "local": "Kpane",
+          "en": "Kpane",
+          "slug": "kpane-001560"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.596",
+      "lon": "3.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001562",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpane Guea",
+      "en": "Kpane Guea",
+      "slug": "kpane-guea-001562"
+    },
+    "code": {
+      "id": "BJ-V001562",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001560",
+      "level": 3,
+      "name": {
+        "local": "Kpane",
+        "en": "Kpane",
+        "slug": "kpane-001560"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001560",
+        "level": 3,
+        "name": {
+          "local": "Kpane",
+          "en": "Kpane",
+          "slug": "kpane-001560"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.596",
+      "lon": "3.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001563",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Taberou",
+      "en": "Taberou",
+      "slug": "taberou-001563"
+    },
+    "code": {
+      "id": "BJ-V001563",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001560",
+      "level": 3,
+      "name": {
+        "local": "Kpane",
+        "en": "Kpane",
+        "slug": "kpane-001560"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001560",
+        "level": 3,
+        "name": {
+          "local": "Kpane",
+          "en": "Kpane",
+          "slug": "kpane-001560"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.596",
+      "lon": "3.016"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

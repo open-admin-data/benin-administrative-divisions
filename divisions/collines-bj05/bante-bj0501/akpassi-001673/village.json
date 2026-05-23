@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001674",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banon",
+      "en": "Banon",
+      "slug": "banon-001674"
+    },
+    "code": {
+      "id": "BJ-V001674",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001673",
+      "level": 3,
+      "name": {
+        "local": "Akpassi",
+        "en": "Akpassi",
+        "slug": "akpassi-001673"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001673",
+        "level": 3,
+        "name": {
+          "local": "Akpassi",
+          "en": "Akpassi",
+          "slug": "akpassi-001673"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.433",
+      "lon": "1.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001675",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illagbo",
+      "en": "Illagbo",
+      "slug": "illagbo-001675"
+    },
+    "code": {
+      "id": "BJ-V001675",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001673",
+      "level": 3,
+      "name": {
+        "local": "Akpassi",
+        "en": "Akpassi",
+        "slug": "akpassi-001673"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001673",
+        "level": 3,
+        "name": {
+          "local": "Akpassi",
+          "en": "Akpassi",
+          "slug": "akpassi-001673"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.433",
+      "lon": "1.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001676",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illare",
+      "en": "Illare",
+      "slug": "illare-001676"
+    },
+    "code": {
+      "id": "BJ-V001676",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001673",
+      "level": 3,
+      "name": {
+        "local": "Akpassi",
+        "en": "Akpassi",
+        "slug": "akpassi-001673"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001673",
+        "level": 3,
+        "name": {
+          "local": "Akpassi",
+          "en": "Akpassi",
+          "slug": "akpassi-001673"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.433",
+      "lon": "1.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001677",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oloto",
+      "en": "Oloto",
+      "slug": "oloto-001677"
+    },
+    "code": {
+      "id": "BJ-V001677",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001673",
+      "level": 3,
+      "name": {
+        "local": "Akpassi",
+        "en": "Akpassi",
+        "slug": "akpassi-001673"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001673",
+        "level": 3,
+        "name": {
+          "local": "Akpassi",
+          "en": "Akpassi",
+          "slug": "akpassi-001673"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.433",
+      "lon": "1.883"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

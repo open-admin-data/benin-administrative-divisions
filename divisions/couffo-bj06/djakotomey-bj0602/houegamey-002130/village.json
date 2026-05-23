@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V002131",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danmakanhoue",
+      "en": "Danmakanhoue",
+      "slug": "danmakanhoue-002131"
+    },
+    "code": {
+      "id": "BJ-V002131",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002132",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djonouhoue",
+      "en": "Djonouhoue",
+      "slug": "djonouhoue-002132"
+    },
+    "code": {
+      "id": "BJ-V002132",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002133",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Edjihoue",
+      "en": "Edjihoue",
+      "slug": "edjihoue-002133"
+    },
+    "code": {
+      "id": "BJ-V002133",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002134",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gama Fode",
+      "en": "Gama Fode",
+      "slug": "gama-fode-002134"
+    },
+    "code": {
+      "id": "BJ-V002134",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002135",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Game Houegbo",
+      "en": "Game Houegbo",
+      "slug": "game-houegbo-002135"
+    },
+    "code": {
+      "id": "BJ-V002135",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002136",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegamey",
+      "en": "Houegamey",
+      "slug": "houegamey-002136"
+    },
+    "code": {
+      "id": "BJ-V002136",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002139",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngba",
+      "en": "Houngba",
+      "slug": "houngba-002139"
+    },
+    "code": {
+      "id": "BJ-V002139",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002137",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kanvihoue",
+      "en": "Kanvihoue",
+      "slug": "kanvihoue-002137"
+    },
+    "code": {
+      "id": "BJ-V002137",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002140",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpeladjamey",
+      "en": "Kpeladjamey",
+      "slug": "kpeladjamey-002140"
+    },
+    "code": {
+      "id": "BJ-V002140",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002141",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tedehoue",
+      "en": "Tedehoue",
+      "slug": "tedehoue-002141"
+    },
+    "code": {
+      "id": "BJ-V002141",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002138",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wanou",
+      "en": "Wanou",
+      "slug": "wanou-002138"
+    },
+    "code": {
+      "id": "BJ-V002138",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002130",
+      "level": 3,
+      "name": {
+        "local": "Houegamey",
+        "en": "Houegamey",
+        "slug": "houegamey-002130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002130",
+        "level": 3,
+        "name": {
+          "local": "Houegamey",
+          "en": "Houegamey",
+          "slug": "houegamey-002130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "BJ-A003418",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Affame",
+      "en": "Affame",
+      "slug": "affame-003418"
+    },
+    "code": {
+      "id": "BJ-A003418",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1006",
+      "level": 2,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-bj1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.824",
+      "lon": "2.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003425",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Atchonsa",
+      "en": "Atchonsa",
+      "slug": "atchonsa-003425"
+    },
+    "code": {
+      "id": "BJ-A003425",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1006",
+      "level": 2,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-bj1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.856",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003443",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Bonou",
+      "en": "Bonou",
+      "slug": "bonou-003443"
+    },
+    "code": {
+      "id": "BJ-A003443",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1006",
+      "level": 2,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-bj1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003431",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dame Wogon",
+      "en": "Dame Wogon",
+      "slug": "dame-wogon-003431"
+    },
+    "code": {
+      "id": "BJ-A003431",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1006",
+      "level": 2,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-bj1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.946",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003437",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Hounvigue",
+      "en": "Hounvigue",
+      "slug": "hounvigue-003437"
+    },
+    "code": {
+      "id": "BJ-A003437",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1006",
+      "level": 2,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-bj1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.806",
+      "lon": "2.469"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

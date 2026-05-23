@@ -1,0 +1,434 @@
+[
+  {
+    "id": "BJ0201",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Boukombe",
+      "en": "Boukombe",
+      "slug": "boukombe-bj0201"
+    },
+    "code": {
+      "id": "BJ0201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 71
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0202",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Kerou",
+      "en": "Kerou",
+      "slug": "kerou-bj0202"
+    },
+    "code": {
+      "id": "BJ0202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 4,
+      "village": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.968",
+      "lon": "2.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0203",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Kobli",
+      "en": "Kobli",
+      "slug": "kobli-bj0203"
+    },
+    "code": {
+      "id": "BJ0203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 4,
+      "village": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.486",
+      "lon": "1.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0204",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Kouande",
+      "en": "Kouande",
+      "slug": "kouande-bj0204"
+    },
+    "code": {
+      "id": "BJ0204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 51
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0205",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Materi",
+      "en": "Materi",
+      "slug": "materi-bj0205"
+    },
+    "code": {
+      "id": "BJ0205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 56
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0206",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Natitingou",
+      "en": "Natitingou",
+      "slug": "natitingou-bj0206"
+    },
+    "code": {
+      "id": "BJ0206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 9,
+      "village": 65
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.307",
+      "lon": "1.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0207",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Pehunco",
+      "en": "Pehunco",
+      "slug": "pehunco-bj0207"
+    },
+    "code": {
+      "id": "BJ0207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 3,
+      "village": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0208",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Tanguieta",
+      "en": "Tanguieta",
+      "slug": "tanguieta-bj0208"
+    },
+    "code": {
+      "id": "BJ0208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 39
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0209",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Toucountouna",
+      "en": "Toucountouna",
+      "slug": "toucountouna-bj0209"
+    },
+    "code": {
+      "id": "BJ0209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 3,
+      "village": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.499",
+      "lon": "1.376"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

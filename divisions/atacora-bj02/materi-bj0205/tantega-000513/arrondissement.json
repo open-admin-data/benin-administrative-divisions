@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000513",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tantega",
+    "en": "Tantega",
+    "slug": "tantega-000513"
+  },
+  "code": {
+    "id": "BJ-A000513",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0205",
+    "level": 2,
+    "name": {
+      "local": "Materi",
+      "en": "Materi",
+      "slug": "materi-bj0205"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.831",
+    "lon": "1.026"
+  },
+  "metadata": {},
+  "source": {}
+}

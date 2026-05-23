@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A003205",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adjarra I",
+      "en": "Adjarra I",
+      "slug": "adjarra-i-003205"
+    },
+    "code": {
+      "id": "BJ-A003205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1001",
+      "level": 2,
+      "name": {
+        "local": "Adjarra",
+        "en": "Adjarra",
+        "slug": "adjarra-bj1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003213",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adjarra Ii",
+      "en": "Adjarra Ii",
+      "slug": "adjarra-ii-003213"
+    },
+    "code": {
+      "id": "BJ-A003213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1001",
+      "level": 2,
+      "name": {
+        "local": "Adjarra",
+        "en": "Adjarra",
+        "slug": "adjarra-bj1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003166",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Aglogbe",
+      "en": "Aglogbe",
+      "slug": "aglogbe-003166"
+    },
+    "code": {
+      "id": "BJ-A003166",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1001",
+      "level": 2,
+      "name": {
+        "local": "Adjarra",
+        "en": "Adjarra",
+        "slug": "adjarra-bj1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003176",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Honvie",
+      "en": "Honvie",
+      "slug": "honvie-003176"
+    },
+    "code": {
+      "id": "BJ-A003176",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1001",
+      "level": 2,
+      "name": {
+        "local": "Adjarra",
+        "en": "Adjarra",
+        "slug": "adjarra-bj1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003186",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Malanhoui",
+      "en": "Malanhoui",
+      "slug": "malanhoui-003186"
+    },
+    "code": {
+      "id": "BJ-A003186",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1001",
+      "level": 2,
+      "name": {
+        "local": "Adjarra",
+        "en": "Adjarra",
+        "slug": "adjarra-bj1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003195",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Mededjonou",
+      "en": "Mededjonou",
+      "slug": "mededjonou-003195"
+    },
+    "code": {
+      "id": "BJ-A003195",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1001",
+      "level": 2,
+      "name": {
+        "local": "Adjarra",
+        "en": "Adjarra",
+        "slug": "adjarra-bj1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

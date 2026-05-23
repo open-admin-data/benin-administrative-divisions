@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001287",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Yokpo",
+    "en": "Yokpo",
+    "slug": "yokpo-001287"
+  },
+  "code": {
+    "id": "BJ-A001287",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0308",
+    "level": 2,
+    "name": {
+      "local": "Ze",
+      "en": "Ze",
+      "slug": "ze-bj0308"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.609",
+    "lon": "2.298"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "BJ0205",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Materi",
+    "en": "Materi",
+    "slug": "materi-bj0205"
+  },
+  "code": {
+    "id": "BJ0205",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ02",
+    "level": 1,
+    "name": {
+      "local": "Atacora",
+      "en": "Atacora",
+      "slug": "atacora-bj02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 6,
+    "village": 56
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.815",
+    "lon": "1.058"
+  },
+  "metadata": {},
+  "source": {}
+}

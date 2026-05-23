@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000267",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbarana",
+      "en": "Gbarana",
+      "slug": "gbarana-000267"
+    },
+    "code": {
+      "id": "BJ-V000267",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000266",
+      "level": 3,
+      "name": {
+        "local": "Sokotindji",
+        "en": "Sokotindji",
+        "slug": "sokotindji-000266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000266",
+        "level": 3,
+        "name": {
+          "local": "Sokotindji",
+          "en": "Sokotindji",
+          "slug": "sokotindji-000266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.849",
+      "lon": "3.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000268",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Morou",
+      "en": "Morou",
+      "slug": "morou-000268"
+    },
+    "code": {
+      "id": "BJ-V000268",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000266",
+      "level": 3,
+      "name": {
+        "local": "Sokotindji",
+        "en": "Sokotindji",
+        "slug": "sokotindji-000266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000266",
+        "level": 3,
+        "name": {
+          "local": "Sokotindji",
+          "en": "Sokotindji",
+          "slug": "sokotindji-000266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.849",
+      "lon": "3.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000269",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Poela",
+      "en": "Poela",
+      "slug": "poela-000269"
+    },
+    "code": {
+      "id": "BJ-V000269",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000266",
+      "level": 3,
+      "name": {
+        "local": "Sokotindji",
+        "en": "Sokotindji",
+        "slug": "sokotindji-000266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000266",
+        "level": 3,
+        "name": {
+          "local": "Sokotindji",
+          "en": "Sokotindji",
+          "slug": "sokotindji-000266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.849",
+      "lon": "3.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000270",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Serebani",
+      "en": "Serebani",
+      "slug": "serebani-000270"
+    },
+    "code": {
+      "id": "BJ-V000270",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000266",
+      "level": 3,
+      "name": {
+        "local": "Sokotindji",
+        "en": "Sokotindji",
+        "slug": "sokotindji-000266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000266",
+        "level": 3,
+        "name": {
+          "local": "Sokotindji",
+          "en": "Sokotindji",
+          "slug": "sokotindji-000266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.849",
+      "lon": "3.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000271",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Serekibe",
+      "en": "Serekibe",
+      "slug": "serekibe-000271"
+    },
+    "code": {
+      "id": "BJ-V000271",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000266",
+      "level": 3,
+      "name": {
+        "local": "Sokotindji",
+        "en": "Sokotindji",
+        "slug": "sokotindji-000266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000266",
+        "level": 3,
+        "name": {
+          "local": "Sokotindji",
+          "en": "Sokotindji",
+          "slug": "sokotindji-000266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.849",
+      "lon": "3.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000272",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokotindji",
+      "en": "Sokotindji",
+      "slug": "sokotindji-000272"
+    },
+    "code": {
+      "id": "BJ-V000272",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000266",
+      "level": 3,
+      "name": {
+        "local": "Sokotindji",
+        "en": "Sokotindji",
+        "slug": "sokotindji-000266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000266",
+        "level": 3,
+        "name": {
+          "local": "Sokotindji",
+          "en": "Sokotindji",
+          "slug": "sokotindji-000266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.849",
+      "lon": "3.428"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

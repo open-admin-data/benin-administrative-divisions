@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001684",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assaba",
+      "en": "Assaba",
+      "slug": "assaba-001684"
+    },
+    "code": {
+      "id": "BJ-V001684",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001683",
+      "level": 3,
+      "name": {
+        "local": "Bobe",
+        "en": "Bobe",
+        "slug": "bobe-001683"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001683",
+        "level": 3,
+        "name": {
+          "local": "Bobe",
+          "en": "Bobe",
+          "slug": "bobe-001683"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.428",
+      "lon": "1.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001685",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bobe",
+      "en": "Bobe",
+      "slug": "bobe-001685"
+    },
+    "code": {
+      "id": "BJ-V001685",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001683",
+      "level": 3,
+      "name": {
+        "local": "Bobe",
+        "en": "Bobe",
+        "slug": "bobe-001683"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001683",
+        "level": 3,
+        "name": {
+          "local": "Bobe",
+          "en": "Bobe",
+          "slug": "bobe-001683"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.428",
+      "lon": "1.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001686",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djagbalo",
+      "en": "Djagbalo",
+      "slug": "djagbalo-001686"
+    },
+    "code": {
+      "id": "BJ-V001686",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001683",
+      "level": 3,
+      "name": {
+        "local": "Bobe",
+        "en": "Bobe",
+        "slug": "bobe-001683"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001683",
+        "level": 3,
+        "name": {
+          "local": "Bobe",
+          "en": "Bobe",
+          "slug": "bobe-001683"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.428",
+      "lon": "1.997"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

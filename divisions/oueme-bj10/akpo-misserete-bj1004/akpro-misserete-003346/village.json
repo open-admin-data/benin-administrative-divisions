@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V003347",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abogome",
+      "en": "Abogome",
+      "slug": "abogome-003347"
+    },
+    "code": {
+      "id": "BJ-V003347",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003348",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpakanme",
+      "en": "Akpakanme",
+      "slug": "akpakanme-003348"
+    },
+    "code": {
+      "id": "BJ-V003348",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003349",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpro Hanzounme",
+      "en": "Akpro Hanzounme",
+      "slug": "akpro-hanzounme-003349"
+    },
+    "code": {
+      "id": "BJ-V003349",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003350",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpro Misserete",
+      "en": "Akpro Misserete",
+      "slug": "akpro-misserete-003350"
+    },
+    "code": {
+      "id": "BJ-V003350",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003351",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Blehouan",
+      "en": "Blehouan",
+      "slug": "blehouan-003351"
+    },
+    "code": {
+      "id": "BJ-V003351",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003352",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danme Lokonon",
+      "en": "Danme Lokonon",
+      "slug": "danme-lokonon-003352"
+    },
+    "code": {
+      "id": "BJ-V003352",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003353",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganmi",
+      "en": "Ganmi",
+      "slug": "ganmi-003353"
+    },
+    "code": {
+      "id": "BJ-V003353",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003354",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedji Adokon",
+      "en": "Gbedji Adokon",
+      "slug": "gbedji-adokon-003354"
+    },
+    "code": {
+      "id": "BJ-V003354",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003355",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouve",
+      "en": "Kouve",
+      "slug": "kouve-003355"
+    },
+    "code": {
+      "id": "BJ-V003355",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003356",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpogon",
+      "en": "Kpogon",
+      "slug": "kpogon-003356"
+    },
+    "code": {
+      "id": "BJ-V003356",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003346",
+      "level": 3,
+      "name": {
+        "local": "Akpro Misserete",
+        "en": "Akpro Misserete",
+        "slug": "akpro-misserete-003346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003346",
+        "level": 3,
+        "name": {
+          "local": "Akpro Misserete",
+          "en": "Akpro Misserete",
+          "slug": "akpro-misserete-003346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

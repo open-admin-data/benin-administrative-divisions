@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000096",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boro",
+      "en": "Boro",
+      "slug": "boro-000096"
+    },
+    "code": {
+      "id": "BJ-V000096",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000095",
+      "level": 3,
+      "name": {
+        "local": "Gounarou",
+        "en": "Gounarou",
+        "slug": "gounarou-000095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000095",
+        "level": 3,
+        "name": {
+          "local": "Gounarou",
+          "en": "Gounarou",
+          "slug": "gounarou-000095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.872",
+      "lon": "2.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000097",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Borodarou",
+      "en": "Borodarou",
+      "slug": "borodarou-000097"
+    },
+    "code": {
+      "id": "BJ-V000097",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000095",
+      "level": 3,
+      "name": {
+        "local": "Gounarou",
+        "en": "Gounarou",
+        "slug": "gounarou-000095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000095",
+        "level": 3,
+        "name": {
+          "local": "Gounarou",
+          "en": "Gounarou",
+          "slug": "gounarou-000095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.872",
+      "lon": "2.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000098",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diguisson",
+      "en": "Diguisson",
+      "slug": "diguisson-000098"
+    },
+    "code": {
+      "id": "BJ-V000098",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000095",
+      "level": 3,
+      "name": {
+        "local": "Gounarou",
+        "en": "Gounarou",
+        "slug": "gounarou-000095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000095",
+        "level": 3,
+        "name": {
+          "local": "Gounarou",
+          "en": "Gounarou",
+          "slug": "gounarou-000095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.872",
+      "lon": "2.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000099",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gounarou",
+      "en": "Gounarou",
+      "slug": "gounarou-000099"
+    },
+    "code": {
+      "id": "BJ-V000099",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000095",
+      "level": 3,
+      "name": {
+        "local": "Gounarou",
+        "en": "Gounarou",
+        "slug": "gounarou-000095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000095",
+        "level": 3,
+        "name": {
+          "local": "Gounarou",
+          "en": "Gounarou",
+          "slug": "gounarou-000095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.872",
+      "lon": "2.845"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

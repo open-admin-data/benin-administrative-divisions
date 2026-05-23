@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003904",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alomakanme",
+      "en": "Alomakanme",
+      "slug": "alomakanme-003904"
+    },
+    "code": {
+      "id": "BJ-V003904",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003903",
+      "level": 3,
+      "name": {
+        "local": "Detohou",
+        "en": "Detohou",
+        "slug": "detohou-003903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003903",
+        "level": 3,
+        "name": {
+          "local": "Detohou",
+          "en": "Detohou",
+          "slug": "detohou-003903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.194",
+      "lon": "1.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003905",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Detohou",
+      "en": "Detohou",
+      "slug": "detohou-003905"
+    },
+    "code": {
+      "id": "BJ-V003905",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003903",
+      "level": 3,
+      "name": {
+        "local": "Detohou",
+        "en": "Detohou",
+        "slug": "detohou-003903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003903",
+        "level": 3,
+        "name": {
+          "local": "Detohou",
+          "en": "Detohou",
+          "slug": "detohou-003903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.194",
+      "lon": "1.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003906",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gueguezogon",
+      "en": "Gueguezogon",
+      "slug": "gueguezogon-003906"
+    },
+    "code": {
+      "id": "BJ-V003906",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003903",
+      "level": 3,
+      "name": {
+        "local": "Detohou",
+        "en": "Detohou",
+        "slug": "detohou-003903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003903",
+        "level": 3,
+        "name": {
+          "local": "Detohou",
+          "en": "Detohou",
+          "slug": "detohou-003903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.194",
+      "lon": "1.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003907",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kodji Daho",
+      "en": "Kodji Daho",
+      "slug": "kodji-daho-003907"
+    },
+    "code": {
+      "id": "BJ-V003907",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003903",
+      "level": 3,
+      "name": {
+        "local": "Detohou",
+        "en": "Detohou",
+        "slug": "detohou-003903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003903",
+        "level": 3,
+        "name": {
+          "local": "Detohou",
+          "en": "Detohou",
+          "slug": "detohou-003903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.194",
+      "lon": "1.975"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

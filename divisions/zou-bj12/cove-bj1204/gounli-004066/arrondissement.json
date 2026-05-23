@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004066",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Gounli",
+    "en": "Gounli",
+    "slug": "gounli-004066"
+  },
+  "code": {
+    "id": "BJ-A004066",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1204",
+    "level": 2,
+    "name": {
+      "local": "Cove",
+      "en": "Cove",
+      "slug": "cove-bj1204"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.219",
+    "lon": "2.339"
+  },
+  "metadata": {},
+  "source": {}
+}

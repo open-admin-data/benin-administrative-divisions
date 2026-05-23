@@ -1,0 +1,821 @@
+[
+  {
+    "id": "BJ-V001184",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Anavie",
+      "en": "Anavie",
+      "slug": "anavie-001184"
+    },
+    "code": {
+      "id": "BJ-V001184",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001185",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dohinonko",
+      "en": "Dohinonko",
+      "slug": "dohinonko-001185"
+    },
+    "code": {
+      "id": "BJ-V001185",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001186",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dokanme",
+      "en": "Dokanme",
+      "slug": "dokanme-001186"
+    },
+    "code": {
+      "id": "BJ-V001186",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001187",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegoudo",
+      "en": "Gbegoudo",
+      "slug": "gbegoudo-001187"
+    },
+    "code": {
+      "id": "BJ-V001187",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001188",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbetaga",
+      "en": "Gbetaga",
+      "slug": "gbetaga-001188"
+    },
+    "code": {
+      "id": "BJ-V001188",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001189",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbohoue",
+      "en": "Gbohoue",
+      "slug": "gbohoue-001189"
+    },
+    "code": {
+      "id": "BJ-V001189",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001190",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedaga",
+      "en": "Houedaga",
+      "slug": "houedaga-001190"
+    },
+    "code": {
+      "id": "BJ-V001190",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001191",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokossa",
+      "en": "Lokossa",
+      "slug": "lokossa-001191"
+    },
+    "code": {
+      "id": "BJ-V001191",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001192",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sogbe",
+      "en": "Sogbe",
+      "slug": "sogbe-001192"
+    },
+    "code": {
+      "id": "BJ-V001192",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001193",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soklogbo",
+      "en": "Soklogbo",
+      "slug": "soklogbo-001193"
+    },
+    "code": {
+      "id": "BJ-V001193",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001194",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tori Cada",
+      "en": "Tori Cada",
+      "slug": "tori-cada-001194"
+    },
+    "code": {
+      "id": "BJ-V001194",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001195",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zebe",
+      "en": "Zebe",
+      "slug": "zebe-001195"
+    },
+    "code": {
+      "id": "BJ-V001195",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001196",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungoudo",
+      "en": "Zoungoudo",
+      "slug": "zoungoudo-001196"
+    },
+    "code": {
+      "id": "BJ-V001196",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001183",
+      "level": 3,
+      "name": {
+        "local": "Tori Cada",
+        "en": "Tori Cada",
+        "slug": "tori-cada-001183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001183",
+        "level": 3,
+        "name": {
+          "local": "Tori Cada",
+          "en": "Tori Cada",
+          "slug": "tori-cada-001183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

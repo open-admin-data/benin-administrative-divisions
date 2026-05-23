@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003652",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kpoulou",
+    "en": "Kpoulou",
+    "slug": "kpoulou-003652"
+  },
+  "code": {
+    "id": "BJ-A003652",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1101",
+    "level": 2,
+    "name": {
+      "local": "Adja-Ouere",
+      "en": "Adja-Ouere",
+      "slug": "adja-ouere-bj1101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.997",
+    "lon": "2.538"
+  },
+  "metadata": {},
+  "source": {}
+}

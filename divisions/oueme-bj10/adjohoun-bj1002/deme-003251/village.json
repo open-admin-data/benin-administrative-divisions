@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003255",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahlan",
+      "en": "Ahlan",
+      "slug": "ahlan-003255"
+    },
+    "code": {
+      "id": "BJ-V003255",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003251",
+      "level": 3,
+      "name": {
+        "local": "Deme",
+        "en": "Deme",
+        "slug": "deme-003251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003251",
+        "level": 3,
+        "name": {
+          "local": "Deme",
+          "en": "Deme",
+          "slug": "deme-003251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003252",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Deme",
+      "en": "Deme",
+      "slug": "deme-003252"
+    },
+    "code": {
+      "id": "BJ-V003252",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003251",
+      "level": 3,
+      "name": {
+        "local": "Deme",
+        "en": "Deme",
+        "slug": "deme-003251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003251",
+        "level": 3,
+        "name": {
+          "local": "Deme",
+          "en": "Deme",
+          "slug": "deme-003251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003253",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fanvi",
+      "en": "Fanvi",
+      "slug": "fanvi-003253"
+    },
+    "code": {
+      "id": "BJ-V003253",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003251",
+      "level": 3,
+      "name": {
+        "local": "Deme",
+        "en": "Deme",
+        "slug": "deme-003251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003251",
+        "level": 3,
+        "name": {
+          "local": "Deme",
+          "en": "Deme",
+          "slug": "deme-003251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003254",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gla",
+      "en": "Gla",
+      "slug": "gla-003254"
+    },
+    "code": {
+      "id": "BJ-V003254",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003251",
+      "level": 3,
+      "name": {
+        "local": "Deme",
+        "en": "Deme",
+        "slug": "deme-003251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003251",
+        "level": 3,
+        "name": {
+          "local": "Deme",
+          "en": "Deme",
+          "slug": "deme-003251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

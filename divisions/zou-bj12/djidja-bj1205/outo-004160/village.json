@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004161",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aklime",
+      "en": "Aklime",
+      "slug": "aklime-004161"
+    },
+    "code": {
+      "id": "BJ-V004161",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004160",
+      "level": 3,
+      "name": {
+        "local": "Outo",
+        "en": "Outo",
+        "slug": "outo-004160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004160",
+        "level": 3,
+        "name": {
+          "local": "Outo",
+          "en": "Outo",
+          "slug": "outo-004160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004162",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amontika",
+      "en": "Amontika",
+      "slug": "amontika-004162"
+    },
+    "code": {
+      "id": "BJ-V004162",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004160",
+      "level": 3,
+      "name": {
+        "local": "Outo",
+        "en": "Outo",
+        "slug": "outo-004160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004160",
+        "level": 3,
+        "name": {
+          "local": "Outo",
+          "en": "Outo",
+          "slug": "outo-004160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004163",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Chie",
+      "en": "Chie",
+      "slug": "chie-004163"
+    },
+    "code": {
+      "id": "BJ-V004163",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004160",
+      "level": 3,
+      "name": {
+        "local": "Outo",
+        "en": "Outo",
+        "slug": "outo-004160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004160",
+        "level": 3,
+        "name": {
+          "local": "Outo",
+          "en": "Outo",
+          "slug": "outo-004160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004164",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokoroko",
+      "en": "Kokoroko",
+      "slug": "kokoroko-004164"
+    },
+    "code": {
+      "id": "BJ-V004164",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004160",
+      "level": 3,
+      "name": {
+        "local": "Outo",
+        "en": "Outo",
+        "slug": "outo-004160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004160",
+        "level": 3,
+        "name": {
+          "local": "Outo",
+          "en": "Outo",
+          "slug": "outo-004160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004165",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Outo",
+      "en": "Outo",
+      "slug": "outo-004165"
+    },
+    "code": {
+      "id": "BJ-V004165",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004160",
+      "level": 3,
+      "name": {
+        "local": "Outo",
+        "en": "Outo",
+        "slug": "outo-004160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004160",
+        "level": 3,
+        "name": {
+          "local": "Outo",
+          "en": "Outo",
+          "slug": "outo-004160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004166",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vevi",
+      "en": "Vevi",
+      "slug": "vevi-004166"
+    },
+    "code": {
+      "id": "BJ-V004166",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004160",
+      "level": 3,
+      "name": {
+        "local": "Outo",
+        "en": "Outo",
+        "slug": "outo-004160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004160",
+        "level": 3,
+        "name": {
+          "local": "Outo",
+          "en": "Outo",
+          "slug": "outo-004160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

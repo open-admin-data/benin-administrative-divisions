@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002303",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbago",
+      "en": "Agbago",
+      "slug": "agbago-002303"
+    },
+    "code": {
+      "id": "BJ-V002303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002302",
+      "level": 3,
+      "name": {
+        "local": "Tchikpe",
+        "en": "Tchikpe",
+        "slug": "tchikpe-002302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002302",
+        "level": 3,
+        "name": {
+          "local": "Tchikpe",
+          "en": "Tchikpe",
+          "slug": "tchikpe-002302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002304",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akouegbadja",
+      "en": "Akouegbadja",
+      "slug": "akouegbadja-002304"
+    },
+    "code": {
+      "id": "BJ-V002304",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002302",
+      "level": 3,
+      "name": {
+        "local": "Tchikpe",
+        "en": "Tchikpe",
+        "slug": "tchikpe-002302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002302",
+        "level": 3,
+        "name": {
+          "local": "Tchikpe",
+          "en": "Tchikpe",
+          "slug": "tchikpe-002302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002305",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnantchime",
+      "en": "Gnantchime",
+      "slug": "gnantchime-002305"
+    },
+    "code": {
+      "id": "BJ-V002305",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002302",
+      "level": 3,
+      "name": {
+        "local": "Tchikpe",
+        "en": "Tchikpe",
+        "slug": "tchikpe-002302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002302",
+        "level": 3,
+        "name": {
+          "local": "Tchikpe",
+          "en": "Tchikpe",
+          "slug": "tchikpe-002302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002306",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpassa",
+      "en": "Kpakpassa",
+      "slug": "kpakpassa-002306"
+    },
+    "code": {
+      "id": "BJ-V002306",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002302",
+      "level": 3,
+      "name": {
+        "local": "Tchikpe",
+        "en": "Tchikpe",
+        "slug": "tchikpe-002302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002302",
+        "level": 3,
+        "name": {
+          "local": "Tchikpe",
+          "en": "Tchikpe",
+          "slug": "tchikpe-002302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002307",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokpame",
+      "en": "Sokpame",
+      "slug": "sokpame-002307"
+    },
+    "code": {
+      "id": "BJ-V002307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002302",
+      "level": 3,
+      "name": {
+        "local": "Tchikpe",
+        "en": "Tchikpe",
+        "slug": "tchikpe-002302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002302",
+        "level": 3,
+        "name": {
+          "local": "Tchikpe",
+          "en": "Tchikpe",
+          "slug": "tchikpe-002302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002309",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchikpe Centre",
+      "en": "Tchikpe Centre",
+      "slug": "tchikpe-centre-002309"
+    },
+    "code": {
+      "id": "BJ-V002309",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002302",
+      "level": 3,
+      "name": {
+        "local": "Tchikpe",
+        "en": "Tchikpe",
+        "slug": "tchikpe-002302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002302",
+        "level": 3,
+        "name": {
+          "local": "Tchikpe",
+          "en": "Tchikpe",
+          "slug": "tchikpe-002302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002308",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounzonkanme",
+      "en": "Zounzonkanme",
+      "slug": "zounzonkanme-002308"
+    },
+    "code": {
+      "id": "BJ-V002308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002302",
+      "level": 3,
+      "name": {
+        "local": "Tchikpe",
+        "en": "Tchikpe",
+        "slug": "tchikpe-002302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002302",
+        "level": 3,
+        "name": {
+          "local": "Tchikpe",
+          "en": "Tchikpe",
+          "slug": "tchikpe-002302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

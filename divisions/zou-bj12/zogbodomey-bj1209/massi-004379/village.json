@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V004380",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlagba Denou",
+      "en": "Hlagba Denou",
+      "slug": "hlagba-denou-004380"
+    },
+    "code": {
+      "id": "BJ-V004380",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004379",
+      "level": 3,
+      "name": {
+        "local": "Massi",
+        "en": "Massi",
+        "slug": "massi-004379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004379",
+        "level": 3,
+        "name": {
+          "local": "Massi",
+          "en": "Massi",
+          "slug": "massi-004379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.917",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004383",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlagba Zakpo",
+      "en": "Hlagba Zakpo",
+      "slug": "hlagba-zakpo-004383"
+    },
+    "code": {
+      "id": "BJ-V004383",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004379",
+      "level": 3,
+      "name": {
+        "local": "Massi",
+        "en": "Massi",
+        "slug": "massi-004379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004379",
+        "level": 3,
+        "name": {
+          "local": "Massi",
+          "en": "Massi",
+          "slug": "massi-004379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.917",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004382",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlagbawassa",
+      "en": "Hlagbawassa",
+      "slug": "hlagbawassa-004382"
+    },
+    "code": {
+      "id": "BJ-V004382",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004379",
+      "level": 3,
+      "name": {
+        "local": "Massi",
+        "en": "Massi",
+        "slug": "massi-004379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004379",
+        "level": 3,
+        "name": {
+          "local": "Massi",
+          "en": "Massi",
+          "slug": "massi-004379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.917",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004384",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hon",
+      "en": "Hon",
+      "slug": "hon-004384"
+    },
+    "code": {
+      "id": "BJ-V004384",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004379",
+      "level": 3,
+      "name": {
+        "local": "Massi",
+        "en": "Massi",
+        "slug": "massi-004379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004379",
+        "level": 3,
+        "name": {
+          "local": "Massi",
+          "en": "Massi",
+          "slug": "massi-004379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.917",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004381",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lonme",
+      "en": "Lonme",
+      "slug": "lonme-004381"
+    },
+    "code": {
+      "id": "BJ-V004381",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004379",
+      "level": 3,
+      "name": {
+        "local": "Massi",
+        "en": "Massi",
+        "slug": "massi-004379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004379",
+        "level": 3,
+        "name": {
+          "local": "Massi",
+          "en": "Massi",
+          "slug": "massi-004379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.917",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004386",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Massi Centre",
+      "en": "Massi Centre",
+      "slug": "massi-centre-004386"
+    },
+    "code": {
+      "id": "BJ-V004386",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004379",
+      "level": 3,
+      "name": {
+        "local": "Massi",
+        "en": "Massi",
+        "slug": "massi-004379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004379",
+        "level": 3,
+        "name": {
+          "local": "Massi",
+          "en": "Massi",
+          "slug": "massi-004379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.917",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004385",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zalime",
+      "en": "Zalime",
+      "slug": "zalime-004385"
+    },
+    "code": {
+      "id": "BJ-V004385",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004379",
+      "level": 3,
+      "name": {
+        "local": "Massi",
+        "en": "Massi",
+        "slug": "massi-004379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004379",
+        "level": 3,
+        "name": {
+          "local": "Massi",
+          "en": "Massi",
+          "slug": "massi-004379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.917",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

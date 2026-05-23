@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V004216",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahicon",
+      "en": "Ahicon",
+      "slug": "ahicon-004216"
+    },
+    "code": {
+      "id": "BJ-V004216",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004217",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akante Zaloko",
+      "en": "Akante Zaloko",
+      "slug": "akante-zaloko-004217"
+    },
+    "code": {
+      "id": "BJ-V004217",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004218",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akante Zoungo",
+      "en": "Akante Zoungo",
+      "slug": "akante-zoungo-004218"
+    },
+    "code": {
+      "id": "BJ-V004218",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004219",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganhounme",
+      "en": "Ganhounme",
+      "slug": "ganhounme-004219"
+    },
+    "code": {
+      "id": "BJ-V004219",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004220",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Holli",
+      "en": "Holli",
+      "slug": "holli-004220"
+    },
+    "code": {
+      "id": "BJ-V004220",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004221",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Monzoungoudo",
+      "en": "Monzoungoudo",
+      "slug": "monzoungoudo-004221"
+    },
+    "code": {
+      "id": "BJ-V004221",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004222",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouokon Ahlan",
+      "en": "Ouokon Ahlan",
+      "slug": "ouokon-ahlan-004222"
+    },
+    "code": {
+      "id": "BJ-V004222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004223",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouokon Zoungome",
+      "en": "Ouokon Zoungome",
+      "slug": "ouokon-zoungome-004223"
+    },
+    "code": {
+      "id": "BJ-V004223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004215",
+      "level": 3,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-004215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004215",
+        "level": 3,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-004215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

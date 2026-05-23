@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002927",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avegame",
+      "en": "Avegame",
+      "slug": "avegame-002927"
+    },
+    "code": {
+      "id": "BJ-V002927",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002928",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djekian",
+      "en": "Djekian",
+      "slug": "djekian-002928"
+    },
+    "code": {
+      "id": "BJ-V002928",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002929",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fandinwin",
+      "en": "Fandinwin",
+      "slug": "fandinwin-002929"
+    },
+    "code": {
+      "id": "BJ-V002929",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002930",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lonfin",
+      "en": "Lonfin",
+      "slug": "lonfin-002930"
+    },
+    "code": {
+      "id": "BJ-V002930",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002931",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchantchankpo",
+      "en": "Tchantchankpo",
+      "slug": "tchantchankpo-002931"
+    },
+    "code": {
+      "id": "BJ-V002931",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002932",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tekozouin",
+      "en": "Tekozouin",
+      "slug": "tekozouin-002932"
+    },
+    "code": {
+      "id": "BJ-V002932",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002933",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohoueta",
+      "en": "Tohoueta",
+      "slug": "tohoueta-002933"
+    },
+    "code": {
+      "id": "BJ-V002933",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002934",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yegodoe",
+      "en": "Yegodoe",
+      "slug": "yegodoe-002934"
+    },
+    "code": {
+      "id": "BJ-V002934",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002926",
+      "level": 3,
+      "name": {
+        "local": "Yegodoe",
+        "en": "Yegodoe",
+        "slug": "yegodoe-002926"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002926",
+        "level": 3,
+        "name": {
+          "local": "Yegodoe",
+          "en": "Yegodoe",
+          "slug": "yegodoe-002926"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

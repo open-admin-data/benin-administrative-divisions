@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V001594",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kparo",
+      "en": "Kparo",
+      "slug": "kparo-001594"
+    },
+    "code": {
+      "id": "BJ-V001594",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001595",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekere Gando",
+      "en": "Sekere Gando",
+      "slug": "sekere-gando-001595"
+    },
+    "code": {
+      "id": "BJ-V001595",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001596",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekere Maro",
+      "en": "Sekere Maro",
+      "slug": "sekere-maro-001596"
+    },
+    "code": {
+      "id": "BJ-V001596",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001597",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekokparou",
+      "en": "Sekokparou",
+      "slug": "sekokparou-001597"
+    },
+    "code": {
+      "id": "BJ-V001597",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001598",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yarra Bariba",
+      "en": "Yarra Bariba",
+      "slug": "yarra-bariba-001598"
+    },
+    "code": {
+      "id": "BJ-V001598",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001599",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yarra Gando",
+      "en": "Yarra Gando",
+      "slug": "yarra-gando-001599"
+    },
+    "code": {
+      "id": "BJ-V001599",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001600",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yarra Kouri",
+      "en": "Yarra Kouri",
+      "slug": "yarra-kouri-001600"
+    },
+    "code": {
+      "id": "BJ-V001600",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001601",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yarra Peulh",
+      "en": "Yarra Peulh",
+      "slug": "yarra-peulh-001601"
+    },
+    "code": {
+      "id": "BJ-V001601",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001593",
+      "level": 3,
+      "name": {
+        "local": "Sereke",
+        "en": "Sereke",
+        "slug": "sereke-001593"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001593",
+        "level": 3,
+        "name": {
+          "local": "Sereke",
+          "en": "Sereke",
+          "slug": "sereke-001593"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

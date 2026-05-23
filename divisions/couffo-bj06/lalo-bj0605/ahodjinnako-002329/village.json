@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002330",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adonou",
+      "en": "Adonou",
+      "slug": "adonou-002330"
+    },
+    "code": {
+      "id": "BJ-V002330",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002329",
+      "level": 3,
+      "name": {
+        "local": "Ahodjinnako",
+        "en": "Ahodjinnako",
+        "slug": "ahodjinnako-002329"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002329",
+        "level": 3,
+        "name": {
+          "local": "Ahodjinnako",
+          "en": "Ahodjinnako",
+          "slug": "ahodjinnako-002329"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002331",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahodjinnako",
+      "en": "Ahodjinnako",
+      "slug": "ahodjinnako-002331"
+    },
+    "code": {
+      "id": "BJ-V002331",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002329",
+      "level": 3,
+      "name": {
+        "local": "Ahodjinnako",
+        "en": "Ahodjinnako",
+        "slug": "ahodjinnako-002329"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002329",
+        "level": 3,
+        "name": {
+          "local": "Ahodjinnako",
+          "en": "Ahodjinnako",
+          "slug": "ahodjinnako-002329"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002332",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogoedeta",
+      "en": "Dogoedeta",
+      "slug": "dogoedeta-002332"
+    },
+    "code": {
+      "id": "BJ-V002332",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002329",
+      "level": 3,
+      "name": {
+        "local": "Ahodjinnako",
+        "en": "Ahodjinnako",
+        "slug": "ahodjinnako-002329"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002329",
+        "level": 3,
+        "name": {
+          "local": "Ahodjinnako",
+          "en": "Ahodjinnako",
+          "slug": "ahodjinnako-002329"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002333",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Helli",
+      "en": "Helli",
+      "slug": "helli-002333"
+    },
+    "code": {
+      "id": "BJ-V002333",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002329",
+      "level": 3,
+      "name": {
+        "local": "Ahodjinnako",
+        "en": "Ahodjinnako",
+        "slug": "ahodjinnako-002329"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002329",
+        "level": 3,
+        "name": {
+          "local": "Ahodjinnako",
+          "en": "Ahodjinnako",
+          "slug": "ahodjinnako-002329"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002334",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokoli",
+      "en": "Lokoli",
+      "slug": "lokoli-002334"
+    },
+    "code": {
+      "id": "BJ-V002334",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002329",
+      "level": 3,
+      "name": {
+        "local": "Ahodjinnako",
+        "en": "Ahodjinnako",
+        "slug": "ahodjinnako-002329"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002329",
+        "level": 3,
+        "name": {
+          "local": "Ahodjinnako",
+          "en": "Ahodjinnako",
+          "slug": "ahodjinnako-002329"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

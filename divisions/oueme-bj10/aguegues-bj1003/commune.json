@@ -1,0 +1,48 @@
+{
+  "id": "BJ1003",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Aguegues",
+    "en": "Aguegues",
+    "slug": "aguegues-bj1003"
+  },
+  "code": {
+    "id": "BJ1003",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ10",
+    "level": 1,
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-bj10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 3,
+    "village": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.476",
+    "lon": "2.54"
+  },
+  "metadata": {},
+  "source": {}
+}

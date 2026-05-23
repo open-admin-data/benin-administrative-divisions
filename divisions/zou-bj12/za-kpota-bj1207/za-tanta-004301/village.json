@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V004302",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adikogon",
+      "en": "Adikogon",
+      "slug": "adikogon-004302"
+    },
+    "code": {
+      "id": "BJ-V004302",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004303",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbakou",
+      "en": "Agbakou",
+      "slug": "agbakou-004303"
+    },
+    "code": {
+      "id": "BJ-V004303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004304",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agondokpoe",
+      "en": "Agondokpoe",
+      "slug": "agondokpoe-004304"
+    },
+    "code": {
+      "id": "BJ-V004304",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004305",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonkanme",
+      "en": "Agonkanme",
+      "slug": "agonkanme-004305"
+    },
+    "code": {
+      "id": "BJ-V004305",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004306",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aligoudo",
+      "en": "Aligoudo",
+      "slug": "aligoudo-004306"
+    },
+    "code": {
+      "id": "BJ-V004306",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004307",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doutin",
+      "en": "Doutin",
+      "slug": "doutin-004307"
+    },
+    "code": {
+      "id": "BJ-V004307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004308",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sohoungo",
+      "en": "Sohoungo",
+      "slug": "sohoungo-004308"
+    },
+    "code": {
+      "id": "BJ-V004308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004309",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanta",
+      "en": "Tanta",
+      "slug": "tanta-004309"
+    },
+    "code": {
+      "id": "BJ-V004309",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004310",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Za Aga",
+      "en": "Za Aga",
+      "slug": "za-aga-004310"
+    },
+    "code": {
+      "id": "BJ-V004310",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004301",
+      "level": 3,
+      "name": {
+        "local": "Za Tanta",
+        "en": "Za Tanta",
+        "slug": "za-tanta-004301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004301",
+        "level": 3,
+        "name": {
+          "local": "Za Tanta",
+          "en": "Za Tanta",
+          "slug": "za-tanta-004301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.265",
+      "lon": "2.163"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

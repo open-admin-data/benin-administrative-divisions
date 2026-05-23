@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000256",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Lougou",
+    "en": "Lougou",
+    "slug": "lougou-000256"
+  },
+  "code": {
+    "id": "BJ-A000256",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0106",
+    "level": 2,
+    "name": {
+      "local": "Segbana",
+      "en": "Segbana",
+      "slug": "segbana-bj0106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.65",
+    "lon": "2.533"
+  },
+  "metadata": {},
+  "source": {}
+}

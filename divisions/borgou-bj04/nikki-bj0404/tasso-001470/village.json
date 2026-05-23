@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001471",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Chein",
+      "en": "Chein",
+      "slug": "chein-001471"
+    },
+    "code": {
+      "id": "BJ-V001471",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001470",
+      "level": 3,
+      "name": {
+        "local": "Tasso",
+        "en": "Tasso",
+        "slug": "tasso-001470"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001470",
+        "level": 3,
+        "name": {
+          "local": "Tasso",
+          "en": "Tasso",
+          "slug": "tasso-001470"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001472",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dema",
+      "en": "Dema",
+      "slug": "dema-001472"
+    },
+    "code": {
+      "id": "BJ-V001472",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001470",
+      "level": 3,
+      "name": {
+        "local": "Tasso",
+        "en": "Tasso",
+        "slug": "tasso-001470"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001470",
+        "level": 3,
+        "name": {
+          "local": "Tasso",
+          "en": "Tasso",
+          "slug": "tasso-001470"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001473",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbabire",
+      "en": "Gbabire",
+      "slug": "gbabire-001473"
+    },
+    "code": {
+      "id": "BJ-V001473",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001470",
+      "level": 3,
+      "name": {
+        "local": "Tasso",
+        "en": "Tasso",
+        "slug": "tasso-001470"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001470",
+        "level": 3,
+        "name": {
+          "local": "Tasso",
+          "en": "Tasso",
+          "slug": "tasso-001470"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001474",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gore",
+      "en": "Gore",
+      "slug": "gore-001474"
+    },
+    "code": {
+      "id": "BJ-V001474",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001470",
+      "level": 3,
+      "name": {
+        "local": "Tasso",
+        "en": "Tasso",
+        "slug": "tasso-001470"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001470",
+        "level": 3,
+        "name": {
+          "local": "Tasso",
+          "en": "Tasso",
+          "slug": "tasso-001470"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001475",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpebourabou",
+      "en": "Kpebourabou",
+      "slug": "kpebourabou-001475"
+    },
+    "code": {
+      "id": "BJ-V001475",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001470",
+      "level": 3,
+      "name": {
+        "local": "Tasso",
+        "en": "Tasso",
+        "slug": "tasso-001470"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001470",
+        "level": 3,
+        "name": {
+          "local": "Tasso",
+          "en": "Tasso",
+          "slug": "tasso-001470"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001476",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanakpe",
+      "en": "Tanakpe",
+      "slug": "tanakpe-001476"
+    },
+    "code": {
+      "id": "BJ-V001476",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001470",
+      "level": 3,
+      "name": {
+        "local": "Tasso",
+        "en": "Tasso",
+        "slug": "tasso-001470"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001470",
+        "level": 3,
+        "name": {
+          "local": "Tasso",
+          "en": "Tasso",
+          "slug": "tasso-001470"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001477",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tasso",
+      "en": "Tasso",
+      "slug": "tasso-001477"
+    },
+    "code": {
+      "id": "BJ-V001477",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001470",
+      "level": 3,
+      "name": {
+        "local": "Tasso",
+        "en": "Tasso",
+        "slug": "tasso-001470"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001470",
+        "level": 3,
+        "name": {
+          "local": "Tasso",
+          "en": "Tasso",
+          "slug": "tasso-001470"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001045",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Docomey",
+      "en": "Docomey",
+      "slug": "docomey-001045"
+    },
+    "code": {
+      "id": "BJ-V001045",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001044",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iv",
+        "en": "Ouidah Iv",
+        "slug": "ouidah-iv-001044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001044",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iv",
+          "en": "Ouidah Iv",
+          "slug": "ouidah-iv-001044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001046",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tove I",
+      "en": "Tove I",
+      "slug": "tove-i-001046"
+    },
+    "code": {
+      "id": "BJ-V001046",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001044",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iv",
+        "en": "Ouidah Iv",
+        "slug": "ouidah-iv-001044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001044",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iv",
+          "en": "Ouidah Iv",
+          "slug": "ouidah-iv-001044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001047",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tove Ii",
+      "en": "Tove Ii",
+      "slug": "tove-ii-001047"
+    },
+    "code": {
+      "id": "BJ-V001047",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001044",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iv",
+        "en": "Ouidah Iv",
+        "slug": "ouidah-iv-001044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001044",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iv",
+          "en": "Ouidah Iv",
+          "slug": "ouidah-iv-001044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001048",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Womey",
+      "en": "Womey",
+      "slug": "womey-001048"
+    },
+    "code": {
+      "id": "BJ-V001048",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001044",
+      "level": 3,
+      "name": {
+        "local": "Ouidah Iv",
+        "en": "Ouidah Iv",
+        "slug": "ouidah-iv-001044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001044",
+        "level": 3,
+        "name": {
+          "local": "Ouidah Iv",
+          "en": "Ouidah Iv",
+          "slug": "ouidah-iv-001044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

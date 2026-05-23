@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V004251",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonve",
+      "en": "Agonve",
+      "slug": "agonve-004251"
+    },
+    "code": {
+      "id": "BJ-V004251",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004249",
+      "level": 3,
+      "name": {
+        "local": "Kpedekpo",
+        "en": "Kpedekpo",
+        "slug": "kpedekpo-004249"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004249",
+        "level": 3,
+        "name": {
+          "local": "Kpedekpo",
+          "en": "Kpedekpo",
+          "slug": "kpedekpo-004249"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004252",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahlan",
+      "en": "Ahlan",
+      "slug": "ahlan-004252"
+    },
+    "code": {
+      "id": "BJ-V004252",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004249",
+      "level": 3,
+      "name": {
+        "local": "Kpedekpo",
+        "en": "Kpedekpo",
+        "slug": "kpedekpo-004249"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004249",
+        "level": 3,
+        "name": {
+          "local": "Kpedekpo",
+          "en": "Kpedekpo",
+          "slug": "kpedekpo-004249"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004250",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpedekpo",
+      "en": "Kpedekpo",
+      "slug": "kpedekpo-004250"
+    },
+    "code": {
+      "id": "BJ-V004250",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004249",
+      "level": 3,
+      "name": {
+        "local": "Kpedekpo",
+        "en": "Kpedekpo",
+        "slug": "kpedekpo-004249"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004249",
+        "level": 3,
+        "name": {
+          "local": "Kpedekpo",
+          "en": "Kpedekpo",
+          "slug": "kpedekpo-004249"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004253",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoto",
+      "en": "Kpoto",
+      "slug": "kpoto-004253"
+    },
+    "code": {
+      "id": "BJ-V004253",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004249",
+      "level": 3,
+      "name": {
+        "local": "Kpedekpo",
+        "en": "Kpedekpo",
+        "slug": "kpedekpo-004249"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004249",
+        "level": 3,
+        "name": {
+          "local": "Kpedekpo",
+          "en": "Kpedekpo",
+          "slug": "kpedekpo-004249"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004254",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Loko Alankpe",
+      "en": "Loko Alankpe",
+      "slug": "loko-alankpe-004254"
+    },
+    "code": {
+      "id": "BJ-V004254",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004249",
+      "level": 3,
+      "name": {
+        "local": "Kpedekpo",
+        "en": "Kpedekpo",
+        "slug": "kpedekpo-004249"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004249",
+        "level": 3,
+        "name": {
+          "local": "Kpedekpo",
+          "en": "Kpedekpo",
+          "slug": "kpedekpo-004249"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004255",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wometo",
+      "en": "Wometo",
+      "slug": "wometo-004255"
+    },
+    "code": {
+      "id": "BJ-V004255",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004249",
+      "level": 3,
+      "name": {
+        "local": "Kpedekpo",
+        "en": "Kpedekpo",
+        "slug": "kpedekpo-004249"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004249",
+        "level": 3,
+        "name": {
+          "local": "Kpedekpo",
+          "en": "Kpedekpo",
+          "slug": "kpedekpo-004249"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004256",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zantan",
+      "en": "Zantan",
+      "slug": "zantan-004256"
+    },
+    "code": {
+      "id": "BJ-V004256",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004249",
+      "level": 3,
+      "name": {
+        "local": "Kpedekpo",
+        "en": "Kpedekpo",
+        "slug": "kpedekpo-004249"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004249",
+        "level": 3,
+        "name": {
+          "local": "Kpedekpo",
+          "en": "Kpedekpo",
+          "slug": "kpedekpo-004249"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

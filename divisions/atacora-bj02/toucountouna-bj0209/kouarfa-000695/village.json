@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V000696",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouyagnindi",
+      "en": "Bouyagnindi",
+      "slug": "bouyagnindi-000696"
+    },
+    "code": {
+      "id": "BJ-V000696",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000697",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouarfa",
+      "en": "Kouarfa",
+      "slug": "kouarfa-000697"
+    },
+    "code": {
+      "id": "BJ-V000697",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000698",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouba",
+      "en": "Kouba",
+      "slug": "kouba-000698"
+    },
+    "code": {
+      "id": "BJ-V000698",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000699",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Peperkou",
+      "en": "Peperkou",
+      "slug": "peperkou-000699"
+    },
+    "code": {
+      "id": "BJ-V000699",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000700",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takissari",
+      "en": "Takissari",
+      "slug": "takissari-000700"
+    },
+    "code": {
+      "id": "BJ-V000700",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000701",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tampobre",
+      "en": "Tampobre",
+      "slug": "tampobre-000701"
+    },
+    "code": {
+      "id": "BJ-V000701",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000702",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tandafa",
+      "en": "Tandafa",
+      "slug": "tandafa-000702"
+    },
+    "code": {
+      "id": "BJ-V000702",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000703",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wabou",
+      "en": "Wabou",
+      "slug": "wabou-000703"
+    },
+    "code": {
+      "id": "BJ-V000703",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000695",
+      "level": 3,
+      "name": {
+        "local": "Kouarfa",
+        "en": "Kouarfa",
+        "slug": "kouarfa-000695"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000695",
+        "level": 3,
+        "name": {
+          "local": "Kouarfa",
+          "en": "Kouarfa",
+          "slug": "kouarfa-000695"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "1.517"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

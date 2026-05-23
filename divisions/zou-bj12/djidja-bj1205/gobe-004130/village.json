@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004131",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Betta",
+      "en": "Betta",
+      "slug": "betta-004131"
+    },
+    "code": {
+      "id": "BJ-V004131",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004130",
+      "level": 3,
+      "name": {
+        "local": "Gobe",
+        "en": "Gobe",
+        "slug": "gobe-004130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004130",
+        "level": 3,
+        "name": {
+          "local": "Gobe",
+          "en": "Gobe",
+          "slug": "gobe-004130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004132",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bohokou",
+      "en": "Bohokou",
+      "slug": "bohokou-004132"
+    },
+    "code": {
+      "id": "BJ-V004132",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004130",
+      "level": 3,
+      "name": {
+        "local": "Gobe",
+        "en": "Gobe",
+        "slug": "gobe-004130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004130",
+        "level": 3,
+        "name": {
+          "local": "Gobe",
+          "en": "Gobe",
+          "slug": "gobe-004130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004133",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gobe",
+      "en": "Gobe",
+      "slug": "gobe-004133"
+    },
+    "code": {
+      "id": "BJ-V004133",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004130",
+      "level": 3,
+      "name": {
+        "local": "Gobe",
+        "en": "Gobe",
+        "slug": "gobe-004130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004130",
+        "level": 3,
+        "name": {
+          "local": "Gobe",
+          "en": "Gobe",
+          "slug": "gobe-004130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004134",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lagbado",
+      "en": "Lagbado",
+      "slug": "lagbado-004134"
+    },
+    "code": {
+      "id": "BJ-V004134",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004130",
+      "level": 3,
+      "name": {
+        "local": "Gobe",
+        "en": "Gobe",
+        "slug": "gobe-004130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004130",
+        "level": 3,
+        "name": {
+          "local": "Gobe",
+          "en": "Gobe",
+          "slug": "gobe-004130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004135",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lakpo",
+      "en": "Lakpo",
+      "slug": "lakpo-004135"
+    },
+    "code": {
+      "id": "BJ-V004135",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004130",
+      "level": 3,
+      "name": {
+        "local": "Gobe",
+        "en": "Gobe",
+        "slug": "gobe-004130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004130",
+        "level": 3,
+        "name": {
+          "local": "Gobe",
+          "en": "Gobe",
+          "slug": "gobe-004130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

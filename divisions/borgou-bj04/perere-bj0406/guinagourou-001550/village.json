@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001551",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alafiarou",
+      "en": "Alafiarou",
+      "slug": "alafiarou-001551"
+    },
+    "code": {
+      "id": "BJ-V001551",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001552",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bougnakou",
+      "en": "Bougnakou",
+      "slug": "bougnakou-001552"
+    },
+    "code": {
+      "id": "BJ-V001552",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001553",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gommey",
+      "en": "Gommey",
+      "slug": "gommey-001553"
+    },
+    "code": {
+      "id": "BJ-V001553",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001554",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gounkpade",
+      "en": "Gounkpade",
+      "slug": "gounkpade-001554"
+    },
+    "code": {
+      "id": "BJ-V001554",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001556",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guinagourou",
+      "en": "Guinagourou",
+      "slug": "guinagourou-001556"
+    },
+    "code": {
+      "id": "BJ-V001556",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001557",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guinagourou Peulh",
+      "en": "Guinagourou Peulh",
+      "slug": "guinagourou-peulh-001557"
+    },
+    "code": {
+      "id": "BJ-V001557",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001558",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nassy",
+      "en": "Nassy",
+      "slug": "nassy-001558"
+    },
+    "code": {
+      "id": "BJ-V001558",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001555",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonon",
+      "en": "Sonon",
+      "slug": "sonon-001555"
+    },
+    "code": {
+      "id": "BJ-V001555",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001559",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wondou",
+      "en": "Wondou",
+      "slug": "wondou-001559"
+    },
+    "code": {
+      "id": "BJ-V001559",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001550",
+      "level": 3,
+      "name": {
+        "local": "Guinagourou",
+        "en": "Guinagourou",
+        "slug": "guinagourou-001550"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001550",
+        "level": 3,
+        "name": {
+          "local": "Guinagourou",
+          "en": "Guinagourou",
+          "slug": "guinagourou-001550"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

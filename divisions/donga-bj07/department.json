@@ -1,0 +1,31 @@
+{
+  "id": "BJ07",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Donga",
+    "en": "Donga",
+    "slug": "donga-bj07"
+  },
+  "code": {
+    "id": "BJ07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 4,
+    "village": 179,
+    "arrondissement": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.257",
+    "lon": "1.713"
+  },
+  "metadata": {},
+  "source": {}
+}

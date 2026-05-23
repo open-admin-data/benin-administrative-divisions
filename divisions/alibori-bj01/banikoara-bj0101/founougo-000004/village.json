@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000005",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bofounou Peulh",
+      "en": "Bofounou Peulh",
+      "slug": "bofounou-peulh-000005"
+    },
+    "code": {
+      "id": "BJ-V000005",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000006",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Founougo A",
+      "en": "Founougo A",
+      "slug": "founougo-a-000006"
+    },
+    "code": {
+      "id": "BJ-V000006",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000007",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Founougo B",
+      "en": "Founougo B",
+      "slug": "founougo-b-000007"
+    },
+    "code": {
+      "id": "BJ-V000007",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000008",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Founougo Peulh",
+      "en": "Founougo Peulh",
+      "slug": "founougo-peulh-000008"
+    },
+    "code": {
+      "id": "BJ-V000008",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000009",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gningnimpogou",
+      "en": "Gningnimpogou",
+      "slug": "gningnimpogou-000009"
+    },
+    "code": {
+      "id": "BJ-V000009",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000010",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gougnirou Bariba",
+      "en": "Gougnirou Bariba",
+      "slug": "gougnirou-bariba-000010"
+    },
+    "code": {
+      "id": "BJ-V000010",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000011",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gougnirou Peulh",
+      "en": "Gougnirou Peulh",
+      "slug": "gougnirou-peulh-000011"
+    },
+    "code": {
+      "id": "BJ-V000011",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000012",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igriggou",
+      "en": "Igriggou",
+      "slug": "igriggou-000012"
+    },
+    "code": {
+      "id": "BJ-V000012",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000013",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kanderou",
+      "en": "Kanderou",
+      "slug": "kanderou-000013"
+    },
+    "code": {
+      "id": "BJ-V000013",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000014",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpako Gbari",
+      "en": "Kpako Gbari",
+      "slug": "kpako-gbari-000014"
+    },
+    "code": {
+      "id": "BJ-V000014",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000015",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sampeto",
+      "en": "Sampeto",
+      "slug": "sampeto-000015"
+    },
+    "code": {
+      "id": "BJ-V000015",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000004",
+      "level": 3,
+      "name": {
+        "local": "Founougo",
+        "en": "Founougo",
+        "slug": "founougo-000004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000004",
+        "level": 3,
+        "name": {
+          "local": "Founougo",
+          "en": "Founougo",
+          "slug": "founougo-000004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

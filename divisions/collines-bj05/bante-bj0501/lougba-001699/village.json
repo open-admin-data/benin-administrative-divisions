@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001701",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gocha",
+      "en": "Gocha",
+      "slug": "gocha-001701"
+    },
+    "code": {
+      "id": "BJ-V001701",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001699",
+      "level": 3,
+      "name": {
+        "local": "Lougba",
+        "en": "Lougba",
+        "slug": "lougba-001699"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001699",
+        "level": 3,
+        "name": {
+          "local": "Lougba",
+          "en": "Lougba",
+          "slug": "lougba-001699"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.379",
+      "lon": "1.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001700",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lougba Agongni",
+      "en": "Lougba Agongni",
+      "slug": "lougba-agongni-001700"
+    },
+    "code": {
+      "id": "BJ-V001700",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001699",
+      "level": 3,
+      "name": {
+        "local": "Lougba",
+        "en": "Lougba",
+        "slug": "lougba-001699"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001699",
+        "level": 3,
+        "name": {
+          "local": "Lougba",
+          "en": "Lougba",
+          "slug": "lougba-001699"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.379",
+      "lon": "1.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001702",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lougba Kotakpa",
+      "en": "Lougba Kotakpa",
+      "slug": "lougba-kotakpa-001702"
+    },
+    "code": {
+      "id": "BJ-V001702",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001699",
+      "level": 3,
+      "name": {
+        "local": "Lougba",
+        "en": "Lougba",
+        "slug": "lougba-001699"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001699",
+        "level": 3,
+        "name": {
+          "local": "Lougba",
+          "en": "Lougba",
+          "slug": "lougba-001699"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.379",
+      "lon": "1.789"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

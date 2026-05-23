@@ -1,0 +1,394 @@
+[
+  {
+    "id": "BJ-A003358",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Atchoukpa",
+      "en": "Atchoukpa",
+      "slug": "atchoukpa-003358"
+    },
+    "code": {
+      "id": "BJ-A003358",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1005",
+      "level": 2,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-bj1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003407",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Avrankou",
+      "en": "Avrankou",
+      "slug": "avrankou-003407"
+    },
+    "code": {
+      "id": "BJ-A003407",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1005",
+      "level": 2,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-bj1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003367",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Djomon",
+      "en": "Djomon",
+      "slug": "djomon-003367"
+    },
+    "code": {
+      "id": "BJ-A003367",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1005",
+      "level": 2,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-bj1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003380",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gbozounme",
+      "en": "Gbozounme",
+      "slug": "gbozounme-003380"
+    },
+    "code": {
+      "id": "BJ-A003380",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1005",
+      "level": 2,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-bj1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.58",
+      "lon": "2.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003386",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kouty",
+      "en": "Kouty",
+      "slug": "kouty-003386"
+    },
+    "code": {
+      "id": "BJ-A003386",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1005",
+      "level": 2,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-bj1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003395",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ouanho",
+      "en": "Ouanho",
+      "slug": "ouanho-003395"
+    },
+    "code": {
+      "id": "BJ-A003395",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1005",
+      "level": 2,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-bj1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003400",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sado",
+      "en": "Sado",
+      "slug": "sado-003400"
+    },
+    "code": {
+      "id": "BJ-A003400",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1005",
+      "level": 2,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-bj1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.539",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

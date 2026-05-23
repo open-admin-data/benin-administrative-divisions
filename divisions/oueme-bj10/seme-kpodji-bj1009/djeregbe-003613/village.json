@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003614",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awanou",
+      "en": "Awanou",
+      "slug": "awanou-003614"
+    },
+    "code": {
+      "id": "BJ-V003614",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003613",
+      "level": 3,
+      "name": {
+        "local": "Djeregbe",
+        "en": "Djeregbe",
+        "slug": "djeregbe-003613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003613",
+        "level": 3,
+        "name": {
+          "local": "Djeregbe",
+          "en": "Djeregbe",
+          "slug": "djeregbe-003613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.428",
+      "lon": "2.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003615",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djeregbe",
+      "en": "Djeregbe",
+      "slug": "djeregbe-003615"
+    },
+    "code": {
+      "id": "BJ-V003615",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003613",
+      "level": 3,
+      "name": {
+        "local": "Djeregbe",
+        "en": "Djeregbe",
+        "slug": "djeregbe-003613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003613",
+        "level": 3,
+        "name": {
+          "local": "Djeregbe",
+          "en": "Djeregbe",
+          "slug": "djeregbe-003613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.428",
+      "lon": "2.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003616",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbehonme",
+      "en": "Gbehonme",
+      "slug": "gbehonme-003616"
+    },
+    "code": {
+      "id": "BJ-V003616",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003613",
+      "level": 3,
+      "name": {
+        "local": "Djeregbe",
+        "en": "Djeregbe",
+        "slug": "djeregbe-003613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003613",
+        "level": 3,
+        "name": {
+          "local": "Djeregbe",
+          "en": "Djeregbe",
+          "slug": "djeregbe-003613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.428",
+      "lon": "2.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003617",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbokpa",
+      "en": "Gbokpa",
+      "slug": "gbokpa-003617"
+    },
+    "code": {
+      "id": "BJ-V003617",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003613",
+      "level": 3,
+      "name": {
+        "local": "Djeregbe",
+        "en": "Djeregbe",
+        "slug": "djeregbe-003613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003613",
+        "level": 3,
+        "name": {
+          "local": "Djeregbe",
+          "en": "Djeregbe",
+          "slug": "djeregbe-003613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.428",
+      "lon": "2.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003618",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houinta",
+      "en": "Houinta",
+      "slug": "houinta-003618"
+    },
+    "code": {
+      "id": "BJ-V003618",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003613",
+      "level": 3,
+      "name": {
+        "local": "Djeregbe",
+        "en": "Djeregbe",
+        "slug": "djeregbe-003613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003613",
+        "level": 3,
+        "name": {
+          "local": "Djeregbe",
+          "en": "Djeregbe",
+          "slug": "djeregbe-003613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.428",
+      "lon": "2.625"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

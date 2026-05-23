@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002461",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Aledjo",
+    "en": "Aledjo",
+    "slug": "aledjo-002461"
+  },
+  "code": {
+    "id": "BJ-A002461",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0701",
+    "level": 2,
+    "name": {
+      "local": "Bassila",
+      "en": "Bassila",
+      "slug": "bassila-bj0701"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ07",
+      "level": 1,
+      "name": {
+        "local": "Donga",
+        "en": "Donga",
+        "slug": "donga-bj07"
+      }
+    },
+    {
+      "id": "BJ0701",
+      "level": 2,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-bj0701"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.35",
+    "lon": "1.45"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003427",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agomahan",
+      "en": "Agomahan",
+      "slug": "agomahan-003427"
+    },
+    "code": {
+      "id": "BJ-V003427",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003425",
+      "level": 3,
+      "name": {
+        "local": "Atchonsa",
+        "en": "Atchonsa",
+        "slug": "atchonsa-003425"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003425",
+        "level": 3,
+        "name": {
+          "local": "Atchonsa",
+          "en": "Atchonsa",
+          "slug": "atchonsa-003425"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.856",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003426",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonhoui",
+      "en": "Agonhoui",
+      "slug": "agonhoui-003426"
+    },
+    "code": {
+      "id": "BJ-V003426",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003425",
+      "level": 3,
+      "name": {
+        "local": "Atchonsa",
+        "en": "Atchonsa",
+        "slug": "atchonsa-003425"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003425",
+        "level": 3,
+        "name": {
+          "local": "Atchonsa",
+          "en": "Atchonsa",
+          "slug": "atchonsa-003425"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.856",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003428",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogba",
+      "en": "Dogba",
+      "slug": "dogba-003428"
+    },
+    "code": {
+      "id": "BJ-V003428",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003425",
+      "level": 3,
+      "name": {
+        "local": "Atchonsa",
+        "en": "Atchonsa",
+        "slug": "atchonsa-003425"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003425",
+        "level": 3,
+        "name": {
+          "local": "Atchonsa",
+          "en": "Atchonsa",
+          "slug": "atchonsa-003425"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.856",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003429",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogba He",
+      "en": "Dogba He",
+      "slug": "dogba-he-003429"
+    },
+    "code": {
+      "id": "BJ-V003429",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003425",
+      "level": 3,
+      "name": {
+        "local": "Atchonsa",
+        "en": "Atchonsa",
+        "slug": "atchonsa-003425"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003425",
+        "level": 3,
+        "name": {
+          "local": "Atchonsa",
+          "en": "Atchonsa",
+          "slug": "atchonsa-003425"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.856",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003430",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gboa",
+      "en": "Gboa",
+      "slug": "gboa-003430"
+    },
+    "code": {
+      "id": "BJ-V003430",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003425",
+      "level": 3,
+      "name": {
+        "local": "Atchonsa",
+        "en": "Atchonsa",
+        "slug": "atchonsa-003425"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003425",
+        "level": 3,
+        "name": {
+          "local": "Atchonsa",
+          "en": "Atchonsa",
+          "slug": "atchonsa-003425"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.856",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

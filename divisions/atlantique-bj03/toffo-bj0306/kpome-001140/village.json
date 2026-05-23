@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001141",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjido",
+      "en": "Adjido",
+      "slug": "adjido-001141"
+    },
+    "code": {
+      "id": "BJ-V001141",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001140",
+      "level": 3,
+      "name": {
+        "local": "Kpome",
+        "en": "Kpome",
+        "slug": "kpome-001140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001140",
+        "level": 3,
+        "name": {
+          "local": "Kpome",
+          "en": "Kpome",
+          "slug": "kpome-001140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001142",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azonme",
+      "en": "Azonme",
+      "slug": "azonme-001142"
+    },
+    "code": {
+      "id": "BJ-V001142",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001140",
+      "level": 3,
+      "name": {
+        "local": "Kpome",
+        "en": "Kpome",
+        "slug": "kpome-001140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001140",
+        "level": 3,
+        "name": {
+          "local": "Kpome",
+          "en": "Kpome",
+          "slug": "kpome-001140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001143",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gangon (dome)",
+      "en": "Gangon (dome)",
+      "slug": "gangon-dome-001143"
+    },
+    "code": {
+      "id": "BJ-V001143",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001140",
+      "level": 3,
+      "name": {
+        "local": "Kpome",
+        "en": "Kpome",
+        "slug": "kpome-001140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001140",
+        "level": 3,
+        "name": {
+          "local": "Kpome",
+          "en": "Kpome",
+          "slug": "kpome-001140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001144",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganme",
+      "en": "Ganme",
+      "slug": "ganme-001144"
+    },
+    "code": {
+      "id": "BJ-V001144",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001140",
+      "level": 3,
+      "name": {
+        "local": "Kpome",
+        "en": "Kpome",
+        "slug": "kpome-001140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001140",
+        "level": 3,
+        "name": {
+          "local": "Kpome",
+          "en": "Kpome",
+          "slug": "kpome-001140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

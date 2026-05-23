@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004237",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Don Tan",
+    "en": "Don Tan",
+    "slug": "don-tan-004237"
+  },
+  "code": {
+    "id": "BJ-A004237",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1208",
+    "level": 2,
+    "name": {
+      "local": "Zagnanado",
+      "en": "Zagnanado",
+      "slug": "zagnanado-bj1208"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.258",
+    "lon": "2.421"
+  },
+  "metadata": {},
+  "source": {}
+}

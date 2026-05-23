@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V002576",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pelebina",
+      "en": "Pelebina",
+      "slug": "pelebina-002576"
+    },
+    "code": {
+      "id": "BJ-V002576",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002575",
+      "level": 3,
+      "name": {
+        "local": "Pelebina",
+        "en": "Pelebina",
+        "slug": "pelebina-002575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002575",
+        "level": 3,
+        "name": {
+          "local": "Pelebina",
+          "en": "Pelebina",
+          "slug": "pelebina-002575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002577",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wassa",
+      "en": "Wassa",
+      "slug": "wassa-002577"
+    },
+    "code": {
+      "id": "BJ-V002577",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002575",
+      "level": 3,
+      "name": {
+        "local": "Pelebina",
+        "en": "Pelebina",
+        "slug": "pelebina-002575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002575",
+        "level": 3,
+        "name": {
+          "local": "Pelebina",
+          "en": "Pelebina",
+          "slug": "pelebina-002575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002578",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yarakeou",
+      "en": "Yarakeou",
+      "slug": "yarakeou-002578"
+    },
+    "code": {
+      "id": "BJ-V002578",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002575",
+      "level": 3,
+      "name": {
+        "local": "Pelebina",
+        "en": "Pelebina",
+        "slug": "pelebina-002575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002575",
+        "level": 3,
+        "name": {
+          "local": "Pelebina",
+          "en": "Pelebina",
+          "slug": "pelebina-002575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

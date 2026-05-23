@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V002341",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Afomayi",
+      "en": "Afomayi",
+      "slug": "afomayi-002341"
+    },
+    "code": {
+      "id": "BJ-V002341",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003698",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akadja",
+      "en": "Akadja",
+      "slug": "akadja-003698"
+    },
+    "code": {
+      "id": "BJ-V003698",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002342",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigbe",
+      "en": "Banigbe",
+      "slug": "banigbe-002342"
+    },
+    "code": {
+      "id": "BJ-V002342",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003699",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigbe Gare",
+      "en": "Banigbe Gare",
+      "slug": "banigbe-gare-003699"
+    },
+    "code": {
+      "id": "BJ-V003699",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003700",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigbe Lokossa",
+      "en": "Banigbe Lokossa",
+      "slug": "banigbe-lokossa-003700"
+    },
+    "code": {
+      "id": "BJ-V003700",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003701",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigbe Nagot",
+      "en": "Banigbe Nagot",
+      "slug": "banigbe-nagot-003701"
+    },
+    "code": {
+      "id": "BJ-V003701",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003702",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dangban",
+      "en": "Dangban",
+      "slug": "dangban-003702"
+    },
+    "code": {
+      "id": "BJ-V003702",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003703",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doke",
+      "en": "Doke",
+      "slug": "doke-003703"
+    },
+    "code": {
+      "id": "BJ-V003703",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002343",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dolohoue",
+      "en": "Dolohoue",
+      "slug": "dolohoue-002343"
+    },
+    "code": {
+      "id": "BJ-V002343",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003704",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hego",
+      "en": "Hego",
+      "slug": "hego-003704"
+    },
+    "code": {
+      "id": "BJ-V003704",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002344",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutchikanhoue",
+      "en": "Koutchikanhoue",
+      "slug": "koutchikanhoue-002344"
+    },
+    "code": {
+      "id": "BJ-V002344",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003705",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedo",
+      "en": "Sedo",
+      "slug": "sedo-003705"
+    },
+    "code": {
+      "id": "BJ-V003705",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003697",
+      "level": 3,
+      "name": {
+        "local": "Banigbe",
+        "en": "Banigbe",
+        "slug": "banigbe-003697"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003697",
+        "level": 3,
+        "name": {
+          "local": "Banigbe",
+          "en": "Banigbe",
+          "slug": "banigbe-003697"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "2.706"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

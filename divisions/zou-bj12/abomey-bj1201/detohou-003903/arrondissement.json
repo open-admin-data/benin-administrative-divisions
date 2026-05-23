@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003903",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Detohou",
+    "en": "Detohou",
+    "slug": "detohou-003903"
+  },
+  "code": {
+    "id": "BJ-A003903",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1201",
+    "level": 2,
+    "name": {
+      "local": "Abomey",
+      "en": "Abomey",
+      "slug": "abomey-bj1201"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.194",
+    "lon": "1.975"
+  },
+  "metadata": {},
+  "source": {}
+}

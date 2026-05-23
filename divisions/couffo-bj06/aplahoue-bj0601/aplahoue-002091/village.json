@@ -1,0 +1,884 @@
+[
+  {
+    "id": "BJ-V002092",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aflantan",
+      "en": "Aflantan",
+      "slug": "aflantan-002092"
+    },
+    "code": {
+      "id": "BJ-V002092",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002093",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aplahoue",
+      "en": "Aplahoue",
+      "slug": "aplahoue-002093"
+    },
+    "code": {
+      "id": "BJ-V002093",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002094",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avegodo",
+      "en": "Avegodo",
+      "slug": "avegodo-002094"
+    },
+    "code": {
+      "id": "BJ-V002094",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002095",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azondogahoue",
+      "en": "Azondogahoue",
+      "slug": "azondogahoue-002095"
+    },
+    "code": {
+      "id": "BJ-V002095",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002096",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bossouhoue",
+      "en": "Bossouhoue",
+      "slug": "bossouhoue-002096"
+    },
+    "code": {
+      "id": "BJ-V002096",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002097",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dannouhoue",
+      "en": "Dannouhoue",
+      "slug": "dannouhoue-002097"
+    },
+    "code": {
+      "id": "BJ-V002097",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002098",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djikpame",
+      "en": "Djikpame",
+      "slug": "djikpame-002098"
+    },
+    "code": {
+      "id": "BJ-V002098",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002099",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dossouhoue",
+      "en": "Dossouhoue",
+      "slug": "dossouhoue-002099"
+    },
+    "code": {
+      "id": "BJ-V002099",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002100",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeze",
+      "en": "Gbeze",
+      "slug": "gbeze-002100"
+    },
+    "code": {
+      "id": "BJ-V002100",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002101",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kaïteme",
+      "en": "Kaïteme",
+      "slug": "kateme-002101"
+    },
+    "code": {
+      "id": "BJ-V002101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002102",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji",
+      "en": "Kpodji",
+      "slug": "kpodji-002102"
+    },
+    "code": {
+      "id": "BJ-V002102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002103",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokogba",
+      "en": "Lokogba",
+      "slug": "lokogba-002103"
+    },
+    "code": {
+      "id": "BJ-V002103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002104",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchiglihoue",
+      "en": "Tchiglihoue",
+      "slug": "tchiglihoue-002104"
+    },
+    "code": {
+      "id": "BJ-V002104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002105",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohoudji",
+      "en": "Zohoudji",
+      "slug": "zohoudji-002105"
+    },
+    "code": {
+      "id": "BJ-V002105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002091",
+      "level": 3,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-002091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002091",
+        "level": 3,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-002091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

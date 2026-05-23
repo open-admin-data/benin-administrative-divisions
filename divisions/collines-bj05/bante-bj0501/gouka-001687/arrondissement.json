@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001687",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Gouka",
+    "en": "Gouka",
+    "slug": "gouka-001687"
+  },
+  "code": {
+    "id": "BJ-A001687",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0501",
+    "level": 2,
+    "name": {
+      "local": "Bante",
+      "en": "Bante",
+      "slug": "bante-bj0501"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0501",
+      "level": 2,
+      "name": {
+        "local": "Bante",
+        "en": "Bante",
+        "slug": "bante-bj0501"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.133",
+    "lon": "1.967"
+  },
+  "metadata": {},
+  "source": {}
+}

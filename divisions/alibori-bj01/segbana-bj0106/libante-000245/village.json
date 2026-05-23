@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000246",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bobena",
+      "en": "Bobena",
+      "slug": "bobena-000246"
+    },
+    "code": {
+      "id": "BJ-V000246",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000245",
+      "level": 3,
+      "name": {
+        "local": "Libante",
+        "en": "Libante",
+        "slug": "libante-000245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000245",
+        "level": 3,
+        "name": {
+          "local": "Libante",
+          "en": "Libante",
+          "slug": "libante-000245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.787",
+      "lon": "3.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000247",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diapeou",
+      "en": "Diapeou",
+      "slug": "diapeou-000247"
+    },
+    "code": {
+      "id": "BJ-V000247",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000245",
+      "level": 3,
+      "name": {
+        "local": "Libante",
+        "en": "Libante",
+        "slug": "libante-000245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000245",
+        "level": 3,
+        "name": {
+          "local": "Libante",
+          "en": "Libante",
+          "slug": "libante-000245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.787",
+      "lon": "3.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000248",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koute",
+      "en": "Koute",
+      "slug": "koute-000248"
+    },
+    "code": {
+      "id": "BJ-V000248",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000245",
+      "level": 3,
+      "name": {
+        "local": "Libante",
+        "en": "Libante",
+        "slug": "libante-000245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000245",
+        "level": 3,
+        "name": {
+          "local": "Libante",
+          "en": "Libante",
+          "slug": "libante-000245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.787",
+      "lon": "3.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000249",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Libante",
+      "en": "Libante",
+      "slug": "libante-000249"
+    },
+    "code": {
+      "id": "BJ-V000249",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000245",
+      "level": 3,
+      "name": {
+        "local": "Libante",
+        "en": "Libante",
+        "slug": "libante-000245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000245",
+        "level": 3,
+        "name": {
+          "local": "Libante",
+          "en": "Libante",
+          "slug": "libante-000245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.787",
+      "lon": "3.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000250",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sahonzi",
+      "en": "Sahonzi",
+      "slug": "sahonzi-000250"
+    },
+    "code": {
+      "id": "BJ-V000250",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000245",
+      "level": 3,
+      "name": {
+        "local": "Libante",
+        "en": "Libante",
+        "slug": "libante-000245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000245",
+        "level": 3,
+        "name": {
+          "local": "Libante",
+          "en": "Libante",
+          "slug": "libante-000245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.787",
+      "lon": "3.585"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

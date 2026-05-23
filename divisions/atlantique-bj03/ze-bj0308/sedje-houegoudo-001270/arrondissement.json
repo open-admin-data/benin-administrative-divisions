@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001270",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Sedje Houegoudo",
+    "en": "Sedje Houegoudo",
+    "slug": "sedje-houegoudo-001270"
+  },
+  "code": {
+    "id": "BJ-A001270",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0308",
+    "level": 2,
+    "name": {
+      "local": "Ze",
+      "en": "Ze",
+      "slug": "ze-bj0308"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.743",
+    "lon": "2.372"
+  },
+  "metadata": {},
+  "source": {}
+}

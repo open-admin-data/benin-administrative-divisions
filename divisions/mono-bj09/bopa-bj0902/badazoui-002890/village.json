@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V002891",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aplenou",
+      "en": "Aplenou",
+      "slug": "aplenou-002891"
+    },
+    "code": {
+      "id": "BJ-V002891",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002892",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atoe",
+      "en": "Atoe",
+      "slug": "atoe-002892"
+    },
+    "code": {
+      "id": "BJ-V002892",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002893",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Badazouin",
+      "en": "Badazouin",
+      "slug": "badazouin-002893"
+    },
+    "code": {
+      "id": "BJ-V002893",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002894",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnidonou",
+      "en": "Gnidonou",
+      "slug": "gnidonou-002894"
+    },
+    "code": {
+      "id": "BJ-V002894",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002895",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honbete",
+      "en": "Honbete",
+      "slug": "honbete-002895"
+    },
+    "code": {
+      "id": "BJ-V002895",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002896",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honhoui",
+      "en": "Honhoui",
+      "slug": "honhoui-002896"
+    },
+    "code": {
+      "id": "BJ-V002896",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002897",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpave",
+      "en": "Kpave",
+      "slug": "kpave-002897"
+    },
+    "code": {
+      "id": "BJ-V002897",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002898",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Medessedji",
+      "en": "Medessedji",
+      "slug": "medessedji-002898"
+    },
+    "code": {
+      "id": "BJ-V002898",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002899",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbo",
+      "en": "Zoungbo",
+      "slug": "zoungbo-002899"
+    },
+    "code": {
+      "id": "BJ-V002899",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002890",
+      "level": 3,
+      "name": {
+        "local": "Badazoui",
+        "en": "Badazoui",
+        "slug": "badazoui-002890"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002890",
+        "level": 3,
+        "name": {
+          "local": "Badazoui",
+          "en": "Badazoui",
+          "slug": "badazoui-002890"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

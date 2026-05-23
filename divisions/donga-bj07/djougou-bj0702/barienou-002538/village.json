@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002539",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Afatalanga",
+      "en": "Afatalanga",
+      "slug": "afatalanga-002539"
+    },
+    "code": {
+      "id": "BJ-V002539",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002540",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Barienou",
+      "en": "Barienou",
+      "slug": "barienou-002540"
+    },
+    "code": {
+      "id": "BJ-V002540",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002542",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Donga",
+      "en": "Donga",
+      "slug": "donga-002542"
+    },
+    "code": {
+      "id": "BJ-V002542",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002543",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gaounga",
+      "en": "Gaounga",
+      "slug": "gaounga-002543"
+    },
+    "code": {
+      "id": "BJ-V002543",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002544",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnansonga",
+      "en": "Gnansonga",
+      "slug": "gnansonga-002544"
+    },
+    "code": {
+      "id": "BJ-V002544",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002545",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koua",
+      "en": "Koua",
+      "slug": "koua-002545"
+    },
+    "code": {
+      "id": "BJ-V002545",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002546",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mone",
+      "en": "Mone",
+      "slug": "mone-002546"
+    },
+    "code": {
+      "id": "BJ-V002546",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002541",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tossahou",
+      "en": "Tossahou",
+      "slug": "tossahou-002541"
+    },
+    "code": {
+      "id": "BJ-V002541",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002538",
+      "level": 3,
+      "name": {
+        "local": "Barienou",
+        "en": "Barienou",
+        "slug": "barienou-002538"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002538",
+        "level": 3,
+        "name": {
+          "local": "Barienou",
+          "en": "Barienou",
+          "slug": "barienou-002538"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

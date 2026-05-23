@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003401",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danme Tovihoudji",
+      "en": "Danme Tovihoudji",
+      "slug": "danme-tovihoudji-003401"
+    },
+    "code": {
+      "id": "BJ-V003401",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003400",
+      "level": 3,
+      "name": {
+        "local": "Sado",
+        "en": "Sado",
+        "slug": "sado-003400"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003400",
+        "level": 3,
+        "name": {
+          "local": "Sado",
+          "en": "Sado",
+          "slug": "sado-003400"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.539",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003402",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kate Kliko",
+      "en": "Kate Kliko",
+      "slug": "kate-kliko-003402"
+    },
+    "code": {
+      "id": "BJ-V003402",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003400",
+      "level": 3,
+      "name": {
+        "local": "Sado",
+        "en": "Sado",
+        "slug": "sado-003400"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003400",
+        "level": 3,
+        "name": {
+          "local": "Sado",
+          "en": "Sado",
+          "slug": "sado-003400"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.539",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003403",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kotan",
+      "en": "Kotan",
+      "slug": "kotan-003403"
+    },
+    "code": {
+      "id": "BJ-V003403",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003400",
+      "level": 3,
+      "name": {
+        "local": "Sado",
+        "en": "Sado",
+        "slug": "sado-003400"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003400",
+        "level": 3,
+        "name": {
+          "local": "Sado",
+          "en": "Sado",
+          "slug": "sado-003400"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.539",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003404",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sado",
+      "en": "Sado",
+      "slug": "sado-003404"
+    },
+    "code": {
+      "id": "BJ-V003404",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003400",
+      "level": 3,
+      "name": {
+        "local": "Sado",
+        "en": "Sado",
+        "slug": "sado-003400"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003400",
+        "level": 3,
+        "name": {
+          "local": "Sado",
+          "en": "Sado",
+          "slug": "sado-003400"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.539",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003405",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vagnon",
+      "en": "Vagnon",
+      "slug": "vagnon-003405"
+    },
+    "code": {
+      "id": "BJ-V003405",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003400",
+      "level": 3,
+      "name": {
+        "local": "Sado",
+        "en": "Sado",
+        "slug": "sado-003400"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003400",
+        "level": 3,
+        "name": {
+          "local": "Sado",
+          "en": "Sado",
+          "slug": "sado-003400"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.539",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003406",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wamon",
+      "en": "Wamon",
+      "slug": "wamon-003406"
+    },
+    "code": {
+      "id": "BJ-V003406",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003400",
+      "level": 3,
+      "name": {
+        "local": "Sado",
+        "en": "Sado",
+        "slug": "sado-003400"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003400",
+        "level": 3,
+        "name": {
+          "local": "Sado",
+          "en": "Sado",
+          "slug": "sado-003400"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.539",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

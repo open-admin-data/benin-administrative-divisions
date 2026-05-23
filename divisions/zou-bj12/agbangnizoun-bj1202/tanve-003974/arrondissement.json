@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003974",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tanve",
+    "en": "Tanve",
+    "slug": "tanve-003974"
+  },
+  "code": {
+    "id": "BJ-A003974",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1202",
+    "level": 2,
+    "name": {
+      "local": "Agbangnizoun",
+      "en": "Agbangnizoun",
+      "slug": "agbangnizoun-bj1202"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.135",
+    "lon": "1.963"
+  },
+  "metadata": {},
+  "source": {}
+}

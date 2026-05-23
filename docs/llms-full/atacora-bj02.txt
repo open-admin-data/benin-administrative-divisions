@@ -1,0 +1,720 @@
+# Atacora — Benin Administrative Divisions
+
+> 9 communes, 47 arrondissements, 384 villages
+> Code: BJ02
+> Coordinates: 10.702, 1.52
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Communes
+
+### Boukombe
+
+Code: BJ0201, Coordinates: 10.22, 1.105
+Arrondissements: 7, Villages: 71
+
+#### Boukoumbe
+
+Code: BJ-A000342, Coordinates: 10.183, 1.1
+
+Villages:
+- Ditchindia [BJ-V000343]
+- Koudahongou [BJ-V000344]
+- Koukouangou [BJ-V000345]
+- Koukouwantchiengou [BJ-V000346]
+- Koumagou [BJ-V000347]
+- Koumontchigou [BJ-V000348]
+- Kounadogou [BJ-V000349]
+- Kountchougou [BJ-V000350]
+- Koupargou [BJ-V000351]
+- Koussetiegou [BJ-V000352]
+- Koussoucoingou [BJ-V000353]
+- Koutagou [BJ-V000354]
+- Koutatiegou [BJ-V000355]
+- Koutchata [BJ-V000356]
+- Koutchatahongou [BJ-V000357]
+- Zongo [BJ-V000358]
+
+#### Dipoli
+
+Code: BJ-A000281, Coordinates: 10.323, 0.989
+
+Villages:
+- Dikounmini [BJ-V000282]
+- Dimansouri [BJ-V000283]
+- Dipoli [BJ-V000284]
+- Dissapoli [BJ-V000285]
+- Mantchari [BJ-V000286]
+- Otanongou [BJ-V000287]
+
+#### Korontiere
+
+Code: BJ-A000288, Coordinates: 10.267, 0.996
+
+Villages:
+- Agbonte [BJ-V000289]
+- Koukongou [BJ-V000290]
+- Koupagou [BJ-V000291]
+- Koutchatie [BJ-V000292]
+- Kouya [BJ-V000293]
+- Okouaro [BJ-V000294]
+- Tassayota [BJ-V000295]
+
+#### Kossoucoingou
+
+Code: BJ-A000296, Coordinates: 10.22, 1.105
+
+Villages:
+- Didompe [BJ-V000297]
+- Koukouankouangou [BJ-V000298]
+- Koussoucoingou [BJ-V000299]
+- Koussounougou [BJ-V000300]
+- Koutayagou [BJ-V000301]
+- Kouyangou [BJ-V000302]
+- Takouanta [BJ-V000303]
+- Tchapetta [BJ-V000304]
+- Tipaoti [BJ-V000305]
+
+#### Manta
+
+Code: BJ-A000306, Coordinates: 10.356, 1.106
+
+Villages:
+- Dikon Hein [BJ-V000307]
+- Dikouteni [BJ-V000308]
+- Dimatema [BJ-V000309]
+- Dipokor I [BJ-V000310]
+- Dipokor Ii [BJ-V000311]
+- Kouhingou [BJ-V000312]
+- Koukouangou [BJ-V000313]
+- Koumadogou [BJ-V000314]
+- Koutangou [BJ-V000315]
+- Takodieta [BJ-V000316]
+- Tatchadieta [BJ-V000317]
+
+#### Natta
+
+Code: BJ-A000318, Coordinates: 10.222, 1.116
+
+Villages:
+- Dipokor Fontri [BJ-V000319]
+- Koucointiegou [BJ-V000320]
+- Koudogou [BJ-V000321]
+- Koukoua [BJ-V000322]
+- Koumagou B [BJ-V000323]
+- Kounagnigou [BJ-V000324]
+- Kounakogou [BJ-V000325]
+- Kouporgou [BJ-V000326]
+- Koutangou [BJ-V000327]
+- Kouwonatougou [BJ-V000328]
+- Kouwotchirgou [BJ-V000329]
+
+#### Tabota
+
+Code: BJ-A000330, Coordinates: 10.396, 1.046
+
+Villages:
+- Dikouani [BJ-V000331]
+- Dipintakouani [BJ-V000332]
+- Koubegou [BJ-V000333]
+- Koubintiegou [BJ-V000334]
+- Koudadagou [BJ-V000336]
+- Koukogou [BJ-V000335]
+- Koukouatougou [BJ-V000337]
+- Tabota [BJ-V000338]
+- Takotchienta [BJ-V000339]
+- Tatouta [BJ-V000340]
+- Yatie [BJ-V000341]
+
+### Kerou
+
+Code: BJ0202, Coordinates: 10.968, 2.003
+Arrondissements: 4, Villages: 28
+
+#### Brignamaro
+
+Code: BJ-A000391, Coordinates: 10.741, 2.072
+
+Villages:
+- Berekossou [BJ-V000392]
+- Brignamaro [BJ-V000393]
+- Gando Baka [BJ-V000394]
+- Kongourou [BJ-V000395]
+- Kossou [BJ-V000396]
+- Kossou Ouinra [BJ-V000397]
+- Yakrigorou [BJ-V000398]
+
+#### Firou
+
+Code: BJ-A000399, Coordinates: 10.919, 1.939
+
+Villages:
+- Batenin [BJ-V000400]
+- Djolini [BJ-V000401]
+- Gori [BJ-V000402]
+- Gorobani [BJ-V000403]
+- Kabongourou [BJ-V000404]
+- Sokongourou [BJ-V000405]
+
+#### Kerou
+
+Code: BJ-A000410, Coordinates: 10.826, 2.113
+
+Villages:
+- Bakoussarou [BJ-V000411]
+- Bipotoko [BJ-V000412]
+- Boukou Bourou [BJ-V000413]
+- Fetekou [BJ-V000414]
+- Gantodo [BJ-V000415]
+- Karigourou [BJ-V000417]
+- Kerou Wirou [BJ-V000418]
+- Kparategui [BJ-V000419]
+- Ouore [BJ-V000422]
+- Pikire [BJ-V000416]
+- Sinagourou [BJ-V000420]
+- Toudakou [BJ-V000421]
+
+#### Koabagou
+
+Code: BJ-A000406, Coordinates: 10.968, 2.003
+
+Villages:
+- Kaobagou [BJ-V000409]
+- Yampoli [BJ-V000408]
+- Yinsiga [BJ-V000407]
+
+### Kobli
+
+Code: BJ0203, Coordinates: 10.486, 1.009
+Arrondissements: 4, Villages: 26
+
+#### Cobly
+
+Code: BJ-A000379, Coordinates: 10.472, 0.93
+
+Villages:
+- Badapodi(kountiegou) [BJ-V000380]
+- Cobly [BJ-V000381]
+- Koukontouga [BJ-V000382]
+- Kpetienou [BJ-V000383]
+- Nanagade [BJ-V000384]
+- Nouangou [BJ-V000385]
+- Ouorou [BJ-V000386]
+- Touga [BJ-V000387]
+- Yimpissiri I [BJ-V000388]
+- Yimpissiri Ii [BJ-V000389]
+
+#### Datori
+
+Code: BJ-A000360, Coordinates: 10.402, 0.783
+
+Villages:
+- Datori [BJ-V000361]
+- Kadieni [BJ-V000362]
+- Namatienou [BJ-V000363]
+- Tokibi [BJ-V000364]
+
+#### Kountori
+
+Code: BJ-A000365, Coordinates: 10.405, 0.943
+
+Villages:
+- Kountori [BJ-V000366]
+- Kpetissohoun [BJ-V000367]
+- Namoutchaga [BJ-V000368]
+- Okpintouhoun [BJ-V000369]
+- Oroukouare [BJ-V000370]
+- Otanonhoun [BJ-V000371]
+- Sinni [BJ-V000372]
+- Tarpingou [BJ-V000373]
+
+#### Tapoga
+
+Code: BJ-A000374, Coordinates: 10.472, 0.93
+
+Villages:
+- Pintinga [BJ-V000375]
+- Sienou [BJ-V000376]
+- Tapoga [BJ-V000377]
+- Zanniouri [BJ-V000378]
+
+### Kouande
+
+Code: BJ0204, Coordinates: 10.424, 1.765
+Arrondissements: 6, Villages: 51
+
+#### Birni
+
+Code: BJ-A000424, Coordinates: 9.995, 1.527
+
+Villages:
+- Birni Maro [BJ-V000425]
+- Birni Pebirou [BJ-V000426]
+- Gorgoba [BJ-V000427]
+- Hongon [BJ-V000429]
+- Kouboro [BJ-V000428]
+- Tamande [BJ-V000430]
+- Tassigourou [BJ-V000431]
+
+#### Chabi Couma
+
+Code: BJ-A000432, Coordinates: 10.424, 1.765
+
+Villages:
+- Chabi Kouma [BJ-V000433]
+- Gantieco [BJ-V000434]
+- Papatia [BJ-V000435]
+- Sakasson Ditamari [BJ-V000436]
+- Sakasson Dompargo [BJ-V000437]
+- Weme [BJ-V000438]
+
+#### Fo Tance
+
+Code: BJ-A000439, Coordinates: 10.424, 1.765
+
+Villages:
+- Danri [BJ-V000440]
+- Fo Tance [BJ-V000441]
+- Kabare [BJ-V000442]
+- Maka [BJ-V000443]
+- Tikou [BJ-V000444]
+
+#### Guilmaro
+
+Code: BJ-A000445, Coordinates: 10.566, 1.724
+
+Villages:
+- Boro [BJ-V000446]
+- Damouti [BJ-V000447]
+- Fo Mama [BJ-V000448]
+- Garakousson [BJ-V000450]
+- Gora Peulh [BJ-V000449]
+- Guimaro Sinakpagourou [BJ-V000451]
+- Kedekou [BJ-V000452]
+- Kpakou [BJ-V000453]
+- Nassoukou [BJ-V000454]
+- Ouroufinan [BJ-V000455]
+- Seri [BJ-V000456]
+
+#### Kouande
+
+Code: BJ-A000468, Coordinates: 10.726, 1.667
+
+Villages:
+- Bassilou [BJ-V000469]
+- Beket Bourame [BJ-V000470]
+- Beket Peulh [BJ-V000471]
+- Bore [BJ-V000472]
+- Darou Wirou [BJ-V000473]
+- Makrou Gourou [BJ-V000474]
+- Maro [BJ-V000475]
+- Mary [BJ-V000476]
+- Sekogourou [BJ-V000477]
+- Sekogourou Peuhl [BJ-V000478]
+- Sinakpaworou [BJ-V000479]
+- Zongo [BJ-V000480]
+
+#### Oroukayo
+
+Code: BJ-A000457, Coordinates: 10.302, 1.653
+
+Villages:
+- Boroukou Peulh [BJ-V000458]
+- Dekerou [BJ-V000459]
+- Ganikperou [BJ-V000460]
+- Niarissinra [BJ-V000461]
+- Niaro Gninon [BJ-V000462]
+- Niekene Bansou [BJ-V000464]
+- Oroukayo [BJ-V000465]
+- Pelima [BJ-V000466]
+- Pessourou [BJ-V000467]
+- Sinkparoun [BJ-V000463]
+
+### Materi
+
+Code: BJ0205, Coordinates: 10.815, 1.058
+Arrondissements: 6, Villages: 56
+
+#### Dassari
+
+Code: BJ-A000482, Coordinates: 10.816, 1.141
+
+Villages:
+- Dassari [BJ-V000483]
+- Firihoun [BJ-V000484]
+- Nagassega [BJ-V000485]
+- Ouriyori [BJ-V000486]
+- Porga [BJ-V000487]
+- Pouri [BJ-V000488]
+- Satchndiga [BJ-V000489]
+- Tankouari [BJ-V000490]
+- Tetonga [BJ-V000491]
+- Tigniga [BJ-V000492]
+- Tihoun [BJ-V000493]
+
+#### Gouande
+
+Code: BJ-A000494, Coordinates: 10.786, 0.92
+
+Villages:
+- Bahoun [BJ-V000495]
+- Doga [BJ-V000496]
+- Gouande [BJ-V000497]
+- Kandehoun [BJ-V000498]
+- Kouforpissiga [BJ-V000499]
+- Sindori Toni [BJ-V000500]
+- Tcharikonga [BJ-V000501]
+- Tiari [BJ-V000502]
+- Toubougnini [BJ-V000503]
+
+#### Materi
+
+Code: BJ-A000533, Coordinates: 10.696, 1.063
+
+Villages:
+- Boutouhoun Pingou [BJ-V000534]
+- Kankini Seri [BJ-V000535]
+- Materi [BJ-V000536]
+- Merihoun [BJ-V000537]
+- Nagassega Kani [BJ-V000538]
+- Pingou [BJ-V000539]
+- Somou [BJ-V000540]
+- Tankpinti Yerou [BJ-V000541]
+- Titonsi [BJ-V000542]
+- Yondisseri [BJ-V000543]
+
+#### Nodi
+
+Code: BJ-A000504, Coordinates: 10.815, 1.058
+
+Villages:
+- Borifieri [BJ-V000505]
+- Holli [BJ-V000506]
+- Kotari [BJ-V000507]
+- Kouarihoun [BJ-V000508]
+- Mahontiga [BJ-V000509]
+- Nodi [BJ-V000510]
+- Tampori Pogue [BJ-V000511]
+- Yedekanhoun [BJ-V000512]
+
+#### Tantega
+
+Code: BJ-A000513, Coordinates: 10.831, 1.026
+
+Villages:
+- Bampora [BJ-V000514]
+- Bogodori [BJ-V000515]
+- Dabogouhoun [BJ-V000516]
+- Kandjo [BJ-V000517]
+- Konehandri [BJ-V000518]
+- Koussega [BJ-V000519]
+- Madoga [BJ-V000520]
+- Nambouli [BJ-V000521]
+- Pouniari [BJ-V000522]
+- Tambogou Koundri [BJ-V000523]
+- Tanhoun [BJ-V000524]
+- Tantega [BJ-V000525]
+
+#### Tchianhoun Cossi
+
+Code: BJ-A000526, Coordinates: 10.815, 1.058
+
+Villages:
+- Fehoun [BJ-V000527]
+- Fekerou [BJ-V000528]
+- Koutou [BJ-V000529]
+- Sakonou [BJ-V000530]
+- Tchouali [BJ-V000531]
+- Yanbiarga [BJ-V000532]
+
+### Natitingou
+
+Code: BJ0206, Coordinates: 10.307, 1.375
+Arrondissements: 9, Villages: 65
+
+#### Kotapounga
+
+Code: BJ-A000545, Coordinates: 10.226, 1.377
+
+Villages:
+- Bagre Tamou [BJ-V000546]
+- Dokonde [BJ-V000547]
+- Kota Monongou [BJ-V000548]
+- Kotopounga [BJ-V000549]
+- Onsikoto [BJ-V000550]
+- Pouya [BJ-V000551]
+- Wettipounga [BJ-V000552]
+- Yakpangou Tinsou [BJ-V000553]
+- Yarikou [BJ-V000554]
+
+#### Kouaba
+
+Code: BJ-A000555, Coordinates: 10.25, 1.233
+
+Villages:
+- Dikouan [BJ-V000556]
+- Katangnika [BJ-V000557]
+- Kouaba [BJ-V000558]
+- Koukouabirgou [BJ-V000559]
+- Kounitchangou [BJ-V000560]
+- Koutannongou [BJ-V000561]
+- Kouwanwangou [BJ-V000562]
+- Moussansammou [BJ-V000563]
+- Tagaye [BJ-V000564]
+- Tedonte [BJ-V000565]
+- Tipeti [BJ-V000566]
+
+#### Kouandata
+
+Code: BJ-A000567, Coordinates: 10.1, 1.333
+
+Villages:
+- Kouandata [BJ-V000568]
+- Kouatidabirgou [BJ-V000569]
+- Kounadorgou [BJ-V000570]
+- Koutie [BJ-V000571]
+- Tiyinti [BJ-V000572]
+
+#### Natitingou I
+
+Code: BJ-A000589, Coordinates: 10.226, 1.377
+
+Villages:
+- Bagri [BJ-V000590]
+- Djindjire Beri [BJ-V000591]
+- Kanchagou Tamou [BJ-V000592]
+- Sotchirentinkou [BJ-V000593]
+- Tchirima [BJ-V000594]
+- Yokossi [BJ-V000595]
+
+#### Natitingou Ii
+
+Code: BJ-A000596, Coordinates: 10.226, 1.377
+
+Villages:
+- Bocoro [BJ-V000597]
+- Boriyoure [BJ-V000598]
+- Dassakate [BJ-V000599]
+- Ourbonna [BJ-V000600]
+- Ourkpargou [BJ-V000601]
+- Santa [BJ-V000602]
+
+#### Natitingou Iii
+
+Code: BJ-A000603, Coordinates: 10.226, 1.377
+
+Villages:
+- Berecingou [BJ-V000604]
+- Kantaborifa [BJ-V000605]
+- Koussantigou [BJ-V000606]
+- Ourbouga [BJ-V000607]
+- Winke [BJ-V000608]
+- Yetapo [BJ-V000609]
+- Yimporma [BJ-V000610]
+
+#### Natitingou Iv
+
+Code: BJ-A000611, Coordinates: 10.226, 1.377
+
+Villages:
+- Ditahouan [BJ-V000612]
+- Doyakou [BJ-V000613]
+- Koudengou [BJ-V000614]
+- Peporiyakou [BJ-V000615]
+- Tetante [BJ-V000616]
+- Tikouati [BJ-V000617]
+- Toroubou [BJ-V000618]
+
+#### Perma
+
+Code: BJ-A000573, Coordinates: 10.121, 1.438
+
+Villages:
+- Koka [BJ-V000574]
+- Kouatena [BJ-V000575]
+- Koubirgou [BJ-V000576]
+- Koupeico [BJ-V000578]
+- Koussigou [BJ-V000579]
+- Pam Pam [BJ-V000580]
+- Perma [BJ-V000577]
+- Sinaicire [BJ-V000581]
+- Tignapeti [BJ-V000582]
+
+#### Tchoumi Tchoumi
+
+Code: BJ-A000583, Coordinates: 10.226, 1.377
+
+Villages:
+- Koutie Chatido [BJ-V000584]
+- Moupemou [BJ-V000585]
+- Takonta [BJ-V000586]
+- Tchoumi Tchoumi [BJ-V000587]
+- Wimmou [BJ-V000588]
+
+### Pehunco
+
+Code: BJ0207, Coordinates: 10.289, 2.037
+Arrondissements: 3, Villages: 26
+
+#### Gnemasson
+
+Code: BJ-A000620, Coordinates: 10.289, 2.037
+
+Villages:
+- Bonigourou [BJ-V000621]
+- Doh [BJ-V000622]
+- Gnemasson [BJ-V000623]
+- Sayakrou [BJ-V000624]
+- Sayakrou Gah [BJ-V000625]
+
+#### Pehunco
+
+Code: BJ-A000637, Coordinates: 10.255, 2.019
+
+Villages:
+- Beket [BJ-V000638]
+- Beket Gah [BJ-V000639]
+- Bouerou [BJ-V000640]
+- Pehunco Gah [BJ-V000643]
+- Pehunco I [BJ-V000641]
+- Pehunco Ii [BJ-V000642]
+- Sinaourarou [BJ-V000644]
+- Sinaourarou Gah [BJ-V000645]
+- Soaodou [BJ-V000646]
+- Soassararou [BJ-V000647]
+- Somparerou Gah [BJ-V000648]
+
+#### Tobre
+
+Code: BJ-A000626, Coordinates: 10.289, 2.037
+
+Villages:
+- Bana [BJ-V000627]
+- Gonri [BJ-V000628]
+- Guimbererou [BJ-V000629]
+- Mare Orougan [BJ-V000631]
+- Nimgoussourou [BJ-V000632]
+- Ouassa Kika [BJ-V000630]
+- Ouassa Maro [BJ-V000636]
+- Sinaou [BJ-V000633]
+- Tobre [BJ-V000634]
+- Tonri [BJ-V000635]
+
+### Tanguieta
+
+Code: BJ0208, Coordinates: 10.949, 1.397
+Arrondissements: 5, Villages: 39
+
+#### Cotiacou
+
+Code: BJ-A000650, Coordinates: 10.949, 1.397
+
+Villages:
+- Bounta [BJ-V000651]
+- Coroncore [BJ-V000652]
+- Cotiakou [BJ-V000653]
+- Manoungou [BJ-V000654]
+- Nowerere [BJ-V000655]
+- Tora [BJ-V000656]
+
+#### N&#39;dahonta
+
+Code: BJ-A000657, Coordinates: 10.526, 1.117
+
+Villages:
+- Dondongou [BJ-V000658]
+- N&#39;dahonta [BJ-V000660]
+- Nantagata [BJ-V000659]
+- Nigneri [BJ-V000661]
+- Sammouangou [BJ-V000662]
+- Tanhinkou [BJ-V000663]
+- Tchaeta [BJ-V000664]
+
+#### Taiakou
+
+Code: BJ-A000665, Coordinates: 10.546, 1.213
+
+Villages:
+- Bougou [BJ-V000666]
+- Finta [BJ-V000667]
+- Kotchekongou [BJ-V000668]
+- Kouayoti [BJ-V000669]
+- Koutchoutchoungou [BJ-V000670]
+- Nafayoti [BJ-V000671]
+- Nontingou [BJ-V000672]
+- Ouankou [BJ-V000673]
+- Tahongou [BJ-V000674]
+- Taiacou [BJ-V000675]
+- Yehongou [BJ-V000676]
+- Yeyedi [BJ-V000677]
+
+#### Tanguieta
+
+Code: BJ-A000684, Coordinates: 10.63, 1.271
+
+Villages:
+- Bouniessou [BJ-V000685]
+- Djidjire Beri [BJ-V000686]
+- Goro Bani [BJ-V000687]
+- Mamoussa [BJ-V000688]
+- Nanebou [BJ-V000689]
+- Porka [BJ-V000690]
+- Tchoutchoubou [BJ-V000691]
+- Tiele [BJ-V000692]
+- Yarka [BJ-V000693]
+
+#### Tanongou
+
+Code: BJ-A000678, Coordinates: 10.949, 1.397
+
+Villages:
+- Batia [BJ-V000679]
+- Tannongou [BJ-V000680]
+- Tchafarga [BJ-V000681]
+- Tchanwassaga [BJ-V000682]
+- Tchatingou [BJ-V000683]
+
+### Toucountouna
+
+Code: BJ0209, Coordinates: 10.499, 1.376
+Arrondissements: 3, Villages: 22
+
+#### Kouarfa
+
+Code: BJ-A000695, Coordinates: 10.483, 1.517
+
+Villages:
+- Bouyagnindi [BJ-V000696]
+- Kouarfa [BJ-V000697]
+- Kouba [BJ-V000698]
+- Peperkou [BJ-V000699]
+- Takissari [BJ-V000700]
+- Tampobre [BJ-V000701]
+- Tandafa [BJ-V000702]
+- Wabou [BJ-V000703]
+
+#### Tampegre
+
+Code: BJ-A000704, Coordinates: 10.543, 1.48
+
+Villages:
+- Dikokore [BJ-V000705]
+- Kokota [BJ-V000706]
+- Nabaga [BJ-V000707]
+- Tampegre [BJ-V000708]
+- Tantougou [BJ-V000709]
+- Wansokou [BJ-V000710]
+
+#### Toucountouna
+
+Code: BJ-A000711, Coordinates: 10.498, 1.378
+
+Villages:
+- Boribansifa [BJ-V000712]
+- Kokokou [BJ-V000713]
+- Moussitingou [BJ-V000714]
+- Tampatou [BJ-V000715]
+- Tchakalakou [BJ-V000716]
+- Tectibayaou [BJ-V000717]
+- Toucountouna I [BJ-V000718]
+- Toucountouna Ii [BJ-V000719]
+

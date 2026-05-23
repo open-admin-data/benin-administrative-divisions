@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001803",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Gome",
+    "en": "Gome",
+    "slug": "gome-001803"
+  },
+  "code": {
+    "id": "BJ-A001803",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0503",
+    "level": 2,
+    "name": {
+      "local": "Glazoue",
+      "en": "Glazoue",
+      "slug": "glazoue-bj0503"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0503",
+      "level": 2,
+      "name": {
+        "local": "Glazoue",
+        "en": "Glazoue",
+        "slug": "glazoue-bj0503"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.874",
+    "lon": "2.211"
+  },
+  "metadata": {},
+  "source": {}
+}

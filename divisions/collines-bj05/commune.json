@@ -1,0 +1,290 @@
+[
+  {
+    "id": "BJ0501",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bante",
+      "en": "Bante",
+      "slug": "bante-bj0501"
+    },
+    "code": {
+      "id": "BJ0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 9,
+      "village": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "1.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0502",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Dassa-Zoume",
+      "en": "Dassa-Zoume",
+      "slug": "dassa-zoume-bj0502"
+    },
+    "code": {
+      "id": "BJ0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 10,
+      "village": 64
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0503",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Glazoue",
+      "en": "Glazoue",
+      "slug": "glazoue-bj0503"
+    },
+    "code": {
+      "id": "BJ0503",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 10,
+      "village": 44
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.164",
+      "lon": "2.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0504",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ouesse",
+      "en": "Ouesse",
+      "slug": "ouesse-bj0504"
+    },
+    "code": {
+      "id": "BJ0504",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 9,
+      "village": 31
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0505",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Savalou",
+      "en": "Savalou",
+      "slug": "savalou-bj0505"
+    },
+    "code": {
+      "id": "BJ0505",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 14,
+      "village": 79
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0506",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Save",
+      "en": "Save",
+      "slug": "save-bj0506"
+    },
+    "code": {
+      "id": "BJ0506",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 8,
+      "village": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

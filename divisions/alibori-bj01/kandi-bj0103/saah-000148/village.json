@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000149",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banikane",
+      "en": "Banikane",
+      "slug": "banikane-000149"
+    },
+    "code": {
+      "id": "BJ-V000149",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000148",
+      "level": 3,
+      "name": {
+        "local": "Saah",
+        "en": "Saah",
+        "slug": "saah-000148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000148",
+        "level": 3,
+        "name": {
+          "local": "Saah",
+          "en": "Saah",
+          "slug": "saah-000148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.174",
+      "lon": "3.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000150",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foure",
+      "en": "Foure",
+      "slug": "foure-000150"
+    },
+    "code": {
+      "id": "BJ-V000150",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000148",
+      "level": 3,
+      "name": {
+        "local": "Saah",
+        "en": "Saah",
+        "slug": "saah-000148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000148",
+        "level": 3,
+        "name": {
+          "local": "Saah",
+          "en": "Saah",
+          "slug": "saah-000148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.174",
+      "lon": "3.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000151",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lolo",
+      "en": "Lolo",
+      "slug": "lolo-000151"
+    },
+    "code": {
+      "id": "BJ-V000151",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000148",
+      "level": 3,
+      "name": {
+        "local": "Saah",
+        "en": "Saah",
+        "slug": "saah-000148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000148",
+        "level": 3,
+        "name": {
+          "local": "Saah",
+          "en": "Saah",
+          "slug": "saah-000148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.174",
+      "lon": "3.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000152",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Saah",
+      "en": "Saah",
+      "slug": "saah-000152"
+    },
+    "code": {
+      "id": "BJ-V000152",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000148",
+      "level": 3,
+      "name": {
+        "local": "Saah",
+        "en": "Saah",
+        "slug": "saah-000148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000148",
+        "level": 3,
+        "name": {
+          "local": "Saah",
+          "en": "Saah",
+          "slug": "saah-000148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.174",
+      "lon": "3.067"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

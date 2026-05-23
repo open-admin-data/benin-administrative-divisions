@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V003686",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affacha",
+      "en": "Affacha",
+      "slug": "affacha-003686"
+    },
+    "code": {
+      "id": "BJ-V003686",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003687",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogbo",
+      "en": "Dogbo",
+      "slug": "dogbo-003687"
+    },
+    "code": {
+      "id": "BJ-V003687",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003688",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbagbata",
+      "en": "Gbagbata",
+      "slug": "gbagbata-003688"
+    },
+    "code": {
+      "id": "BJ-V003688",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003690",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeli Gaba",
+      "en": "Houeli Gaba",
+      "slug": "houeli-gaba-003690"
+    },
+    "code": {
+      "id": "BJ-V003690",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003689",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igba",
+      "en": "Igba",
+      "slug": "igba-003689"
+    },
+    "code": {
+      "id": "BJ-V003689",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003694",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ikoffin",
+      "en": "Ikoffin",
+      "slug": "ikoffin-003694"
+    },
+    "code": {
+      "id": "BJ-V003694",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003691",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchede",
+      "en": "Itchede",
+      "slug": "itchede-003691"
+    },
+    "code": {
+      "id": "BJ-V003691",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003692",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Obeke Ouere",
+      "en": "Obeke Ouere",
+      "slug": "obeke-ouere-003692"
+    },
+    "code": {
+      "id": "BJ-V003692",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003693",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Odan",
+      "en": "Oke Odan",
+      "slug": "oke-odan-003693"
+    },
+    "code": {
+      "id": "BJ-V003693",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003695",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toffo",
+      "en": "Toffo",
+      "slug": "toffo-003695"
+    },
+    "code": {
+      "id": "BJ-V003695",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003685",
+      "level": 3,
+      "name": {
+        "local": "Adja Ouere",
+        "en": "Adja Ouere",
+        "slug": "adja-ouere-003685"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003685",
+        "level": 3,
+        "name": {
+          "local": "Adja Ouere",
+          "en": "Adja Ouere",
+          "slug": "adja-ouere-003685"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003707",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adanmayi",
+      "en": "Adanmayi",
+      "slug": "adanmayi-003707"
+    },
+    "code": {
+      "id": "BJ-V003707",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003706",
+      "level": 3,
+      "name": {
+        "local": "Daagbe",
+        "en": "Daagbe",
+        "slug": "daagbe-003706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003706",
+        "level": 3,
+        "name": {
+          "local": "Daagbe",
+          "en": "Daagbe",
+          "slug": "daagbe-003706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.577",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003709",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Daagbe Djedje",
+      "en": "Daagbe Djedje",
+      "slug": "daagbe-djedje-003709"
+    },
+    "code": {
+      "id": "BJ-V003709",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003706",
+      "level": 3,
+      "name": {
+        "local": "Daagbe",
+        "en": "Daagbe",
+        "slug": "daagbe-003706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003706",
+        "level": 3,
+        "name": {
+          "local": "Daagbe",
+          "en": "Daagbe",
+          "slug": "daagbe-003706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.577",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003710",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Daagbe Nagot",
+      "en": "Daagbe Nagot",
+      "slug": "daagbe-nagot-003710"
+    },
+    "code": {
+      "id": "BJ-V003710",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003706",
+      "level": 3,
+      "name": {
+        "local": "Daagbe",
+        "en": "Daagbe",
+        "slug": "daagbe-003706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003706",
+        "level": 3,
+        "name": {
+          "local": "Daagbe",
+          "en": "Daagbe",
+          "slug": "daagbe-003706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.577",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003712",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djegou Djedje",
+      "en": "Djegou Djedje",
+      "slug": "djegou-djedje-003712"
+    },
+    "code": {
+      "id": "BJ-V003712",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003706",
+      "level": 3,
+      "name": {
+        "local": "Daagbe",
+        "en": "Daagbe",
+        "slug": "daagbe-003706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003706",
+        "level": 3,
+        "name": {
+          "local": "Daagbe",
+          "en": "Daagbe",
+          "slug": "daagbe-003706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.577",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003713",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djegou Nagot",
+      "en": "Djegou Nagot",
+      "slug": "djegou-nagot-003713"
+    },
+    "code": {
+      "id": "BJ-V003713",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003706",
+      "level": 3,
+      "name": {
+        "local": "Daagbe",
+        "en": "Daagbe",
+        "slug": "daagbe-003706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003706",
+        "level": 3,
+        "name": {
+          "local": "Daagbe",
+          "en": "Daagbe",
+          "slug": "daagbe-003706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.577",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003708",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbloblo",
+      "en": "Gbloblo",
+      "slug": "gbloblo-003708"
+    },
+    "code": {
+      "id": "BJ-V003708",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003706",
+      "level": 3,
+      "name": {
+        "local": "Daagbe",
+        "en": "Daagbe",
+        "slug": "daagbe-003706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003706",
+        "level": 3,
+        "name": {
+          "local": "Daagbe",
+          "en": "Daagbe",
+          "slug": "daagbe-003706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.577",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003711",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Odan",
+      "en": "Odan",
+      "slug": "odan-003711"
+    },
+    "code": {
+      "id": "BJ-V003711",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003706",
+      "level": 3,
+      "name": {
+        "local": "Daagbe",
+        "en": "Daagbe",
+        "slug": "daagbe-003706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003706",
+        "level": 3,
+        "name": {
+          "local": "Daagbe",
+          "en": "Daagbe",
+          "slug": "daagbe-003706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.577",
+      "lon": "2.698"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

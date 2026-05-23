@@ -1,0 +1,282 @@
+[
+  {
+    "id": "BJ-A000650",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Cotiacou",
+      "en": "Cotiacou",
+      "slug": "cotiacou-000650"
+    },
+    "code": {
+      "id": "BJ-A000650",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0208",
+      "level": 2,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-bj0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000657",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "N'dahonta",
+      "en": "N'dahonta",
+      "slug": "ndahonta-000657"
+    },
+    "code": {
+      "id": "BJ-A000657",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0208",
+      "level": 2,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-bj0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000665",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Taiakou",
+      "en": "Taiakou",
+      "slug": "taiakou-000665"
+    },
+    "code": {
+      "id": "BJ-A000665",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0208",
+      "level": 2,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-bj0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000684",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tanguieta",
+      "en": "Tanguieta",
+      "slug": "tanguieta-000684"
+    },
+    "code": {
+      "id": "BJ-A000684",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0208",
+      "level": 2,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-bj0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000678",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tanongou",
+      "en": "Tanongou",
+      "slug": "tanongou-000678"
+    },
+    "code": {
+      "id": "BJ-A000678",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0208",
+      "level": 2,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-bj0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

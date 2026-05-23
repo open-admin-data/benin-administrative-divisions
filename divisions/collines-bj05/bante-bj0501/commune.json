@@ -1,0 +1,48 @@
+{
+  "id": "BJ0501",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bante",
+    "en": "Bante",
+    "slug": "bante-bj0501"
+  },
+  "code": {
+    "id": "BJ0501",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ05",
+    "level": 1,
+    "name": {
+      "local": "Collines",
+      "en": "Collines",
+      "slug": "collines-bj05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 9,
+    "village": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.347",
+    "lon": "1.865"
+  },
+  "metadata": {},
+  "source": {}
+}

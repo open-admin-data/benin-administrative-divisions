@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000827",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjohoun",
+      "en": "Adjohoun",
+      "slug": "adjohoun-000827"
+    },
+    "code": {
+      "id": "BJ-V000827",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000826",
+      "level": 3,
+      "name": {
+        "local": "Avakpa",
+        "en": "Avakpa",
+        "slug": "avakpa-000826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000826",
+        "level": 3,
+        "name": {
+          "local": "Avakpa",
+          "en": "Avakpa",
+          "slug": "avakpa-000826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000828",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avakpa Centre",
+      "en": "Avakpa Centre",
+      "slug": "avakpa-centre-000828"
+    },
+    "code": {
+      "id": "BJ-V000828",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000826",
+      "level": 3,
+      "name": {
+        "local": "Avakpa",
+        "en": "Avakpa",
+        "slug": "avakpa-000826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000826",
+        "level": 3,
+        "name": {
+          "local": "Avakpa",
+          "en": "Avakpa",
+          "slug": "avakpa-000826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000829",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glotomey",
+      "en": "Glotomey",
+      "slug": "glotomey-000829"
+    },
+    "code": {
+      "id": "BJ-V000829",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000826",
+      "level": 3,
+      "name": {
+        "local": "Avakpa",
+        "en": "Avakpa",
+        "slug": "avakpa-000826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000826",
+        "level": 3,
+        "name": {
+          "local": "Avakpa",
+          "en": "Avakpa",
+          "slug": "avakpa-000826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

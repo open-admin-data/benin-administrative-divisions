@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000126",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alfakoara",
+      "en": "Alfakoara",
+      "slug": "alfakoara-000126"
+    },
+    "code": {
+      "id": "BJ-V000126",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000125",
+      "level": 3,
+      "name": {
+        "local": "Angaradebou",
+        "en": "Angaradebou",
+        "slug": "angaradebou-000125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000125",
+        "level": 3,
+        "name": {
+          "local": "Angaradebou",
+          "en": "Angaradebou",
+          "slug": "angaradebou-000125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "3.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000127",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Angaradebou",
+      "en": "Angaradebou",
+      "slug": "angaradebou-000127"
+    },
+    "code": {
+      "id": "BJ-V000127",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000125",
+      "level": 3,
+      "name": {
+        "local": "Angaradebou",
+        "en": "Angaradebou",
+        "slug": "angaradebou-000125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000125",
+        "level": 3,
+        "name": {
+          "local": "Angaradebou",
+          "en": "Angaradebou",
+          "slug": "angaradebou-000125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "3.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000128",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fafa",
+      "en": "Fafa",
+      "slug": "fafa-000128"
+    },
+    "code": {
+      "id": "BJ-V000128",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000125",
+      "level": 3,
+      "name": {
+        "local": "Angaradebou",
+        "en": "Angaradebou",
+        "slug": "angaradebou-000125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000125",
+        "level": 3,
+        "name": {
+          "local": "Angaradebou",
+          "en": "Angaradebou",
+          "slug": "angaradebou-000125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "3.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000129",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fouay",
+      "en": "Fouay",
+      "slug": "fouay-000129"
+    },
+    "code": {
+      "id": "BJ-V000129",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000125",
+      "level": 3,
+      "name": {
+        "local": "Angaradebou",
+        "en": "Angaradebou",
+        "slug": "angaradebou-000125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000125",
+        "level": 3,
+        "name": {
+          "local": "Angaradebou",
+          "en": "Angaradebou",
+          "slug": "angaradebou-000125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "3.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000130",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Thuy",
+      "en": "Thuy",
+      "slug": "thuy-000130"
+    },
+    "code": {
+      "id": "BJ-V000130",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000125",
+      "level": 3,
+      "name": {
+        "local": "Angaradebou",
+        "en": "Angaradebou",
+        "slug": "angaradebou-000125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000125",
+        "level": 3,
+        "name": {
+          "local": "Angaradebou",
+          "en": "Angaradebou",
+          "slug": "angaradebou-000125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "3.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000131",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Thya",
+      "en": "Thya",
+      "slug": "thya-000131"
+    },
+    "code": {
+      "id": "BJ-V000131",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000125",
+      "level": 3,
+      "name": {
+        "local": "Angaradebou",
+        "en": "Angaradebou",
+        "slug": "angaradebou-000125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000125",
+        "level": 3,
+        "name": {
+          "local": "Angaradebou",
+          "en": "Angaradebou",
+          "slug": "angaradebou-000125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "3.25"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

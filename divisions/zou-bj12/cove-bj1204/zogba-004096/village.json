@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V004098",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekon Djakpa",
+      "en": "Sekon Djakpa",
+      "slug": "sekon-djakpa-004098"
+    },
+    "code": {
+      "id": "BJ-V004098",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004096",
+      "level": 3,
+      "name": {
+        "local": "Zogba",
+        "en": "Zogba",
+        "slug": "zogba-004096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004096",
+        "level": 3,
+        "name": {
+          "local": "Zogba",
+          "en": "Zogba",
+          "slug": "zogba-004096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.22",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004097",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zogba Akpatchihoue",
+      "en": "Zogba Akpatchihoue",
+      "slug": "zogba-akpatchihoue-004097"
+    },
+    "code": {
+      "id": "BJ-V004097",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004096",
+      "level": 3,
+      "name": {
+        "local": "Zogba",
+        "en": "Zogba",
+        "slug": "zogba-004096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004096",
+        "level": 3,
+        "name": {
+          "local": "Zogba",
+          "en": "Zogba",
+          "slug": "zogba-004096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.22",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004099",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zogba Fonli",
+      "en": "Zogba Fonli",
+      "slug": "zogba-fonli-004099"
+    },
+    "code": {
+      "id": "BJ-V004099",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004096",
+      "level": 3,
+      "name": {
+        "local": "Zogba",
+        "en": "Zogba",
+        "slug": "zogba-004096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004096",
+        "level": 3,
+        "name": {
+          "local": "Zogba",
+          "en": "Zogba",
+          "slug": "zogba-004096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.22",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004100",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zogoli",
+      "en": "Zogoli",
+      "slug": "zogoli-004100"
+    },
+    "code": {
+      "id": "BJ-V004100",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004096",
+      "level": 3,
+      "name": {
+        "local": "Zogba",
+        "en": "Zogba",
+        "slug": "zogba-004096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004096",
+        "level": 3,
+        "name": {
+          "local": "Zogba",
+          "en": "Zogba",
+          "slug": "zogba-004096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.22",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

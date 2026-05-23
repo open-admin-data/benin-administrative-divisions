@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000951",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adja Tokpa I",
+      "en": "Adja Tokpa I",
+      "slug": "adja-tokpa-i-000951"
+    },
+    "code": {
+      "id": "BJ-V000951",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000950",
+      "level": 3,
+      "name": {
+        "local": "Segbohoue",
+        "en": "Segbohoue",
+        "slug": "segbohoue-000950"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000950",
+        "level": 3,
+        "name": {
+          "local": "Segbohoue",
+          "en": "Segbohoue",
+          "slug": "segbohoue-000950"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.406",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000952",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adja Tokpa Ii",
+      "en": "Adja Tokpa Ii",
+      "slug": "adja-tokpa-ii-000952"
+    },
+    "code": {
+      "id": "BJ-V000952",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000950",
+      "level": 3,
+      "name": {
+        "local": "Segbohoue",
+        "en": "Segbohoue",
+        "slug": "segbohoue-000950"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000950",
+        "level": 3,
+        "name": {
+          "local": "Segbohoue",
+          "en": "Segbohoue",
+          "slug": "segbohoue-000950"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.406",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000953",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbohoue I",
+      "en": "Segbohoue I",
+      "slug": "segbohoue-i-000953"
+    },
+    "code": {
+      "id": "BJ-V000953",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000950",
+      "level": 3,
+      "name": {
+        "local": "Segbohoue",
+        "en": "Segbohoue",
+        "slug": "segbohoue-000950"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000950",
+        "level": 3,
+        "name": {
+          "local": "Segbohoue",
+          "en": "Segbohoue",
+          "slug": "segbohoue-000950"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.406",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000954",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbohoue Ii",
+      "en": "Segbohoue Ii",
+      "slug": "segbohoue-ii-000954"
+    },
+    "code": {
+      "id": "BJ-V000954",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000950",
+      "level": 3,
+      "name": {
+        "local": "Segbohoue",
+        "en": "Segbohoue",
+        "slug": "segbohoue-000950"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000950",
+        "level": 3,
+        "name": {
+          "local": "Segbohoue",
+          "en": "Segbohoue",
+          "slug": "segbohoue-000950"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.406",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000955",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vovio",
+      "en": "Vovio",
+      "slug": "vovio-000955"
+    },
+    "code": {
+      "id": "BJ-V000955",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000950",
+      "level": 3,
+      "name": {
+        "local": "Segbohoue",
+        "en": "Segbohoue",
+        "slug": "segbohoue-000950"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000950",
+        "level": 3,
+        "name": {
+          "local": "Segbohoue",
+          "en": "Segbohoue",
+          "slug": "segbohoue-000950"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.406",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

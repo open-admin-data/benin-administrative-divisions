@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001052",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahome Lokpo Centre",
+      "en": "Ahome Lokpo Centre",
+      "slug": "ahome-lokpo-centre-001052"
+    },
+    "code": {
+      "id": "BJ-V001052",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001050",
+      "level": 3,
+      "name": {
+        "local": "Ahomey Lokpo",
+        "en": "Ahomey Lokpo",
+        "slug": "ahomey-lokpo-001050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001050",
+        "level": 3,
+        "name": {
+          "local": "Ahomey Lokpo",
+          "en": "Ahomey Lokpo",
+          "slug": "ahomey-lokpo-001050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001051",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahomey Hounmey",
+      "en": "Ahomey Hounmey",
+      "slug": "ahomey-hounmey-001051"
+    },
+    "code": {
+      "id": "BJ-V001051",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001050",
+      "level": 3,
+      "name": {
+        "local": "Ahomey Lokpo",
+        "en": "Ahomey Lokpo",
+        "slug": "ahomey-lokpo-001050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001050",
+        "level": 3,
+        "name": {
+          "local": "Ahomey Lokpo",
+          "en": "Ahomey Lokpo",
+          "slug": "ahomey-lokpo-001050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001053",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kinto Ague",
+      "en": "Kinto Ague",
+      "slug": "kinto-ague-001053"
+    },
+    "code": {
+      "id": "BJ-V001053",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001050",
+      "level": 3,
+      "name": {
+        "local": "Ahomey Lokpo",
+        "en": "Ahomey Lokpo",
+        "slug": "ahomey-lokpo-001050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001050",
+        "level": 3,
+        "name": {
+          "local": "Ahomey Lokpo",
+          "en": "Ahomey Lokpo",
+          "slug": "ahomey-lokpo-001050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001054",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kinto Dokpakpa",
+      "en": "Kinto Dokpakpa",
+      "slug": "kinto-dokpakpa-001054"
+    },
+    "code": {
+      "id": "BJ-V001054",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001050",
+      "level": 3,
+      "name": {
+        "local": "Ahomey Lokpo",
+        "en": "Ahomey Lokpo",
+        "slug": "ahomey-lokpo-001050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001050",
+        "level": 3,
+        "name": {
+          "local": "Ahomey Lokpo",
+          "en": "Ahomey Lokpo",
+          "slug": "ahomey-lokpo-001050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001055",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kinto Oudjra",
+      "en": "Kinto Oudjra",
+      "slug": "kinto-oudjra-001055"
+    },
+    "code": {
+      "id": "BJ-V001055",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001050",
+      "level": 3,
+      "name": {
+        "local": "Ahomey Lokpo",
+        "en": "Ahomey Lokpo",
+        "slug": "ahomey-lokpo-001050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001050",
+        "level": 3,
+        "name": {
+          "local": "Ahomey Lokpo",
+          "en": "Ahomey Lokpo",
+          "slug": "ahomey-lokpo-001050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001056",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungomey",
+      "en": "Zoungomey",
+      "slug": "zoungomey-001056"
+    },
+    "code": {
+      "id": "BJ-V001056",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001050",
+      "level": 3,
+      "name": {
+        "local": "Ahomey Lokpo",
+        "en": "Ahomey Lokpo",
+        "slug": "ahomey-lokpo-001050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001050",
+        "level": 3,
+        "name": {
+          "local": "Ahomey Lokpo",
+          "en": "Ahomey Lokpo",
+          "slug": "ahomey-lokpo-001050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

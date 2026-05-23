@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003312",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Gome Sota",
+    "en": "Gome Sota",
+    "slug": "gome-sota-003312"
+  },
+  "code": {
+    "id": "BJ-A003312",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0602",
+    "level": 2,
+    "name": {
+      "local": "Djakotomey",
+      "en": "Djakotomey",
+      "slug": "djakotomey-bj0602"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0602",
+      "level": 2,
+      "name": {
+        "local": "Djakotomey",
+        "en": "Djakotomey",
+        "slug": "djakotomey-bj0602"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.872",
+    "lon": "1.682"
+  },
+  "metadata": {},
+  "source": {}
+}

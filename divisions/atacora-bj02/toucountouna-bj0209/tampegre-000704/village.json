@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000705",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dikokore",
+      "en": "Dikokore",
+      "slug": "dikokore-000705"
+    },
+    "code": {
+      "id": "BJ-V000705",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000704",
+      "level": 3,
+      "name": {
+        "local": "Tampegre",
+        "en": "Tampegre",
+        "slug": "tampegre-000704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000704",
+        "level": 3,
+        "name": {
+          "local": "Tampegre",
+          "en": "Tampegre",
+          "slug": "tampegre-000704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.543",
+      "lon": "1.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000706",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokota",
+      "en": "Kokota",
+      "slug": "kokota-000706"
+    },
+    "code": {
+      "id": "BJ-V000706",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000704",
+      "level": 3,
+      "name": {
+        "local": "Tampegre",
+        "en": "Tampegre",
+        "slug": "tampegre-000704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000704",
+        "level": 3,
+        "name": {
+          "local": "Tampegre",
+          "en": "Tampegre",
+          "slug": "tampegre-000704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.543",
+      "lon": "1.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000707",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nabaga",
+      "en": "Nabaga",
+      "slug": "nabaga-000707"
+    },
+    "code": {
+      "id": "BJ-V000707",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000704",
+      "level": 3,
+      "name": {
+        "local": "Tampegre",
+        "en": "Tampegre",
+        "slug": "tampegre-000704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000704",
+        "level": 3,
+        "name": {
+          "local": "Tampegre",
+          "en": "Tampegre",
+          "slug": "tampegre-000704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.543",
+      "lon": "1.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000708",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tampegre",
+      "en": "Tampegre",
+      "slug": "tampegre-000708"
+    },
+    "code": {
+      "id": "BJ-V000708",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000704",
+      "level": 3,
+      "name": {
+        "local": "Tampegre",
+        "en": "Tampegre",
+        "slug": "tampegre-000704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000704",
+        "level": 3,
+        "name": {
+          "local": "Tampegre",
+          "en": "Tampegre",
+          "slug": "tampegre-000704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.543",
+      "lon": "1.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000709",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tantougou",
+      "en": "Tantougou",
+      "slug": "tantougou-000709"
+    },
+    "code": {
+      "id": "BJ-V000709",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000704",
+      "level": 3,
+      "name": {
+        "local": "Tampegre",
+        "en": "Tampegre",
+        "slug": "tampegre-000704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000704",
+        "level": 3,
+        "name": {
+          "local": "Tampegre",
+          "en": "Tampegre",
+          "slug": "tampegre-000704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.543",
+      "lon": "1.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000710",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wansokou",
+      "en": "Wansokou",
+      "slug": "wansokou-000710"
+    },
+    "code": {
+      "id": "BJ-V000710",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000704",
+      "level": 3,
+      "name": {
+        "local": "Tampegre",
+        "en": "Tampegre",
+        "slug": "tampegre-000704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000704",
+        "level": 3,
+        "name": {
+          "local": "Tampegre",
+          "en": "Tampegre",
+          "slug": "tampegre-000704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.543",
+      "lon": "1.48"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

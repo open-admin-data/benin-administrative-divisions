@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003333",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danto",
+      "en": "Danto",
+      "slug": "danto-003333"
+    },
+    "code": {
+      "id": "BJ-V003333",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003332",
+      "level": 3,
+      "name": {
+        "local": "Vakon",
+        "en": "Vakon",
+        "slug": "vakon-003332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003332",
+        "level": 3,
+        "name": {
+          "local": "Vakon",
+          "en": "Vakon",
+          "slug": "vakon-003332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003334",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gouako Kotoclome",
+      "en": "Gouako Kotoclome",
+      "slug": "gouako-kotoclome-003334"
+    },
+    "code": {
+      "id": "BJ-V003334",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003332",
+      "level": 3,
+      "name": {
+        "local": "Vakon",
+        "en": "Vakon",
+        "slug": "vakon-003332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003332",
+        "level": 3,
+        "name": {
+          "local": "Vakon",
+          "en": "Vakon",
+          "slug": "vakon-003332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003335",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sohomey",
+      "en": "Sohomey",
+      "slug": "sohomey-003335"
+    },
+    "code": {
+      "id": "BJ-V003335",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003332",
+      "level": 3,
+      "name": {
+        "local": "Vakon",
+        "en": "Vakon",
+        "slug": "vakon-003332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003332",
+        "level": 3,
+        "name": {
+          "local": "Vakon",
+          "en": "Vakon",
+          "slug": "vakon-003332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003336",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vakon Adanhou",
+      "en": "Vakon Adanhou",
+      "slug": "vakon-adanhou-003336"
+    },
+    "code": {
+      "id": "BJ-V003336",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003332",
+      "level": 3,
+      "name": {
+        "local": "Vakon",
+        "en": "Vakon",
+        "slug": "vakon-003332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003332",
+        "level": 3,
+        "name": {
+          "local": "Vakon",
+          "en": "Vakon",
+          "slug": "vakon-003332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003337",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vakon Azohoue",
+      "en": "Vakon Azohoue",
+      "slug": "vakon-azohoue-003337"
+    },
+    "code": {
+      "id": "BJ-V003337",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003332",
+      "level": 3,
+      "name": {
+        "local": "Vakon",
+        "en": "Vakon",
+        "slug": "vakon-003332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003332",
+        "level": 3,
+        "name": {
+          "local": "Vakon",
+          "en": "Vakon",
+          "slug": "vakon-003332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003338",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vakon Gbo",
+      "en": "Vakon Gbo",
+      "slug": "vakon-gbo-003338"
+    },
+    "code": {
+      "id": "BJ-V003338",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003332",
+      "level": 3,
+      "name": {
+        "local": "Vakon",
+        "en": "Vakon",
+        "slug": "vakon-003332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1004",
+        "level": 2,
+        "name": {
+          "local": "Akpo-Misserete",
+          "en": "Akpo-Misserete",
+          "slug": "akpo-misserete-bj1004"
+        }
+      },
+      {
+        "id": "BJ-A003332",
+        "level": 3,
+        "name": {
+          "local": "Vakon",
+          "en": "Vakon",
+          "slug": "vakon-003332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

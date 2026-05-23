@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001564",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Pebie",
+    "en": "Pebie",
+    "slug": "pebie-001564"
+  },
+  "code": {
+    "id": "BJ-A001564",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0406",
+    "level": 2,
+    "name": {
+      "local": "Perere",
+      "en": "Perere",
+      "slug": "perere-bj0406"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.596",
+    "lon": "3.016"
+  },
+  "metadata": {},
+  "source": {}
+}

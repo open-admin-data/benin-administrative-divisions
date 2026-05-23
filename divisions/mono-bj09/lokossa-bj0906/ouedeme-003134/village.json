@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "BJ-V003135",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjigo Kpodave",
+      "en": "Adjigo Kpodave",
+      "slug": "adjigo-kpodave-003135"
+    },
+    "code": {
+      "id": "BJ-V003135",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003136",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjohoue",
+      "en": "Adjohoue",
+      "slug": "adjohoue-003136"
+    },
+    "code": {
+      "id": "BJ-V003136",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003137",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonkanme",
+      "en": "Agonkanme",
+      "slug": "agonkanme-003137"
+    },
+    "code": {
+      "id": "BJ-V003137",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003138",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dansihoue",
+      "en": "Dansihoue",
+      "slug": "dansihoue-003138"
+    },
+    "code": {
+      "id": "BJ-V003138",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003139",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djondjizoume",
+      "en": "Djondjizoume",
+      "slug": "djondjizoume-003139"
+    },
+    "code": {
+      "id": "BJ-V003139",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001820",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goto",
+      "en": "Goto",
+      "slug": "goto-001820"
+    },
+    "code": {
+      "id": "BJ-V001820",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003140",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlodo",
+      "en": "Hlodo",
+      "slug": "hlodo-003140"
+    },
+    "code": {
+      "id": "BJ-V003140",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003141",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kinwedji",
+      "en": "Kinwedji",
+      "slug": "kinwedji-003141"
+    },
+    "code": {
+      "id": "BJ-V003141",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001821",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpota",
+      "en": "Kpota",
+      "slug": "kpota-001821"
+    },
+    "code": {
+      "id": "BJ-V001821",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003142",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Medehounta",
+      "en": "Medehounta",
+      "slug": "medehounta-003142"
+    },
+    "code": {
+      "id": "BJ-V003142",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003143",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Monkpa Sedji",
+      "en": "Monkpa Sedji",
+      "slug": "monkpa-sedji-003143"
+    },
+    "code": {
+      "id": "BJ-V003143",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001822",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouedeme",
+      "en": "Ouedeme",
+      "slug": "ouedeme-001822"
+    },
+    "code": {
+      "id": "BJ-V001822",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003144",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouedeme Cada",
+      "en": "Ouedeme Cada",
+      "slug": "ouedeme-cada-003144"
+    },
+    "code": {
+      "id": "BJ-V003144",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003145",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouedeme Djanglanmey",
+      "en": "Ouedeme Djanglanmey",
+      "slug": "ouedeme-djanglanmey-003145"
+    },
+    "code": {
+      "id": "BJ-V003145",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003146",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Totinga",
+      "en": "Totinga",
+      "slug": "totinga-003146"
+    },
+    "code": {
+      "id": "BJ-V003146",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001823",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yagbo",
+      "en": "Yagbo",
+      "slug": "yagbo-001823"
+    },
+    "code": {
+      "id": "BJ-V001823",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003134",
+      "level": 3,
+      "name": {
+        "local": "Ouedeme",
+        "en": "Ouedeme",
+        "slug": "ouedeme-003134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003134",
+        "level": 3,
+        "name": {
+          "local": "Ouedeme",
+          "en": "Ouedeme",
+          "slug": "ouedeme-003134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.71",
+      "lon": "1.677"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

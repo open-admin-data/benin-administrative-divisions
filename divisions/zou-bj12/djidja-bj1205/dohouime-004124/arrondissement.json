@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004124",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Dohouime",
+    "en": "Dohouime",
+    "slug": "dohouime-004124"
+  },
+  "code": {
+    "id": "BJ-A004124",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1205",
+    "level": 2,
+    "name": {
+      "local": "Djidja",
+      "en": "Djidja",
+      "slug": "djidja-bj1205"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.402",
+    "lon": "1.976"
+  },
+  "metadata": {},
+  "source": {}
+}

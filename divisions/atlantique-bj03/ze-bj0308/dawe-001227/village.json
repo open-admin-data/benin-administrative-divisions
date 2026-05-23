@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001228",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouali",
+      "en": "Ahouali",
+      "slug": "ahouali-001228"
+    },
+    "code": {
+      "id": "BJ-V001228",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001227",
+      "level": 3,
+      "name": {
+        "local": "Dawe",
+        "en": "Dawe",
+        "slug": "dawe-001227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001227",
+        "level": 3,
+        "name": {
+          "local": "Dawe",
+          "en": "Dawe",
+          "slug": "dawe-001227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.85",
+      "lon": "2.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001229",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akadjame",
+      "en": "Akadjame",
+      "slug": "akadjame-001229"
+    },
+    "code": {
+      "id": "BJ-V001229",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001227",
+      "level": 3,
+      "name": {
+        "local": "Dawe",
+        "en": "Dawe",
+        "slug": "dawe-001227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001227",
+        "level": 3,
+        "name": {
+          "local": "Dawe",
+          "en": "Dawe",
+          "slug": "dawe-001227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.85",
+      "lon": "2.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001230",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dawe Centre",
+      "en": "Dawe Centre",
+      "slug": "dawe-centre-001230"
+    },
+    "code": {
+      "id": "BJ-V001230",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001227",
+      "level": 3,
+      "name": {
+        "local": "Dawe",
+        "en": "Dawe",
+        "slug": "dawe-001227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001227",
+        "level": 3,
+        "name": {
+          "local": "Dawe",
+          "en": "Dawe",
+          "slug": "dawe-001227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.85",
+      "lon": "2.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001231",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dome Seko",
+      "en": "Dome Seko",
+      "slug": "dome-seko-001231"
+    },
+    "code": {
+      "id": "BJ-V001231",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001227",
+      "level": 3,
+      "name": {
+        "local": "Dawe",
+        "en": "Dawe",
+        "slug": "dawe-001227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001227",
+        "level": 3,
+        "name": {
+          "local": "Dawe",
+          "en": "Dawe",
+          "slug": "dawe-001227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.85",
+      "lon": "2.411"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

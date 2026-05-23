@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002395",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Adjido",
+    "en": "Adjido",
+    "slug": "adjido-002395"
+  },
+  "code": {
+    "id": "BJ-A002395",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0606",
+    "level": 2,
+    "name": {
+      "local": "Toviklin",
+      "en": "Toviklin",
+      "slug": "toviklin-bj0606"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0606",
+      "level": 2,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-bj0606"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.033",
+    "lon": "1.983"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000040",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kokiborou",
+    "en": "Kokiborou",
+    "slug": "kokiborou-000040"
+  },
+  "code": {
+    "id": "BJ-A000040",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0101",
+    "level": 2,
+    "name": {
+      "local": "Banikoara",
+      "en": "Banikoara",
+      "slug": "banikoara-bj0101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.2",
+    "lon": "2.317"
+  },
+  "metadata": {},
+  "source": {}
+}

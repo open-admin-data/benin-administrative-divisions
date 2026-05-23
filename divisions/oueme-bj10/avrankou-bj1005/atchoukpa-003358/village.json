@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003362",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchoukpa Tchoukou Daho",
+      "en": "Atchoukpa Tchoukou Daho",
+      "slug": "atchoukpa-tchoukou-daho-003362"
+    },
+    "code": {
+      "id": "BJ-V003362",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003363",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchoukpa Todedji",
+      "en": "Atchoukpa Todedji",
+      "slug": "atchoukpa-todedji-003363"
+    },
+    "code": {
+      "id": "BJ-V003363",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003364",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchoukpa Tokpa Yonhossou",
+      "en": "Atchoukpa Tokpa Yonhossou",
+      "slug": "atchoukpa-tokpa-yonhossou-003364"
+    },
+    "code": {
+      "id": "BJ-V003364",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003366",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchoukpa Zoungue",
+      "en": "Atchoukpa Zoungue",
+      "slug": "atchoukpa-zoungue-003366"
+    },
+    "code": {
+      "id": "BJ-V003366",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003365",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchoukpe Vodenou",
+      "en": "Atchoukpe Vodenou",
+      "slug": "atchoukpe-vodenou-003365"
+    },
+    "code": {
+      "id": "BJ-V003365",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003359",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Male",
+      "en": "Male",
+      "slug": "male-003359"
+    },
+    "code": {
+      "id": "BJ-V003359",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003360",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouindodji",
+      "en": "Ouindodji",
+      "slug": "ouindodji-003360"
+    },
+    "code": {
+      "id": "BJ-V003360",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003361",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanzoun",
+      "en": "Tanzoun",
+      "slug": "tanzoun-003361"
+    },
+    "code": {
+      "id": "BJ-V003361",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003358",
+      "level": 3,
+      "name": {
+        "local": "Atchoukpa",
+        "en": "Atchoukpa",
+        "slug": "atchoukpa-003358"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003358",
+        "level": 3,
+        "name": {
+          "local": "Atchoukpa",
+          "en": "Atchoukpa",
+          "slug": "atchoukpa-003358"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

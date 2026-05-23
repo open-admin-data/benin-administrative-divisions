@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001867",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kemon",
+    "en": "Kemon",
+    "slug": "kemon-001867"
+  },
+  "code": {
+    "id": "BJ-A001867",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0504",
+    "level": 2,
+    "name": {
+      "local": "Ouesse",
+      "en": "Ouesse",
+      "slug": "ouesse-bj0504"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0504",
+      "level": 2,
+      "name": {
+        "local": "Ouesse",
+        "en": "Ouesse",
+        "slug": "ouesse-bj0504"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.448",
+    "lon": "2.533"
+  },
+  "metadata": {},
+  "source": {}
+}

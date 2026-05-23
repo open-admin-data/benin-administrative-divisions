@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004373",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouandjitome",
+      "en": "Ahouandjitome",
+      "slug": "ahouandjitome-004373"
+    },
+    "code": {
+      "id": "BJ-V004373",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004372",
+      "level": 3,
+      "name": {
+        "local": "Kpokissa",
+        "en": "Kpokissa",
+        "slug": "kpokissa-004372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004372",
+        "level": 3,
+        "name": {
+          "local": "Kpokissa",
+          "en": "Kpokissa",
+          "slug": "kpokissa-004372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004374",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dehounta",
+      "en": "Dehounta",
+      "slug": "dehounta-004374"
+    },
+    "code": {
+      "id": "BJ-V004374",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004372",
+      "level": 3,
+      "name": {
+        "local": "Kpokissa",
+        "en": "Kpokissa",
+        "slug": "kpokissa-004372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004372",
+        "level": 3,
+        "name": {
+          "local": "Kpokissa",
+          "en": "Kpokissa",
+          "slug": "kpokissa-004372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004375",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogo",
+      "en": "Dogo",
+      "slug": "dogo-004375"
+    },
+    "code": {
+      "id": "BJ-V004375",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004372",
+      "level": 3,
+      "name": {
+        "local": "Kpokissa",
+        "en": "Kpokissa",
+        "slug": "kpokissa-004372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004372",
+        "level": 3,
+        "name": {
+          "local": "Kpokissa",
+          "en": "Kpokissa",
+          "slug": "kpokissa-004372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004376",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedin",
+      "en": "Gbedin",
+      "slug": "gbedin-004376"
+    },
+    "code": {
+      "id": "BJ-V004376",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004372",
+      "level": 3,
+      "name": {
+        "local": "Kpokissa",
+        "en": "Kpokissa",
+        "slug": "kpokissa-004372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004372",
+        "level": 3,
+        "name": {
+          "local": "Kpokissa",
+          "en": "Kpokissa",
+          "slug": "kpokissa-004372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004377",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hinzoume",
+      "en": "Hinzoume",
+      "slug": "hinzoume-004377"
+    },
+    "code": {
+      "id": "BJ-V004377",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004372",
+      "level": 3,
+      "name": {
+        "local": "Kpokissa",
+        "en": "Kpokissa",
+        "slug": "kpokissa-004372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004372",
+        "level": 3,
+        "name": {
+          "local": "Kpokissa",
+          "en": "Kpokissa",
+          "slug": "kpokissa-004372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004378",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpokissa",
+      "en": "Kpokissa",
+      "slug": "kpokissa-004378"
+    },
+    "code": {
+      "id": "BJ-V004378",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004372",
+      "level": 3,
+      "name": {
+        "local": "Kpokissa",
+        "en": "Kpokissa",
+        "slug": "kpokissa-004372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004372",
+        "level": 3,
+        "name": {
+          "local": "Kpokissa",
+          "en": "Kpokissa",
+          "slug": "kpokissa-004372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.004",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

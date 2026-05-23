@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001550",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Guinagourou",
+    "en": "Guinagourou",
+    "slug": "guinagourou-001550"
+  },
+  "code": {
+    "id": "BJ-A001550",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0406",
+    "level": 2,
+    "name": {
+      "local": "Perere",
+      "en": "Perere",
+      "slug": "perere-bj0406"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.566",
+    "lon": "2.95"
+  },
+  "metadata": {},
+  "source": {}
+}

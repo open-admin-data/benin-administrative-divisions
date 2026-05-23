@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003950",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dilli Fanou",
+      "en": "Dilli Fanou",
+      "slug": "dilli-fanou-003950"
+    },
+    "code": {
+      "id": "BJ-V003950",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003949",
+      "level": 3,
+      "name": {
+        "local": "Lissazounme",
+        "en": "Lissazounme",
+        "slug": "lissazounme-003949"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003949",
+        "level": 3,
+        "name": {
+          "local": "Lissazounme",
+          "en": "Lissazounme",
+          "slug": "lissazounme-003949"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003952",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houdo",
+      "en": "Houdo",
+      "slug": "houdo-003952"
+    },
+    "code": {
+      "id": "BJ-V003952",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003949",
+      "level": 3,
+      "name": {
+        "local": "Lissazounme",
+        "en": "Lissazounme",
+        "slug": "lissazounme-003949"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003949",
+        "level": 3,
+        "name": {
+          "local": "Lissazounme",
+          "en": "Lissazounme",
+          "slug": "lissazounme-003949"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003953",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lissazounme",
+      "en": "Lissazounme",
+      "slug": "lissazounme-003953"
+    },
+    "code": {
+      "id": "BJ-V003953",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003949",
+      "level": 3,
+      "name": {
+        "local": "Lissazounme",
+        "en": "Lissazounme",
+        "slug": "lissazounme-003949"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003949",
+        "level": 3,
+        "name": {
+          "local": "Lissazounme",
+          "en": "Lissazounme",
+          "slug": "lissazounme-003949"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003951",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mignonhito",
+      "en": "Mignonhito",
+      "slug": "mignonhito-003951"
+    },
+    "code": {
+      "id": "BJ-V003951",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003949",
+      "level": 3,
+      "name": {
+        "local": "Lissazounme",
+        "en": "Lissazounme",
+        "slug": "lissazounme-003949"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003949",
+        "level": 3,
+        "name": {
+          "local": "Lissazounme",
+          "en": "Lissazounme",
+          "slug": "lissazounme-003949"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003954",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakidjato",
+      "en": "Sakidjato",
+      "slug": "sakidjato-003954"
+    },
+    "code": {
+      "id": "BJ-V003954",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003949",
+      "level": 3,
+      "name": {
+        "local": "Lissazounme",
+        "en": "Lissazounme",
+        "slug": "lissazounme-003949"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003949",
+        "level": 3,
+        "name": {
+          "local": "Lissazounme",
+          "en": "Lissazounme",
+          "slug": "lissazounme-003949"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003955",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbogblome",
+      "en": "Zoungbogblome",
+      "slug": "zoungbogblome-003955"
+    },
+    "code": {
+      "id": "BJ-V003955",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003949",
+      "level": 3,
+      "name": {
+        "local": "Lissazounme",
+        "en": "Lissazounme",
+        "slug": "lissazounme-003949"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003949",
+        "level": 3,
+        "name": {
+          "local": "Lissazounme",
+          "en": "Lissazounme",
+          "slug": "lissazounme-003949"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

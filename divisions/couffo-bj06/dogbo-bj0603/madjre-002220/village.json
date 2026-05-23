@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002221",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adandro Akode",
+      "en": "Adandro Akode",
+      "slug": "adandro-akode-002221"
+    },
+    "code": {
+      "id": "BJ-V002221",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002222",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayesso",
+      "en": "Ayesso",
+      "slug": "ayesso-002222"
+    },
+    "code": {
+      "id": "BJ-V002222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002223",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Botagbe",
+      "en": "Botagbe",
+      "slug": "botagbe-002223"
+    },
+    "code": {
+      "id": "BJ-V002223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002224",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fafadji",
+      "en": "Fafadji",
+      "slug": "fafadji-002224"
+    },
+    "code": {
+      "id": "BJ-V002224",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002225",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Godohou",
+      "en": "Godohou",
+      "slug": "godohou-002225"
+    },
+    "code": {
+      "id": "BJ-V002225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002226",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kenavo",
+      "en": "Kenavo",
+      "slug": "kenavo-002226"
+    },
+    "code": {
+      "id": "BJ-V002226",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002227",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madjre",
+      "en": "Madjre",
+      "slug": "madjre-002227"
+    },
+    "code": {
+      "id": "BJ-V002227",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002228",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togannou",
+      "en": "Togannou",
+      "slug": "togannou-002228"
+    },
+    "code": {
+      "id": "BJ-V002228",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002220",
+      "level": 3,
+      "name": {
+        "local": "Madjre",
+        "en": "Madjre",
+        "slug": "madjre-002220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002220",
+        "level": 3,
+        "name": {
+          "local": "Madjre",
+          "en": "Madjre",
+          "slug": "madjre-002220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

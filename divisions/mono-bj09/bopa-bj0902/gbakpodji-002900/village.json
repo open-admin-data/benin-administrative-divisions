@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002901",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahloume",
+      "en": "Ahloume",
+      "slug": "ahloume-002901"
+    },
+    "code": {
+      "id": "BJ-V002901",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002900",
+      "level": 3,
+      "name": {
+        "local": "Gbakpodji",
+        "en": "Gbakpodji",
+        "slug": "gbakpodji-002900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002900",
+        "level": 3,
+        "name": {
+          "local": "Gbakpodji",
+          "en": "Gbakpodji",
+          "slug": "gbakpodji-002900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002902",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bolime",
+      "en": "Bolime",
+      "slug": "bolime-002902"
+    },
+    "code": {
+      "id": "BJ-V002902",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002900",
+      "level": 3,
+      "name": {
+        "local": "Gbakpodji",
+        "en": "Gbakpodji",
+        "slug": "gbakpodji-002900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002900",
+        "level": 3,
+        "name": {
+          "local": "Gbakpodji",
+          "en": "Gbakpodji",
+          "slug": "gbakpodji-002900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002903",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbakpodji",
+      "en": "Gbakpodji",
+      "slug": "gbakpodji-002903"
+    },
+    "code": {
+      "id": "BJ-V002903",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002900",
+      "level": 3,
+      "name": {
+        "local": "Gbakpodji",
+        "en": "Gbakpodji",
+        "slug": "gbakpodji-002900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002900",
+        "level": 3,
+        "name": {
+          "local": "Gbakpodji",
+          "en": "Gbakpodji",
+          "slug": "gbakpodji-002900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002904",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeganmey",
+      "en": "Houeganmey",
+      "slug": "houeganmey-002904"
+    },
+    "code": {
+      "id": "BJ-V002904",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002900",
+      "level": 3,
+      "name": {
+        "local": "Gbakpodji",
+        "en": "Gbakpodji",
+        "slug": "gbakpodji-002900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002900",
+        "level": 3,
+        "name": {
+          "local": "Gbakpodji",
+          "en": "Gbakpodji",
+          "slug": "gbakpodji-002900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002905",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kplatoe",
+      "en": "Kplatoe",
+      "slug": "kplatoe-002905"
+    },
+    "code": {
+      "id": "BJ-V002905",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002900",
+      "level": 3,
+      "name": {
+        "local": "Gbakpodji",
+        "en": "Gbakpodji",
+        "slug": "gbakpodji-002900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002900",
+        "level": 3,
+        "name": {
+          "local": "Gbakpodji",
+          "en": "Gbakpodji",
+          "slug": "gbakpodji-002900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

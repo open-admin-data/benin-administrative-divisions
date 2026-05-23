@@ -1,0 +1,48 @@
+{
+  "id": "BJ1002",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Adjohoun",
+    "en": "Adjohoun",
+    "slug": "adjohoun-bj1002"
+  },
+  "code": {
+    "id": "BJ1002",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ10",
+    "level": 1,
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-bj10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 8,
+    "village": 57
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.65",
+    "lon": "2.067"
+  },
+  "metadata": {},
+  "source": {}
+}

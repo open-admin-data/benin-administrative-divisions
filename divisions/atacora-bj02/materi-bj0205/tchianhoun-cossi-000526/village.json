@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000527",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fehoun",
+      "en": "Fehoun",
+      "slug": "fehoun-000527"
+    },
+    "code": {
+      "id": "BJ-V000527",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000526",
+      "level": 3,
+      "name": {
+        "local": "Tchianhoun Cossi",
+        "en": "Tchianhoun Cossi",
+        "slug": "tchianhoun-cossi-000526"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000526",
+        "level": 3,
+        "name": {
+          "local": "Tchianhoun Cossi",
+          "en": "Tchianhoun Cossi",
+          "slug": "tchianhoun-cossi-000526"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000528",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fekerou",
+      "en": "Fekerou",
+      "slug": "fekerou-000528"
+    },
+    "code": {
+      "id": "BJ-V000528",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000526",
+      "level": 3,
+      "name": {
+        "local": "Tchianhoun Cossi",
+        "en": "Tchianhoun Cossi",
+        "slug": "tchianhoun-cossi-000526"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000526",
+        "level": 3,
+        "name": {
+          "local": "Tchianhoun Cossi",
+          "en": "Tchianhoun Cossi",
+          "slug": "tchianhoun-cossi-000526"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000529",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutou",
+      "en": "Koutou",
+      "slug": "koutou-000529"
+    },
+    "code": {
+      "id": "BJ-V000529",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000526",
+      "level": 3,
+      "name": {
+        "local": "Tchianhoun Cossi",
+        "en": "Tchianhoun Cossi",
+        "slug": "tchianhoun-cossi-000526"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000526",
+        "level": 3,
+        "name": {
+          "local": "Tchianhoun Cossi",
+          "en": "Tchianhoun Cossi",
+          "slug": "tchianhoun-cossi-000526"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000530",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakonou",
+      "en": "Sakonou",
+      "slug": "sakonou-000530"
+    },
+    "code": {
+      "id": "BJ-V000530",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000526",
+      "level": 3,
+      "name": {
+        "local": "Tchianhoun Cossi",
+        "en": "Tchianhoun Cossi",
+        "slug": "tchianhoun-cossi-000526"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000526",
+        "level": 3,
+        "name": {
+          "local": "Tchianhoun Cossi",
+          "en": "Tchianhoun Cossi",
+          "slug": "tchianhoun-cossi-000526"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000531",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchouali",
+      "en": "Tchouali",
+      "slug": "tchouali-000531"
+    },
+    "code": {
+      "id": "BJ-V000531",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000526",
+      "level": 3,
+      "name": {
+        "local": "Tchianhoun Cossi",
+        "en": "Tchianhoun Cossi",
+        "slug": "tchianhoun-cossi-000526"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000526",
+        "level": 3,
+        "name": {
+          "local": "Tchianhoun Cossi",
+          "en": "Tchianhoun Cossi",
+          "slug": "tchianhoun-cossi-000526"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000532",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yanbiarga",
+      "en": "Yanbiarga",
+      "slug": "yanbiarga-000532"
+    },
+    "code": {
+      "id": "BJ-V000532",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000526",
+      "level": 3,
+      "name": {
+        "local": "Tchianhoun Cossi",
+        "en": "Tchianhoun Cossi",
+        "slug": "tchianhoun-cossi-000526"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000526",
+        "level": 3,
+        "name": {
+          "local": "Tchianhoun Cossi",
+          "en": "Tchianhoun Cossi",
+          "slug": "tchianhoun-cossi-000526"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

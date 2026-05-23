@@ -1,0 +1,48 @@
+{
+  "id": "BJ0305",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "So-Ava",
+    "en": "So-Ava",
+    "slug": "so-ava-bj0305"
+  },
+  "code": {
+    "id": "BJ0305",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ03",
+    "level": 1,
+    "name": {
+      "local": "Atlantique",
+      "en": "Atlantique",
+      "slug": "atlantique-bj03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 7,
+    "village": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.516",
+    "lon": "2.452"
+  },
+  "metadata": {},
+  "source": {}
+}

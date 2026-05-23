@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000775",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Togba",
+    "en": "Togba",
+    "slug": "togba-000775"
+  },
+  "code": {
+    "id": "BJ-A000775",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0301",
+    "level": 2,
+    "name": {
+      "local": "Abomey-Calavi",
+      "en": "Abomey-Calavi",
+      "slug": "abomey-calavi-bj0301"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.1",
+    "lon": "1.667"
+  },
+  "metadata": {},
+  "source": {}
+}

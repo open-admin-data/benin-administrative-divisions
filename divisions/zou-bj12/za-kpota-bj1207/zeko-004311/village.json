@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V004312",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adaweme",
+      "en": "Adaweme",
+      "slug": "adaweme-004312"
+    },
+    "code": {
+      "id": "BJ-V004312",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004311",
+      "level": 3,
+      "name": {
+        "local": "Zeko",
+        "en": "Zeko",
+        "slug": "zeko-004311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004311",
+        "level": 3,
+        "name": {
+          "local": "Zeko",
+          "en": "Zeko",
+          "slug": "zeko-004311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.232",
+      "lon": "2.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004313",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjoko",
+      "en": "Adjoko",
+      "slug": "adjoko-004313"
+    },
+    "code": {
+      "id": "BJ-V004313",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004311",
+      "level": 3,
+      "name": {
+        "local": "Zeko",
+        "en": "Zeko",
+        "slug": "zeko-004311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004311",
+        "level": 3,
+        "name": {
+          "local": "Zeko",
+          "en": "Zeko",
+          "slug": "zeko-004311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.232",
+      "lon": "2.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004314",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dantota",
+      "en": "Dantota",
+      "slug": "dantota-004314"
+    },
+    "code": {
+      "id": "BJ-V004314",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004311",
+      "level": 3,
+      "name": {
+        "local": "Zeko",
+        "en": "Zeko",
+        "slug": "zeko-004311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004311",
+        "level": 3,
+        "name": {
+          "local": "Zeko",
+          "en": "Zeko",
+          "slug": "zeko-004311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.232",
+      "lon": "2.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004315",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zeko",
+      "en": "Zeko",
+      "slug": "zeko-004315"
+    },
+    "code": {
+      "id": "BJ-V004315",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004311",
+      "level": 3,
+      "name": {
+        "local": "Zeko",
+        "en": "Zeko",
+        "slug": "zeko-004311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004311",
+        "level": 3,
+        "name": {
+          "local": "Zeko",
+          "en": "Zeko",
+          "slug": "zeko-004311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.232",
+      "lon": "2.186"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000495",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bahoun",
+      "en": "Bahoun",
+      "slug": "bahoun-000495"
+    },
+    "code": {
+      "id": "BJ-V000495",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000496",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doga",
+      "en": "Doga",
+      "slug": "doga-000496"
+    },
+    "code": {
+      "id": "BJ-V000496",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000497",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gouande",
+      "en": "Gouande",
+      "slug": "gouande-000497"
+    },
+    "code": {
+      "id": "BJ-V000497",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000498",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kandehoun",
+      "en": "Kandehoun",
+      "slug": "kandehoun-000498"
+    },
+    "code": {
+      "id": "BJ-V000498",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000499",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouforpissiga",
+      "en": "Kouforpissiga",
+      "slug": "kouforpissiga-000499"
+    },
+    "code": {
+      "id": "BJ-V000499",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000500",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sindori Toni",
+      "en": "Sindori Toni",
+      "slug": "sindori-toni-000500"
+    },
+    "code": {
+      "id": "BJ-V000500",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000501",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tcharikonga",
+      "en": "Tcharikonga",
+      "slug": "tcharikonga-000501"
+    },
+    "code": {
+      "id": "BJ-V000501",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000502",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tiari",
+      "en": "Tiari",
+      "slug": "tiari-000502"
+    },
+    "code": {
+      "id": "BJ-V000502",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000503",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toubougnini",
+      "en": "Toubougnini",
+      "slug": "toubougnini-000503"
+    },
+    "code": {
+      "id": "BJ-V000503",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000494",
+      "level": 3,
+      "name": {
+        "local": "Gouande",
+        "en": "Gouande",
+        "slug": "gouande-000494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000494",
+        "level": 3,
+        "name": {
+          "local": "Gouande",
+          "en": "Gouande",
+          "slug": "gouande-000494"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

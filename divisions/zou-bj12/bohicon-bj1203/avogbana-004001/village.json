@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004002",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame",
+      "en": "Adame",
+      "slug": "adame-004002"
+    },
+    "code": {
+      "id": "BJ-V004002",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004001",
+      "level": 3,
+      "name": {
+        "local": "Avogbana",
+        "en": "Avogbana",
+        "slug": "avogbana-004001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004001",
+        "level": 3,
+        "name": {
+          "local": "Avogbana",
+          "en": "Avogbana",
+          "slug": "avogbana-004001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004003",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbokou",
+      "en": "Agbokou",
+      "slug": "agbokou-004003"
+    },
+    "code": {
+      "id": "BJ-V004003",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004001",
+      "level": 3,
+      "name": {
+        "local": "Avogbana",
+        "en": "Avogbana",
+        "slug": "avogbana-004001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004001",
+        "level": 3,
+        "name": {
+          "local": "Avogbana",
+          "en": "Avogbana",
+          "slug": "avogbana-004001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004004",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeto",
+      "en": "Gbeto",
+      "slug": "gbeto-004004"
+    },
+    "code": {
+      "id": "BJ-V004004",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004001",
+      "level": 3,
+      "name": {
+        "local": "Avogbana",
+        "en": "Avogbana",
+        "slug": "avogbana-004001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004001",
+        "level": 3,
+        "name": {
+          "local": "Avogbana",
+          "en": "Avogbana",
+          "slug": "avogbana-004001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004005",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungoudo",
+      "en": "Zoungoudo",
+      "slug": "zoungoudo-004005"
+    },
+    "code": {
+      "id": "BJ-V004005",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004001",
+      "level": 3,
+      "name": {
+        "local": "Avogbana",
+        "en": "Avogbana",
+        "slug": "avogbana-004001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004001",
+        "level": 3,
+        "name": {
+          "local": "Avogbana",
+          "en": "Avogbana",
+          "slug": "avogbana-004001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004006",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zouzonme",
+      "en": "Zouzonme",
+      "slug": "zouzonme-004006"
+    },
+    "code": {
+      "id": "BJ-V004006",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004001",
+      "level": 3,
+      "name": {
+        "local": "Avogbana",
+        "en": "Avogbana",
+        "slug": "avogbana-004001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004001",
+        "level": 3,
+        "name": {
+          "local": "Avogbana",
+          "en": "Avogbana",
+          "slug": "avogbana-004001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000969",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aidjedo",
+      "en": "Aidjedo",
+      "slug": "aidjedo-000969"
+    },
+    "code": {
+      "id": "BJ-V000969",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000970",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cocoundji I",
+      "en": "Cocoundji I",
+      "slug": "cocoundji-i-000970"
+    },
+    "code": {
+      "id": "BJ-V000970",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000971",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cocoundji Ii",
+      "en": "Cocoundji Ii",
+      "slug": "cocoundji-ii-000971"
+    },
+    "code": {
+      "id": "BJ-V000971",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000972",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doga",
+      "en": "Doga",
+      "slug": "doga-000972"
+    },
+    "code": {
+      "id": "BJ-V000972",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000973",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fifadji",
+      "en": "Fifadji",
+      "slug": "fifadji-000973"
+    },
+    "code": {
+      "id": "BJ-V000973",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000974",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedjewin",
+      "en": "Gbedjewin",
+      "slug": "gbedjewin-000974"
+    },
+    "code": {
+      "id": "BJ-V000974",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000976",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegan Ii",
+      "en": "Houegan Ii",
+      "slug": "houegan-ii-000976"
+    },
+    "code": {
+      "id": "BJ-V000976",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000975",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpomasse",
+      "en": "Kpomasse",
+      "slug": "kpomasse-000975"
+    },
+    "code": {
+      "id": "BJ-V000975",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000977",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missebo",
+      "en": "Missebo",
+      "slug": "missebo-000977"
+    },
+    "code": {
+      "id": "BJ-V000977",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000968",
+      "level": 3,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-000968"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000968",
+        "level": 3,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-000968"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.445",
+      "lon": "2.014"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

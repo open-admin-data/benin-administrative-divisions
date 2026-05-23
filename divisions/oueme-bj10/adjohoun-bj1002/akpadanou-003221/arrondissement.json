@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003221",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Akpadanou",
+    "en": "Akpadanou",
+    "slug": "akpadanou-003221"
+  },
+  "code": {
+    "id": "BJ-A003221",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1002",
+    "level": 2,
+    "name": {
+      "local": "Adjohoun",
+      "en": "Adjohoun",
+      "slug": "adjohoun-bj1002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1002",
+      "level": 2,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-bj1002"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.783",
+    "lon": "2.483"
+  },
+  "metadata": {},
+  "source": {}
+}

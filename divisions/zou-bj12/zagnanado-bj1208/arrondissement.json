@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A004225",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agonli Houegbo",
+      "en": "Agonli Houegbo",
+      "slug": "agonli-houegbo-004225"
+    },
+    "code": {
+      "id": "BJ-A004225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004231",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Baname",
+      "en": "Baname",
+      "slug": "baname-004231"
+    },
+    "code": {
+      "id": "BJ-A004231",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004237",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Don Tan",
+      "en": "Don Tan",
+      "slug": "don-tan-004237"
+    },
+    "code": {
+      "id": "BJ-A004237",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004242",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dovi",
+      "en": "Dovi",
+      "slug": "dovi-004242"
+    },
+    "code": {
+      "id": "BJ-A004242",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004249",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpedekpo",
+      "en": "Kpedekpo",
+      "slug": "kpedekpo-004249"
+    },
+    "code": {
+      "id": "BJ-A004249",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004257",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zagnanado",
+      "en": "Zagnanado",
+      "slug": "zagnanado-004257"
+    },
+    "code": {
+      "id": "BJ-A004257",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2.35"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,394 @@
+[
+  {
+    "id": "BJ-A001434",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Biro",
+      "en": "Biro",
+      "slug": "biro-001434"
+    },
+    "code": {
+      "id": "BJ-A001434",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.906",
+      "lon": "2.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001440",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gnonkourakali",
+      "en": "Gnonkourakali",
+      "slug": "gnonkourakali-001440"
+    },
+    "code": {
+      "id": "BJ-A001440",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001478",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Nikki",
+      "en": "Nikki",
+      "slug": "nikki-001478"
+    },
+    "code": {
+      "id": "BJ-A001478",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001448",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ouenou",
+      "en": "Ouenou",
+      "slug": "ouenou-001448"
+    },
+    "code": {
+      "id": "BJ-A001448",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001457",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Serekale",
+      "en": "Serekale",
+      "slug": "serekale-001457"
+    },
+    "code": {
+      "id": "BJ-A001457",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001464",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Suya",
+      "en": "Suya",
+      "slug": "suya-001464"
+    },
+    "code": {
+      "id": "BJ-A001464",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001470",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tasso",
+      "en": "Tasso",
+      "slug": "tasso-001470"
+    },
+    "code": {
+      "id": "BJ-A001470",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0404",
+      "level": 2,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-bj0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.667",
+      "lon": "3.233"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

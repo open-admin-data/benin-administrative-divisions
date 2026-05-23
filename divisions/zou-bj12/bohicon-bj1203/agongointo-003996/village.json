@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003997",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fleli",
+      "en": "Fleli",
+      "slug": "fleli-003997"
+    },
+    "code": {
+      "id": "BJ-V003997",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003996",
+      "level": 3,
+      "name": {
+        "local": "Agongointo",
+        "en": "Agongointo",
+        "slug": "agongointo-003996"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A003996",
+        "level": 3,
+        "name": {
+          "local": "Agongointo",
+          "en": "Agongointo",
+          "slug": "agongointo-003996"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003998",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Manaboe",
+      "en": "Manaboe",
+      "slug": "manaboe-003998"
+    },
+    "code": {
+      "id": "BJ-V003998",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003996",
+      "level": 3,
+      "name": {
+        "local": "Agongointo",
+        "en": "Agongointo",
+        "slug": "agongointo-003996"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A003996",
+        "level": 3,
+        "name": {
+          "local": "Agongointo",
+          "en": "Agongointo",
+          "slug": "agongointo-003996"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003999",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zakanme",
+      "en": "Zakanme",
+      "slug": "zakanme-003999"
+    },
+    "code": {
+      "id": "BJ-V003999",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003996",
+      "level": 3,
+      "name": {
+        "local": "Agongointo",
+        "en": "Agongointo",
+        "slug": "agongointo-003996"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A003996",
+        "level": 3,
+        "name": {
+          "local": "Agongointo",
+          "en": "Agongointo",
+          "slug": "agongointo-003996"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004000",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungoudo",
+      "en": "Zoungoudo",
+      "slug": "zoungoudo-004000"
+    },
+    "code": {
+      "id": "BJ-V004000",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003996",
+      "level": 3,
+      "name": {
+        "local": "Agongointo",
+        "en": "Agongointo",
+        "slug": "agongointo-003996"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A003996",
+        "level": 3,
+        "name": {
+          "local": "Agongointo",
+          "en": "Agongointo",
+          "slug": "agongointo-003996"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

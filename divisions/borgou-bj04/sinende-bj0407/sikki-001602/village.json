@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001603",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goro Bani",
+      "en": "Goro Bani",
+      "slug": "goro-bani-001603"
+    },
+    "code": {
+      "id": "BJ-V001603",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001606",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sikki Gando",
+      "en": "Sikki Gando",
+      "slug": "sikki-gando-001606"
+    },
+    "code": {
+      "id": "BJ-V001606",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001604",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sikki Gourou",
+      "en": "Sikki Gourou",
+      "slug": "sikki-gourou-001604"
+    },
+    "code": {
+      "id": "BJ-V001604",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001607",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sikki I Peulh",
+      "en": "Sikki I Peulh",
+      "slug": "sikki-i-peulh-001607"
+    },
+    "code": {
+      "id": "BJ-V001607",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001605",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sikki Ii",
+      "en": "Sikki Ii",
+      "slug": "sikki-ii-001605"
+    },
+    "code": {
+      "id": "BJ-V001605",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001608",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sikki Peulh Ii",
+      "en": "Sikki Peulh Ii",
+      "slug": "sikki-peulh-ii-001608"
+    },
+    "code": {
+      "id": "BJ-V001608",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001609",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wari",
+      "en": "Wari",
+      "slug": "wari-001609"
+    },
+    "code": {
+      "id": "BJ-V001609",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001610",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wari Gando",
+      "en": "Wari Gando",
+      "slug": "wari-gando-001610"
+    },
+    "code": {
+      "id": "BJ-V001610",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001611",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wari Peulh",
+      "en": "Wari Peulh",
+      "slug": "wari-peulh-001611"
+    },
+    "code": {
+      "id": "BJ-V001611",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001602",
+      "level": 3,
+      "name": {
+        "local": "Sikki",
+        "en": "Sikki",
+        "slug": "sikki-001602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001602",
+        "level": 3,
+        "name": {
+          "local": "Sikki",
+          "en": "Sikki",
+          "slug": "sikki-001602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "2.388"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000843",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aligoudo",
+      "en": "Aligoudo",
+      "slug": "aligoudo-000843"
+    },
+    "code": {
+      "id": "BJ-V000843",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000842",
+      "level": 3,
+      "name": {
+        "local": "Hinvi",
+        "en": "Hinvi",
+        "slug": "hinvi-000842"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000842",
+        "level": 3,
+        "name": {
+          "local": "Hinvi",
+          "en": "Hinvi",
+          "slug": "hinvi-000842"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000844",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dovo",
+      "en": "Dovo",
+      "slug": "dovo-000844"
+    },
+    "code": {
+      "id": "BJ-V000844",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000842",
+      "level": 3,
+      "name": {
+        "local": "Hinvi",
+        "en": "Hinvi",
+        "slug": "hinvi-000842"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000842",
+        "level": 3,
+        "name": {
+          "local": "Hinvi",
+          "en": "Hinvi",
+          "slug": "hinvi-000842"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000845",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanga",
+      "en": "Tanga",
+      "slug": "tanga-000845"
+    },
+    "code": {
+      "id": "BJ-V000845",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000842",
+      "level": 3,
+      "name": {
+        "local": "Hinvi",
+        "en": "Hinvi",
+        "slug": "hinvi-000842"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000842",
+        "level": 3,
+        "name": {
+          "local": "Hinvi",
+          "en": "Hinvi",
+          "slug": "hinvi-000842"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000846",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbomey",
+      "en": "Zoungbomey",
+      "slug": "zoungbomey-000846"
+    },
+    "code": {
+      "id": "BJ-V000846",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000842",
+      "level": 3,
+      "name": {
+        "local": "Hinvi",
+        "en": "Hinvi",
+        "slug": "hinvi-000842"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000842",
+        "level": 3,
+        "name": {
+          "local": "Hinvi",
+          "en": "Hinvi",
+          "slug": "hinvi-000842"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000137",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Donwari",
+      "en": "Donwari",
+      "slug": "donwari-000137"
+    },
+    "code": {
+      "id": "BJ-V000137",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000136",
+      "level": 3,
+      "name": {
+        "local": "Donwari",
+        "en": "Donwari",
+        "slug": "donwari-000136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000136",
+        "level": 3,
+        "name": {
+          "local": "Donwari",
+          "en": "Donwari",
+          "slug": "donwari-000136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000138",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Donwari Peulh",
+      "en": "Donwari Peulh",
+      "slug": "donwari-peulh-000138"
+    },
+    "code": {
+      "id": "BJ-V000138",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000136",
+      "level": 3,
+      "name": {
+        "local": "Donwari",
+        "en": "Donwari",
+        "slug": "donwari-000136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000136",
+        "level": 3,
+        "name": {
+          "local": "Donwari",
+          "en": "Donwari",
+          "slug": "donwari-000136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000139",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gambane",
+      "en": "Gambane",
+      "slug": "gambane-000139"
+    },
+    "code": {
+      "id": "BJ-V000139",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000136",
+      "level": 3,
+      "name": {
+        "local": "Donwari",
+        "en": "Donwari",
+        "slug": "donwari-000136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000136",
+        "level": 3,
+        "name": {
+          "local": "Donwari",
+          "en": "Donwari",
+          "slug": "donwari-000136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000140",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gambane Peulh",
+      "en": "Gambane Peulh",
+      "slug": "gambane-peulh-000140"
+    },
+    "code": {
+      "id": "BJ-V000140",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000136",
+      "level": 3,
+      "name": {
+        "local": "Donwari",
+        "en": "Donwari",
+        "slug": "donwari-000136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000136",
+        "level": 3,
+        "name": {
+          "local": "Donwari",
+          "en": "Donwari",
+          "slug": "donwari-000136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000141",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mongo",
+      "en": "Mongo",
+      "slug": "mongo-000141"
+    },
+    "code": {
+      "id": "BJ-V000141",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000136",
+      "level": 3,
+      "name": {
+        "local": "Donwari",
+        "en": "Donwari",
+        "slug": "donwari-000136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000136",
+        "level": 3,
+        "name": {
+          "local": "Donwari",
+          "en": "Donwari",
+          "slug": "donwari-000136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000142",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mongo Peulh",
+      "en": "Mongo Peulh",
+      "slug": "mongo-peulh-000142"
+    },
+    "code": {
+      "id": "BJ-V000142",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000136",
+      "level": 3,
+      "name": {
+        "local": "Donwari",
+        "en": "Donwari",
+        "slug": "donwari-000136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000136",
+        "level": 3,
+        "name": {
+          "local": "Donwari",
+          "en": "Donwari",
+          "slug": "donwari-000136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000143",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tissarou",
+      "en": "Tissarou",
+      "slug": "tissarou-000143"
+    },
+    "code": {
+      "id": "BJ-V000143",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000136",
+      "level": 3,
+      "name": {
+        "local": "Donwari",
+        "en": "Donwari",
+        "slug": "donwari-000136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000136",
+        "level": 3,
+        "name": {
+          "local": "Donwari",
+          "en": "Donwari",
+          "slug": "donwari-000136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

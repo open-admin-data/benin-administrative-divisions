@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001423",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boko",
+      "en": "Boko",
+      "slug": "boko-001423"
+    },
+    "code": {
+      "id": "BJ-V001423",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001422",
+      "level": 3,
+      "name": {
+        "local": "Sirarou",
+        "en": "Sirarou",
+        "slug": "sirarou-001422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001422",
+        "level": 3,
+        "name": {
+          "local": "Sirarou",
+          "en": "Sirarou",
+          "slug": "sirarou-001422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001424",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Komiguea",
+      "en": "Komiguea",
+      "slug": "komiguea-001424"
+    },
+    "code": {
+      "id": "BJ-V001424",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001422",
+      "level": 3,
+      "name": {
+        "local": "Sirarou",
+        "en": "Sirarou",
+        "slug": "sirarou-001422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001422",
+        "level": 3,
+        "name": {
+          "local": "Sirarou",
+          "en": "Sirarou",
+          "slug": "sirarou-001422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001425",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sirarou",
+      "en": "Sirarou",
+      "slug": "sirarou-001425"
+    },
+    "code": {
+      "id": "BJ-V001425",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001422",
+      "level": 3,
+      "name": {
+        "local": "Sirarou",
+        "en": "Sirarou",
+        "slug": "sirarou-001422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001422",
+        "level": 3,
+        "name": {
+          "local": "Sirarou",
+          "en": "Sirarou",
+          "slug": "sirarou-001422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "2.465"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

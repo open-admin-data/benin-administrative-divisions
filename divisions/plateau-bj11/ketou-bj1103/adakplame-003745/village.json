@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003746",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adakplame",
+      "en": "Adakplame",
+      "slug": "adakplame-003746"
+    },
+    "code": {
+      "id": "BJ-V003746",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003745",
+      "level": 3,
+      "name": {
+        "local": "Adakplame",
+        "en": "Adakplame",
+        "slug": "adakplame-003745"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003745",
+        "level": 3,
+        "name": {
+          "local": "Adakplame",
+          "en": "Adakplame",
+          "slug": "adakplame-003745"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "2.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003747",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agounlin Pahou",
+      "en": "Agounlin Pahou",
+      "slug": "agounlin-pahou-003747"
+    },
+    "code": {
+      "id": "BJ-V003747",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003745",
+      "level": 3,
+      "name": {
+        "local": "Adakplame",
+        "en": "Adakplame",
+        "slug": "adakplame-003745"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003745",
+        "level": 3,
+        "name": {
+          "local": "Adakplame",
+          "en": "Adakplame",
+          "slug": "adakplame-003745"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "2.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003748",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aguigadji",
+      "en": "Aguigadji",
+      "slug": "aguigadji-003748"
+    },
+    "code": {
+      "id": "BJ-V003748",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003745",
+      "level": 3,
+      "name": {
+        "local": "Adakplame",
+        "en": "Adakplame",
+        "slug": "adakplame-003745"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003745",
+        "level": 3,
+        "name": {
+          "local": "Adakplame",
+          "en": "Adakplame",
+          "slug": "adakplame-003745"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "2.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003749",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogo",
+      "en": "Dogo",
+      "slug": "dogo-003749"
+    },
+    "code": {
+      "id": "BJ-V003749",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003745",
+      "level": 3,
+      "name": {
+        "local": "Adakplame",
+        "en": "Adakplame",
+        "slug": "adakplame-003745"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003745",
+        "level": 3,
+        "name": {
+          "local": "Adakplame",
+          "en": "Adakplame",
+          "slug": "adakplame-003745"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "2.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003750",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ewe",
+      "en": "Ewe",
+      "slug": "ewe-003750"
+    },
+    "code": {
+      "id": "BJ-V003750",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003745",
+      "level": 3,
+      "name": {
+        "local": "Adakplame",
+        "en": "Adakplame",
+        "slug": "adakplame-003745"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003745",
+        "level": 3,
+        "name": {
+          "local": "Adakplame",
+          "en": "Adakplame",
+          "slug": "adakplame-003745"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "2.606"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

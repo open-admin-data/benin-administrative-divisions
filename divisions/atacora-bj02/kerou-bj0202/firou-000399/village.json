@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000400",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Batenin",
+      "en": "Batenin",
+      "slug": "batenin-000400"
+    },
+    "code": {
+      "id": "BJ-V000400",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000399",
+      "level": 3,
+      "name": {
+        "local": "Firou",
+        "en": "Firou",
+        "slug": "firou-000399"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000399",
+        "level": 3,
+        "name": {
+          "local": "Firou",
+          "en": "Firou",
+          "slug": "firou-000399"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.919",
+      "lon": "1.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000401",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djolini",
+      "en": "Djolini",
+      "slug": "djolini-000401"
+    },
+    "code": {
+      "id": "BJ-V000401",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000399",
+      "level": 3,
+      "name": {
+        "local": "Firou",
+        "en": "Firou",
+        "slug": "firou-000399"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000399",
+        "level": 3,
+        "name": {
+          "local": "Firou",
+          "en": "Firou",
+          "slug": "firou-000399"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.919",
+      "lon": "1.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000402",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gori",
+      "en": "Gori",
+      "slug": "gori-000402"
+    },
+    "code": {
+      "id": "BJ-V000402",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000399",
+      "level": 3,
+      "name": {
+        "local": "Firou",
+        "en": "Firou",
+        "slug": "firou-000399"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000399",
+        "level": 3,
+        "name": {
+          "local": "Firou",
+          "en": "Firou",
+          "slug": "firou-000399"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.919",
+      "lon": "1.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000403",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gorobani",
+      "en": "Gorobani",
+      "slug": "gorobani-000403"
+    },
+    "code": {
+      "id": "BJ-V000403",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000399",
+      "level": 3,
+      "name": {
+        "local": "Firou",
+        "en": "Firou",
+        "slug": "firou-000399"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000399",
+        "level": 3,
+        "name": {
+          "local": "Firou",
+          "en": "Firou",
+          "slug": "firou-000399"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.919",
+      "lon": "1.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000404",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kabongourou",
+      "en": "Kabongourou",
+      "slug": "kabongourou-000404"
+    },
+    "code": {
+      "id": "BJ-V000404",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000399",
+      "level": 3,
+      "name": {
+        "local": "Firou",
+        "en": "Firou",
+        "slug": "firou-000399"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000399",
+        "level": 3,
+        "name": {
+          "local": "Firou",
+          "en": "Firou",
+          "slug": "firou-000399"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.919",
+      "lon": "1.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000405",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokongourou",
+      "en": "Sokongourou",
+      "slug": "sokongourou-000405"
+    },
+    "code": {
+      "id": "BJ-V000405",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000399",
+      "level": 3,
+      "name": {
+        "local": "Firou",
+        "en": "Firou",
+        "slug": "firou-000399"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000399",
+        "level": 3,
+        "name": {
+          "local": "Firou",
+          "en": "Firou",
+          "slug": "firou-000399"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.919",
+      "lon": "1.939"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

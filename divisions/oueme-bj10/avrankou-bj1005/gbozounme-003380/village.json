@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003381",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agamadin",
+      "en": "Agamadin",
+      "slug": "agamadin-003381"
+    },
+    "code": {
+      "id": "BJ-V003381",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003380",
+      "level": 3,
+      "name": {
+        "local": "Gbozounme",
+        "en": "Gbozounme",
+        "slug": "gbozounme-003380"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003380",
+        "level": 3,
+        "name": {
+          "local": "Gbozounme",
+          "en": "Gbozounme",
+          "slug": "gbozounme-003380"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.58",
+      "lon": "2.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003382",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbomasse",
+      "en": "Agbomasse",
+      "slug": "agbomasse-003382"
+    },
+    "code": {
+      "id": "BJ-V003382",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003380",
+      "level": 3,
+      "name": {
+        "local": "Gbozounme",
+        "en": "Gbozounme",
+        "slug": "gbozounme-003380"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003380",
+        "level": 3,
+        "name": {
+          "local": "Gbozounme",
+          "en": "Gbozounme",
+          "slug": "gbozounme-003380"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.58",
+      "lon": "2.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003383",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbozounme",
+      "en": "Gbozounme",
+      "slug": "gbozounme-003383"
+    },
+    "code": {
+      "id": "BJ-V003383",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003380",
+      "level": 3,
+      "name": {
+        "local": "Gbozounme",
+        "en": "Gbozounme",
+        "slug": "gbozounme-003380"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003380",
+        "level": 3,
+        "name": {
+          "local": "Gbozounme",
+          "en": "Gbozounme",
+          "slug": "gbozounme-003380"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.58",
+      "lon": "2.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003384",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngon Djinon",
+      "en": "Houngon Djinon",
+      "slug": "houngon-djinon-003384"
+    },
+    "code": {
+      "id": "BJ-V003384",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003380",
+      "level": 3,
+      "name": {
+        "local": "Gbozounme",
+        "en": "Gbozounme",
+        "slug": "gbozounme-003380"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003380",
+        "level": 3,
+        "name": {
+          "local": "Gbozounme",
+          "en": "Gbozounme",
+          "slug": "gbozounme-003380"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.58",
+      "lon": "2.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003385",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seligon",
+      "en": "Seligon",
+      "slug": "seligon-003385"
+    },
+    "code": {
+      "id": "BJ-V003385",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003380",
+      "level": 3,
+      "name": {
+        "local": "Gbozounme",
+        "en": "Gbozounme",
+        "slug": "gbozounme-003380"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003380",
+        "level": 3,
+        "name": {
+          "local": "Gbozounme",
+          "en": "Gbozounme",
+          "slug": "gbozounme-003380"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.58",
+      "lon": "2.674"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

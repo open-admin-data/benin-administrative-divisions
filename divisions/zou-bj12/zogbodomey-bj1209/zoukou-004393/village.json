@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V004394",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agrimey",
+      "en": "Agrimey",
+      "slug": "agrimey-004394"
+    },
+    "code": {
+      "id": "BJ-V004394",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004175",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahozoun",
+      "en": "Ahozoun",
+      "slug": "ahozoun-004175"
+    },
+    "code": {
+      "id": "BJ-V004175",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004176",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aiogbe",
+      "en": "Aiogbe",
+      "slug": "aiogbe-004176"
+    },
+    "code": {
+      "id": "BJ-V004176",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004395",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bognongon",
+      "en": "Bognongon",
+      "slug": "bognongon-004395"
+    },
+    "code": {
+      "id": "BJ-V004395",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004396",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dohoue",
+      "en": "Dohoue",
+      "slug": "dohoue-004396"
+    },
+    "code": {
+      "id": "BJ-V004396",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004397",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlanhonou",
+      "en": "Hlanhonou",
+      "slug": "hlanhonou-004397"
+    },
+    "code": {
+      "id": "BJ-V004397",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004398",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koto Ayivedji",
+      "en": "Koto Ayivedji",
+      "slug": "koto-ayivedji-004398"
+    },
+    "code": {
+      "id": "BJ-V004398",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004399",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoukou",
+      "en": "Zoukou",
+      "slug": "zoukou-004399"
+    },
+    "code": {
+      "id": "BJ-V004399",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004177",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounkon",
+      "en": "Zounkon",
+      "slug": "zounkon-004177"
+    },
+    "code": {
+      "id": "BJ-V004177",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004178",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounme",
+      "en": "Zounme",
+      "slug": "zounme-004178"
+    },
+    "code": {
+      "id": "BJ-V004178",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004393",
+      "level": 3,
+      "name": {
+        "local": "Zoukou",
+        "en": "Zoukou",
+        "slug": "zoukou-004393"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004393",
+        "level": 3,
+        "name": {
+          "local": "Zoukou",
+          "en": "Zoukou",
+          "slug": "zoukou-004393"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.025",
+      "lon": "2.168"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

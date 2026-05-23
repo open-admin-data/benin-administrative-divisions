@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002935",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Bopa",
+    "en": "Bopa",
+    "slug": "bopa-002935"
+  },
+  "code": {
+    "id": "BJ-A002935",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0902",
+    "level": 2,
+    "name": {
+      "local": "Bopa",
+      "en": "Bopa",
+      "slug": "bopa-bj0902"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.593",
+    "lon": "1.96"
+  },
+  "metadata": {},
+  "source": {}
+}

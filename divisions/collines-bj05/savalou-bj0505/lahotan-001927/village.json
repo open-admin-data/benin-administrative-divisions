@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001928",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbomadin",
+      "en": "Agbomadin",
+      "slug": "agbomadin-001928"
+    },
+    "code": {
+      "id": "BJ-V001928",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001927",
+      "level": 3,
+      "name": {
+        "local": "Lahotan",
+        "en": "Lahotan",
+        "slug": "lahotan-001927"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001927",
+        "level": 3,
+        "name": {
+          "local": "Lahotan",
+          "en": "Lahotan",
+          "slug": "lahotan-001927"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "2.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001929",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aouankanme",
+      "en": "Aouankanme",
+      "slug": "aouankanme-001929"
+    },
+    "code": {
+      "id": "BJ-V001929",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001927",
+      "level": 3,
+      "name": {
+        "local": "Lahotan",
+        "en": "Lahotan",
+        "slug": "lahotan-001927"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001927",
+        "level": 3,
+        "name": {
+          "local": "Lahotan",
+          "en": "Lahotan",
+          "slug": "lahotan-001927"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "2.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001930",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dame",
+      "en": "Dame",
+      "slug": "dame-001930"
+    },
+    "code": {
+      "id": "BJ-V001930",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001927",
+      "level": 3,
+      "name": {
+        "local": "Lahotan",
+        "en": "Lahotan",
+        "slug": "lahotan-001927"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001927",
+        "level": 3,
+        "name": {
+          "local": "Lahotan",
+          "en": "Lahotan",
+          "slug": "lahotan-001927"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "2.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001933",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Komakidji",
+      "en": "Komakidji",
+      "slug": "komakidji-001933"
+    },
+    "code": {
+      "id": "BJ-V001933",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001927",
+      "level": 3,
+      "name": {
+        "local": "Lahotan",
+        "en": "Lahotan",
+        "slug": "lahotan-001927"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001927",
+        "level": 3,
+        "name": {
+          "local": "Lahotan",
+          "en": "Lahotan",
+          "slug": "lahotan-001927"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "2.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001931",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpavissa",
+      "en": "Kpakpavissa",
+      "slug": "kpakpavissa-001931"
+    },
+    "code": {
+      "id": "BJ-V001931",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001927",
+      "level": 3,
+      "name": {
+        "local": "Lahotan",
+        "en": "Lahotan",
+        "slug": "lahotan-001927"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001927",
+        "level": 3,
+        "name": {
+          "local": "Lahotan",
+          "en": "Lahotan",
+          "slug": "lahotan-001927"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "2.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001932",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbeya",
+      "en": "Segbeya",
+      "slug": "segbeya-001932"
+    },
+    "code": {
+      "id": "BJ-V001932",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001927",
+      "level": 3,
+      "name": {
+        "local": "Lahotan",
+        "en": "Lahotan",
+        "slug": "lahotan-001927"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001927",
+        "level": 3,
+        "name": {
+          "local": "Lahotan",
+          "en": "Lahotan",
+          "slug": "lahotan-001927"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "2.077"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

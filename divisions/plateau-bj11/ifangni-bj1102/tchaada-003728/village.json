@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003729",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dessah",
+      "en": "Dessah",
+      "slug": "dessah-003729"
+    },
+    "code": {
+      "id": "BJ-V003729",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003728",
+      "level": 3,
+      "name": {
+        "local": "Tchaada",
+        "en": "Tchaada",
+        "slug": "tchaada-003728"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003728",
+        "level": 3,
+        "name": {
+          "local": "Tchaada",
+          "en": "Tchaada",
+          "slug": "tchaada-003728"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.591",
+      "lon": "2.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003730",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ketou Gbecon",
+      "en": "Ketou Gbecon",
+      "slug": "ketou-gbecon-003730"
+    },
+    "code": {
+      "id": "BJ-V003730",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003728",
+      "level": 3,
+      "name": {
+        "local": "Tchaada",
+        "en": "Tchaada",
+        "slug": "tchaada-003728"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003728",
+        "level": 3,
+        "name": {
+          "local": "Tchaada",
+          "en": "Tchaada",
+          "slug": "tchaada-003728"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.591",
+      "lon": "2.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003731",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ketoukpe",
+      "en": "Ketoukpe",
+      "slug": "ketoukpe-003731"
+    },
+    "code": {
+      "id": "BJ-V003731",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003728",
+      "level": 3,
+      "name": {
+        "local": "Tchaada",
+        "en": "Tchaada",
+        "slug": "tchaada-003728"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003728",
+        "level": 3,
+        "name": {
+          "local": "Tchaada",
+          "en": "Tchaada",
+          "slug": "tchaada-003728"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.591",
+      "lon": "2.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003732",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ko Anagodo",
+      "en": "Ko Anagodo",
+      "slug": "ko-anagodo-003732"
+    },
+    "code": {
+      "id": "BJ-V003732",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003728",
+      "level": 3,
+      "name": {
+        "local": "Tchaada",
+        "en": "Tchaada",
+        "slug": "tchaada-003728"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003728",
+        "level": 3,
+        "name": {
+          "local": "Tchaada",
+          "en": "Tchaada",
+          "slug": "tchaada-003728"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.591",
+      "lon": "2.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003733",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mongba",
+      "en": "Mongba",
+      "slug": "mongba-003733"
+    },
+    "code": {
+      "id": "BJ-V003733",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003728",
+      "level": 3,
+      "name": {
+        "local": "Tchaada",
+        "en": "Tchaada",
+        "slug": "tchaada-003728"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003728",
+        "level": 3,
+        "name": {
+          "local": "Tchaada",
+          "en": "Tchaada",
+          "slug": "tchaada-003728"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.591",
+      "lon": "2.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003734",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchaada",
+      "en": "Tchaada",
+      "slug": "tchaada-003734"
+    },
+    "code": {
+      "id": "BJ-V003734",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003728",
+      "level": 3,
+      "name": {
+        "local": "Tchaada",
+        "en": "Tchaada",
+        "slug": "tchaada-003728"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1102",
+        "level": 2,
+        "name": {
+          "local": "Ifangni",
+          "en": "Ifangni",
+          "slug": "ifangni-bj1102"
+        }
+      },
+      {
+        "id": "BJ-A003728",
+        "level": 3,
+        "name": {
+          "local": "Tchaada",
+          "en": "Tchaada",
+          "slug": "tchaada-003728"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.591",
+      "lon": "2.686"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

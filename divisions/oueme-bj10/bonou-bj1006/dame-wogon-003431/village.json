@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003432",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouanzonme",
+      "en": "Ahouanzonme",
+      "slug": "ahouanzonme-003432"
+    },
+    "code": {
+      "id": "BJ-V003432",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003431",
+      "level": 3,
+      "name": {
+        "local": "Dame Wogon",
+        "en": "Dame Wogon",
+        "slug": "dame-wogon-003431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003431",
+        "level": 3,
+        "name": {
+          "local": "Dame Wogon",
+          "en": "Dame Wogon",
+          "slug": "dame-wogon-003431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.946",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003433",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assrossa",
+      "en": "Assrossa",
+      "slug": "assrossa-003433"
+    },
+    "code": {
+      "id": "BJ-V003433",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003431",
+      "level": 3,
+      "name": {
+        "local": "Dame Wogon",
+        "en": "Dame Wogon",
+        "slug": "dame-wogon-003431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003431",
+        "level": 3,
+        "name": {
+          "local": "Dame Wogon",
+          "en": "Dame Wogon",
+          "slug": "dame-wogon-003431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.946",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003434",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avlankanme",
+      "en": "Avlankanme",
+      "slug": "avlankanme-003434"
+    },
+    "code": {
+      "id": "BJ-V003434",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003431",
+      "level": 3,
+      "name": {
+        "local": "Dame Wogon",
+        "en": "Dame Wogon",
+        "slug": "dame-wogon-003431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003431",
+        "level": 3,
+        "name": {
+          "local": "Dame Wogon",
+          "en": "Dame Wogon",
+          "slug": "dame-wogon-003431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.946",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003435",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dame Wogon",
+      "en": "Dame Wogon",
+      "slug": "dame-wogon-003435"
+    },
+    "code": {
+      "id": "BJ-V003435",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003431",
+      "level": 3,
+      "name": {
+        "local": "Dame Wogon",
+        "en": "Dame Wogon",
+        "slug": "dame-wogon-003431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003431",
+        "level": 3,
+        "name": {
+          "local": "Dame Wogon",
+          "en": "Dame Wogon",
+          "slug": "dame-wogon-003431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.946",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003436",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnanhoui Zounme",
+      "en": "Gnanhoui Zounme",
+      "slug": "gnanhoui-zounme-003436"
+    },
+    "code": {
+      "id": "BJ-V003436",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003431",
+      "level": 3,
+      "name": {
+        "local": "Dame Wogon",
+        "en": "Dame Wogon",
+        "slug": "dame-wogon-003431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003431",
+        "level": 3,
+        "name": {
+          "local": "Dame Wogon",
+          "en": "Dame Wogon",
+          "slug": "dame-wogon-003431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.946",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

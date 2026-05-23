@@ -1,0 +1,394 @@
+[
+  {
+    "id": "BJ-A002882",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agbodji",
+      "en": "Agbodji",
+      "slug": "agbodji-002882"
+    },
+    "code": {
+      "id": "BJ-A002882",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002890",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Badazoui",
+      "en": "Badazoui",
+      "slug": "badazoui-002890"
+    },
+    "code": {
+      "id": "BJ-A002890",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002935",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Bopa",
+      "en": "Bopa",
+      "slug": "bopa-002935"
+    },
+    "code": {
+      "id": "BJ-A002935",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002900",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gbakpodji",
+      "en": "Gbakpodji",
+      "slug": "gbakpodji-002900"
+    },
+    "code": {
+      "id": "BJ-A002900",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002906",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lobogo",
+      "en": "Lobogo",
+      "slug": "lobogo-002906"
+    },
+    "code": {
+      "id": "BJ-A002906",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002918",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Possotome",
+      "en": "Possotome",
+      "slug": "possotome-002918"
+    },
+    "code": {
+      "id": "BJ-A002918",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002926",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Yegodoe",
+      "en": "Yegodoe",
+      "slug": "yegodoe-002926"
+    },
+    "code": {
+      "id": "BJ-A002926",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0902",
+      "level": 2,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-bj0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "1.929"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

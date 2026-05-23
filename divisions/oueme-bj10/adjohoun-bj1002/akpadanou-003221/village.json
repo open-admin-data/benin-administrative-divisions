@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003222",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allandohou I",
+      "en": "Allandohou I",
+      "slug": "allandohou-i-003222"
+    },
+    "code": {
+      "id": "BJ-V003222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003223",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allandohou Ii",
+      "en": "Allandohou Ii",
+      "slug": "allandohou-ii-003223"
+    },
+    "code": {
+      "id": "BJ-V003223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003224",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekanme",
+      "en": "Dekanme",
+      "slug": "dekanme-003224"
+    },
+    "code": {
+      "id": "BJ-V003224",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003225",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fonly",
+      "en": "Fonly",
+      "slug": "fonly-003225"
+    },
+    "code": {
+      "id": "BJ-V003225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003226",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedo Ague",
+      "en": "Houedo Ague",
+      "slug": "houedo-ague-003226"
+    },
+    "code": {
+      "id": "BJ-V003226",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003227",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedo Wo",
+      "en": "Houedo Wo",
+      "slug": "houedo-wo-003227"
+    },
+    "code": {
+      "id": "BJ-V003227",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003228",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houinsa",
+      "en": "Houinsa",
+      "slug": "houinsa-003228"
+    },
+    "code": {
+      "id": "BJ-V003228",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003229",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpatinsa",
+      "en": "Kpatinsa",
+      "slug": "kpatinsa-003229"
+    },
+    "code": {
+      "id": "BJ-V003229",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003230",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokpetinkon",
+      "en": "Sokpetinkon",
+      "slug": "sokpetinkon-003230"
+    },
+    "code": {
+      "id": "BJ-V003230",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003221",
+      "level": 3,
+      "name": {
+        "local": "Akpadanou",
+        "en": "Akpadanou",
+        "slug": "akpadanou-003221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003221",
+        "level": 3,
+        "name": {
+          "local": "Akpadanou",
+          "en": "Akpadanou",
+          "slug": "akpadanou-003221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

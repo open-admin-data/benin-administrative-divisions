@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000526",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tchianhoun Cossi",
+    "en": "Tchianhoun Cossi",
+    "slug": "tchianhoun-cossi-000526"
+  },
+  "code": {
+    "id": "BJ-A000526",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0205",
+    "level": 2,
+    "name": {
+      "local": "Materi",
+      "en": "Materi",
+      "slug": "materi-bj0205"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.815",
+    "lon": "1.058"
+  },
+  "metadata": {},
+  "source": {}
+}

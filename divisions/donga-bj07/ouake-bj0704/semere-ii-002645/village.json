@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002646",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awotobi",
+      "en": "Awotobi",
+      "slug": "awotobi-002646"
+    },
+    "code": {
+      "id": "BJ-V002646",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002645",
+      "level": 3,
+      "name": {
+        "local": "Semere Ii",
+        "en": "Semere Ii",
+        "slug": "semere-ii-002645"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002645",
+        "level": 3,
+        "name": {
+          "local": "Semere Ii",
+          "en": "Semere Ii",
+          "slug": "semere-ii-002645"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002647",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gao",
+      "en": "Gao",
+      "slug": "gao-002647"
+    },
+    "code": {
+      "id": "BJ-V002647",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002645",
+      "level": 3,
+      "name": {
+        "local": "Semere Ii",
+        "en": "Semere Ii",
+        "slug": "semere-ii-002645"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002645",
+        "level": 3,
+        "name": {
+          "local": "Semere Ii",
+          "en": "Semere Ii",
+          "slug": "semere-ii-002645"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002648",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnangbakabia",
+      "en": "Gnangbakabia",
+      "slug": "gnangbakabia-002648"
+    },
+    "code": {
+      "id": "BJ-V002648",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002645",
+      "level": 3,
+      "name": {
+        "local": "Semere Ii",
+        "en": "Semere Ii",
+        "slug": "semere-ii-002645"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002645",
+        "level": 3,
+        "name": {
+          "local": "Semere Ii",
+          "en": "Semere Ii",
+          "slug": "semere-ii-002645"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002649",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kangnifele",
+      "en": "Kangnifele",
+      "slug": "kangnifele-002649"
+    },
+    "code": {
+      "id": "BJ-V002649",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002645",
+      "level": 3,
+      "name": {
+        "local": "Semere Ii",
+        "en": "Semere Ii",
+        "slug": "semere-ii-002645"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002645",
+        "level": 3,
+        "name": {
+          "local": "Semere Ii",
+          "en": "Semere Ii",
+          "slug": "semere-ii-002645"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002650",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpalare",
+      "en": "Kpakpalare",
+      "slug": "kpakpalare-002650"
+    },
+    "code": {
+      "id": "BJ-V002650",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002645",
+      "level": 3,
+      "name": {
+        "local": "Semere Ii",
+        "en": "Semere Ii",
+        "slug": "semere-ii-002645"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002645",
+        "level": 3,
+        "name": {
+          "local": "Semere Ii",
+          "en": "Semere Ii",
+          "slug": "semere-ii-002645"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002651",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "N'djakada",
+      "en": "N'djakada",
+      "slug": "ndjakada-002651"
+    },
+    "code": {
+      "id": "BJ-V002651",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002645",
+      "level": 3,
+      "name": {
+        "local": "Semere Ii",
+        "en": "Semere Ii",
+        "slug": "semere-ii-002645"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002645",
+        "level": 3,
+        "name": {
+          "local": "Semere Ii",
+          "en": "Semere Ii",
+          "slug": "semere-ii-002645"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002652",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Troucare",
+      "en": "Troucare",
+      "slug": "troucare-002652"
+    },
+    "code": {
+      "id": "BJ-V002652",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002645",
+      "level": 3,
+      "name": {
+        "local": "Semere Ii",
+        "en": "Semere Ii",
+        "slug": "semere-ii-002645"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002645",
+        "level": 3,
+        "name": {
+          "local": "Semere Ii",
+          "en": "Semere Ii",
+          "slug": "semere-ii-002645"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

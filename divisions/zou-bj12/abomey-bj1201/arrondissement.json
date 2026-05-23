@@ -1,0 +1,394 @@
+[
+  {
+    "id": "BJ-A003897",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agbokpa",
+      "en": "Agbokpa",
+      "slug": "agbokpa-003897"
+    },
+    "code": {
+      "id": "BJ-A003897",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.215",
+      "lon": "2.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003903",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Detohou",
+      "en": "Detohou",
+      "slug": "detohou-003903"
+    },
+    "code": {
+      "id": "BJ-A003903",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.194",
+      "lon": "1.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003919",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Djegbe",
+      "en": "Djegbe",
+      "slug": "djegbe-003919"
+    },
+    "code": {
+      "id": "BJ-A003919",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003923",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Hounli",
+      "en": "Hounli",
+      "slug": "hounli-003923"
+    },
+    "code": {
+      "id": "BJ-A003923",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.176",
+      "lon": "1.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003908",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sehoun",
+      "en": "Sehoun",
+      "slug": "sehoun-003908"
+    },
+    "code": {
+      "id": "BJ-A003908",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.203",
+      "lon": "2.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003928",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Vidole",
+      "en": "Vidole",
+      "slug": "vidole-003928"
+    },
+    "code": {
+      "id": "BJ-A003928",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.19",
+      "lon": "1.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003913",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zounzonme",
+      "en": "Zounzonme",
+      "slug": "zounzonme-003913"
+    },
+    "code": {
+      "id": "BJ-A003913",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1201",
+      "level": 2,
+      "name": {
+        "local": "Abomey",
+        "en": "Abomey",
+        "slug": "abomey-bj1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.141",
+      "lon": "2.008"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

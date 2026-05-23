@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000216",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banite Ii",
+      "en": "Banite Ii",
+      "slug": "banite-ii-000216"
+    },
+    "code": {
+      "id": "BJ-V000216",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000217",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boiffo",
+      "en": "Boiffo",
+      "slug": "boiffo-000217"
+    },
+    "code": {
+      "id": "BJ-V000217",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000215",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ferikere (banite I)",
+      "en": "Ferikere (banite I)",
+      "slug": "ferikere-banite-i-000215"
+    },
+    "code": {
+      "id": "BJ-V000215",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000218",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goun Goun",
+      "en": "Goun Goun",
+      "slug": "goun-goun-000218"
+    },
+    "code": {
+      "id": "BJ-V000218",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000219",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guene I",
+      "en": "Guene I",
+      "slug": "guene-i-000219"
+    },
+    "code": {
+      "id": "BJ-V000219",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000220",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guene Ii",
+      "en": "Guene Ii",
+      "slug": "guene-ii-000220"
+    },
+    "code": {
+      "id": "BJ-V000220",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000221",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Issene",
+      "en": "Issene",
+      "slug": "issene-000221"
+    },
+    "code": {
+      "id": "BJ-V000221",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000222",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kantro",
+      "en": "Kantro",
+      "slug": "kantro-000222"
+    },
+    "code": {
+      "id": "BJ-V000222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000223",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koara Tedji",
+      "en": "Koara Tedji",
+      "slug": "koara-tedji-000223"
+    },
+    "code": {
+      "id": "BJ-V000223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000224",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Torozougou",
+      "en": "Torozougou",
+      "slug": "torozougou-000224"
+    },
+    "code": {
+      "id": "BJ-V000224",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000214",
+      "level": 3,
+      "name": {
+        "local": "Guene",
+        "en": "Guene",
+        "slug": "guene-000214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000214",
+        "level": 3,
+        "name": {
+          "local": "Guene",
+          "en": "Guene",
+          "slug": "guene-000214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

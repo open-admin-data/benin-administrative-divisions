@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001629",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Beterou",
+    "en": "Beterou",
+    "slug": "beterou-001629"
+  },
+  "code": {
+    "id": "BJ-A001629",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0408",
+    "level": 2,
+    "name": {
+      "local": "Tchaourou",
+      "en": "Tchaourou",
+      "slug": "tchaourou-bj0408"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0408",
+      "level": 2,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-bj0408"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.202",
+    "lon": "2.274"
+  },
+  "metadata": {},
+  "source": {}
+}

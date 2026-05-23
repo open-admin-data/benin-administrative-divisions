@@ -1,0 +1,2774 @@
+[
+  {
+    "id": "BJ-V002696",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjegounle",
+      "en": "Adjegounle",
+      "slug": "adjegounle-002696"
+    },
+    "code": {
+      "id": "BJ-V002696",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003550",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjina Nord",
+      "en": "Adjina Nord",
+      "slug": "adjina-nord-003550"
+    },
+    "code": {
+      "id": "BJ-V003550",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003551",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjina Sud",
+      "en": "Adjina Sud",
+      "slug": "adjina-sud-003551"
+    },
+    "code": {
+      "id": "BJ-V003551",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002697",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adogleta",
+      "en": "Adogleta",
+      "slug": "adogleta-002697"
+    },
+    "code": {
+      "id": "BJ-V002697",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002704",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbato",
+      "en": "Agbato",
+      "slug": "agbato-002704"
+    },
+    "code": {
+      "id": "BJ-V002704",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002705",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbodjedo",
+      "en": "Agbodjedo",
+      "slug": "agbodjedo-002705"
+    },
+    "code": {
+      "id": "BJ-V002705",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001532",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amaouignon Dekparou",
+      "en": "Amaouignon Dekparou",
+      "slug": "amaouignon-dekparou-001532"
+    },
+    "code": {
+      "id": "BJ-V001532",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003557",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avakpa Tokpa",
+      "en": "Avakpa Tokpa",
+      "slug": "avakpa-tokpa-003557"
+    },
+    "code": {
+      "id": "BJ-V003557",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002706",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayelawadje I",
+      "en": "Ayelawadje I",
+      "slug": "ayelawadje-i-002706"
+    },
+    "code": {
+      "id": "BJ-V002706",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002707",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayelawadje Ii",
+      "en": "Ayelawadje Ii",
+      "slug": "ayelawadje-ii-002707"
+    },
+    "code": {
+      "id": "BJ-V002707",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003552",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djassin Daho",
+      "en": "Djassin Daho",
+      "slug": "djassin-daho-003552"
+    },
+    "code": {
+      "id": "BJ-V003552",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003553",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djassin Zoume",
+      "en": "Djassin Zoume",
+      "slug": "djassin-zoume-003553"
+    },
+    "code": {
+      "id": "BJ-V003553",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002708",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fifatin",
+      "en": "Fifatin",
+      "slug": "fifatin-002708"
+    },
+    "code": {
+      "id": "BJ-V002708",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003555",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foun Foun Avakpa Kpodji",
+      "en": "Foun Foun Avakpa Kpodji",
+      "slug": "foun-foun-avakpa-kpodji-003555"
+    },
+    "code": {
+      "id": "BJ-V003555",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003558",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foun Foun Djaguidi",
+      "en": "Foun Foun Djaguidi",
+      "slug": "foun-foun-djaguidi-003558"
+    },
+    "code": {
+      "id": "BJ-V003558",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003559",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foun Foun Gbego",
+      "en": "Foun Foun Gbego",
+      "slug": "foun-foun-gbego-003559"
+    },
+    "code": {
+      "id": "BJ-V003559",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003560",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foun Foun Sodji",
+      "en": "Foun Foun Sodji",
+      "slug": "foun-foun-sodji-003560"
+    },
+    "code": {
+      "id": "BJ-V003560",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003561",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Foun Foun Tokpa",
+      "en": "Foun Foun Tokpa",
+      "slug": "foun-foun-tokpa-003561"
+    },
+    "code": {
+      "id": "BJ-V003561",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001533",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gah Centre",
+      "en": "Gah Centre",
+      "slug": "gah-centre-001533"
+    },
+    "code": {
+      "id": "BJ-V001533",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001534",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganou",
+      "en": "Ganou",
+      "slug": "ganou-001534"
+    },
+    "code": {
+      "id": "BJ-V001534",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002698",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbenonkpo",
+      "en": "Gbenonkpo",
+      "slug": "gbenonkpo-002698"
+    },
+    "code": {
+      "id": "BJ-V002698",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001535",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guema",
+      "en": "Guema",
+      "slug": "guema-001535"
+    },
+    "code": {
+      "id": "BJ-V001535",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003562",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hassou Ague",
+      "en": "Hassou Ague",
+      "slug": "hassou-ague-003562"
+    },
+    "code": {
+      "id": "BJ-V003562",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002699",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlacomey",
+      "en": "Hlacomey",
+      "slug": "hlacomey-002699"
+    },
+    "code": {
+      "id": "BJ-V002699",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002700",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpankpan",
+      "en": "Kpankpan",
+      "slug": "kpankpan-002700"
+    },
+    "code": {
+      "id": "BJ-V002700",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002701",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Midombo",
+      "en": "Midombo",
+      "slug": "midombo-002701"
+    },
+    "code": {
+      "id": "BJ-V002701",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003563",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oganla Atakpame",
+      "en": "Oganla Atakpame",
+      "slug": "oganla-atakpame-003563"
+    },
+    "code": {
+      "id": "BJ-V003563",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003565",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oganla Gare Sud",
+      "en": "Oganla Gare Sud",
+      "slug": "oganla-gare-sud-003565"
+    },
+    "code": {
+      "id": "BJ-V003565",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003564",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oganla Nord",
+      "en": "Oganla Nord",
+      "slug": "oganla-nord-003564"
+    },
+    "code": {
+      "id": "BJ-V003564",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003566",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oganla Poste",
+      "en": "Oganla Poste",
+      "slug": "oganla-poste-003566"
+    },
+    "code": {
+      "id": "BJ-V003566",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003567",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oganla Soke",
+      "en": "Oganla Soke",
+      "slug": "oganla-soke-003567"
+    },
+    "code": {
+      "id": "BJ-V003567",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003554",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouenlinda I",
+      "en": "Ouenlinda I",
+      "slug": "ouenlinda-i-003554"
+    },
+    "code": {
+      "id": "BJ-V003554",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003556",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouenlinda Ii",
+      "en": "Ouenlinda Ii",
+      "slug": "ouenlinda-ii-003556"
+    },
+    "code": {
+      "id": "BJ-V003556",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002702",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbeya Nord",
+      "en": "Segbeya Nord",
+      "slug": "segbeya-nord-002702"
+    },
+    "code": {
+      "id": "BJ-V002702",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002703",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbeya Sud",
+      "en": "Segbeya Sud",
+      "slug": "segbeya-sud-002703"
+    },
+    "code": {
+      "id": "BJ-V002703",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001538",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Swinrou",
+      "en": "Swinrou",
+      "slug": "swinrou-001538"
+    },
+    "code": {
+      "id": "BJ-V001538",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001536",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tranza",
+      "en": "Tranza",
+      "slug": "tranza-001536"
+    },
+    "code": {
+      "id": "BJ-V001536",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001537",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wansirou",
+      "en": "Wansirou",
+      "slug": "wansirou-001537"
+    },
+    "code": {
+      "id": "BJ-V001537",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001540",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wore",
+      "en": "Wore",
+      "slug": "wore-001540"
+    },
+    "code": {
+      "id": "BJ-V001540",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003568",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zebou Aga",
+      "en": "Zebou Aga",
+      "slug": "zebou-aga-003568"
+    },
+    "code": {
+      "id": "BJ-V003568",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003569",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zebou Ahouangbo",
+      "en": "Zebou Ahouangbo",
+      "slug": "zebou-ahouangbo-003569"
+    },
+    "code": {
+      "id": "BJ-V003569",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003570",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zebou Itatigri",
+      "en": "Zebou Itatigri",
+      "slug": "zebou-itatigri-003570"
+    },
+    "code": {
+      "id": "BJ-V003570",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003571",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zebou Masse",
+      "en": "Zebou Masse",
+      "slug": "zebou-masse-003571"
+    },
+    "code": {
+      "id": "BJ-V003571",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001539",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongo Ii",
+      "en": "Zongo Ii",
+      "slug": "zongo-ii-001539"
+    },
+    "code": {
+      "id": "BJ-V001539",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003549",
+      "level": 3,
+      "name": {
+        "local": "3ème Arrondissement",
+        "en": "3ème Arrondissement",
+        "slug": "3me-arrondissement-003549"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1008",
+        "level": 2,
+        "name": {
+          "local": "Porto-Novo",
+          "en": "Porto-Novo",
+          "slug": "porto-novo-bj1008"
+        }
+      },
+      {
+        "id": "BJ-A003549",
+        "level": 3,
+        "name": {
+          "local": "3ème Arrondissement",
+          "en": "3ème Arrondissement",
+          "slug": "3me-arrondissement-003549"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.484",
+      "lon": "2.62"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

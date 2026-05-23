@@ -1,0 +1,31 @@
+{
+  "id": "BJ04",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Borgou",
+    "en": "Borgou",
+    "slug": "borgou-bj04"
+  },
+  "code": {
+    "id": "BJ04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 8,
+    "village": 269,
+    "arrondissement": 43
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.706",
+    "lon": "2.761"
+  },
+  "metadata": {},
+  "source": {}
+}

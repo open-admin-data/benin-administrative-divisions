@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000266",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Sokotindji",
+    "en": "Sokotindji",
+    "slug": "sokotindji-000266"
+  },
+  "code": {
+    "id": "BJ-A000266",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0106",
+    "level": 2,
+    "name": {
+      "local": "Segbana",
+      "en": "Segbana",
+      "slug": "segbana-bj0106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.849",
+    "lon": "3.428"
+  },
+  "metadata": {},
+  "source": {}
+}

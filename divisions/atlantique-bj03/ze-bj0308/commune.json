@@ -1,0 +1,48 @@
+{
+  "id": "BJ0308",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Ze",
+    "en": "Ze",
+    "slug": "ze-bj0308"
+  },
+  "code": {
+    "id": "BJ0308",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ03",
+    "level": 1,
+    "name": {
+      "local": "Atlantique",
+      "en": "Atlantique",
+      "slug": "atlantique-bj03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 11,
+    "village": 73
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.763",
+    "lon": "2.322"
+  },
+  "metadata": {},
+  "source": {}
+}

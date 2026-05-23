@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003745",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Adakplame",
+    "en": "Adakplame",
+    "slug": "adakplame-003745"
+  },
+  "code": {
+    "id": "BJ-A003745",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1103",
+    "level": 2,
+    "name": {
+      "local": "Ketou",
+      "en": "Ketou",
+      "slug": "ketou-bj1103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1103",
+      "level": 2,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-bj1103"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.433",
+    "lon": "2.606"
+  },
+  "metadata": {},
+  "source": {}
+}

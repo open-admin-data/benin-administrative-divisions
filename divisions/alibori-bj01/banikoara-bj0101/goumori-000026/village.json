@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V000027",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Domboure Bariba",
+      "en": "Domboure Bariba",
+      "slug": "domboure-bariba-000027"
+    },
+    "code": {
+      "id": "BJ-V000027",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000028",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Domboure Peulh",
+      "en": "Domboure Peulh",
+      "slug": "domboure-peulh-000028"
+    },
+    "code": {
+      "id": "BJ-V000028",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000029",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbangbanga",
+      "en": "Gbangbanga",
+      "slug": "gbangbanga-000029"
+    },
+    "code": {
+      "id": "BJ-V000029",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000030",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbassa",
+      "en": "Gbassa",
+      "slug": "gbassa-000030"
+    },
+    "code": {
+      "id": "BJ-V000030",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000031",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goumori A",
+      "en": "Goumori A",
+      "slug": "goumori-a-000031"
+    },
+    "code": {
+      "id": "BJ-V000031",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000032",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goumori B",
+      "en": "Goumori B",
+      "slug": "goumori-b-000032"
+    },
+    "code": {
+      "id": "BJ-V000032",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000033",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goumori Peulh",
+      "en": "Goumori Peulh",
+      "slug": "goumori-peulh-000033"
+    },
+    "code": {
+      "id": "BJ-V000033",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000034",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mondoukoka",
+      "en": "Mondoukoka",
+      "slug": "mondoukoka-000034"
+    },
+    "code": {
+      "id": "BJ-V000034",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000026",
+      "level": 3,
+      "name": {
+        "local": "Goumori",
+        "en": "Goumori",
+        "slug": "goumori-000026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000026",
+        "level": 3,
+        "name": {
+          "local": "Goumori",
+          "en": "Goumori",
+          "slug": "goumori-000026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

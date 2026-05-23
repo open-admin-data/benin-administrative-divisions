@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001386",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Angaradebou",
+      "en": "Angaradebou",
+      "slug": "angaradebou-001386"
+    },
+    "code": {
+      "id": "BJ-V001386",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001385",
+      "level": 3,
+      "name": {
+        "local": "Peonga",
+        "en": "Peonga",
+        "slug": "peonga-001385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001385",
+        "level": 3,
+        "name": {
+          "local": "Peonga",
+          "en": "Peonga",
+          "slug": "peonga-001385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.34",
+      "lon": "3.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001387",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bagaria",
+      "en": "Bagaria",
+      "slug": "bagaria-001387"
+    },
+    "code": {
+      "id": "BJ-V001387",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001385",
+      "level": 3,
+      "name": {
+        "local": "Peonga",
+        "en": "Peonga",
+        "slug": "peonga-001385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001385",
+        "level": 3,
+        "name": {
+          "local": "Peonga",
+          "en": "Peonga",
+          "slug": "peonga-001385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.34",
+      "lon": "3.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001388",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boa",
+      "en": "Boa",
+      "slug": "boa-001388"
+    },
+    "code": {
+      "id": "BJ-V001388",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001385",
+      "level": 3,
+      "name": {
+        "local": "Peonga",
+        "en": "Peonga",
+        "slug": "peonga-001385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001385",
+        "level": 3,
+        "name": {
+          "local": "Peonga",
+          "en": "Peonga",
+          "slug": "peonga-001385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.34",
+      "lon": "3.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001389",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boa Gando Centre",
+      "en": "Boa Gando Centre",
+      "slug": "boa-gando-centre-001389"
+    },
+    "code": {
+      "id": "BJ-V001389",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001385",
+      "level": 3,
+      "name": {
+        "local": "Peonga",
+        "en": "Peonga",
+        "slug": "peonga-001385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001385",
+        "level": 3,
+        "name": {
+          "local": "Peonga",
+          "en": "Peonga",
+          "slug": "peonga-001385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.34",
+      "lon": "3.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001390",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gando Baka",
+      "en": "Gando Baka",
+      "slug": "gando-baka-001390"
+    },
+    "code": {
+      "id": "BJ-V001390",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001385",
+      "level": 3,
+      "name": {
+        "local": "Peonga",
+        "en": "Peonga",
+        "slug": "peonga-001385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001385",
+        "level": 3,
+        "name": {
+          "local": "Peonga",
+          "en": "Peonga",
+          "slug": "peonga-001385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.34",
+      "lon": "3.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001391",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Peonga",
+      "en": "Peonga",
+      "slug": "peonga-001391"
+    },
+    "code": {
+      "id": "BJ-V001391",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001385",
+      "level": 3,
+      "name": {
+        "local": "Peonga",
+        "en": "Peonga",
+        "slug": "peonga-001385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001385",
+        "level": 3,
+        "name": {
+          "local": "Peonga",
+          "en": "Peonga",
+          "slug": "peonga-001385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.34",
+      "lon": "3.268"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003597",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Agblangandan",
+    "en": "Agblangandan",
+    "slug": "agblangandan-003597"
+  },
+  "code": {
+    "id": "BJ-A003597",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1009",
+    "level": 2,
+    "name": {
+      "local": "Seme-Kpodji",
+      "en": "Seme-Kpodji",
+      "slug": "seme-kpodji-bj1009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1009",
+      "level": 2,
+      "name": {
+        "local": "Seme-Kpodji",
+        "en": "Seme-Kpodji",
+        "slug": "seme-kpodji-bj1009"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.383",
+    "lon": "2.5"
+  },
+  "metadata": {},
+  "source": {}
+}

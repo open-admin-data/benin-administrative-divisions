@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000916",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjaglo",
+      "en": "Adjaglo",
+      "slug": "adjaglo-000916"
+    },
+    "code": {
+      "id": "BJ-V000916",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000918",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonkanme Centre",
+      "en": "Agonkanme Centre",
+      "slug": "agonkanme-centre-000918"
+    },
+    "code": {
+      "id": "BJ-V000918",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000917",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alagbede",
+      "en": "Alagbede",
+      "slug": "alagbede-000917"
+    },
+    "code": {
+      "id": "BJ-V000917",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000919",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assogbenou Daho",
+      "en": "Assogbenou Daho",
+      "slug": "assogbenou-daho-000919"
+    },
+    "code": {
+      "id": "BJ-V000919",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000920",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assogbenou Kpevi",
+      "en": "Assogbenou Kpevi",
+      "slug": "assogbenou-kpevi-000920"
+    },
+    "code": {
+      "id": "BJ-V000920",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000921",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Godonoutin",
+      "en": "Godonoutin",
+      "slug": "godonoutin-000921"
+    },
+    "code": {
+      "id": "BJ-V000921",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000922",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gome",
+      "en": "Gome",
+      "slug": "gome-000922"
+    },
+    "code": {
+      "id": "BJ-V000922",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000923",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpota",
+      "en": "Kpota",
+      "slug": "kpota-000923"
+    },
+    "code": {
+      "id": "BJ-V000923",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000924",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oussa",
+      "en": "Oussa",
+      "slug": "oussa-000924"
+    },
+    "code": {
+      "id": "BJ-V000924",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000915",
+      "level": 3,
+      "name": {
+        "local": "Agonkanme",
+        "en": "Agonkanme",
+        "slug": "agonkanme-000915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000915",
+        "level": 3,
+        "name": {
+          "local": "Agonkanme",
+          "en": "Agonkanme",
+          "slug": "agonkanme-000915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.392",
+      "lon": "1.995"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001062",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonmekomey",
+      "en": "Agonmekomey",
+      "slug": "agonmekomey-001062"
+    },
+    "code": {
+      "id": "BJ-V001062",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001061",
+      "level": 3,
+      "name": {
+        "local": "Ganvie I",
+        "en": "Ganvie I",
+        "slug": "ganvie-i-001061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001061",
+        "level": 3,
+        "name": {
+          "local": "Ganvie I",
+          "en": "Ganvie I",
+          "slug": "ganvie-i-001061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.468",
+      "lon": "2.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001063",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agoundankomey",
+      "en": "Agoundankomey",
+      "slug": "agoundankomey-001063"
+    },
+    "code": {
+      "id": "BJ-V001063",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001061",
+      "level": 3,
+      "name": {
+        "local": "Ganvie I",
+        "en": "Ganvie I",
+        "slug": "ganvie-i-001061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001061",
+        "level": 3,
+        "name": {
+          "local": "Ganvie I",
+          "en": "Ganvie I",
+          "slug": "ganvie-i-001061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.468",
+      "lon": "2.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001064",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpassikomey",
+      "en": "Kpassikomey",
+      "slug": "kpassikomey-001064"
+    },
+    "code": {
+      "id": "BJ-V001064",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001061",
+      "level": 3,
+      "name": {
+        "local": "Ganvie I",
+        "en": "Ganvie I",
+        "slug": "ganvie-i-001061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001061",
+        "level": 3,
+        "name": {
+          "local": "Ganvie I",
+          "en": "Ganvie I",
+          "slug": "ganvie-i-001061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.468",
+      "lon": "2.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001065",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokomey",
+      "en": "Sokomey",
+      "slug": "sokomey-001065"
+    },
+    "code": {
+      "id": "BJ-V001065",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001061",
+      "level": 3,
+      "name": {
+        "local": "Ganvie I",
+        "en": "Ganvie I",
+        "slug": "ganvie-i-001061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001061",
+        "level": 3,
+        "name": {
+          "local": "Ganvie I",
+          "en": "Ganvie I",
+          "slug": "ganvie-i-001061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.468",
+      "lon": "2.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001066",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohokomey",
+      "en": "Tohokomey",
+      "slug": "tohokomey-001066"
+    },
+    "code": {
+      "id": "BJ-V001066",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001061",
+      "level": 3,
+      "name": {
+        "local": "Ganvie I",
+        "en": "Ganvie I",
+        "slug": "ganvie-i-001061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001061",
+        "level": 3,
+        "name": {
+          "local": "Ganvie I",
+          "en": "Ganvie I",
+          "slug": "ganvie-i-001061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.468",
+      "lon": "2.39"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

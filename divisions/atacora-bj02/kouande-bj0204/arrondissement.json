@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A000424",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Birni",
+      "en": "Birni",
+      "slug": "birni-000424"
+    },
+    "code": {
+      "id": "BJ-A000424",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0204",
+      "level": 2,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-bj0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.995",
+      "lon": "1.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000432",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Chabi Couma",
+      "en": "Chabi Couma",
+      "slug": "chabi-couma-000432"
+    },
+    "code": {
+      "id": "BJ-A000432",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0204",
+      "level": 2,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-bj0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000439",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Fo Tance",
+      "en": "Fo Tance",
+      "slug": "fo-tance-000439"
+    },
+    "code": {
+      "id": "BJ-A000439",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0204",
+      "level": 2,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-bj0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000445",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Guilmaro",
+      "en": "Guilmaro",
+      "slug": "guilmaro-000445"
+    },
+    "code": {
+      "id": "BJ-A000445",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0204",
+      "level": 2,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-bj0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "1.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000468",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kouande",
+      "en": "Kouande",
+      "slug": "kouande-000468"
+    },
+    "code": {
+      "id": "BJ-A000468",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0204",
+      "level": 2,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-bj0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000457",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Oroukayo",
+      "en": "Oroukayo",
+      "slug": "oroukayo-000457"
+    },
+    "code": {
+      "id": "BJ-A000457",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0204",
+      "level": 2,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-bj0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

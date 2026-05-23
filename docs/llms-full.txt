@@ -1,0 +1,35 @@
+# Benin Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Per-Department Data Files
+
+- [Alibori](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/alibori-bj01.txt) — 6 communes, 41 arrondissements, 229 villages
+- [Atacora](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/atacora-bj02.txt) — 9 communes, 47 arrondissements, 384 villages
+- [Atlantique](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/atlantique-bj03.txt) — 8 communes, 74 arrondissements, 495 villages
+- [Borgou](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/borgou-bj04.txt) — 8 communes, 43 arrondissements, 269 villages
+- [Collines](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/collines-bj05.txt) — 6 communes, 60 arrondissements, 290 villages
+- [Couffo](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/couffo-bj06.txt) — 6 communes, 51 arrondissements, 372 villages
+- [Donga](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/donga-bj07.txt) — 4 communes, 26 arrondissements, 179 villages
+- [Littoral](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/littoral-bj08.txt) — 1 communes, 13 arrondissements, 82 villages
+- [Mono](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/mono-bj09.txt) — 6 communes, 35 arrondissements, 305 villages
+- [Oueme](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/oueme-bj10.txt) — 9 communes, 51 arrondissements, 503 villages
+- [Plateau](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/plateau-bj11.txt) — 5 communes, 29 arrondissements, 223 villages
+- [Zou](https://github.com/open-admin-data/benin-administrative-divisions/blob/main/docs/llms-full/zou-bj12.txt) — 9 communes, 75 arrondissements, 439 villages
+
+## Summary
+
+| Department | Communes | Arrondissements | Villages | 
+|---|---|---|---|
+| Alibori | 6 | 41 | 229 | 
+| Atacora | 9 | 47 | 384 | 
+| Atlantique | 8 | 74 | 495 | 
+| Borgou | 8 | 43 | 269 | 
+| Collines | 6 | 60 | 290 | 
+| Couffo | 6 | 51 | 372 | 
+| Donga | 4 | 26 | 179 | 
+| Littoral | 1 | 13 | 82 | 
+| Mono | 6 | 35 | 305 | 
+| Oueme | 9 | 51 | 503 | 
+| Plateau | 5 | 29 | 223 | 
+| Zou | 9 | 75 | 439 | 

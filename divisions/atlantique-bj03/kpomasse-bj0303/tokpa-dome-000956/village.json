@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000957",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aidjedo",
+      "en": "Aidjedo",
+      "slug": "aidjedo-000957"
+    },
+    "code": {
+      "id": "BJ-V000957",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000958",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amoukonou",
+      "en": "Amoukonou",
+      "slug": "amoukonou-000958"
+    },
+    "code": {
+      "id": "BJ-V000958",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000959",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbetozo",
+      "en": "Gbetozo",
+      "slug": "gbetozo-000959"
+    },
+    "code": {
+      "id": "BJ-V000959",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000962",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbindodo(houngbogba)",
+      "en": "Gbindodo(houngbogba)",
+      "slug": "gbindodohoungbogba-000962"
+    },
+    "code": {
+      "id": "BJ-V000962",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000960",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gboho",
+      "en": "Gboho",
+      "slug": "gboho-000960"
+    },
+    "code": {
+      "id": "BJ-V000960",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000966",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlakome(tokpa Dome I)",
+      "en": "Hlakome(tokpa Dome I)",
+      "slug": "hlakometokpa-dome-i-000966"
+    },
+    "code": {
+      "id": "BJ-V000966",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000961",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeton Gbeffadji",
+      "en": "Houeton Gbeffadji",
+      "slug": "houeton-gbeffadji-000961"
+    },
+    "code": {
+      "id": "BJ-V000961",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000963",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounton",
+      "en": "Hounton",
+      "slug": "hounton-000963"
+    },
+    "code": {
+      "id": "BJ-V000963",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000964",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokogbo I",
+      "en": "Lokogbo I",
+      "slug": "lokogbo-i-000964"
+    },
+    "code": {
+      "id": "BJ-V000964",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000965",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokogbo Ii",
+      "en": "Lokogbo Ii",
+      "slug": "lokogbo-ii-000965"
+    },
+    "code": {
+      "id": "BJ-V000965",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000967",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekome (tokpa Dome Ii)",
+      "en": "Sekome (tokpa Dome Ii)",
+      "slug": "sekome-tokpa-dome-ii-000967"
+    },
+    "code": {
+      "id": "BJ-V000967",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000956",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Dome",
+        "en": "Tokpa Dome",
+        "slug": "tokpa-dome-000956"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000956",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Dome",
+          "en": "Tokpa Dome",
+          "slug": "tokpa-dome-000956"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.487",
+      "lon": "2.005"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

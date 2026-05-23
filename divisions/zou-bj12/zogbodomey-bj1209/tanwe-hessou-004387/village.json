@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004388",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjogon",
+      "en": "Adjogon",
+      "slug": "adjogon-004388"
+    },
+    "code": {
+      "id": "BJ-V004388",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004387",
+      "level": 3,
+      "name": {
+        "local": "Tanwe Hessou",
+        "en": "Tanwe Hessou",
+        "slug": "tanwe-hessou-004387"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004387",
+        "level": 3,
+        "name": {
+          "local": "Tanwe Hessou",
+          "en": "Tanwe Hessou",
+          "slug": "tanwe-hessou-004387"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.046",
+      "lon": "2.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004389",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Don",
+      "en": "Don",
+      "slug": "don-004389"
+    },
+    "code": {
+      "id": "BJ-V004389",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004387",
+      "level": 3,
+      "name": {
+        "local": "Tanwe Hessou",
+        "en": "Tanwe Hessou",
+        "slug": "tanwe-hessou-004387"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004387",
+        "level": 3,
+        "name": {
+          "local": "Tanwe Hessou",
+          "en": "Tanwe Hessou",
+          "slug": "tanwe-hessou-004387"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.046",
+      "lon": "2.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004390",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouassa",
+      "en": "Ouassa",
+      "slug": "ouassa-004390"
+    },
+    "code": {
+      "id": "BJ-V004390",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004387",
+      "level": 3,
+      "name": {
+        "local": "Tanwe Hessou",
+        "en": "Tanwe Hessou",
+        "slug": "tanwe-hessou-004387"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004387",
+        "level": 3,
+        "name": {
+          "local": "Tanwe Hessou",
+          "en": "Tanwe Hessou",
+          "slug": "tanwe-hessou-004387"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.046",
+      "lon": "2.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004391",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanwe Hessou",
+      "en": "Tanwe Hessou",
+      "slug": "tanwe-hessou-004391"
+    },
+    "code": {
+      "id": "BJ-V004391",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004387",
+      "level": 3,
+      "name": {
+        "local": "Tanwe Hessou",
+        "en": "Tanwe Hessou",
+        "slug": "tanwe-hessou-004387"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004387",
+        "level": 3,
+        "name": {
+          "local": "Tanwe Hessou",
+          "en": "Tanwe Hessou",
+          "slug": "tanwe-hessou-004387"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.046",
+      "lon": "2.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004392",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tegon",
+      "en": "Tegon",
+      "slug": "tegon-004392"
+    },
+    "code": {
+      "id": "BJ-V004392",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004387",
+      "level": 3,
+      "name": {
+        "local": "Tanwe Hessou",
+        "en": "Tanwe Hessou",
+        "slug": "tanwe-hessou-004387"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004387",
+        "level": 3,
+        "name": {
+          "local": "Tanwe Hessou",
+          "en": "Tanwe Hessou",
+          "slug": "tanwe-hessou-004387"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.046",
+      "lon": "2.101"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

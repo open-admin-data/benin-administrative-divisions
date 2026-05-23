@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003419",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affame Centre",
+      "en": "Affame Centre",
+      "slug": "affame-centre-003419"
+    },
+    "code": {
+      "id": "BJ-V003419",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003418",
+      "level": 3,
+      "name": {
+        "local": "Affame",
+        "en": "Affame",
+        "slug": "affame-003418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003418",
+        "level": 3,
+        "name": {
+          "local": "Affame",
+          "en": "Affame",
+          "slug": "affame-003418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.824",
+      "lon": "2.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003422",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbosso",
+      "en": "Agbosso",
+      "slug": "agbosso-003422"
+    },
+    "code": {
+      "id": "BJ-V003422",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003418",
+      "level": 3,
+      "name": {
+        "local": "Affame",
+        "en": "Affame",
+        "slug": "affame-003418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003418",
+        "level": 3,
+        "name": {
+          "local": "Affame",
+          "en": "Affame",
+          "slug": "affame-003418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.824",
+      "lon": "2.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003420",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dasso",
+      "en": "Dasso",
+      "slug": "dasso-003420"
+    },
+    "code": {
+      "id": "BJ-V003420",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003418",
+      "level": 3,
+      "name": {
+        "local": "Affame",
+        "en": "Affame",
+        "slug": "affame-003418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003418",
+        "level": 3,
+        "name": {
+          "local": "Affame",
+          "en": "Affame",
+          "slug": "affame-003418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.824",
+      "lon": "2.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003421",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sota",
+      "en": "Sota",
+      "slug": "sota-003421"
+    },
+    "code": {
+      "id": "BJ-V003421",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003418",
+      "level": 3,
+      "name": {
+        "local": "Affame",
+        "en": "Affame",
+        "slug": "affame-003418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003418",
+        "level": 3,
+        "name": {
+          "local": "Affame",
+          "en": "Affame",
+          "slug": "affame-003418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.824",
+      "lon": "2.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003423",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wovime",
+      "en": "Wovime",
+      "slug": "wovime-003423"
+    },
+    "code": {
+      "id": "BJ-V003423",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003418",
+      "level": 3,
+      "name": {
+        "local": "Affame",
+        "en": "Affame",
+        "slug": "affame-003418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003418",
+        "level": 3,
+        "name": {
+          "local": "Affame",
+          "en": "Affame",
+          "slug": "affame-003418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.824",
+      "lon": "2.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003424",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoukou",
+      "en": "Zoukou",
+      "slug": "zoukou-003424"
+    },
+    "code": {
+      "id": "BJ-V003424",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003418",
+      "level": 3,
+      "name": {
+        "local": "Affame",
+        "en": "Affame",
+        "slug": "affame-003418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003418",
+        "level": 3,
+        "name": {
+          "local": "Affame",
+          "en": "Affame",
+          "slug": "affame-003418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.824",
+      "lon": "2.473"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

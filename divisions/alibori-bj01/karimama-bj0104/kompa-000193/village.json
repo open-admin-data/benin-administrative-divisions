@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000195",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Garbeykoara",
+      "en": "Garbeykoara",
+      "slug": "garbeykoara-000195"
+    },
+    "code": {
+      "id": "BJ-V000195",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000193",
+      "level": 3,
+      "name": {
+        "local": "Kompa",
+        "en": "Kompa",
+        "slug": "kompa-000193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000193",
+        "level": 3,
+        "name": {
+          "local": "Kompa",
+          "en": "Kompa",
+          "slug": "kompa-000193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000194",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kompa",
+      "en": "Kompa",
+      "slug": "kompa-000194"
+    },
+    "code": {
+      "id": "BJ-V000194",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000193",
+      "level": 3,
+      "name": {
+        "local": "Kompa",
+        "en": "Kompa",
+        "slug": "kompa-000193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000193",
+        "level": 3,
+        "name": {
+          "local": "Kompa",
+          "en": "Kompa",
+          "slug": "kompa-000193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000196",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kompanti",
+      "en": "Kompanti",
+      "slug": "kompanti-000196"
+    },
+    "code": {
+      "id": "BJ-V000196",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000193",
+      "level": 3,
+      "name": {
+        "local": "Kompa",
+        "en": "Kompa",
+        "slug": "kompa-000193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000193",
+        "level": 3,
+        "name": {
+          "local": "Kompa",
+          "en": "Kompa",
+          "slug": "kompa-000193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

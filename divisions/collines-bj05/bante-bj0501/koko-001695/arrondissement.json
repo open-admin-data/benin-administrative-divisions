@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001695",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Koko",
+    "en": "Koko",
+    "slug": "koko-001695"
+  },
+  "code": {
+    "id": "BJ-A001695",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0501",
+    "level": 2,
+    "name": {
+      "local": "Bante",
+      "en": "Bante",
+      "slug": "bante-bj0501"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0501",
+      "level": 2,
+      "name": {
+        "local": "Bante",
+        "en": "Bante",
+        "slug": "bante-bj0501"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.217",
+    "lon": "1.933"
+  },
+  "metadata": {},
+  "source": {}
+}

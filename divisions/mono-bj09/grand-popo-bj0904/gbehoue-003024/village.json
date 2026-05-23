@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003025",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adimado",
+      "en": "Adimado",
+      "slug": "adimado-003025"
+    },
+    "code": {
+      "id": "BJ-V003025",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003024",
+      "level": 3,
+      "name": {
+        "local": "Gbehoue",
+        "en": "Gbehoue",
+        "slug": "gbehoue-003024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003024",
+        "level": 3,
+        "name": {
+          "local": "Gbehoue",
+          "en": "Gbehoue",
+          "slug": "gbehoue-003024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.355",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003026",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbehoue Ouatchi",
+      "en": "Gbehoue Ouatchi",
+      "slug": "gbehoue-ouatchi-003026"
+    },
+    "code": {
+      "id": "BJ-V003026",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003024",
+      "level": 3,
+      "name": {
+        "local": "Gbehoue",
+        "en": "Gbehoue",
+        "slug": "gbehoue-003024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003024",
+        "level": 3,
+        "name": {
+          "local": "Gbehoue",
+          "en": "Gbehoue",
+          "slug": "gbehoue-003024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.355",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003027",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbehoue Pedah",
+      "en": "Gbehoue Pedah",
+      "slug": "gbehoue-pedah-003027"
+    },
+    "code": {
+      "id": "BJ-V003027",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003024",
+      "level": 3,
+      "name": {
+        "local": "Gbehoue",
+        "en": "Gbehoue",
+        "slug": "gbehoue-003024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003024",
+        "level": 3,
+        "name": {
+          "local": "Gbehoue",
+          "en": "Gbehoue",
+          "slug": "gbehoue-003024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.355",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003028",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpable",
+      "en": "Kpable",
+      "slug": "kpable-003028"
+    },
+    "code": {
+      "id": "BJ-V003028",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003024",
+      "level": 3,
+      "name": {
+        "local": "Gbehoue",
+        "en": "Gbehoue",
+        "slug": "gbehoue-003024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003024",
+        "level": 3,
+        "name": {
+          "local": "Gbehoue",
+          "en": "Gbehoue",
+          "slug": "gbehoue-003024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.355",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003029",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sohon",
+      "en": "Sohon",
+      "slug": "sohon-003029"
+    },
+    "code": {
+      "id": "BJ-V003029",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003024",
+      "level": 3,
+      "name": {
+        "local": "Gbehoue",
+        "en": "Gbehoue",
+        "slug": "gbehoue-003024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003024",
+        "level": 3,
+        "name": {
+          "local": "Gbehoue",
+          "en": "Gbehoue",
+          "slug": "gbehoue-003024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.355",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003030",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zogbedji",
+      "en": "Zogbedji",
+      "slug": "zogbedji-003030"
+    },
+    "code": {
+      "id": "BJ-V003030",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003024",
+      "level": 3,
+      "name": {
+        "local": "Gbehoue",
+        "en": "Gbehoue",
+        "slug": "gbehoue-003024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003024",
+        "level": 3,
+        "name": {
+          "local": "Gbehoue",
+          "en": "Gbehoue",
+          "slug": "gbehoue-003024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.355",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

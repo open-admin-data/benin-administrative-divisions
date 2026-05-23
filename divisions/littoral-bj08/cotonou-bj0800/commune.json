@@ -1,0 +1,48 @@
+{
+  "id": "BJ0800",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Cotonou",
+    "en": "Cotonou",
+    "slug": "cotonou-bj0800"
+  },
+  "code": {
+    "id": "BJ0800",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ08",
+    "level": 1,
+    "name": {
+      "local": "Littoral",
+      "en": "Littoral",
+      "slug": "littoral-bj08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ08",
+      "level": 1,
+      "name": {
+        "local": "Littoral",
+        "en": "Littoral",
+        "slug": "littoral-bj08"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 13,
+    "village": 82
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.372",
+    "lon": "2.425"
+  },
+  "metadata": {},
+  "source": {}
+}

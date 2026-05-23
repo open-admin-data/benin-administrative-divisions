@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003863",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Yoko",
+    "en": "Yoko",
+    "slug": "yoko-003863"
+  },
+  "code": {
+    "id": "BJ-A003863",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1105",
+    "level": 2,
+    "name": {
+      "local": "Sakete",
+      "en": "Sakete",
+      "slug": "sakete-bj1105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.7",
+    "lon": "2.617"
+  },
+  "metadata": {},
+  "source": {}
+}

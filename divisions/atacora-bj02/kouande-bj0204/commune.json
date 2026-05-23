@@ -1,0 +1,48 @@
+{
+  "id": "BJ0204",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Kouande",
+    "en": "Kouande",
+    "slug": "kouande-bj0204"
+  },
+  "code": {
+    "id": "BJ0204",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ02",
+    "level": 1,
+    "name": {
+      "local": "Atacora",
+      "en": "Atacora",
+      "slug": "atacora-bj02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 6,
+    "village": 51
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.424",
+    "lon": "1.765"
+  },
+  "metadata": {},
+  "source": {}
+}

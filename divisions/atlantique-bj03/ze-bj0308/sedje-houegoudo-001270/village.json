@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001271",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aglangbin",
+      "en": "Aglangbin",
+      "slug": "aglangbin-001271"
+    },
+    "code": {
+      "id": "BJ-V001271",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001270",
+      "level": 3,
+      "name": {
+        "local": "Sedje Houegoudo",
+        "en": "Sedje Houegoudo",
+        "slug": "sedje-houegoudo-001270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001270",
+        "level": 3,
+        "name": {
+          "local": "Sedje Houegoudo",
+          "en": "Sedje Houegoudo",
+          "slug": "sedje-houegoudo-001270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.743",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001272",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahozonnnoude",
+      "en": "Ahozonnnoude",
+      "slug": "ahozonnnoude-001272"
+    },
+    "code": {
+      "id": "BJ-V001272",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001270",
+      "level": 3,
+      "name": {
+        "local": "Sedje Houegoudo",
+        "en": "Sedje Houegoudo",
+        "slug": "sedje-houegoudo-001270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001270",
+        "level": 3,
+        "name": {
+          "local": "Sedje Houegoudo",
+          "en": "Sedje Houegoudo",
+          "slug": "sedje-houegoudo-001270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.743",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001273",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpomey",
+      "en": "Akpomey",
+      "slug": "akpomey-001273"
+    },
+    "code": {
+      "id": "BJ-V001273",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001270",
+      "level": 3,
+      "name": {
+        "local": "Sedje Houegoudo",
+        "en": "Sedje Houegoudo",
+        "slug": "sedje-houegoudo-001270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001270",
+        "level": 3,
+        "name": {
+          "local": "Sedje Houegoudo",
+          "en": "Sedje Houegoudo",
+          "slug": "sedje-houegoudo-001270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.743",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001274",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayahounta Fifaddji",
+      "en": "Ayahounta Fifaddji",
+      "slug": "ayahounta-fifaddji-001274"
+    },
+    "code": {
+      "id": "BJ-V001274",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001270",
+      "level": 3,
+      "name": {
+        "local": "Sedje Houegoudo",
+        "en": "Sedje Houegoudo",
+        "slug": "sedje-houegoudo-001270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001270",
+        "level": 3,
+        "name": {
+          "local": "Sedje Houegoudo",
+          "en": "Sedje Houegoudo",
+          "slug": "sedje-houegoudo-001270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.743",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001275",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missebo",
+      "en": "Missebo",
+      "slug": "missebo-001275"
+    },
+    "code": {
+      "id": "BJ-V001275",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001270",
+      "level": 3,
+      "name": {
+        "local": "Sedje Houegoudo",
+        "en": "Sedje Houegoudo",
+        "slug": "sedje-houegoudo-001270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001270",
+        "level": 3,
+        "name": {
+          "local": "Sedje Houegoudo",
+          "en": "Sedje Houegoudo",
+          "slug": "sedje-houegoudo-001270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.743",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001276",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje Houegoudo Centre",
+      "en": "Sedje Houegoudo Centre",
+      "slug": "sedje-houegoudo-centre-001276"
+    },
+    "code": {
+      "id": "BJ-V001276",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001270",
+      "level": 3,
+      "name": {
+        "local": "Sedje Houegoudo",
+        "en": "Sedje Houegoudo",
+        "slug": "sedje-houegoudo-001270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001270",
+        "level": 3,
+        "name": {
+          "local": "Sedje Houegoudo",
+          "en": "Sedje Houegoudo",
+          "slug": "sedje-houegoudo-001270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.743",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

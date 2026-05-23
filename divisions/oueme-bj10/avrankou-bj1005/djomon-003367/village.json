@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V003368",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affandji Tanme",
+      "en": "Affandji Tanme",
+      "slug": "affandji-tanme-003368"
+    },
+    "code": {
+      "id": "BJ-V003368",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003369",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahovo",
+      "en": "Ahovo",
+      "slug": "ahovo-003369"
+    },
+    "code": {
+      "id": "BJ-V003369",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003370",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danme Kpossou",
+      "en": "Danme Kpossou",
+      "slug": "danme-kpossou-003370"
+    },
+    "code": {
+      "id": "BJ-V003370",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003371",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djomon",
+      "en": "Djomon",
+      "slug": "djomon-003371"
+    },
+    "code": {
+      "id": "BJ-V003371",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003372",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbetchou",
+      "en": "Gbetchou",
+      "slug": "gbetchou-003372"
+    },
+    "code": {
+      "id": "BJ-V003372",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003373",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbodji",
+      "en": "Gbodji",
+      "slug": "gbodji-003373"
+    },
+    "code": {
+      "id": "BJ-V003373",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003374",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbokousso",
+      "en": "Gbokousso",
+      "slug": "gbokousso-003374"
+    },
+    "code": {
+      "id": "BJ-V003374",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003375",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeli",
+      "en": "Houeli",
+      "slug": "houeli-003375"
+    },
+    "code": {
+      "id": "BJ-V003375",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003376",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngo",
+      "en": "Houngo",
+      "slug": "houngo-003376"
+    },
+    "code": {
+      "id": "BJ-V003376",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003377",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lotin Gbedjehouin",
+      "en": "Lotin Gbedjehouin",
+      "slug": "lotin-gbedjehouin-003377"
+    },
+    "code": {
+      "id": "BJ-V003377",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003378",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje Ahovo",
+      "en": "Sedje Ahovo",
+      "slug": "sedje-ahovo-003378"
+    },
+    "code": {
+      "id": "BJ-V003378",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003379",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekanme",
+      "en": "Sekanme",
+      "slug": "sekanme-003379"
+    },
+    "code": {
+      "id": "BJ-V003379",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003367",
+      "level": 3,
+      "name": {
+        "local": "Djomon",
+        "en": "Djomon",
+        "slug": "djomon-003367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003367",
+        "level": 3,
+        "name": {
+          "local": "Djomon",
+          "en": "Djomon",
+          "slug": "djomon-003367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

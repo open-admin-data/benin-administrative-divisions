@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004341",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alladaho",
+      "en": "Alladaho",
+      "slug": "alladaho-004341"
+    },
+    "code": {
+      "id": "BJ-V004341",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004340",
+      "level": 3,
+      "name": {
+        "local": "Avlame",
+        "en": "Avlame",
+        "slug": "avlame-004340"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004340",
+        "level": 3,
+        "name": {
+          "local": "Avlame",
+          "en": "Avlame",
+          "slug": "avlame-004340"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.109",
+      "lon": "2.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004342",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avlame",
+      "en": "Avlame",
+      "slug": "avlame-004342"
+    },
+    "code": {
+      "id": "BJ-V004342",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004340",
+      "level": 3,
+      "name": {
+        "local": "Avlame",
+        "en": "Avlame",
+        "slug": "avlame-004340"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004340",
+        "level": 3,
+        "name": {
+          "local": "Avlame",
+          "en": "Avlame",
+          "slug": "avlame-004340"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.109",
+      "lon": "2.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004343",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kotokpa",
+      "en": "Kotokpa",
+      "slug": "kotokpa-004343"
+    },
+    "code": {
+      "id": "BJ-V004343",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004340",
+      "level": 3,
+      "name": {
+        "local": "Avlame",
+        "en": "Avlame",
+        "slug": "avlame-004340"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004340",
+        "level": 3,
+        "name": {
+          "local": "Avlame",
+          "en": "Avlame",
+          "slug": "avlame-004340"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.109",
+      "lon": "2.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004344",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Samionkpa",
+      "en": "Samionkpa",
+      "slug": "samionkpa-004344"
+    },
+    "code": {
+      "id": "BJ-V004344",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004340",
+      "level": 3,
+      "name": {
+        "local": "Avlame",
+        "en": "Avlame",
+        "slug": "avlame-004340"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004340",
+        "level": 3,
+        "name": {
+          "local": "Avlame",
+          "en": "Avlame",
+          "slug": "avlame-004340"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.109",
+      "lon": "2.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004345",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yokon",
+      "en": "Yokon",
+      "slug": "yokon-004345"
+    },
+    "code": {
+      "id": "BJ-V004345",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004340",
+      "level": 3,
+      "name": {
+        "local": "Avlame",
+        "en": "Avlame",
+        "slug": "avlame-004340"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004340",
+        "level": 3,
+        "name": {
+          "local": "Avlame",
+          "en": "Avlame",
+          "slug": "avlame-004340"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.109",
+      "lon": "2.134"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

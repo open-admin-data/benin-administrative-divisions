@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002201",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adidevo",
+      "en": "Adidevo",
+      "slug": "adidevo-002201"
+    },
+    "code": {
+      "id": "BJ-V002201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002200",
+      "level": 3,
+      "name": {
+        "local": "Deve",
+        "en": "Deve",
+        "slug": "deve-002200"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002200",
+        "level": 3,
+        "name": {
+          "local": "Deve",
+          "en": "Deve",
+          "slug": "deve-002200"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002202",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agnavo",
+      "en": "Agnavo",
+      "slug": "agnavo-002202"
+    },
+    "code": {
+      "id": "BJ-V002202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002200",
+      "level": 3,
+      "name": {
+        "local": "Deve",
+        "en": "Deve",
+        "slug": "deve-002200"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002200",
+        "level": 3,
+        "name": {
+          "local": "Deve",
+          "en": "Deve",
+          "slug": "deve-002200"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002203",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Deve Home",
+      "en": "Deve Home",
+      "slug": "deve-home-002203"
+    },
+    "code": {
+      "id": "BJ-V002203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002200",
+      "level": 3,
+      "name": {
+        "local": "Deve",
+        "en": "Deve",
+        "slug": "deve-002200"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002200",
+        "level": 3,
+        "name": {
+          "local": "Deve",
+          "en": "Deve",
+          "slug": "deve-002200"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002204",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbakehoue",
+      "en": "Gbakehoue",
+      "slug": "gbakehoue-002204"
+    },
+    "code": {
+      "id": "BJ-V002204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002200",
+      "level": 3,
+      "name": {
+        "local": "Deve",
+        "en": "Deve",
+        "slug": "deve-002200"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002200",
+        "level": 3,
+        "name": {
+          "local": "Deve",
+          "en": "Deve",
+          "slug": "deve-002200"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002205",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohoudji",
+      "en": "Zohoudji",
+      "slug": "zohoudji-002205"
+    },
+    "code": {
+      "id": "BJ-V002205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002200",
+      "level": 3,
+      "name": {
+        "local": "Deve",
+        "en": "Deve",
+        "slug": "deve-002200"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002200",
+        "level": 3,
+        "name": {
+          "local": "Deve",
+          "en": "Deve",
+          "slug": "deve-002200"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

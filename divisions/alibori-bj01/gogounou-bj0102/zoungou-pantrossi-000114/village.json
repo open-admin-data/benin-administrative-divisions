@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000115",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Binga",
+      "en": "Binga",
+      "slug": "binga-000115"
+    },
+    "code": {
+      "id": "BJ-V000115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000114",
+      "level": 3,
+      "name": {
+        "local": "Zoungou Pantrossi",
+        "en": "Zoungou Pantrossi",
+        "slug": "zoungou-pantrossi-000114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000114",
+        "level": 3,
+        "name": {
+          "local": "Zoungou Pantrossi",
+          "en": "Zoungou Pantrossi",
+          "slug": "zoungou-pantrossi-000114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.733",
+      "lon": "2.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000116",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dougoulaye",
+      "en": "Dougoulaye",
+      "slug": "dougoulaye-000116"
+    },
+    "code": {
+      "id": "BJ-V000116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000114",
+      "level": 3,
+      "name": {
+        "local": "Zoungou Pantrossi",
+        "en": "Zoungou Pantrossi",
+        "slug": "zoungou-pantrossi-000114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000114",
+        "level": 3,
+        "name": {
+          "local": "Zoungou Pantrossi",
+          "en": "Zoungou Pantrossi",
+          "slug": "zoungou-pantrossi-000114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.733",
+      "lon": "2.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000117",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zougou Pantrossi Centre",
+      "en": "Zougou Pantrossi Centre",
+      "slug": "zougou-pantrossi-centre-000117"
+    },
+    "code": {
+      "id": "BJ-V000117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000114",
+      "level": 3,
+      "name": {
+        "local": "Zoungou Pantrossi",
+        "en": "Zoungou Pantrossi",
+        "slug": "zoungou-pantrossi-000114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000114",
+        "level": 3,
+        "name": {
+          "local": "Zoungou Pantrossi",
+          "en": "Zoungou Pantrossi",
+          "slug": "zoungou-pantrossi-000114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.733",
+      "lon": "2.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000118",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zougou Pantrossi Peulh",
+      "en": "Zougou Pantrossi Peulh",
+      "slug": "zougou-pantrossi-peulh-000118"
+    },
+    "code": {
+      "id": "BJ-V000118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000114",
+      "level": 3,
+      "name": {
+        "local": "Zoungou Pantrossi",
+        "en": "Zoungou Pantrossi",
+        "slug": "zoungou-pantrossi-000114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000114",
+        "level": 3,
+        "name": {
+          "local": "Zoungou Pantrossi",
+          "en": "Zoungou Pantrossi",
+          "slug": "zoungou-pantrossi-000114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.733",
+      "lon": "2.979"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

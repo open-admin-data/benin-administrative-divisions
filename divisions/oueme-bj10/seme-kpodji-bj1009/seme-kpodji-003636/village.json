@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003637",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agongo",
+      "en": "Agongo",
+      "slug": "agongo-003637"
+    },
+    "code": {
+      "id": "BJ-V003637",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003636",
+      "level": 3,
+      "name": {
+        "local": "Seme Kpodji",
+        "en": "Seme Kpodji",
+        "slug": "seme-kpodji-003636"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003636",
+        "level": 3,
+        "name": {
+          "local": "Seme Kpodji",
+          "en": "Seme Kpodji",
+          "slug": "seme-kpodji-003636"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.382",
+      "lon": "2.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003639",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okoun Seme",
+      "en": "Okoun Seme",
+      "slug": "okoun-seme-003639"
+    },
+    "code": {
+      "id": "BJ-V003639",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003636",
+      "level": 3,
+      "name": {
+        "local": "Seme Kpodji",
+        "en": "Seme Kpodji",
+        "slug": "seme-kpodji-003636"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003636",
+        "level": 3,
+        "name": {
+          "local": "Seme Kpodji",
+          "en": "Seme Kpodji",
+          "slug": "seme-kpodji-003636"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.382",
+      "lon": "2.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003638",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Podji Ague",
+      "en": "Podji Ague",
+      "slug": "podji-ague-003638"
+    },
+    "code": {
+      "id": "BJ-V003638",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003636",
+      "level": 3,
+      "name": {
+        "local": "Seme Kpodji",
+        "en": "Seme Kpodji",
+        "slug": "seme-kpodji-003636"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003636",
+        "level": 3,
+        "name": {
+          "local": "Seme Kpodji",
+          "en": "Seme Kpodji",
+          "slug": "seme-kpodji-003636"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.382",
+      "lon": "2.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003640",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seme Kpodji",
+      "en": "Seme Kpodji",
+      "slug": "seme-kpodji-003640"
+    },
+    "code": {
+      "id": "BJ-V003640",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003636",
+      "level": 3,
+      "name": {
+        "local": "Seme Kpodji",
+        "en": "Seme Kpodji",
+        "slug": "seme-kpodji-003636"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003636",
+        "level": 3,
+        "name": {
+          "local": "Seme Kpodji",
+          "en": "Seme Kpodji",
+          "slug": "seme-kpodji-003636"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.382",
+      "lon": "2.604"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

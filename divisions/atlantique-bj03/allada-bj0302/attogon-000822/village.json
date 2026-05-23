@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000823",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Attogon Centre",
+      "en": "Attogon Centre",
+      "slug": "attogon-centre-000823"
+    },
+    "code": {
+      "id": "BJ-V000823",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000822",
+      "level": 3,
+      "name": {
+        "local": "Attogon",
+        "en": "Attogon",
+        "slug": "attogon-000822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000822",
+        "level": 3,
+        "name": {
+          "local": "Attogon",
+          "en": "Attogon",
+          "slug": "attogon-000822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000824",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Niaouli I",
+      "en": "Niaouli I",
+      "slug": "niaouli-i-000824"
+    },
+    "code": {
+      "id": "BJ-V000824",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000822",
+      "level": 3,
+      "name": {
+        "local": "Attogon",
+        "en": "Attogon",
+        "slug": "attogon-000822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000822",
+        "level": 3,
+        "name": {
+          "local": "Attogon",
+          "en": "Attogon",
+          "slug": "attogon-000822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000825",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Niaouli Ii",
+      "en": "Niaouli Ii",
+      "slug": "niaouli-ii-000825"
+    },
+    "code": {
+      "id": "BJ-V000825",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000822",
+      "level": 3,
+      "name": {
+        "local": "Attogon",
+        "en": "Attogon",
+        "slug": "attogon-000822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000822",
+        "level": 3,
+        "name": {
+          "local": "Attogon",
+          "en": "Attogon",
+          "slug": "attogon-000822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.15"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

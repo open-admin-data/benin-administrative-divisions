@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003438",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abeokouta",
+      "en": "Abeokouta",
+      "slug": "abeokouta-003438"
+    },
+    "code": {
+      "id": "BJ-V003438",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003437",
+      "level": 3,
+      "name": {
+        "local": "Hounvigue",
+        "en": "Hounvigue",
+        "slug": "hounvigue-003437"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003437",
+        "level": 3,
+        "name": {
+          "local": "Hounvigue",
+          "en": "Hounvigue",
+          "slug": "hounvigue-003437"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.806",
+      "lon": "2.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003439",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adido",
+      "en": "Adido",
+      "slug": "adido-003439"
+    },
+    "code": {
+      "id": "BJ-V003439",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003437",
+      "level": 3,
+      "name": {
+        "local": "Hounvigue",
+        "en": "Hounvigue",
+        "slug": "hounvigue-003437"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003437",
+        "level": 3,
+        "name": {
+          "local": "Hounvigue",
+          "en": "Hounvigue",
+          "slug": "hounvigue-003437"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.806",
+      "lon": "2.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003440",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allankpon",
+      "en": "Allankpon",
+      "slug": "allankpon-003440"
+    },
+    "code": {
+      "id": "BJ-V003440",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003437",
+      "level": 3,
+      "name": {
+        "local": "Hounvigue",
+        "en": "Hounvigue",
+        "slug": "hounvigue-003437"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003437",
+        "level": 3,
+        "name": {
+          "local": "Hounvigue",
+          "en": "Hounvigue",
+          "slug": "hounvigue-003437"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.806",
+      "lon": "2.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003441",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atankpe",
+      "en": "Atankpe",
+      "slug": "atankpe-003441"
+    },
+    "code": {
+      "id": "BJ-V003441",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003437",
+      "level": 3,
+      "name": {
+        "local": "Hounvigue",
+        "en": "Hounvigue",
+        "slug": "hounvigue-003437"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003437",
+        "level": 3,
+        "name": {
+          "local": "Hounvigue",
+          "en": "Hounvigue",
+          "slug": "hounvigue-003437"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.806",
+      "lon": "2.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003442",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounvigue",
+      "en": "Hounvigue",
+      "slug": "hounvigue-003442"
+    },
+    "code": {
+      "id": "BJ-V003442",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003437",
+      "level": 3,
+      "name": {
+        "local": "Hounvigue",
+        "en": "Hounvigue",
+        "slug": "hounvigue-003437"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003437",
+        "level": 3,
+        "name": {
+          "local": "Hounvigue",
+          "en": "Hounvigue",
+          "slug": "hounvigue-003437"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.806",
+      "lon": "2.469"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

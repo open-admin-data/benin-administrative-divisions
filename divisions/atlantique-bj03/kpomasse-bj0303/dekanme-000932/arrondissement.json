@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000932",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Dekanme",
+    "en": "Dekanme",
+    "slug": "dekanme-000932"
+  },
+  "code": {
+    "id": "BJ-A000932",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0303",
+    "level": 2,
+    "name": {
+      "local": "Kpomasse",
+      "en": "Kpomasse",
+      "slug": "kpomasse-bj0303"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0303",
+      "level": 2,
+      "name": {
+        "local": "Kpomasse",
+        "en": "Kpomasse",
+        "slug": "kpomasse-bj0303"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.567",
+    "lon": "1.996"
+  },
+  "metadata": {},
+  "source": {}
+}

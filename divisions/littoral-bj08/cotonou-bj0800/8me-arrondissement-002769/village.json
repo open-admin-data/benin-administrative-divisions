@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002770",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbodjedo",
+      "en": "Agbodjedo",
+      "slug": "agbodjedo-002770"
+    },
+    "code": {
+      "id": "BJ-V002770",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002771",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agontikon",
+      "en": "Agontikon",
+      "slug": "agontikon-002771"
+    },
+    "code": {
+      "id": "BJ-V002771",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002772",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedagba",
+      "en": "Gbedagba",
+      "slug": "gbedagba-002772"
+    },
+    "code": {
+      "id": "BJ-V002772",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002773",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houehoun",
+      "en": "Houehoun",
+      "slug": "houehoun-002773"
+    },
+    "code": {
+      "id": "BJ-V002773",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002774",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houenoussou",
+      "en": "Houenoussou",
+      "slug": "houenoussou-002774"
+    },
+    "code": {
+      "id": "BJ-V002774",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002775",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mededjro",
+      "en": "Mededjro",
+      "slug": "mededjro-002775"
+    },
+    "code": {
+      "id": "BJ-V002775",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002777",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Minonkpo",
+      "en": "Minonkpo",
+      "slug": "minonkpo-002777"
+    },
+    "code": {
+      "id": "BJ-V002777",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002776",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tonato",
+      "en": "Tonato",
+      "slug": "tonato-002776"
+    },
+    "code": {
+      "id": "BJ-V002776",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002769",
+      "level": 3,
+      "name": {
+        "local": "8ème Arrondissement",
+        "en": "8ème Arrondissement",
+        "slug": "8me-arrondissement-002769"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002769",
+        "level": 3,
+        "name": {
+          "local": "8ème Arrondissement",
+          "en": "8ème Arrondissement",
+          "slug": "8me-arrondissement-002769"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

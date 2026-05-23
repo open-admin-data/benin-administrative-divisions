@@ -1,0 +1,48 @@
+{
+  "id": "BJ0503",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Glazoue",
+    "en": "Glazoue",
+    "slug": "glazoue-bj0503"
+  },
+  "code": {
+    "id": "BJ0503",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ05",
+    "level": 1,
+    "name": {
+      "local": "Collines",
+      "en": "Collines",
+      "slug": "collines-bj05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 10,
+    "village": 44
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.164",
+    "lon": "2.238"
+  },
+  "metadata": {},
+  "source": {}
+}

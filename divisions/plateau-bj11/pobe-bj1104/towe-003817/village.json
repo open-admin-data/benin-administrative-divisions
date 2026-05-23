@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003818",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Chaffou",
+      "en": "Chaffou",
+      "slug": "chaffou-003818"
+    },
+    "code": {
+      "id": "BJ-V003818",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003819",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ibate",
+      "en": "Ibate",
+      "slug": "ibate-003819"
+    },
+    "code": {
+      "id": "BJ-V003819",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003821",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Iga",
+      "en": "Iga",
+      "slug": "iga-003821"
+    },
+    "code": {
+      "id": "BJ-V003821",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003820",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Ede",
+      "en": "Igbo Ede",
+      "slug": "igbo-ede-003820"
+    },
+    "code": {
+      "id": "BJ-V003820",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003822",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Ocho",
+      "en": "Igbo Ocho",
+      "slug": "igbo-ocho-003822"
+    },
+    "code": {
+      "id": "BJ-V003822",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003823",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lafenwa",
+      "en": "Lafenwa",
+      "slug": "lafenwa-003823"
+    },
+    "code": {
+      "id": "BJ-V003823",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003824",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Otetan",
+      "en": "Otetan",
+      "slug": "otetan-003824"
+    },
+    "code": {
+      "id": "BJ-V003824",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003825",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Towe",
+      "en": "Towe",
+      "slug": "towe-003825"
+    },
+    "code": {
+      "id": "BJ-V003825",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003817",
+      "level": 3,
+      "name": {
+        "local": "Towe",
+        "en": "Towe",
+        "slug": "towe-003817"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003817",
+        "level": 3,
+        "name": {
+          "local": "Towe",
+          "en": "Towe",
+          "slug": "towe-003817"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

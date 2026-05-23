@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003166",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Aglogbe",
+    "en": "Aglogbe",
+    "slug": "aglogbe-003166"
+  },
+  "code": {
+    "id": "BJ-A003166",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1001",
+    "level": 2,
+    "name": {
+      "local": "Adjarra",
+      "en": "Adjarra",
+      "slug": "adjarra-bj1001"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1001",
+      "level": 2,
+      "name": {
+        "local": "Adjarra",
+        "en": "Adjarra",
+        "slug": "adjarra-bj1001"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.485",
+    "lon": "2.688"
+  },
+  "metadata": {},
+  "source": {}
+}

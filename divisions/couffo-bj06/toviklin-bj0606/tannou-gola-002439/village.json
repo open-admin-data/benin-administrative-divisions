@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002440",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djikeme",
+      "en": "Djikeme",
+      "slug": "djikeme-002440"
+    },
+    "code": {
+      "id": "BJ-V002440",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002439",
+      "level": 3,
+      "name": {
+        "local": "Tannou Gola",
+        "en": "Tannou Gola",
+        "slug": "tannou-gola-002439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002439",
+        "level": 3,
+        "name": {
+          "local": "Tannou Gola",
+          "en": "Tannou Gola",
+          "slug": "tannou-gola-002439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.888",
+      "lon": "1.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002441",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dohodji",
+      "en": "Dohodji",
+      "slug": "dohodji-002441"
+    },
+    "code": {
+      "id": "BJ-V002441",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002439",
+      "level": 3,
+      "name": {
+        "local": "Tannou Gola",
+        "en": "Tannou Gola",
+        "slug": "tannou-gola-002439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002439",
+        "level": 3,
+        "name": {
+          "local": "Tannou Gola",
+          "en": "Tannou Gola",
+          "slug": "tannou-gola-002439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.888",
+      "lon": "1.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002442",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbayedji",
+      "en": "Gbayedji",
+      "slug": "gbayedji-002442"
+    },
+    "code": {
+      "id": "BJ-V002442",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002439",
+      "level": 3,
+      "name": {
+        "local": "Tannou Gola",
+        "en": "Tannou Gola",
+        "slug": "tannou-gola-002439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002439",
+        "level": 3,
+        "name": {
+          "local": "Tannou Gola",
+          "en": "Tannou Gola",
+          "slug": "tannou-gola-002439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.888",
+      "lon": "1.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002443",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oussoume",
+      "en": "Oussoume",
+      "slug": "oussoume-002443"
+    },
+    "code": {
+      "id": "BJ-V002443",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002439",
+      "level": 3,
+      "name": {
+        "local": "Tannou Gola",
+        "en": "Tannou Gola",
+        "slug": "tannou-gola-002439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002439",
+        "level": 3,
+        "name": {
+          "local": "Tannou Gola",
+          "en": "Tannou Gola",
+          "slug": "tannou-gola-002439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.888",
+      "lon": "1.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002444",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tannou Gola",
+      "en": "Tannou Gola",
+      "slug": "tannou-gola-002444"
+    },
+    "code": {
+      "id": "BJ-V002444",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002439",
+      "level": 3,
+      "name": {
+        "local": "Tannou Gola",
+        "en": "Tannou Gola",
+        "slug": "tannou-gola-002439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002439",
+        "level": 3,
+        "name": {
+          "local": "Tannou Gola",
+          "en": "Tannou Gola",
+          "slug": "tannou-gola-002439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.888",
+      "lon": "1.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002445",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchankoe",
+      "en": "Tchankoe",
+      "slug": "tchankoe-002445"
+    },
+    "code": {
+      "id": "BJ-V002445",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002439",
+      "level": 3,
+      "name": {
+        "local": "Tannou Gola",
+        "en": "Tannou Gola",
+        "slug": "tannou-gola-002439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002439",
+        "level": 3,
+        "name": {
+          "local": "Tannou Gola",
+          "en": "Tannou Gola",
+          "slug": "tannou-gola-002439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.888",
+      "lon": "1.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002446",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tossehoue",
+      "en": "Tossehoue",
+      "slug": "tossehoue-002446"
+    },
+    "code": {
+      "id": "BJ-V002446",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002439",
+      "level": 3,
+      "name": {
+        "local": "Tannou Gola",
+        "en": "Tannou Gola",
+        "slug": "tannou-gola-002439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002439",
+        "level": 3,
+        "name": {
+          "local": "Tannou Gola",
+          "en": "Tannou Gola",
+          "slug": "tannou-gola-002439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.888",
+      "lon": "1.79"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

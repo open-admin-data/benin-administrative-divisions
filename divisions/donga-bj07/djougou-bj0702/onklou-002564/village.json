@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002565",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bakou",
+      "en": "Bakou",
+      "slug": "bakou-002565"
+    },
+    "code": {
+      "id": "BJ-V002565",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002564",
+      "level": 3,
+      "name": {
+        "local": "Onklou",
+        "en": "Onklou",
+        "slug": "onklou-002564"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002564",
+        "level": 3,
+        "name": {
+          "local": "Onklou",
+          "en": "Onklou",
+          "slug": "onklou-002564"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.5",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002566",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danogou",
+      "en": "Danogou",
+      "slug": "danogou-002566"
+    },
+    "code": {
+      "id": "BJ-V002566",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002564",
+      "level": 3,
+      "name": {
+        "local": "Onklou",
+        "en": "Onklou",
+        "slug": "onklou-002564"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002564",
+        "level": 3,
+        "name": {
+          "local": "Onklou",
+          "en": "Onklou",
+          "slug": "onklou-002564"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.5",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002567",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Daringa",
+      "en": "Daringa",
+      "slug": "daringa-002567"
+    },
+    "code": {
+      "id": "BJ-V002567",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002564",
+      "level": 3,
+      "name": {
+        "local": "Onklou",
+        "en": "Onklou",
+        "slug": "onklou-002564"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002564",
+        "level": 3,
+        "name": {
+          "local": "Onklou",
+          "en": "Onklou",
+          "slug": "onklou-002564"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.5",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002568",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Onklou",
+      "en": "Onklou",
+      "slug": "onklou-002568"
+    },
+    "code": {
+      "id": "BJ-V002568",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002564",
+      "level": 3,
+      "name": {
+        "local": "Onklou",
+        "en": "Onklou",
+        "slug": "onklou-002564"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002564",
+        "level": 3,
+        "name": {
+          "local": "Onklou",
+          "en": "Onklou",
+          "slug": "onklou-002564"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.5",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

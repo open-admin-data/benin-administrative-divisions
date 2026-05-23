@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001927",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Lahotan",
+    "en": "Lahotan",
+    "slug": "lahotan-001927"
+  },
+  "code": {
+    "id": "BJ-A001927",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0505",
+    "level": 2,
+    "name": {
+      "local": "Savalou",
+      "en": "Savalou",
+      "slug": "savalou-bj0505"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.999",
+    "lon": "2.077"
+  },
+  "metadata": {},
+  "source": {}
+}

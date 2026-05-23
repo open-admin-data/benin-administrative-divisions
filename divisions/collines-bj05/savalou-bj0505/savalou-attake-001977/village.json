@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001978",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azokangoudo",
+      "en": "Azokangoudo",
+      "slug": "azokangoudo-001978"
+    },
+    "code": {
+      "id": "BJ-V001978",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001977",
+      "level": 3,
+      "name": {
+        "local": "Savalou Attake",
+        "en": "Savalou Attake",
+        "slug": "savalou-attake-001977"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001977",
+        "level": 3,
+        "name": {
+          "local": "Savalou Attake",
+          "en": "Savalou Attake",
+          "slug": "savalou-attake-001977"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001980",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honnoukon",
+      "en": "Honnoukon",
+      "slug": "honnoukon-001980"
+    },
+    "code": {
+      "id": "BJ-V001980",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001977",
+      "level": 3,
+      "name": {
+        "local": "Savalou Attake",
+        "en": "Savalou Attake",
+        "slug": "savalou-attake-001977"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001977",
+        "level": 3,
+        "name": {
+          "local": "Savalou Attake",
+          "en": "Savalou Attake",
+          "slug": "savalou-attake-001977"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001979",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kovedji",
+      "en": "Kovedji",
+      "slug": "kovedji-001979"
+    },
+    "code": {
+      "id": "BJ-V001979",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001977",
+      "level": 3,
+      "name": {
+        "local": "Savalou Attake",
+        "en": "Savalou Attake",
+        "slug": "savalou-attake-001977"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001977",
+        "level": 3,
+        "name": {
+          "local": "Savalou Attake",
+          "en": "Savalou Attake",
+          "slug": "savalou-attake-001977"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001982",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Logbo",
+      "en": "Logbo",
+      "slug": "logbo-001982"
+    },
+    "code": {
+      "id": "BJ-V001982",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001977",
+      "level": 3,
+      "name": {
+        "local": "Savalou Attake",
+        "en": "Savalou Attake",
+        "slug": "savalou-attake-001977"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001977",
+        "level": 3,
+        "name": {
+          "local": "Savalou Attake",
+          "en": "Savalou Attake",
+          "slug": "savalou-attake-001977"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001983",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "N'gbehan",
+      "en": "N'gbehan",
+      "slug": "ngbehan-001983"
+    },
+    "code": {
+      "id": "BJ-V001983",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001977",
+      "level": 3,
+      "name": {
+        "local": "Savalou Attake",
+        "en": "Savalou Attake",
+        "slug": "savalou-attake-001977"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001977",
+        "level": 3,
+        "name": {
+          "local": "Savalou Attake",
+          "en": "Savalou Attake",
+          "slug": "savalou-attake-001977"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001981",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokpa",
+      "en": "Sokpa",
+      "slug": "sokpa-001981"
+    },
+    "code": {
+      "id": "BJ-V001981",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001977",
+      "level": 3,
+      "name": {
+        "local": "Savalou Attake",
+        "en": "Savalou Attake",
+        "slug": "savalou-attake-001977"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001977",
+        "level": 3,
+        "name": {
+          "local": "Savalou Attake",
+          "en": "Savalou Attake",
+          "slug": "savalou-attake-001977"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

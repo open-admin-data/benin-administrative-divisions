@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000365",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kountori",
+    "en": "Kountori",
+    "slug": "kountori-000365"
+  },
+  "code": {
+    "id": "BJ-A000365",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0203",
+    "level": 2,
+    "name": {
+      "local": "Kobli",
+      "en": "Kobli",
+      "slug": "kobli-bj0203"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0203",
+      "level": 2,
+      "name": {
+        "local": "Kobli",
+        "en": "Kobli",
+        "slug": "kobli-bj0203"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.405",
+    "lon": "0.943"
+  },
+  "metadata": {},
+  "source": {}
+}

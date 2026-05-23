@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000621",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bonigourou",
+      "en": "Bonigourou",
+      "slug": "bonigourou-000621"
+    },
+    "code": {
+      "id": "BJ-V000621",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000620",
+      "level": 3,
+      "name": {
+        "local": "Gnemasson",
+        "en": "Gnemasson",
+        "slug": "gnemasson-000620"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000620",
+        "level": 3,
+        "name": {
+          "local": "Gnemasson",
+          "en": "Gnemasson",
+          "slug": "gnemasson-000620"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000622",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doh",
+      "en": "Doh",
+      "slug": "doh-000622"
+    },
+    "code": {
+      "id": "BJ-V000622",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000620",
+      "level": 3,
+      "name": {
+        "local": "Gnemasson",
+        "en": "Gnemasson",
+        "slug": "gnemasson-000620"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000620",
+        "level": 3,
+        "name": {
+          "local": "Gnemasson",
+          "en": "Gnemasson",
+          "slug": "gnemasson-000620"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000623",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnemasson",
+      "en": "Gnemasson",
+      "slug": "gnemasson-000623"
+    },
+    "code": {
+      "id": "BJ-V000623",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000620",
+      "level": 3,
+      "name": {
+        "local": "Gnemasson",
+        "en": "Gnemasson",
+        "slug": "gnemasson-000620"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000620",
+        "level": 3,
+        "name": {
+          "local": "Gnemasson",
+          "en": "Gnemasson",
+          "slug": "gnemasson-000620"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000624",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sayakrou",
+      "en": "Sayakrou",
+      "slug": "sayakrou-000624"
+    },
+    "code": {
+      "id": "BJ-V000624",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000620",
+      "level": 3,
+      "name": {
+        "local": "Gnemasson",
+        "en": "Gnemasson",
+        "slug": "gnemasson-000620"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000620",
+        "level": 3,
+        "name": {
+          "local": "Gnemasson",
+          "en": "Gnemasson",
+          "slug": "gnemasson-000620"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000625",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sayakrou Gah",
+      "en": "Sayakrou Gah",
+      "slug": "sayakrou-gah-000625"
+    },
+    "code": {
+      "id": "BJ-V000625",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000620",
+      "level": 3,
+      "name": {
+        "local": "Gnemasson",
+        "en": "Gnemasson",
+        "slug": "gnemasson-000620"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000620",
+        "level": 3,
+        "name": {
+          "local": "Gnemasson",
+          "en": "Gnemasson",
+          "slug": "gnemasson-000620"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

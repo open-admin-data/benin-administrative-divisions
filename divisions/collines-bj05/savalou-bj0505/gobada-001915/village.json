@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001916",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gobada",
+      "en": "Gobada",
+      "slug": "gobada-001916"
+    },
+    "code": {
+      "id": "BJ-V001916",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001915",
+      "level": 3,
+      "name": {
+        "local": "Gobada",
+        "en": "Gobada",
+        "slug": "gobada-001915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001915",
+        "level": 3,
+        "name": {
+          "local": "Gobada",
+          "en": "Gobada",
+          "slug": "gobada-001915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.817",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001917",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Govi",
+      "en": "Govi",
+      "slug": "govi-001917"
+    },
+    "code": {
+      "id": "BJ-V001917",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001915",
+      "level": 3,
+      "name": {
+        "local": "Gobada",
+        "en": "Gobada",
+        "slug": "gobada-001915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001915",
+        "level": 3,
+        "name": {
+          "local": "Gobada",
+          "en": "Gobada",
+          "slug": "gobada-001915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.817",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001918",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lama",
+      "en": "Lama",
+      "slug": "lama-001918"
+    },
+    "code": {
+      "id": "BJ-V001918",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001915",
+      "level": 3,
+      "name": {
+        "local": "Gobada",
+        "en": "Gobada",
+        "slug": "gobada-001915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001915",
+        "level": 3,
+        "name": {
+          "local": "Gobada",
+          "en": "Gobada",
+          "slug": "gobada-001915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.817",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001919",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zadowin",
+      "en": "Zadowin",
+      "slug": "zadowin-001919"
+    },
+    "code": {
+      "id": "BJ-V001919",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001915",
+      "level": 3,
+      "name": {
+        "local": "Gobada",
+        "en": "Gobada",
+        "slug": "gobada-001915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001915",
+        "level": 3,
+        "name": {
+          "local": "Gobada",
+          "en": "Gobada",
+          "slug": "gobada-001915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.817",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004167",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Setto",
+    "en": "Setto",
+    "slug": "setto-004167"
+  },
+  "code": {
+    "id": "BJ-A004167",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1205",
+    "level": 2,
+    "name": {
+      "local": "Djidja",
+      "en": "Djidja",
+      "slug": "djidja-bj1205"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.5",
+    "lon": "2.067"
+  },
+  "metadata": {},
+  "source": {}
+}

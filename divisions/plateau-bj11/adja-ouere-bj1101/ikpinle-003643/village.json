@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003644",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atan Ewe",
+      "en": "Atan Ewe",
+      "slug": "atan-ewe-003644"
+    },
+    "code": {
+      "id": "BJ-V003644",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003645",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atan Ouignan",
+      "en": "Atan Ouignan",
+      "slug": "atan-ouignan-003645"
+    },
+    "code": {
+      "id": "BJ-V003645",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003646",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fouditi",
+      "en": "Fouditi",
+      "slug": "fouditi-003646"
+    },
+    "code": {
+      "id": "BJ-V003646",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003647",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Iroko",
+      "en": "Igbo Iroko",
+      "slug": "igbo-iroko-003647"
+    },
+    "code": {
+      "id": "BJ-V003647",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003648",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Oro",
+      "en": "Igbo Oro",
+      "slug": "igbo-oro-003648"
+    },
+    "code": {
+      "id": "BJ-V003648",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003649",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ikpinle",
+      "en": "Ikpinle",
+      "slug": "ikpinle-003649"
+    },
+    "code": {
+      "id": "BJ-V003649",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003650",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ilako",
+      "en": "Ilako",
+      "slug": "ilako-003650"
+    },
+    "code": {
+      "id": "BJ-V003650",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003651",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ita Bolarinwa",
+      "en": "Ita Bolarinwa",
+      "slug": "ita-bolarinwa-003651"
+    },
+    "code": {
+      "id": "BJ-V003651",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003643",
+      "level": 3,
+      "name": {
+        "local": "Ikpinle",
+        "en": "Ikpinle",
+        "slug": "ikpinle-003643"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003643",
+        "level": 3,
+        "name": {
+          "local": "Ikpinle",
+          "en": "Ikpinle",
+          "slug": "ikpinle-003643"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.893",
+      "lon": "2.621"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

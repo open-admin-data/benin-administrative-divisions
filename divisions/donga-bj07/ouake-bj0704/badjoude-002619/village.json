@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V002620",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpade",
+      "en": "Akpade",
+      "slug": "akpade-002620"
+    },
+    "code": {
+      "id": "BJ-V002620",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002621",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alitokoum",
+      "en": "Alitokoum",
+      "slug": "alitokoum-002621"
+    },
+    "code": {
+      "id": "BJ-V002621",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002622",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Badjoude",
+      "en": "Badjoude",
+      "slug": "badjoude-002622"
+    },
+    "code": {
+      "id": "BJ-V002622",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002623",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bohomdo",
+      "en": "Bohomdo",
+      "slug": "bohomdo-002623"
+    },
+    "code": {
+      "id": "BJ-V002623",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002624",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchode",
+      "en": "Itchode",
+      "slug": "itchode-002624"
+    },
+    "code": {
+      "id": "BJ-V002624",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002625",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kadolassi",
+      "en": "Kadolassi",
+      "slug": "kadolassi-002625"
+    },
+    "code": {
+      "id": "BJ-V002625",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002626",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kakpala",
+      "en": "Kakpala",
+      "slug": "kakpala-002626"
+    },
+    "code": {
+      "id": "BJ-V002626",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002627",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Komtcha",
+      "en": "Komtcha",
+      "slug": "komtcha-002627"
+    },
+    "code": {
+      "id": "BJ-V002627",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002628",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Talinta",
+      "en": "Talinta",
+      "slug": "talinta-002628"
+    },
+    "code": {
+      "id": "BJ-V002628",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002629",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchitchakou",
+      "en": "Tchitchakou",
+      "slug": "tchitchakou-002629"
+    },
+    "code": {
+      "id": "BJ-V002629",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002619",
+      "level": 3,
+      "name": {
+        "local": "Badjoude",
+        "en": "Badjoude",
+        "slug": "badjoude-002619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002619",
+        "level": 3,
+        "name": {
+          "local": "Badjoude",
+          "en": "Badjoude",
+          "slug": "badjoude-002619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

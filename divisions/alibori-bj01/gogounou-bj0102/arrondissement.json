@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A000084",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Bagou",
+      "en": "Bagou",
+      "slug": "bagou-000084"
+    },
+    "code": {
+      "id": "BJ-A000084",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0102",
+      "level": 2,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-bj0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000119",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gogounou",
+      "en": "Gogounou",
+      "slug": "gogounou-000119"
+    },
+    "code": {
+      "id": "BJ-A000119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0102",
+      "level": 2,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-bj0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.839",
+      "lon": "2.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000095",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gounarou",
+      "en": "Gounarou",
+      "slug": "gounarou-000095"
+    },
+    "code": {
+      "id": "BJ-A000095",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0102",
+      "level": 2,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-bj0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.872",
+      "lon": "2.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000100",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ouara",
+      "en": "Ouara",
+      "slug": "ouara-000100"
+    },
+    "code": {
+      "id": "BJ-A000100",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0102",
+      "level": 2,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-bj0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.85",
+      "lon": "2.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000105",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sori",
+      "en": "Sori",
+      "slug": "sori-000105"
+    },
+    "code": {
+      "id": "BJ-A000105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0102",
+      "level": 2,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-bj0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "2.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000114",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zoungou Pantrossi",
+      "en": "Zoungou Pantrossi",
+      "slug": "zoungou-pantrossi-000114"
+    },
+    "code": {
+      "id": "BJ-A000114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0102",
+      "level": 2,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-bj0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.733",
+      "lon": "2.979"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

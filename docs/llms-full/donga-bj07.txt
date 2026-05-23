@@ -1,0 +1,364 @@
+# Donga — Benin Administrative Divisions
+
+> 4 communes, 26 arrondissements, 179 villages
+> Code: BJ07
+> Coordinates: 9.257, 1.713
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Communes
+
+### Bassila
+
+Code: BJ0701, Coordinates: 9.017, 1.667
+Arrondissements: 4, Villages: 31
+
+#### Aledjo
+
+Code: BJ-A002461, Coordinates: 9.35, 1.45
+
+Villages:
+- Akarade [BJ-V002462]
+- Aledjo [BJ-V002463]
+- Boutou [BJ-V002464]
+- Kadegue [BJ-V002465]
+- Kaoute [BJ-V002466]
+- Partago [BJ-V002467]
+- Tchimberi [BJ-V002468]
+
+#### Bassila
+
+Code: BJ-A002483, Coordinates: 9.008, 1.664
+
+Villages:
+- Aoro Lokpa [BJ-V002484]
+- Aoro Nago [BJ-V002485]
+- Bakabaka [BJ-V002486]
+- Bassila 1 [BJ-V002487]
+- Bassila 2 [BJ-V002488]
+- Biguina [BJ-V002489]
+- Diepani [BJ-V002490]
+- Dogue [BJ-V002491]
+- Firihoun [BJ-V002493]
+- Igbo Macro [BJ-V002492]
+- Kikele [BJ-V002494]
+- Kprekete [BJ-V002495]
+
+#### Manigri
+
+Code: BJ-A002469, Coordinates: 8.969, 1.911
+
+Villages:
+- Igbere [BJ-V002470]
+- Manigri Ikanni [BJ-V002471]
+- Manigri Oke [BJ-V002472]
+- Wannou [BJ-V002473]
+
+#### Penessoulou
+
+Code: BJ-A002474, Coordinates: 8.969, 1.911
+
+Villages:
+- Bayakou [BJ-V002475]
+- Bodi [BJ-V002476]
+- Kodowari [BJ-V002477]
+- Nagayile [BJ-V002478]
+- Nioro [BJ-V002479]
+- Penelan [BJ-V002480]
+- Penessoulou [BJ-V002481]
+- Salmanga [BJ-V002482]
+
+### Copargo
+
+Code: BJ0703, Coordinates: 9.838, 1.548
+Arrondissements: 4, Villages: 28
+
+#### Anandana
+
+Code: BJ-A002497, Coordinates: 9.955, 1.389
+
+Villages:
+- Anandana [BJ-V002498]
+- Foungou [BJ-V002499]
+- Koubenebene [BJ-V002500]
+- Koukoulbendi [BJ-V002501]
+- Koutchanti [BJ-V002502]
+- Pargoute [BJ-V002503]
+- Setrah [BJ-V002504]
+
+#### Copargo
+
+Code: BJ-A002523, Coordinates: 9.84, 1.547
+
+Villages:
+- Copargo [BJ-V002524]
+- Galora [BJ-V002525]
+- Passabia [BJ-V002526]
+- Satieka [BJ-V002527]
+- Tchaklero Ii [BJ-V002528]
+
+#### Pabegou
+
+Code: BJ-A002505, Coordinates: 9.877, 1.549
+
+Villages:
+- Bamisso [BJ-V002506]
+- Gnanfounoun [BJ-V002507]
+- Pabegou [BJ-V002508]
+- Palampagou [BJ-V002509]
+- Tchaklero I [BJ-V002510]
+- Tigninoun [BJ-V002511]
+
+#### Singre
+
+Code: BJ-A002512, Coordinates: 9.877, 1.549
+
+Villages:
+- Bissinra [BJ-V002513]
+- Dakpera [BJ-V002514]
+- Karhum Dora [BJ-V002515]
+- Karhum Yaourou [BJ-V002517]
+- Karhup Malero [BJ-V002516]
+- Maho [BJ-V002518]
+- Nimourou [BJ-V002519]
+- Passangre [BJ-V002520]
+- Singre [BJ-V002521]
+- Taho [BJ-V002522]
+
+### Djougou
+
+Code: BJ0702, Coordinates: 9.705, 1.667
+Arrondissements: 12, Villages: 76
+
+#### Barei
+
+Code: BJ-A002530, Coordinates: 9.683, 1.567
+
+Villages:
+- Anoum [BJ-V002531]
+- Bandessar [BJ-V002532]
+- Bandetchouri [BJ-V002533]
+- Bare I [BJ-V002534]
+- Dangoussar [BJ-V002535]
+- Gondessar [BJ-V002536]
+- Selra [BJ-V002537]
+
+#### Barienou
+
+Code: BJ-A002538, Coordinates: 9.695, 1.822
+
+Villages:
+- Afatalanga [BJ-V002539]
+- Barienou [BJ-V002540]
+- Donga [BJ-V002542]
+- Gaounga [BJ-V002543]
+- Gnansonga [BJ-V002544]
+- Koua [BJ-V002545]
+- Mone [BJ-V002546]
+- Tossahou [BJ-V002541]
+
+#### Bellefoungou
+
+Code: BJ-A002547, Coordinates: 9.695, 1.822
+
+Villages:
+- Bellefoungou [BJ-V002548]
+- Kpegounou [BJ-V002549]
+- Sosso [BJ-V002550]
+- Tolra [BJ-V002551]
+
+#### Bougou
+
+Code: BJ-A002552, Coordinates: 10, 1.467
+
+Villages:
+- Bougou I [BJ-V002553]
+- Bougou Ii [BJ-V002554]
+- Kpandouga [BJ-V002555]
+- Kpaouya [BJ-V002556]
+
+#### Djougou I
+
+Code: BJ-A002585, Coordinates: 9.695, 1.822
+
+Villages:
+- Founga [BJ-V002586]
+- Gah [BJ-V002587]
+- Kamourou [BJ-V002588]
+- Killir [BJ-V002589]
+- Madina [BJ-V002590]
+- Petoni Poho [BJ-V002591]
+- Sassirou [BJ-V002592]
+- Serlo [BJ-V002593]
+- Soubroukou [BJ-V002594]
+- Taifa [BJ-V002595]
+- Zongo [BJ-V002596]
+
+#### Djougou Ii
+
+Code: BJ-A002597, Coordinates: 9.695, 1.822
+
+Villages:
+- Alfa Issa [BJ-V002598]
+- Angaradebou [BJ-V002599]
+- Bassala [BJ-V002600]
+- Djakpingou [BJ-V002601]
+- Kakabounouberi [BJ-V002602]
+- Kparsi [BJ-V002603]
+- Leman Bogou [BJ-V002604]
+- Leman Mende [BJ-V002605]
+- Nalohou [BJ-V002606]
+- Tintim Bongo [BJ-V002607]
+- Wargou [BJ-V002608]
+
+#### Djougou Iii
+
+Code: BJ-A002609, Coordinates: 9.695, 1.822
+
+Villages:
+- Angara [BJ-V002610]
+- Barapapei [BJ-V002611]
+- Batoulou [BJ-V002612]
+- Dendougou [BJ-V002613]
+- Formagazi [BJ-V002614]
+- Kpamalangou [BJ-V002615]
+- Zembougou Beri [BJ-V002616]
+- Zountori [BJ-V002617]
+
+#### Kolokonde
+
+Code: BJ-A002557, Coordinates: 9.695, 1.822
+
+Villages:
+- Foumbea [BJ-V002558]
+- Gangamou [BJ-V002559]
+- Kolokonde [BJ-V002560]
+- Kpebouko [BJ-V002561]
+- Tebou [BJ-V002562]
+- Yorossonga [BJ-V002563]
+
+#### Onklou
+
+Code: BJ-A002564, Coordinates: 9.5, 1.983
+
+Villages:
+- Bakou [BJ-V002565]
+- Danogou [BJ-V002566]
+- Daringa [BJ-V002567]
+- Onklou [BJ-V002568]
+
+#### Patargo
+
+Code: BJ-A002569, Coordinates: 9.695, 1.822
+
+Villages:
+- Dabagou [BJ-V002570]
+- Demsirou [BJ-V002571]
+- Partago [BJ-V002572]
+- Tepredjissi [BJ-V002573]
+- Vanhoui [BJ-V002574]
+
+#### Pelebina
+
+Code: BJ-A002575, Coordinates: 9.695, 1.822
+
+Villages:
+- Pelebina [BJ-V002576]
+- Wassa [BJ-V002577]
+- Yarakeou [BJ-V002578]
+
+#### Serou
+
+Code: BJ-A002579, Coordinates: 9.695, 1.822
+
+Villages:
+- Alfa Kpara [BJ-V002580]
+- Bouloum [BJ-V002581]
+- Bounvari [BJ-V002582]
+- Dewa [BJ-V002583]
+- Serou [BJ-V002584]
+
+### Ouake
+
+Code: BJ0704, Coordinates: 9.608, 1.44
+Arrondissements: 6, Villages: 44
+
+#### Badjoude
+
+Code: BJ-A002619, Coordinates: 9.717, 1.414
+
+Villages:
+- Akpade [BJ-V002620]
+- Alitokoum [BJ-V002621]
+- Badjoude [BJ-V002622]
+- Bohomdo [BJ-V002623]
+- Itchode [BJ-V002624]
+- Kadolassi [BJ-V002625]
+- Kakpala [BJ-V002626]
+- Komtcha [BJ-V002627]
+- Talinta [BJ-V002628]
+- Tchitchakou [BJ-V002629]
+
+#### Konde
+
+Code: BJ-A002630, Coordinates: 9.608, 1.44
+
+Villages:
+- Adjede [BJ-V002633]
+- Akoussite [BJ-V002631]
+- Assode [BJ-V002632]
+- Kom&#39;de [BJ-V002634]
+- Wekete [BJ-V002635]
+- Yamsale [BJ-V002636]
+
+#### Ouake
+
+Code: BJ-A002658, Coordinates: 9.677, 1.377
+
+Villages:
+- Awanla [BJ-V002659]
+- Kante [BJ-V002660]
+- Kassua Alla [BJ-V002661]
+- Koukoulounda [BJ-V002662]
+- Kpeloude [BJ-V002663]
+- Sobite [BJ-V002664]
+- Sonaholou [BJ-V002665]
+- Sonate [BJ-V002666]
+- Tchalade [BJ-V002667]
+- Wakite [BJ-V002668]
+
+#### Semere I
+
+Code: BJ-A002637, Coordinates: 9.559, 1.378
+
+Villages:
+- Agbandare [BJ-V002638]
+- Baparape I [BJ-V002639]
+- Daka [BJ-V002640]
+- Kim Kim [BJ-V002641]
+- Mami [BJ-V002642]
+- Ouramare [BJ-V002643]
+- Tchingayare [BJ-V002644]
+
+#### Semere Ii
+
+Code: BJ-A002645, Coordinates: 9.554, 1.372
+
+Villages:
+- Awotobi [BJ-V002646]
+- Gao [BJ-V002647]
+- Gnangbakabia [BJ-V002648]
+- Kangnifele [BJ-V002649]
+- Kpakpalare [BJ-V002650]
+- N&#39;djakada [BJ-V002651]
+- Troucare [BJ-V002652]
+
+#### Tchalinga
+
+Code: BJ-A002653, Coordinates: 9.809, 1.398
+
+Villages:
+- Kawado [BJ-V002654]
+- Landa [BJ-V002655]
+- Madjatom [BJ-V002656]
+- Tchalinga [BJ-V002657]
+

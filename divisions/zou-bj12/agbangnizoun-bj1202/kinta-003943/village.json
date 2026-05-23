@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003944",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbidime",
+      "en": "Agbidime",
+      "slug": "agbidime-003944"
+    },
+    "code": {
+      "id": "BJ-V003944",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003943",
+      "level": 3,
+      "name": {
+        "local": "Kinta",
+        "en": "Kinta",
+        "slug": "kinta-003943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003943",
+        "level": 3,
+        "name": {
+          "local": "Kinta",
+          "en": "Kinta",
+          "slug": "kinta-003943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003945",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahissatogon",
+      "en": "Ahissatogon",
+      "slug": "ahissatogon-003945"
+    },
+    "code": {
+      "id": "BJ-V003945",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003943",
+      "level": 3,
+      "name": {
+        "local": "Kinta",
+        "en": "Kinta",
+        "slug": "kinta-003943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003943",
+        "level": 3,
+        "name": {
+          "local": "Kinta",
+          "en": "Kinta",
+          "slug": "kinta-003943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003946",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danli",
+      "en": "Danli",
+      "slug": "danli-003946"
+    },
+    "code": {
+      "id": "BJ-V003946",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003943",
+      "level": 3,
+      "name": {
+        "local": "Kinta",
+        "en": "Kinta",
+        "slug": "kinta-003943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003943",
+        "level": 3,
+        "name": {
+          "local": "Kinta",
+          "en": "Kinta",
+          "slug": "kinta-003943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003947",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbindouume",
+      "en": "Gbindouume",
+      "slug": "gbindouume-003947"
+    },
+    "code": {
+      "id": "BJ-V003947",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003943",
+      "level": 3,
+      "name": {
+        "local": "Kinta",
+        "en": "Kinta",
+        "slug": "kinta-003943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003943",
+        "level": 3,
+        "name": {
+          "local": "Kinta",
+          "en": "Kinta",
+          "slug": "kinta-003943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003948",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wedje",
+      "en": "Wedje",
+      "slug": "wedje-003948"
+    },
+    "code": {
+      "id": "BJ-V003948",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003943",
+      "level": 3,
+      "name": {
+        "local": "Kinta",
+        "en": "Kinta",
+        "slug": "kinta-003943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003943",
+        "level": 3,
+        "name": {
+          "local": "Kinta",
+          "en": "Kinta",
+          "slug": "kinta-003943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

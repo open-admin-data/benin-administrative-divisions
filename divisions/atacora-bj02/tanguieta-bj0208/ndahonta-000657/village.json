@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000658",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dondongou",
+      "en": "Dondongou",
+      "slug": "dondongou-000658"
+    },
+    "code": {
+      "id": "BJ-V000658",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000657",
+      "level": 3,
+      "name": {
+        "local": "N'dahonta",
+        "en": "N'dahonta",
+        "slug": "ndahonta-000657"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000657",
+        "level": 3,
+        "name": {
+          "local": "N'dahonta",
+          "en": "N'dahonta",
+          "slug": "ndahonta-000657"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000660",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "N'dahonta",
+      "en": "N'dahonta",
+      "slug": "ndahonta-000660"
+    },
+    "code": {
+      "id": "BJ-V000660",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000657",
+      "level": 3,
+      "name": {
+        "local": "N'dahonta",
+        "en": "N'dahonta",
+        "slug": "ndahonta-000657"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000657",
+        "level": 3,
+        "name": {
+          "local": "N'dahonta",
+          "en": "N'dahonta",
+          "slug": "ndahonta-000657"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000659",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nantagata",
+      "en": "Nantagata",
+      "slug": "nantagata-000659"
+    },
+    "code": {
+      "id": "BJ-V000659",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000657",
+      "level": 3,
+      "name": {
+        "local": "N'dahonta",
+        "en": "N'dahonta",
+        "slug": "ndahonta-000657"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000657",
+        "level": 3,
+        "name": {
+          "local": "N'dahonta",
+          "en": "N'dahonta",
+          "slug": "ndahonta-000657"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000661",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nigneri",
+      "en": "Nigneri",
+      "slug": "nigneri-000661"
+    },
+    "code": {
+      "id": "BJ-V000661",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000657",
+      "level": 3,
+      "name": {
+        "local": "N'dahonta",
+        "en": "N'dahonta",
+        "slug": "ndahonta-000657"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000657",
+        "level": 3,
+        "name": {
+          "local": "N'dahonta",
+          "en": "N'dahonta",
+          "slug": "ndahonta-000657"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000662",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sammouangou",
+      "en": "Sammouangou",
+      "slug": "sammouangou-000662"
+    },
+    "code": {
+      "id": "BJ-V000662",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000657",
+      "level": 3,
+      "name": {
+        "local": "N'dahonta",
+        "en": "N'dahonta",
+        "slug": "ndahonta-000657"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000657",
+        "level": 3,
+        "name": {
+          "local": "N'dahonta",
+          "en": "N'dahonta",
+          "slug": "ndahonta-000657"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000663",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanhinkou",
+      "en": "Tanhinkou",
+      "slug": "tanhinkou-000663"
+    },
+    "code": {
+      "id": "BJ-V000663",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000657",
+      "level": 3,
+      "name": {
+        "local": "N'dahonta",
+        "en": "N'dahonta",
+        "slug": "ndahonta-000657"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000657",
+        "level": 3,
+        "name": {
+          "local": "N'dahonta",
+          "en": "N'dahonta",
+          "slug": "ndahonta-000657"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000664",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchaeta",
+      "en": "Tchaeta",
+      "slug": "tchaeta-000664"
+    },
+    "code": {
+      "id": "BJ-V000664",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000657",
+      "level": 3,
+      "name": {
+        "local": "N'dahonta",
+        "en": "N'dahonta",
+        "slug": "ndahonta-000657"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000657",
+        "level": 3,
+        "name": {
+          "local": "N'dahonta",
+          "en": "N'dahonta",
+          "slug": "ndahonta-000657"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "1.117"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

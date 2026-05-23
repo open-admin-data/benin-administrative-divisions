@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ0901,Athieme,Athieme,athieme-bj0901,BJ0901,5,47,6.562,1.717
+BJ0902,Bopa,Bopa,bopa-bj0902,BJ0902,7,60,6.583,1.983
+BJ0903,Come,Come,come-bj0903,BJ0903,5,38,6.421,1.885
+BJ0904,Grand-Popo,Grand-Popo,grand-popo-bj0904,BJ0904,7,44,6.354,1.868
+BJ0905,Houeyogbe,Houeyogbe,houeyogbe-bj0905,BJ0905,6,66,6.554,1.848
+BJ0906,Lokossa,Lokossa,lokossa-bj0906,BJ0906,5,50,6.691,1.699

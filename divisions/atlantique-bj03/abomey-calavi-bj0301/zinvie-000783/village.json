@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000784",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjogansa",
+      "en": "Adjogansa",
+      "slug": "adjogansa-000784"
+    },
+    "code": {
+      "id": "BJ-V000784",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000785",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dangbodji",
+      "en": "Dangbodji",
+      "slug": "dangbodji-000785"
+    },
+    "code": {
+      "id": "BJ-V000785",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000786",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dokomey",
+      "en": "Dokomey",
+      "slug": "dokomey-000786"
+    },
+    "code": {
+      "id": "BJ-V000786",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000787",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbodje",
+      "en": "Gbodje",
+      "slug": "gbodje-000787"
+    },
+    "code": {
+      "id": "BJ-V000787",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000788",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbodjoko",
+      "en": "Gbodjoko",
+      "slug": "gbodjoko-000788"
+    },
+    "code": {
+      "id": "BJ-V000788",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000789",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpotomey",
+      "en": "Kpotomey",
+      "slug": "kpotomey-000789"
+    },
+    "code": {
+      "id": "BJ-V000789",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000790",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokan",
+      "en": "Sokan",
+      "slug": "sokan-000790"
+    },
+    "code": {
+      "id": "BJ-V000790",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000791",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wawata",
+      "en": "Wawata",
+      "slug": "wawata-000791"
+    },
+    "code": {
+      "id": "BJ-V000791",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000792",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yevie",
+      "en": "Yevie",
+      "slug": "yevie-000792"
+    },
+    "code": {
+      "id": "BJ-V000792",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000793",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zinvie",
+      "en": "Zinvie",
+      "slug": "zinvie-000793"
+    },
+    "code": {
+      "id": "BJ-V000793",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000794",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zinvie Zounme",
+      "en": "Zinvie Zounme",
+      "slug": "zinvie-zounme-000794"
+    },
+    "code": {
+      "id": "BJ-V000794",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000783",
+      "level": 3,
+      "name": {
+        "local": "Zinvie",
+        "en": "Zinvie",
+        "slug": "zinvie-000783"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000783",
+        "level": 3,
+        "name": {
+          "local": "Zinvie",
+          "en": "Zinvie",
+          "slug": "zinvie-000783"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

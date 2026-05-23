@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002654",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kawado",
+      "en": "Kawado",
+      "slug": "kawado-002654"
+    },
+    "code": {
+      "id": "BJ-V002654",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002653",
+      "level": 3,
+      "name": {
+        "local": "Tchalinga",
+        "en": "Tchalinga",
+        "slug": "tchalinga-002653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002653",
+        "level": 3,
+        "name": {
+          "local": "Tchalinga",
+          "en": "Tchalinga",
+          "slug": "tchalinga-002653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.809",
+      "lon": "1.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002655",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Landa",
+      "en": "Landa",
+      "slug": "landa-002655"
+    },
+    "code": {
+      "id": "BJ-V002655",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002653",
+      "level": 3,
+      "name": {
+        "local": "Tchalinga",
+        "en": "Tchalinga",
+        "slug": "tchalinga-002653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002653",
+        "level": 3,
+        "name": {
+          "local": "Tchalinga",
+          "en": "Tchalinga",
+          "slug": "tchalinga-002653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.809",
+      "lon": "1.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002656",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madjatom",
+      "en": "Madjatom",
+      "slug": "madjatom-002656"
+    },
+    "code": {
+      "id": "BJ-V002656",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002653",
+      "level": 3,
+      "name": {
+        "local": "Tchalinga",
+        "en": "Tchalinga",
+        "slug": "tchalinga-002653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002653",
+        "level": 3,
+        "name": {
+          "local": "Tchalinga",
+          "en": "Tchalinga",
+          "slug": "tchalinga-002653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.809",
+      "lon": "1.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002657",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchalinga",
+      "en": "Tchalinga",
+      "slug": "tchalinga-002657"
+    },
+    "code": {
+      "id": "BJ-V002657",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002653",
+      "level": 3,
+      "name": {
+        "local": "Tchalinga",
+        "en": "Tchalinga",
+        "slug": "tchalinga-002653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002653",
+        "level": 3,
+        "name": {
+          "local": "Tchalinga",
+          "en": "Tchalinga",
+          "slug": "tchalinga-002653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.809",
+      "lon": "1.398"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

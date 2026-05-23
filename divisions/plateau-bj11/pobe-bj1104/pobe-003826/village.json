@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V003828",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjagounle",
+      "en": "Adjagounle",
+      "slug": "adjagounle-003828"
+    },
+    "code": {
+      "id": "BJ-V003828",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003827",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjissou",
+      "en": "Adjissou",
+      "slug": "adjissou-003827"
+    },
+    "code": {
+      "id": "BJ-V003827",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003829",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akouho",
+      "en": "Akouho",
+      "slug": "akouho-003829"
+    },
+    "code": {
+      "id": "BJ-V003829",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003830",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idogan",
+      "en": "Idogan",
+      "slug": "idogan-003830"
+    },
+    "code": {
+      "id": "BJ-V003830",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003831",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igboiche",
+      "en": "Igboiche",
+      "slug": "igboiche-003831"
+    },
+    "code": {
+      "id": "BJ-V003831",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003832",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illoussa",
+      "en": "Illoussa",
+      "slug": "illoussa-003832"
+    },
+    "code": {
+      "id": "BJ-V003832",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003834",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Issale Affin Ii",
+      "en": "Issale Affin Ii",
+      "slug": "issale-affin-ii-003834"
+    },
+    "code": {
+      "id": "BJ-V003834",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003833",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Issalin Affin I",
+      "en": "Issalin Affin I",
+      "slug": "issalin-affin-i-003833"
+    },
+    "code": {
+      "id": "BJ-V003833",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003835",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mamangue",
+      "en": "Mamangue",
+      "slug": "mamangue-003835"
+    },
+    "code": {
+      "id": "BJ-V003835",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003836",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Ata",
+      "en": "Oke Ata",
+      "slug": "oke-ata-003836"
+    },
+    "code": {
+      "id": "BJ-V003836",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003837",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Ola",
+      "en": "Oke Ola",
+      "slug": "oke-ola-003837"
+    },
+    "code": {
+      "id": "BJ-V003837",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003838",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pobe Nord",
+      "en": "Pobe Nord",
+      "slug": "pobe-nord-003838"
+    },
+    "code": {
+      "id": "BJ-V003838",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003826",
+      "level": 3,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-003826"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003826",
+        "level": 3,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-003826"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.976",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

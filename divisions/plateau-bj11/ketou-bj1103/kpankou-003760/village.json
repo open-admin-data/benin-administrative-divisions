@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003761",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjozounme",
+      "en": "Adjozounme",
+      "slug": "adjozounme-003761"
+    },
+    "code": {
+      "id": "BJ-V003761",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003760",
+      "level": 3,
+      "name": {
+        "local": "Kpankou",
+        "en": "Kpankou",
+        "slug": "kpankou-003760"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003760",
+        "level": 3,
+        "name": {
+          "local": "Kpankou",
+          "en": "Kpankou",
+          "slug": "kpankou-003760"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003762",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayekou",
+      "en": "Ayekou",
+      "slug": "ayekou-003762"
+    },
+    "code": {
+      "id": "BJ-V003762",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003760",
+      "level": 3,
+      "name": {
+        "local": "Kpankou",
+        "en": "Kpankou",
+        "slug": "kpankou-003760"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003760",
+        "level": 3,
+        "name": {
+          "local": "Kpankou",
+          "en": "Kpankou",
+          "slug": "kpankou-003760"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003763",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gangnigon",
+      "en": "Gangnigon",
+      "slug": "gangnigon-003763"
+    },
+    "code": {
+      "id": "BJ-V003763",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003760",
+      "level": 3,
+      "name": {
+        "local": "Kpankou",
+        "en": "Kpankou",
+        "slug": "kpankou-003760"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003760",
+        "level": 3,
+        "name": {
+          "local": "Kpankou",
+          "en": "Kpankou",
+          "slug": "kpankou-003760"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003764",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpankou Centre",
+      "en": "Kpankou Centre",
+      "slug": "kpankou-centre-003764"
+    },
+    "code": {
+      "id": "BJ-V003764",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003760",
+      "level": 3,
+      "name": {
+        "local": "Kpankou",
+        "en": "Kpankou",
+        "slug": "kpankou-003760"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003760",
+        "level": 3,
+        "name": {
+          "local": "Kpankou",
+          "en": "Kpankou",
+          "slug": "kpankou-003760"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003765",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mowodani",
+      "en": "Mowodani",
+      "slug": "mowodani-003765"
+    },
+    "code": {
+      "id": "BJ-V003765",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003760",
+      "level": 3,
+      "name": {
+        "local": "Kpankou",
+        "en": "Kpankou",
+        "slug": "kpankou-003760"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003760",
+        "level": 3,
+        "name": {
+          "local": "Kpankou",
+          "en": "Kpankou",
+          "slug": "kpankou-003760"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003766",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sodji",
+      "en": "Sodji",
+      "slug": "sodji-003766"
+    },
+    "code": {
+      "id": "BJ-V003766",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003760",
+      "level": 3,
+      "name": {
+        "local": "Kpankou",
+        "en": "Kpankou",
+        "slug": "kpankou-003760"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003760",
+        "level": 3,
+        "name": {
+          "local": "Kpankou",
+          "en": "Kpankou",
+          "slug": "kpankou-003760"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003767",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vedji",
+      "en": "Vedji",
+      "slug": "vedji-003767"
+    },
+    "code": {
+      "id": "BJ-V003767",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003760",
+      "level": 3,
+      "name": {
+        "local": "Kpankou",
+        "en": "Kpankou",
+        "slug": "kpankou-003760"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003760",
+        "level": 3,
+        "name": {
+          "local": "Kpankou",
+          "en": "Kpankou",
+          "slug": "kpankou-003760"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

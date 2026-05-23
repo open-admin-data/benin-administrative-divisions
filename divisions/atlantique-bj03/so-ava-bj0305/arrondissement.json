@@ -1,0 +1,394 @@
+[
+  {
+    "id": "BJ-A001050",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ahomey Lokpo",
+      "en": "Ahomey Lokpo",
+      "slug": "ahomey-lokpo-001050"
+    },
+    "code": {
+      "id": "BJ-A001050",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001057",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dekanmey",
+      "en": "Dekanmey",
+      "slug": "dekanmey-001057"
+    },
+    "code": {
+      "id": "BJ-A001057",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "2.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001061",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ganvie I",
+      "en": "Ganvie I",
+      "slug": "ganvie-i-001061"
+    },
+    "code": {
+      "id": "BJ-A001061",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.468",
+      "lon": "2.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001067",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ganvie Ii",
+      "en": "Ganvie Ii",
+      "slug": "ganvie-ii-001067"
+    },
+    "code": {
+      "id": "BJ-A001067",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.468",
+      "lon": "2.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001074",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Houedo Aguekon",
+      "en": "Houedo Aguekon",
+      "slug": "houedo-aguekon-001074"
+    },
+    "code": {
+      "id": "BJ-A001074",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.498",
+      "lon": "2.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001094",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "So Ava",
+      "en": "So Ava",
+      "slug": "so-ava-001094"
+    },
+    "code": {
+      "id": "BJ-A001094",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.497",
+      "lon": "2.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001081",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Vekky",
+      "en": "Vekky",
+      "slug": "vekky-001081"
+    },
+    "code": {
+      "id": "BJ-A001081",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

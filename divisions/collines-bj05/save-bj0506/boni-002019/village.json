@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002020",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbadjo",
+      "en": "Agbadjo",
+      "slug": "agbadjo-002020"
+    },
+    "code": {
+      "id": "BJ-V002020",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002019",
+      "level": 3,
+      "name": {
+        "local": "Boni",
+        "en": "Boni",
+        "slug": "boni-002019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002019",
+        "level": 3,
+        "name": {
+          "local": "Boni",
+          "en": "Boni",
+          "slug": "boni-002019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002021",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbaigodo",
+      "en": "Agbaigodo",
+      "slug": "agbaigodo-002021"
+    },
+    "code": {
+      "id": "BJ-V002021",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002019",
+      "level": 3,
+      "name": {
+        "local": "Boni",
+        "en": "Boni",
+        "slug": "boni-002019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002019",
+        "level": 3,
+        "name": {
+          "local": "Boni",
+          "en": "Boni",
+          "slug": "boni-002019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002022",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awo Seriki",
+      "en": "Awo Seriki",
+      "slug": "awo-seriki-002022"
+    },
+    "code": {
+      "id": "BJ-V002022",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002019",
+      "level": 3,
+      "name": {
+        "local": "Boni",
+        "en": "Boni",
+        "slug": "boni-002019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002019",
+        "level": 3,
+        "name": {
+          "local": "Boni",
+          "en": "Boni",
+          "slug": "boni-002019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002023",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djangbe",
+      "en": "Djangbe",
+      "slug": "djangbe-002023"
+    },
+    "code": {
+      "id": "BJ-V002023",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002019",
+      "level": 3,
+      "name": {
+        "local": "Boni",
+        "en": "Boni",
+        "slug": "boni-002019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002019",
+        "level": 3,
+        "name": {
+          "local": "Boni",
+          "en": "Boni",
+          "slug": "boni-002019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002024",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kilibo Ogbo",
+      "en": "Kilibo Ogbo",
+      "slug": "kilibo-ogbo-002024"
+    },
+    "code": {
+      "id": "BJ-V002024",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002019",
+      "level": 3,
+      "name": {
+        "local": "Boni",
+        "en": "Boni",
+        "slug": "boni-002019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002019",
+        "level": 3,
+        "name": {
+          "local": "Boni",
+          "en": "Boni",
+          "slug": "boni-002019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002025",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchougbe",
+      "en": "Tchougbe",
+      "slug": "tchougbe-002025"
+    },
+    "code": {
+      "id": "BJ-V002025",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002019",
+      "level": 3,
+      "name": {
+        "local": "Boni",
+        "en": "Boni",
+        "slug": "boni-002019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002019",
+        "level": 3,
+        "name": {
+          "local": "Boni",
+          "en": "Boni",
+          "slug": "boni-002019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

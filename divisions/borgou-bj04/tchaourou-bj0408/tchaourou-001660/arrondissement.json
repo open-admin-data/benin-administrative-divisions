@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001660",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tchaourou",
+    "en": "Tchaourou",
+    "slug": "tchaourou-001660"
+  },
+  "code": {
+    "id": "BJ-A001660",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0408",
+    "level": 2,
+    "name": {
+      "local": "Tchaourou",
+      "en": "Tchaourou",
+      "slug": "tchaourou-bj0408"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0408",
+      "level": 2,
+      "name": {
+        "local": "Tchaourou",
+        "en": "Tchaourou",
+        "slug": "tchaourou-bj0408"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.883",
+    "lon": "2.602"
+  },
+  "metadata": {},
+  "source": {}
+}

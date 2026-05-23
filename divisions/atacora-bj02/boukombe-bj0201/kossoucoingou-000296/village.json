@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000297",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Didompe",
+      "en": "Didompe",
+      "slug": "didompe-000297"
+    },
+    "code": {
+      "id": "BJ-V000297",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000298",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukouankouangou",
+      "en": "Koukouankouangou",
+      "slug": "koukouankouangou-000298"
+    },
+    "code": {
+      "id": "BJ-V000298",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000299",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koussoucoingou",
+      "en": "Koussoucoingou",
+      "slug": "koussoucoingou-000299"
+    },
+    "code": {
+      "id": "BJ-V000299",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000300",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koussounougou",
+      "en": "Koussounougou",
+      "slug": "koussounougou-000300"
+    },
+    "code": {
+      "id": "BJ-V000300",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000301",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutayagou",
+      "en": "Koutayagou",
+      "slug": "koutayagou-000301"
+    },
+    "code": {
+      "id": "BJ-V000301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000302",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouyangou",
+      "en": "Kouyangou",
+      "slug": "kouyangou-000302"
+    },
+    "code": {
+      "id": "BJ-V000302",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000303",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takouanta",
+      "en": "Takouanta",
+      "slug": "takouanta-000303"
+    },
+    "code": {
+      "id": "BJ-V000303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000304",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchapetta",
+      "en": "Tchapetta",
+      "slug": "tchapetta-000304"
+    },
+    "code": {
+      "id": "BJ-V000304",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000305",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tipaoti",
+      "en": "Tipaoti",
+      "slug": "tipaoti-000305"
+    },
+    "code": {
+      "id": "BJ-V000305",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000296",
+      "level": 3,
+      "name": {
+        "local": "Kossoucoingou",
+        "en": "Kossoucoingou",
+        "slug": "kossoucoingou-000296"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000296",
+        "level": 3,
+        "name": {
+          "local": "Kossoucoingou",
+          "en": "Kossoucoingou",
+          "slug": "kossoucoingou-000296"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "1.105"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

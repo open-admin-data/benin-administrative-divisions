@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003196",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alladako",
+      "en": "Alladako",
+      "slug": "alladako-003196"
+    },
+    "code": {
+      "id": "BJ-V003196",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003197",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djavi",
+      "en": "Djavi",
+      "slug": "djavi-003197"
+    },
+    "code": {
+      "id": "BJ-V003197",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003198",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbangnito",
+      "en": "Gbangnito",
+      "slug": "gbangnito-003198"
+    },
+    "code": {
+      "id": "BJ-V003198",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003199",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeadji",
+      "en": "Gbeadji",
+      "slug": "gbeadji-003199"
+    },
+    "code": {
+      "id": "BJ-V003199",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003200",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbehamey",
+      "en": "Gbehamey",
+      "slug": "gbehamey-003200"
+    },
+    "code": {
+      "id": "BJ-V003200",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003201",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lindja Dangba",
+      "en": "Lindja Dangba",
+      "slug": "lindja-dangba-003201"
+    },
+    "code": {
+      "id": "BJ-V003201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003202",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mededjonou",
+      "en": "Mededjonou",
+      "slug": "mededjonou-003202"
+    },
+    "code": {
+      "id": "BJ-V003202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003203",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seme",
+      "en": "Seme",
+      "slug": "seme-003203"
+    },
+    "code": {
+      "id": "BJ-V003203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003204",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchakou",
+      "en": "Tchakou",
+      "slug": "tchakou-003204"
+    },
+    "code": {
+      "id": "BJ-V003204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003195",
+      "level": 3,
+      "name": {
+        "local": "Mededjonou",
+        "en": "Mededjonou",
+        "slug": "mededjonou-003195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003195",
+        "level": 3,
+        "name": {
+          "local": "Mededjonou",
+          "en": "Mededjonou",
+          "slug": "mededjonou-003195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

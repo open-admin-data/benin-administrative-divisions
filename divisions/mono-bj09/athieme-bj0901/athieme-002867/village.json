@@ -1,0 +1,821 @@
+[
+  {
+    "id": "BJ-V002868",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adanlokpe",
+      "en": "Adanlokpe",
+      "slug": "adanlokpe-002868"
+    },
+    "code": {
+      "id": "BJ-V002868",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002869",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjove",
+      "en": "Adjove",
+      "slug": "adjove-002869"
+    },
+    "code": {
+      "id": "BJ-V002869",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002870",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbobada",
+      "en": "Agbobada",
+      "slug": "agbobada-002870"
+    },
+    "code": {
+      "id": "BJ-V002870",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002871",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agniwedji",
+      "en": "Agniwedji",
+      "slug": "agniwedji-002871"
+    },
+    "code": {
+      "id": "BJ-V002871",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002872",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assedji",
+      "en": "Assedji",
+      "slug": "assedji-002872"
+    },
+    "code": {
+      "id": "BJ-V002872",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002873",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchontoe",
+      "en": "Atchontoe",
+      "slug": "atchontoe-002873"
+    },
+    "code": {
+      "id": "BJ-V002873",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002874",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Athiemegan",
+      "en": "Athiemegan",
+      "slug": "athiemegan-002874"
+    },
+    "code": {
+      "id": "BJ-V002874",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002875",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awame I",
+      "en": "Awame I",
+      "slug": "awame-i-002875"
+    },
+    "code": {
+      "id": "BJ-V002875",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002876",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awame Ii",
+      "en": "Awame Ii",
+      "slug": "awame-ii-002876"
+    },
+    "code": {
+      "id": "BJ-V002876",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002877",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedji",
+      "en": "Gbedji",
+      "slug": "gbedji-002877"
+    },
+    "code": {
+      "id": "BJ-V002877",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002878",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koudohounhoue",
+      "en": "Koudohounhoue",
+      "slug": "koudohounhoue-002878"
+    },
+    "code": {
+      "id": "BJ-V002878",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002879",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sazue Kpota",
+      "en": "Sazue Kpota",
+      "slug": "sazue-kpota-002879"
+    },
+    "code": {
+      "id": "BJ-V002879",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002880",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounhoue Kpakpassa",
+      "en": "Zounhoue Kpakpassa",
+      "slug": "zounhoue-kpakpassa-002880"
+    },
+    "code": {
+      "id": "BJ-V002880",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002867",
+      "level": 3,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-002867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002867",
+        "level": 3,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-002867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.581",
+      "lon": "1.668"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003293",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpadon",
+      "en": "Akpadon",
+      "slug": "akpadon-003293"
+    },
+    "code": {
+      "id": "BJ-V003293",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003287",
+      "level": 3,
+      "name": {
+        "local": "Avagbodji",
+        "en": "Avagbodji",
+        "slug": "avagbodji-003287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003287",
+        "level": 3,
+        "name": {
+          "local": "Avagbodji",
+          "en": "Avagbodji",
+          "slug": "avagbodji-003287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.476",
+      "lon": "2.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003288",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Be'mbe I",
+      "en": "Be'mbe I",
+      "slug": "bembe-i-003288"
+    },
+    "code": {
+      "id": "BJ-V003288",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003287",
+      "level": 3,
+      "name": {
+        "local": "Avagbodji",
+        "en": "Avagbodji",
+        "slug": "avagbodji-003287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003287",
+        "level": 3,
+        "name": {
+          "local": "Avagbodji",
+          "en": "Avagbodji",
+          "slug": "avagbodji-003287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.476",
+      "lon": "2.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003289",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Be'mbe Ii",
+      "en": "Be'mbe Ii",
+      "slug": "bembe-ii-003289"
+    },
+    "code": {
+      "id": "BJ-V003289",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003287",
+      "level": 3,
+      "name": {
+        "local": "Avagbodji",
+        "en": "Avagbodji",
+        "slug": "avagbodji-003287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003287",
+        "level": 3,
+        "name": {
+          "local": "Avagbodji",
+          "en": "Avagbodji",
+          "slug": "avagbodji-003287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.476",
+      "lon": "2.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003291",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bodje",
+      "en": "Bodje",
+      "slug": "bodje-003291"
+    },
+    "code": {
+      "id": "BJ-V003291",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003287",
+      "level": 3,
+      "name": {
+        "local": "Avagbodji",
+        "en": "Avagbodji",
+        "slug": "avagbodji-003287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003287",
+        "level": 3,
+        "name": {
+          "local": "Avagbodji",
+          "en": "Avagbodji",
+          "slug": "avagbodji-003287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.476",
+      "lon": "2.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003290",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djekpe",
+      "en": "Djekpe",
+      "slug": "djekpe-003290"
+    },
+    "code": {
+      "id": "BJ-V003290",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003287",
+      "level": 3,
+      "name": {
+        "local": "Avagbodji",
+        "en": "Avagbodji",
+        "slug": "avagbodji-003287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003287",
+        "level": 3,
+        "name": {
+          "local": "Avagbodji",
+          "en": "Avagbodji",
+          "slug": "avagbodji-003287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.476",
+      "lon": "2.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003292",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houinta",
+      "en": "Houinta",
+      "slug": "houinta-003292"
+    },
+    "code": {
+      "id": "BJ-V003292",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003287",
+      "level": 3,
+      "name": {
+        "local": "Avagbodji",
+        "en": "Avagbodji",
+        "slug": "avagbodji-003287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003287",
+        "level": 3,
+        "name": {
+          "local": "Avagbodji",
+          "en": "Avagbodji",
+          "slug": "avagbodji-003287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.476",
+      "lon": "2.54"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

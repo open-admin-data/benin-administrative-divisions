@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V002072",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogohoue",
+      "en": "Dogohoue",
+      "slug": "dogohoue-002072"
+    },
+    "code": {
+      "id": "BJ-V002072",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002073",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Edehoue",
+      "en": "Edehoue",
+      "slug": "edehoue-002073"
+    },
+    "code": {
+      "id": "BJ-V002073",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002074",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbakonou",
+      "en": "Gbakonou",
+      "slug": "gbakonou-002074"
+    },
+    "code": {
+      "id": "BJ-V002074",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002075",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Havou",
+      "en": "Havou",
+      "slug": "havou-002075"
+    },
+    "code": {
+      "id": "BJ-V002075",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002076",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hedjanawa",
+      "en": "Hedjanawa",
+      "slug": "hedjanawa-002076"
+    },
+    "code": {
+      "id": "BJ-V002076",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002077",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houetan",
+      "en": "Houetan",
+      "slug": "houetan-002077"
+    },
+    "code": {
+      "id": "BJ-V002077",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002083",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houetan Touvou",
+      "en": "Houetan Touvou",
+      "slug": "houetan-touvou-002083"
+    },
+    "code": {
+      "id": "BJ-V002083",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002078",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngbame",
+      "en": "Houngbame",
+      "slug": "houngbame-002078"
+    },
+    "code": {
+      "id": "BJ-V002078",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002079",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Keletome",
+      "en": "Keletome",
+      "slug": "keletome-002079"
+    },
+    "code": {
+      "id": "BJ-V002079",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002080",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koumako Houe",
+      "en": "Koumako Houe",
+      "slug": "koumako-houe-002080"
+    },
+    "code": {
+      "id": "BJ-V002080",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002081",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokossouhoue",
+      "en": "Lokossouhoue",
+      "slug": "lokossouhoue-002081"
+    },
+    "code": {
+      "id": "BJ-V002081",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002082",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tannou",
+      "en": "Tannou",
+      "slug": "tannou-002082"
+    },
+    "code": {
+      "id": "BJ-V002082",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002071",
+      "level": 3,
+      "name": {
+        "local": "Kissamey",
+        "en": "Kissamey",
+        "slug": "kissamey-002071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002071",
+        "level": 3,
+        "name": {
+          "local": "Kissamey",
+          "en": "Kissamey",
+          "slug": "kissamey-002071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.993",
+      "lon": "1.729"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

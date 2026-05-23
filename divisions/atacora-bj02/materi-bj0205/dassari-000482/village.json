@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000483",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dassari",
+      "en": "Dassari",
+      "slug": "dassari-000483"
+    },
+    "code": {
+      "id": "BJ-V000483",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000484",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Firihoun",
+      "en": "Firihoun",
+      "slug": "firihoun-000484"
+    },
+    "code": {
+      "id": "BJ-V000484",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000485",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nagassega",
+      "en": "Nagassega",
+      "slug": "nagassega-000485"
+    },
+    "code": {
+      "id": "BJ-V000485",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000486",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouriyori",
+      "en": "Ouriyori",
+      "slug": "ouriyori-000486"
+    },
+    "code": {
+      "id": "BJ-V000486",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000487",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Porga",
+      "en": "Porga",
+      "slug": "porga-000487"
+    },
+    "code": {
+      "id": "BJ-V000487",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000488",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pouri",
+      "en": "Pouri",
+      "slug": "pouri-000488"
+    },
+    "code": {
+      "id": "BJ-V000488",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000489",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Satchndiga",
+      "en": "Satchndiga",
+      "slug": "satchndiga-000489"
+    },
+    "code": {
+      "id": "BJ-V000489",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000490",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tankouari",
+      "en": "Tankouari",
+      "slug": "tankouari-000490"
+    },
+    "code": {
+      "id": "BJ-V000490",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000491",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tetonga",
+      "en": "Tetonga",
+      "slug": "tetonga-000491"
+    },
+    "code": {
+      "id": "BJ-V000491",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000492",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tigniga",
+      "en": "Tigniga",
+      "slug": "tigniga-000492"
+    },
+    "code": {
+      "id": "BJ-V000492",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000493",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tihoun",
+      "en": "Tihoun",
+      "slug": "tihoun-000493"
+    },
+    "code": {
+      "id": "BJ-V000493",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000482",
+      "level": 3,
+      "name": {
+        "local": "Dassari",
+        "en": "Dassari",
+        "slug": "dassari-000482"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000482",
+        "level": 3,
+        "name": {
+          "local": "Dassari",
+          "en": "Dassari",
+          "slug": "dassari-000482"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

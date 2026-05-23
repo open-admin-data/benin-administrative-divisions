@@ -1,0 +1,884 @@
+[
+  {
+    "id": "BJ-V002813",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouanleko",
+      "en": "Ahouanleko",
+      "slug": "ahouanleko-002813"
+    },
+    "code": {
+      "id": "BJ-V002813",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002806",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aibatin I",
+      "en": "Aibatin I",
+      "slug": "aibatin-i-002806"
+    },
+    "code": {
+      "id": "BJ-V002806",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002814",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cadjehoun 2",
+      "en": "Cadjehoun 2",
+      "slug": "cadjehoun-2-002814"
+    },
+    "code": {
+      "id": "BJ-V002814",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002815",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cadjehoun 3",
+      "en": "Cadjehoun 3",
+      "slug": "cadjehoun-3-002815"
+    },
+    "code": {
+      "id": "BJ-V002815",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002816",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cadjehoun 4",
+      "en": "Cadjehoun 4",
+      "slug": "cadjehoun-4-002816"
+    },
+    "code": {
+      "id": "BJ-V002816",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002817",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cadjehoun 5",
+      "en": "Cadjehoun 5",
+      "slug": "cadjehoun-5-002817"
+    },
+    "code": {
+      "id": "BJ-V002817",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002807",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cadjehoun I",
+      "en": "Cadjehoun I",
+      "slug": "cadjehoun-i-002807"
+    },
+    "code": {
+      "id": "BJ-V002807",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002818",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cadjehoun Kpota",
+      "en": "Cadjehoun Kpota",
+      "slug": "cadjehoun-kpota-002818"
+    },
+    "code": {
+      "id": "BJ-V002818",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002808",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cocotier",
+      "en": "Cocotier",
+      "slug": "cocotier-002808"
+    },
+    "code": {
+      "id": "BJ-V002808",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002809",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fidjrosse Centre",
+      "en": "Fidjrosse Centre",
+      "slug": "fidjrosse-centre-002809"
+    },
+    "code": {
+      "id": "BJ-V002809",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002810",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fidjrosse Kpota",
+      "en": "Fidjrosse Kpota",
+      "slug": "fidjrosse-kpota-002810"
+    },
+    "code": {
+      "id": "BJ-V002810",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002811",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fiyegnon I",
+      "en": "Fiyegnon I",
+      "slug": "fiyegnon-i-002811"
+    },
+    "code": {
+      "id": "BJ-V002811",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002812",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fiyegnon Ii",
+      "en": "Fiyegnon Ii",
+      "slug": "fiyegnon-ii-002812"
+    },
+    "code": {
+      "id": "BJ-V002812",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002819",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vodje Kpota",
+      "en": "Vodje Kpota",
+      "slug": "vodje-kpota-002819"
+    },
+    "code": {
+      "id": "BJ-V002819",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002805",
+      "level": 3,
+      "name": {
+        "local": "12ème Arrondissement",
+        "en": "12ème Arrondissement",
+        "slug": "12me-arrondissement-002805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002805",
+        "level": 3,
+        "name": {
+          "local": "12ème Arrondissement",
+          "en": "12ème Arrondissement",
+          "slug": "12me-arrondissement-002805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

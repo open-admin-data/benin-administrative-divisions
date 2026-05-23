@@ -1,0 +1,618 @@
+[
+  {
+    "id": "BJ-A001220",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adjan",
+      "en": "Adjan",
+      "slug": "adjan-001220"
+    },
+    "code": {
+      "id": "BJ-A001220",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.708",
+      "lon": "2.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001227",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dawe",
+      "en": "Dawe",
+      "slug": "dawe-001227"
+    },
+    "code": {
+      "id": "BJ-A001227",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.85",
+      "lon": "2.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001232",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Djigbe",
+      "en": "Djigbe",
+      "slug": "djigbe-001232"
+    },
+    "code": {
+      "id": "BJ-A001232",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.866",
+      "lon": "2.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001238",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dodji Bata",
+      "en": "Dodji Bata",
+      "slug": "dodji-bata-001238"
+    },
+    "code": {
+      "id": "BJ-A001238",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.686",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001248",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Hekanme",
+      "en": "Hekanme",
+      "slug": "hekanme-001248"
+    },
+    "code": {
+      "id": "BJ-A001248",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.779",
+      "lon": "2.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001255",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Koundokpoe",
+      "en": "Koundokpoe",
+      "slug": "koundokpoe-001255"
+    },
+    "code": {
+      "id": "BJ-A001255",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001263",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sedje Denou",
+      "en": "Sedje Denou",
+      "slug": "sedje-denou-001263"
+    },
+    "code": {
+      "id": "BJ-A001263",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "2.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001270",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sedje Houegoudo",
+      "en": "Sedje Houegoudo",
+      "slug": "sedje-houegoudo-001270"
+    },
+    "code": {
+      "id": "BJ-A001270",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.743",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001277",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tangbo Djevie",
+      "en": "Tangbo Djevie",
+      "slug": "tangbo-djevie-001277"
+    },
+    "code": {
+      "id": "BJ-A001277",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001287",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Yokpo",
+      "en": "Yokpo",
+      "slug": "yokpo-001287"
+    },
+    "code": {
+      "id": "BJ-A001287",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001295",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ze",
+      "en": "Ze",
+      "slug": "ze-001295"
+    },
+    "code": {
+      "id": "BJ-A001295",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0308",
+      "level": 2,
+      "name": {
+        "local": "Ze",
+        "en": "Ze",
+        "slug": "ze-bj0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "2.288"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

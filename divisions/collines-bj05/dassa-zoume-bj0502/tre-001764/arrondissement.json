@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001764",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tre",
+    "en": "Tre",
+    "slug": "tre-001764"
+  },
+  "code": {
+    "id": "BJ-A001764",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0502",
+    "level": 2,
+    "name": {
+      "local": "Dassa-Zoume",
+      "en": "Dassa-Zoume",
+      "slug": "dassa-zoume-bj0502"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.733",
+    "lon": "2.2"
+  },
+  "metadata": {},
+  "source": {}
+}

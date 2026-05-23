@@ -1,0 +1,128 @@
+[
+  {
+    "id": "BJ-V003271",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togbota Ague",
+      "en": "Togbota Ague",
+      "slug": "togbota-ague-003271"
+    },
+    "code": {
+      "id": "BJ-V003271",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003270",
+      "level": 3,
+      "name": {
+        "local": "Togbota",
+        "en": "Togbota",
+        "slug": "togbota-003270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003270",
+        "level": 3,
+        "name": {
+          "local": "Togbota",
+          "en": "Togbota",
+          "slug": "togbota-003270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003272",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togbota Oudjra",
+      "en": "Togbota Oudjra",
+      "slug": "togbota-oudjra-003272"
+    },
+    "code": {
+      "id": "BJ-V003272",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003270",
+      "level": 3,
+      "name": {
+        "local": "Togbota",
+        "en": "Togbota",
+        "slug": "togbota-003270"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003270",
+        "level": 3,
+        "name": {
+          "local": "Togbota",
+          "en": "Togbota",
+          "slug": "togbota-003270"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.433"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

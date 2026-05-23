@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003437",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Hounvigue",
+    "en": "Hounvigue",
+    "slug": "hounvigue-003437"
+  },
+  "code": {
+    "id": "BJ-A003437",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1006",
+    "level": 2,
+    "name": {
+      "local": "Bonou",
+      "en": "Bonou",
+      "slug": "bonou-bj1006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1006",
+      "level": 2,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-bj1006"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.806",
+    "lon": "2.469"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V002448",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akome",
+      "en": "Akome",
+      "slug": "akome-002448"
+    },
+    "code": {
+      "id": "BJ-V002448",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002449",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Davi",
+      "en": "Davi",
+      "slug": "davi-002449"
+    },
+    "code": {
+      "id": "BJ-V002449",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002450",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djigangnonhou",
+      "en": "Djigangnonhou",
+      "slug": "djigangnonhou-002450"
+    },
+    "code": {
+      "id": "BJ-V002450",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002451",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doko Atchanvigueme",
+      "en": "Doko Atchanvigueme",
+      "slug": "doko-atchanvigueme-002451"
+    },
+    "code": {
+      "id": "BJ-V002451",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002452",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doko Djoudome",
+      "en": "Doko Djoudome",
+      "slug": "doko-djoudome-002452"
+    },
+    "code": {
+      "id": "BJ-V002452",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002453",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpeve",
+      "en": "Kpeve",
+      "slug": "kpeve-002453"
+    },
+    "code": {
+      "id": "BJ-V002453",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002454",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpohoudjou",
+      "en": "Kpohoudjou",
+      "slug": "kpohoudjou-002454"
+    },
+    "code": {
+      "id": "BJ-V002454",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002455",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tannou Avedji",
+      "en": "Tannou Avedji",
+      "slug": "tannou-avedji-002455"
+    },
+    "code": {
+      "id": "BJ-V002455",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002456",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toviklin I",
+      "en": "Toviklin I",
+      "slug": "toviklin-i-002456"
+    },
+    "code": {
+      "id": "BJ-V002456",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002457",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toviklin Ii",
+      "en": "Toviklin Ii",
+      "slug": "toviklin-ii-002457"
+    },
+    "code": {
+      "id": "BJ-V002457",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002458",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohenou",
+      "en": "Zohenou",
+      "slug": "zohenou-002458"
+    },
+    "code": {
+      "id": "BJ-V002458",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002447",
+      "level": 3,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-002447"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002447",
+        "level": 3,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-002447"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.894",
+      "lon": "1.836"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

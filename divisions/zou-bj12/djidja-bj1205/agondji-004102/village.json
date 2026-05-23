@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004103",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avokanzoun",
+      "en": "Avokanzoun",
+      "slug": "avokanzoun-004103"
+    },
+    "code": {
+      "id": "BJ-V004103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004102",
+      "level": 3,
+      "name": {
+        "local": "Agondji",
+        "en": "Agondji",
+        "slug": "agondji-004102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004102",
+        "level": 3,
+        "name": {
+          "local": "Agondji",
+          "en": "Agondji",
+          "slug": "agondji-004102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004104",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djoho",
+      "en": "Djoho",
+      "slug": "djoho-004104"
+    },
+    "code": {
+      "id": "BJ-V004104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004102",
+      "level": 3,
+      "name": {
+        "local": "Agondji",
+        "en": "Agondji",
+        "slug": "agondji-004102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004102",
+        "level": 3,
+        "name": {
+          "local": "Agondji",
+          "en": "Agondji",
+          "slug": "agondji-004102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004105",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fonkpame",
+      "en": "Fonkpame",
+      "slug": "fonkpame-004105"
+    },
+    "code": {
+      "id": "BJ-V004105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004102",
+      "level": 3,
+      "name": {
+        "local": "Agondji",
+        "en": "Agondji",
+        "slug": "agondji-004102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004102",
+        "level": 3,
+        "name": {
+          "local": "Agondji",
+          "en": "Agondji",
+          "slug": "agondji-004102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004106",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goutchon",
+      "en": "Goutchon",
+      "slug": "goutchon-004106"
+    },
+    "code": {
+      "id": "BJ-V004106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004102",
+      "level": 3,
+      "name": {
+        "local": "Agondji",
+        "en": "Agondji",
+        "slug": "agondji-004102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004102",
+        "level": 3,
+        "name": {
+          "local": "Agondji",
+          "en": "Agondji",
+          "slug": "agondji-004102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004107",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Savakon",
+      "en": "Savakon",
+      "slug": "savakon-004107"
+    },
+    "code": {
+      "id": "BJ-V004107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004102",
+      "level": 3,
+      "name": {
+        "local": "Agondji",
+        "en": "Agondji",
+        "slug": "agondji-004102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004102",
+        "level": 3,
+        "name": {
+          "local": "Agondji",
+          "en": "Agondji",
+          "slug": "agondji-004102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

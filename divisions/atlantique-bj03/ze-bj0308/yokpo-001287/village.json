@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001288",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjrako",
+      "en": "Adjrako",
+      "slug": "adjrako-001288"
+    },
+    "code": {
+      "id": "BJ-V001288",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001287",
+      "level": 3,
+      "name": {
+        "local": "Yokpo",
+        "en": "Yokpo",
+        "slug": "yokpo-001287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001287",
+        "level": 3,
+        "name": {
+          "local": "Yokpo",
+          "en": "Yokpo",
+          "slug": "yokpo-001287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001289",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awonsedja",
+      "en": "Awonsedja",
+      "slug": "awonsedja-001289"
+    },
+    "code": {
+      "id": "BJ-V001289",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001287",
+      "level": 3,
+      "name": {
+        "local": "Yokpo",
+        "en": "Yokpo",
+        "slug": "yokpo-001287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001287",
+        "level": 3,
+        "name": {
+          "local": "Yokpo",
+          "en": "Yokpo",
+          "slug": "yokpo-001287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001290",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounlinko",
+      "en": "Hounlinko",
+      "slug": "hounlinko-001290"
+    },
+    "code": {
+      "id": "BJ-V001290",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001287",
+      "level": 3,
+      "name": {
+        "local": "Yokpo",
+        "en": "Yokpo",
+        "slug": "yokpo-001287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001287",
+        "level": 3,
+        "name": {
+          "local": "Yokpo",
+          "en": "Yokpo",
+          "slug": "yokpo-001287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001291",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounsagoudo",
+      "en": "Hounsagoudo",
+      "slug": "hounsagoudo-001291"
+    },
+    "code": {
+      "id": "BJ-V001291",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001287",
+      "level": 3,
+      "name": {
+        "local": "Yokpo",
+        "en": "Yokpo",
+        "slug": "yokpo-001287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001287",
+        "level": 3,
+        "name": {
+          "local": "Yokpo",
+          "en": "Yokpo",
+          "slug": "yokpo-001287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001292",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koudjannada Tota",
+      "en": "Koudjannada Tota",
+      "slug": "koudjannada-tota-001292"
+    },
+    "code": {
+      "id": "BJ-V001292",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001287",
+      "level": 3,
+      "name": {
+        "local": "Yokpo",
+        "en": "Yokpo",
+        "slug": "yokpo-001287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001287",
+        "level": 3,
+        "name": {
+          "local": "Yokpo",
+          "en": "Yokpo",
+          "slug": "yokpo-001287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001294",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wawata Zounto",
+      "en": "Wawata Zounto",
+      "slug": "wawata-zounto-001294"
+    },
+    "code": {
+      "id": "BJ-V001294",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001287",
+      "level": 3,
+      "name": {
+        "local": "Yokpo",
+        "en": "Yokpo",
+        "slug": "yokpo-001287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001287",
+        "level": 3,
+        "name": {
+          "local": "Yokpo",
+          "en": "Yokpo",
+          "slug": "yokpo-001287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001293",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yokpo Centre",
+      "en": "Yokpo Centre",
+      "slug": "yokpo-centre-001293"
+    },
+    "code": {
+      "id": "BJ-V001293",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001287",
+      "level": 3,
+      "name": {
+        "local": "Yokpo",
+        "en": "Yokpo",
+        "slug": "yokpo-001287"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001287",
+        "level": 3,
+        "name": {
+          "local": "Yokpo",
+          "en": "Yokpo",
+          "slug": "yokpo-001287"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.609",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

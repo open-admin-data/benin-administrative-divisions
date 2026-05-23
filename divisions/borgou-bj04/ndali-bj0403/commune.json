@@ -1,0 +1,48 @@
+{
+  "id": "BJ0403",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "N'Dali",
+    "en": "N'Dali",
+    "slug": "ndali-bj0403"
+  },
+  "code": {
+    "id": "BJ0403",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ04",
+    "level": 1,
+    "name": {
+      "local": "Borgou",
+      "en": "Borgou",
+      "slug": "borgou-bj04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 5,
+    "village": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.861",
+    "lon": "2.718"
+  },
+  "metadata": {},
+  "source": {}
+}

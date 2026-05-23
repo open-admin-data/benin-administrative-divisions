@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000361",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Datori",
+      "en": "Datori",
+      "slug": "datori-000361"
+    },
+    "code": {
+      "id": "BJ-V000361",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000360",
+      "level": 3,
+      "name": {
+        "local": "Datori",
+        "en": "Datori",
+        "slug": "datori-000360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000360",
+        "level": 3,
+        "name": {
+          "local": "Datori",
+          "en": "Datori",
+          "slug": "datori-000360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.402",
+      "lon": "0.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000362",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kadieni",
+      "en": "Kadieni",
+      "slug": "kadieni-000362"
+    },
+    "code": {
+      "id": "BJ-V000362",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000360",
+      "level": 3,
+      "name": {
+        "local": "Datori",
+        "en": "Datori",
+        "slug": "datori-000360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000360",
+        "level": 3,
+        "name": {
+          "local": "Datori",
+          "en": "Datori",
+          "slug": "datori-000360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.402",
+      "lon": "0.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000363",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Namatienou",
+      "en": "Namatienou",
+      "slug": "namatienou-000363"
+    },
+    "code": {
+      "id": "BJ-V000363",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000360",
+      "level": 3,
+      "name": {
+        "local": "Datori",
+        "en": "Datori",
+        "slug": "datori-000360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000360",
+        "level": 3,
+        "name": {
+          "local": "Datori",
+          "en": "Datori",
+          "slug": "datori-000360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.402",
+      "lon": "0.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000364",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokibi",
+      "en": "Tokibi",
+      "slug": "tokibi-000364"
+    },
+    "code": {
+      "id": "BJ-V000364",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000360",
+      "level": 3,
+      "name": {
+        "local": "Datori",
+        "en": "Datori",
+        "slug": "datori-000360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000360",
+        "level": 3,
+        "name": {
+          "local": "Datori",
+          "en": "Datori",
+          "slug": "datori-000360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.402",
+      "lon": "0.783"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

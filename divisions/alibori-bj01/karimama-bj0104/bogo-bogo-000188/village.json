@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000189",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banikani",
+      "en": "Banikani",
+      "slug": "banikani-000189"
+    },
+    "code": {
+      "id": "BJ-V000189",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000188",
+      "level": 3,
+      "name": {
+        "local": "Bogo Bogo",
+        "en": "Bogo Bogo",
+        "slug": "bogo-bogo-000188"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000188",
+        "level": 3,
+        "name": {
+          "local": "Bogo Bogo",
+          "en": "Bogo Bogo",
+          "slug": "bogo-bogo-000188"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000190",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bobo Bobo",
+      "en": "Bobo Bobo",
+      "slug": "bobo-bobo-000190"
+    },
+    "code": {
+      "id": "BJ-V000190",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000188",
+      "level": 3,
+      "name": {
+        "local": "Bogo Bogo",
+        "en": "Bogo Bogo",
+        "slug": "bogo-bogo-000188"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000188",
+        "level": 3,
+        "name": {
+          "local": "Bogo Bogo",
+          "en": "Bogo Bogo",
+          "slug": "bogo-bogo-000188"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000191",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mamassy Gourma",
+      "en": "Mamassy Gourma",
+      "slug": "mamassy-gourma-000191"
+    },
+    "code": {
+      "id": "BJ-V000191",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000188",
+      "level": 3,
+      "name": {
+        "local": "Bogo Bogo",
+        "en": "Bogo Bogo",
+        "slug": "bogo-bogo-000188"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000188",
+        "level": 3,
+        "name": {
+          "local": "Bogo Bogo",
+          "en": "Bogo Bogo",
+          "slug": "bogo-bogo-000188"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000192",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Torio",
+      "en": "Torio",
+      "slug": "torio-000192"
+    },
+    "code": {
+      "id": "BJ-V000192",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000188",
+      "level": 3,
+      "name": {
+        "local": "Bogo Bogo",
+        "en": "Bogo Bogo",
+        "slug": "bogo-bogo-000188"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000188",
+        "level": 3,
+        "name": {
+          "local": "Bogo Bogo",
+          "en": "Bogo Bogo",
+          "slug": "bogo-bogo-000188"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

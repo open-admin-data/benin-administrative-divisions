@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002352",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjaglimey",
+      "en": "Adjaglimey",
+      "slug": "adjaglimey-002352"
+    },
+    "code": {
+      "id": "BJ-V002352",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002353",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Edagbawlahoue",
+      "en": "Edagbawlahoue",
+      "slug": "edagbawlahoue-002353"
+    },
+    "code": {
+      "id": "BJ-V002353",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002354",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnigbandjimey",
+      "en": "Gnigbandjimey",
+      "slug": "gnigbandjimey-002354"
+    },
+    "code": {
+      "id": "BJ-V002354",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002355",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpassakanmey",
+      "en": "Kpassakanmey",
+      "slug": "kpassakanmey-002355"
+    },
+    "code": {
+      "id": "BJ-V002355",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002356",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oukanmey",
+      "en": "Oukanmey",
+      "slug": "oukanmey-002356"
+    },
+    "code": {
+      "id": "BJ-V002356",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002357",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sohounouhoue",
+      "en": "Sohounouhoue",
+      "slug": "sohounouhoue-002357"
+    },
+    "code": {
+      "id": "BJ-V002357",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002358",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sowanouhoue",
+      "en": "Sowanouhoue",
+      "slug": "sowanouhoue-002358"
+    },
+    "code": {
+      "id": "BJ-V002358",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002359",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wewehoue",
+      "en": "Wewehoue",
+      "slug": "wewehoue-002359"
+    },
+    "code": {
+      "id": "BJ-V002359",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002351",
+      "level": 3,
+      "name": {
+        "local": "Hlassame",
+        "en": "Hlassame",
+        "slug": "hlassame-002351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002351",
+        "level": 3,
+        "name": {
+          "local": "Hlassame",
+          "en": "Hlassame",
+          "slug": "hlassame-002351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

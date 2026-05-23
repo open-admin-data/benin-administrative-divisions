@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002853",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abloganme",
+      "en": "Abloganme",
+      "slug": "abloganme-002853"
+    },
+    "code": {
+      "id": "BJ-V002853",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002852",
+      "level": 3,
+      "name": {
+        "local": "Dedekpoe",
+        "en": "Dedekpoe",
+        "slug": "dedekpoe-002852"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002852",
+        "level": 3,
+        "name": {
+          "local": "Dedekpoe",
+          "en": "Dedekpoe",
+          "slug": "dedekpoe-002852"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.562",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002854",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahoho",
+      "en": "Ahoho",
+      "slug": "ahoho-002854"
+    },
+    "code": {
+      "id": "BJ-V002854",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002852",
+      "level": 3,
+      "name": {
+        "local": "Dedekpoe",
+        "en": "Dedekpoe",
+        "slug": "dedekpoe-002852"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002852",
+        "level": 3,
+        "name": {
+          "local": "Dedekpoe",
+          "en": "Dedekpoe",
+          "slug": "dedekpoe-002852"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.562",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002855",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Deveme",
+      "en": "Deveme",
+      "slug": "deveme-002855"
+    },
+    "code": {
+      "id": "BJ-V002855",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002852",
+      "level": 3,
+      "name": {
+        "local": "Dedekpoe",
+        "en": "Dedekpoe",
+        "slug": "dedekpoe-002852"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002852",
+        "level": 3,
+        "name": {
+          "local": "Dedekpoe",
+          "en": "Dedekpoe",
+          "slug": "dedekpoe-002852"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.562",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002856",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madebui",
+      "en": "Madebui",
+      "slug": "madebui-002856"
+    },
+    "code": {
+      "id": "BJ-V002856",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002852",
+      "level": 3,
+      "name": {
+        "local": "Dedekpoe",
+        "en": "Dedekpoe",
+        "slug": "dedekpoe-002852"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002852",
+        "level": 3,
+        "name": {
+          "local": "Dedekpoe",
+          "en": "Dedekpoe",
+          "slug": "dedekpoe-002852"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.562",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002857",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zedonou",
+      "en": "Zedonou",
+      "slug": "zedonou-002857"
+    },
+    "code": {
+      "id": "BJ-V002857",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002852",
+      "level": 3,
+      "name": {
+        "local": "Dedekpoe",
+        "en": "Dedekpoe",
+        "slug": "dedekpoe-002852"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002852",
+        "level": 3,
+        "name": {
+          "local": "Dedekpoe",
+          "en": "Dedekpoe",
+          "slug": "dedekpoe-002852"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.562",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

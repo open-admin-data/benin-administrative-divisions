@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001067",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ganvie Ii",
+    "en": "Ganvie Ii",
+    "slug": "ganvie-ii-001067"
+  },
+  "code": {
+    "id": "BJ-A001067",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0305",
+    "level": 2,
+    "name": {
+      "local": "So-Ava",
+      "en": "So-Ava",
+      "slug": "so-ava-bj0305"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0305",
+      "level": 2,
+      "name": {
+        "local": "So-Ava",
+        "en": "So-Ava",
+        "slug": "so-ava-bj0305"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.468",
+    "lon": "2.39"
+  },
+  "metadata": {},
+  "source": {}
+}

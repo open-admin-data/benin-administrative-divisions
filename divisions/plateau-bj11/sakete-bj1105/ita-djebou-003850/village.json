@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003851",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjegounle",
+      "en": "Adjegounle",
+      "slug": "adjegounle-003851"
+    },
+    "code": {
+      "id": "BJ-V003851",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003850",
+      "level": 3,
+      "name": {
+        "local": "Ita Djebou",
+        "en": "Ita Djebou",
+        "slug": "ita-djebou-003850"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003850",
+        "level": 3,
+        "name": {
+          "local": "Ita Djebou",
+          "en": "Ita Djebou",
+          "slug": "ita-djebou-003850"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.823",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003853",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igba",
+      "en": "Igba",
+      "slug": "igba-003853"
+    },
+    "code": {
+      "id": "BJ-V003853",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003850",
+      "level": 3,
+      "name": {
+        "local": "Ita Djebou",
+        "en": "Ita Djebou",
+        "slug": "ita-djebou-003850"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003850",
+        "level": 3,
+        "name": {
+          "local": "Ita Djebou",
+          "en": "Ita Djebou",
+          "slug": "ita-djebou-003850"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.823",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003852",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Abikou",
+      "en": "Igbo Abikou",
+      "slug": "igbo-abikou-003852"
+    },
+    "code": {
+      "id": "BJ-V003852",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003850",
+      "level": 3,
+      "name": {
+        "local": "Ita Djebou",
+        "en": "Ita Djebou",
+        "slug": "ita-djebou-003850"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003850",
+        "level": 3,
+        "name": {
+          "local": "Ita Djebou",
+          "en": "Ita Djebou",
+          "slug": "ita-djebou-003850"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.823",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003854",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Ossan",
+      "en": "Igbo Ossan",
+      "slug": "igbo-ossan-003854"
+    },
+    "code": {
+      "id": "BJ-V003854",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003850",
+      "level": 3,
+      "name": {
+        "local": "Ita Djebou",
+        "en": "Ita Djebou",
+        "slug": "ita-djebou-003850"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003850",
+        "level": 3,
+        "name": {
+          "local": "Ita Djebou",
+          "en": "Ita Djebou",
+          "slug": "ita-djebou-003850"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.823",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

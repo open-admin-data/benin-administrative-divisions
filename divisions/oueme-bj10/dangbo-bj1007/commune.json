@@ -1,0 +1,48 @@
+{
+  "id": "BJ1007",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Dangbo",
+    "en": "Dangbo",
+    "slug": "dangbo-bj1007"
+  },
+  "code": {
+    "id": "BJ1007",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ10",
+    "level": 1,
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-bj10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 7,
+    "village": 45
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.5",
+    "lon": "2.683"
+  },
+  "metadata": {},
+  "source": {}
+}

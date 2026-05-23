@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002432",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Missinko",
+    "en": "Missinko",
+    "slug": "missinko-002432"
+  },
+  "code": {
+    "id": "BJ-A002432",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0606",
+    "level": 2,
+    "name": {
+      "local": "Toviklin",
+      "en": "Toviklin",
+      "slug": "toviklin-bj0606"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0606",
+      "level": 2,
+      "name": {
+        "local": "Toviklin",
+        "en": "Toviklin",
+        "slug": "toviklin-bj0606"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.926",
+    "lon": "1.846"
+  },
+  "metadata": {},
+  "source": {}
+}

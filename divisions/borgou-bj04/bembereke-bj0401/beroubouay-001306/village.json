@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001307",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beroubouay Est",
+      "en": "Beroubouay Est",
+      "slug": "beroubouay-est-001307"
+    },
+    "code": {
+      "id": "BJ-V001307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001306",
+      "level": 3,
+      "name": {
+        "local": "Beroubouay",
+        "en": "Beroubouay",
+        "slug": "beroubouay-001306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001306",
+        "level": 3,
+        "name": {
+          "local": "Beroubouay",
+          "en": "Beroubouay",
+          "slug": "beroubouay-001306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.535",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001308",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beroubouay Ouest",
+      "en": "Beroubouay Ouest",
+      "slug": "beroubouay-ouest-001308"
+    },
+    "code": {
+      "id": "BJ-V001308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001306",
+      "level": 3,
+      "name": {
+        "local": "Beroubouay",
+        "en": "Beroubouay",
+        "slug": "beroubouay-001306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001306",
+        "level": 3,
+        "name": {
+          "local": "Beroubouay",
+          "en": "Beroubouay",
+          "slug": "beroubouay-001306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.535",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001309",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beroubouay Peulh",
+      "en": "Beroubouay Peulh",
+      "slug": "beroubouay-peulh-001309"
+    },
+    "code": {
+      "id": "BJ-V001309",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001306",
+      "level": 3,
+      "name": {
+        "local": "Beroubouay",
+        "en": "Beroubouay",
+        "slug": "beroubouay-001306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001306",
+        "level": 3,
+        "name": {
+          "local": "Beroubouay",
+          "en": "Beroubouay",
+          "slug": "beroubouay-001306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.535",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001310",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kabanou",
+      "en": "Kabanou",
+      "slug": "kabanou-001310"
+    },
+    "code": {
+      "id": "BJ-V001310",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001306",
+      "level": 3,
+      "name": {
+        "local": "Beroubouay",
+        "en": "Beroubouay",
+        "slug": "beroubouay-001306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001306",
+        "level": 3,
+        "name": {
+          "local": "Beroubouay",
+          "en": "Beroubouay",
+          "slug": "beroubouay-001306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.535",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001311",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sombouan",
+      "en": "Sombouan",
+      "slug": "sombouan-001311"
+    },
+    "code": {
+      "id": "BJ-V001311",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001306",
+      "level": 3,
+      "name": {
+        "local": "Beroubouay",
+        "en": "Beroubouay",
+        "slug": "beroubouay-001306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001306",
+        "level": 3,
+        "name": {
+          "local": "Beroubouay",
+          "en": "Beroubouay",
+          "slug": "beroubouay-001306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.535",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

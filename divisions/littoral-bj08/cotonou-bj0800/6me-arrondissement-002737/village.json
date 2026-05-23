@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "BJ-V002742",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouansori Agata",
+      "en": "Ahouansori Agata",
+      "slug": "ahouansori-agata-002742"
+    },
+    "code": {
+      "id": "BJ-V002742",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002751",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouansori Ague",
+      "en": "Ahouansori Ague",
+      "slug": "ahouansori-ague-002751"
+    },
+    "code": {
+      "id": "BJ-V002751",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002743",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouansori Toweta I",
+      "en": "Ahouansori Toweta I",
+      "slug": "ahouansori-toweta-i-002743"
+    },
+    "code": {
+      "id": "BJ-V002743",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002744",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouansori Toweta Ii",
+      "en": "Ahouansori Toweta Ii",
+      "slug": "ahouansori-toweta-ii-002744"
+    },
+    "code": {
+      "id": "BJ-V002744",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002738",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aidjedo I",
+      "en": "Aidjedo I",
+      "slug": "aidjedo-i-002738"
+    },
+    "code": {
+      "id": "BJ-V002738",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002739",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aidjedo Ii",
+      "en": "Aidjedo Ii",
+      "slug": "aidjedo-ii-002739"
+    },
+    "code": {
+      "id": "BJ-V002739",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002740",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aidjedo Iii",
+      "en": "Aidjedo Iii",
+      "slug": "aidjedo-iii-002740"
+    },
+    "code": {
+      "id": "BJ-V002740",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002741",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aidjedo Iv",
+      "en": "Aidjedo Iv",
+      "slug": "aidjedo-iv-002741"
+    },
+    "code": {
+      "id": "BJ-V002741",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002747",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dantokpa",
+      "en": "Dantokpa",
+      "slug": "dantokpa-002747"
+    },
+    "code": {
+      "id": "BJ-V002747",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002754",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djidje 2",
+      "en": "Djidje 2",
+      "slug": "djidje-2-002754"
+    },
+    "code": {
+      "id": "BJ-V002754",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002753",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djidje I",
+      "en": "Djidje I",
+      "slug": "djidje-i-002753"
+    },
+    "code": {
+      "id": "BJ-V002753",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002745",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedjromede",
+      "en": "Gbedjromede",
+      "slug": "gbedjromede-002745"
+    },
+    "code": {
+      "id": "BJ-V002745",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002755",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedjromede Ii",
+      "en": "Gbedjromede Ii",
+      "slug": "gbedjromede-ii-002755"
+    },
+    "code": {
+      "id": "BJ-V002755",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002748",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hinde I",
+      "en": "Hinde I",
+      "slug": "hinde-i-002748"
+    },
+    "code": {
+      "id": "BJ-V002748",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002749",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hinde Ii",
+      "en": "Hinde Ii",
+      "slug": "hinde-ii-002749"
+    },
+    "code": {
+      "id": "BJ-V002749",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002750",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Jericho",
+      "en": "Jericho",
+      "slug": "jericho-002750"
+    },
+    "code": {
+      "id": "BJ-V002750",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002746",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ladji",
+      "en": "Ladji",
+      "slug": "ladji-002746"
+    },
+    "code": {
+      "id": "BJ-V002746",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002752",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vossa",
+      "en": "Vossa",
+      "slug": "vossa-002752"
+    },
+    "code": {
+      "id": "BJ-V002752",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002737",
+      "level": 3,
+      "name": {
+        "local": "6ème Arrondissement",
+        "en": "6ème Arrondissement",
+        "slug": "6me-arrondissement-002737"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002737",
+        "level": 3,
+        "name": {
+          "local": "6ème Arrondissement",
+          "en": "6ème Arrondissement",
+          "slug": "6me-arrondissement-002737"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

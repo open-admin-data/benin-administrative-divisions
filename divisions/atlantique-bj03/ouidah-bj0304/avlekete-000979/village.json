@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000980",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adounko",
+      "en": "Adounko",
+      "slug": "adounko-000980"
+    },
+    "code": {
+      "id": "BJ-V000980",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000979",
+      "level": 3,
+      "name": {
+        "local": "Avlekete",
+        "en": "Avlekete",
+        "slug": "avlekete-000979"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000979",
+        "level": 3,
+        "name": {
+          "local": "Avlekete",
+          "en": "Avlekete",
+          "slug": "avlekete-000979"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000981",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbanzinkpota",
+      "en": "Agbanzinkpota",
+      "slug": "agbanzinkpota-000981"
+    },
+    "code": {
+      "id": "BJ-V000981",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000979",
+      "level": 3,
+      "name": {
+        "local": "Avlekete",
+        "en": "Avlekete",
+        "slug": "avlekete-000979"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000979",
+        "level": 3,
+        "name": {
+          "local": "Avlekete",
+          "en": "Avlekete",
+          "slug": "avlekete-000979"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000982",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agouin",
+      "en": "Agouin",
+      "slug": "agouin-000982"
+    },
+    "code": {
+      "id": "BJ-V000982",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000979",
+      "level": 3,
+      "name": {
+        "local": "Avlekete",
+        "en": "Avlekete",
+        "slug": "avlekete-000979"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000979",
+        "level": 3,
+        "name": {
+          "local": "Avlekete",
+          "en": "Avlekete",
+          "slug": "avlekete-000979"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000983",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouandji",
+      "en": "Ahouandji",
+      "slug": "ahouandji-000983"
+    },
+    "code": {
+      "id": "BJ-V000983",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000979",
+      "level": 3,
+      "name": {
+        "local": "Avlekete",
+        "en": "Avlekete",
+        "slug": "avlekete-000979"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000979",
+        "level": 3,
+        "name": {
+          "local": "Avlekete",
+          "en": "Avlekete",
+          "slug": "avlekete-000979"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000984",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avlekete",
+      "en": "Avlekete",
+      "slug": "avlekete-000984"
+    },
+    "code": {
+      "id": "BJ-V000984",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000979",
+      "level": 3,
+      "name": {
+        "local": "Avlekete",
+        "en": "Avlekete",
+        "slug": "avlekete-000979"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000979",
+        "level": 3,
+        "name": {
+          "local": "Avlekete",
+          "en": "Avlekete",
+          "slug": "avlekete-000979"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000985",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hiyo",
+      "en": "Hiyo",
+      "slug": "hiyo-000985"
+    },
+    "code": {
+      "id": "BJ-V000985",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000979",
+      "level": 3,
+      "name": {
+        "local": "Avlekete",
+        "en": "Avlekete",
+        "slug": "avlekete-000979"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000979",
+        "level": 3,
+        "name": {
+          "local": "Avlekete",
+          "en": "Avlekete",
+          "slug": "avlekete-000979"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

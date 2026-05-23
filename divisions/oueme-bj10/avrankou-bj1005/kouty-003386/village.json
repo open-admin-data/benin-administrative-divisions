@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003387",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affomadje Kada",
+      "en": "Affomadje Kada",
+      "slug": "affomadje-kada-003387"
+    },
+    "code": {
+      "id": "BJ-V003387",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003388",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbagla Ganfan",
+      "en": "Gbagla Ganfan",
+      "slug": "gbagla-ganfan-003388"
+    },
+    "code": {
+      "id": "BJ-V003388",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003389",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbagla Koke",
+      "en": "Gbagla Koke",
+      "slug": "gbagla-koke-003389"
+    },
+    "code": {
+      "id": "BJ-V003389",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003390",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbohoungbo",
+      "en": "Gbohoungbo",
+      "slug": "gbohoungbo-003390"
+    },
+    "code": {
+      "id": "BJ-V003390",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003391",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouti Karo",
+      "en": "Kouti Karo",
+      "slug": "kouti-karo-003391"
+    },
+    "code": {
+      "id": "BJ-V003391",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003392",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouti Logon",
+      "en": "Kouti Logon",
+      "slug": "kouti-logon-003392"
+    },
+    "code": {
+      "id": "BJ-V003392",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003393",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Loko Dave",
+      "en": "Loko Dave",
+      "slug": "loko-dave-003393"
+    },
+    "code": {
+      "id": "BJ-V003393",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003394",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpo",
+      "en": "Tokpo",
+      "slug": "tokpo-003394"
+    },
+    "code": {
+      "id": "BJ-V003394",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003386",
+      "level": 3,
+      "name": {
+        "local": "Kouty",
+        "en": "Kouty",
+        "slug": "kouty-003386"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003386",
+        "level": 3,
+        "name": {
+          "local": "Kouty",
+          "en": "Kouty",
+          "slug": "kouty-003386"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V000868",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adangban",
+      "en": "Adangban",
+      "slug": "adangban-000868"
+    },
+    "code": {
+      "id": "BJ-V000868",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000867",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbandonou",
+      "en": "Agbandonou",
+      "slug": "agbandonou-000867"
+    },
+    "code": {
+      "id": "BJ-V000867",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000869",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodji Aliho",
+      "en": "Dodji Aliho",
+      "slug": "dodji-aliho-000869"
+    },
+    "code": {
+      "id": "BJ-V000869",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000870",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gandaho",
+      "en": "Gandaho",
+      "slug": "gandaho-000870"
+    },
+    "code": {
+      "id": "BJ-V000870",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000866",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houindjanawa",
+      "en": "Houindjanawa",
+      "slug": "houindjanawa-000866"
+    },
+    "code": {
+      "id": "BJ-V000866",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000871",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houndadja",
+      "en": "Houndadja",
+      "slug": "houndadja-000871"
+    },
+    "code": {
+      "id": "BJ-V000871",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000872",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Migbehoue",
+      "en": "Migbehoue",
+      "slug": "migbehoue-000872"
+    },
+    "code": {
+      "id": "BJ-V000872",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000873",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sehe",
+      "en": "Sehe",
+      "slug": "sehe-000873"
+    },
+    "code": {
+      "id": "BJ-V000873",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000874",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekou Centre",
+      "en": "Sekou Centre",
+      "slug": "sekou-centre-000874"
+    },
+    "code": {
+      "id": "BJ-V000874",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000875",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sohon",
+      "en": "Sohon",
+      "slug": "sohon-000875"
+    },
+    "code": {
+      "id": "BJ-V000875",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000876",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vehoui",
+      "en": "Vehoui",
+      "slug": "vehoui-000876"
+    },
+    "code": {
+      "id": "BJ-V000876",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000877",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wibatin",
+      "en": "Wibatin",
+      "slug": "wibatin-000877"
+    },
+    "code": {
+      "id": "BJ-V000877",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000865",
+      "level": 3,
+      "name": {
+        "local": "Sekou",
+        "en": "Sekou",
+        "slug": "sekou-000865"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000865",
+        "level": 3,
+        "name": {
+          "local": "Sekou",
+          "en": "Sekou",
+          "slug": "sekou-000865"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

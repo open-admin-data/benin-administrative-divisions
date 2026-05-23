@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003177",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjati I",
+      "en": "Adjati I",
+      "slug": "adjati-i-003177"
+    },
+    "code": {
+      "id": "BJ-V003177",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003178",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjati Ii",
+      "en": "Adjati Ii",
+      "slug": "adjati-ii-003178"
+    },
+    "code": {
+      "id": "BJ-V003178",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003179",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djevie Wadon",
+      "en": "Djevie Wadon",
+      "slug": "djevie-wadon-003179"
+    },
+    "code": {
+      "id": "BJ-V003179",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003180",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dossouvie",
+      "en": "Dossouvie",
+      "slug": "dossouvie-003180"
+    },
+    "code": {
+      "id": "BJ-V003180",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003181",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gassako",
+      "en": "Gassako",
+      "slug": "gassako-003181"
+    },
+    "code": {
+      "id": "BJ-V003181",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003182",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honvie",
+      "en": "Honvie",
+      "slug": "honvie-003182"
+    },
+    "code": {
+      "id": "BJ-V003182",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003183",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounsa Assiogbossa",
+      "en": "Hounsa Assiogbossa",
+      "slug": "hounsa-assiogbossa-003183"
+    },
+    "code": {
+      "id": "BJ-V003183",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003184",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpadovie",
+      "en": "Kpadovie",
+      "slug": "kpadovie-003184"
+    },
+    "code": {
+      "id": "BJ-V003184",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003185",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpovie Gbada",
+      "en": "Kpovie Gbada",
+      "slug": "kpovie-gbada-003185"
+    },
+    "code": {
+      "id": "BJ-V003185",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003176",
+      "level": 3,
+      "name": {
+        "local": "Honvie",
+        "en": "Honvie",
+        "slug": "honvie-003176"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003176",
+        "level": 3,
+        "name": {
+          "local": "Honvie",
+          "en": "Honvie",
+          "slug": "honvie-003176"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

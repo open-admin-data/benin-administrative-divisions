@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V002042",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avegodoui",
+      "en": "Avegodoui",
+      "slug": "avegodoui-002042"
+    },
+    "code": {
+      "id": "BJ-V002042",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002043",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avetuime",
+      "en": "Avetuime",
+      "slug": "avetuime-002043"
+    },
+    "code": {
+      "id": "BJ-V002043",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002044",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azove",
+      "en": "Azove",
+      "slug": "azove-002044"
+    },
+    "code": {
+      "id": "BJ-V002044",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002045",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekanmey",
+      "en": "Dekanmey",
+      "slug": "dekanmey-002045"
+    },
+    "code": {
+      "id": "BJ-V002045",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002046",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djimadohoue",
+      "en": "Djimadohoue",
+      "slug": "djimadohoue-002046"
+    },
+    "code": {
+      "id": "BJ-V002046",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002047",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ekinhoue",
+      "en": "Ekinhoue",
+      "slug": "ekinhoue-002047"
+    },
+    "code": {
+      "id": "BJ-V002047",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002048",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbofoly",
+      "en": "Gbofoly",
+      "slug": "gbofoly-002048"
+    },
+    "code": {
+      "id": "BJ-V002048",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002049",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Outchihoue",
+      "en": "Outchihoue",
+      "slug": "outchihoue-002049"
+    },
+    "code": {
+      "id": "BJ-V002049",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002050",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yehouemey",
+      "en": "Yehouemey",
+      "slug": "yehouemey-002050"
+    },
+    "code": {
+      "id": "BJ-V002050",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002041",
+      "level": 3,
+      "name": {
+        "local": "Azove",
+        "en": "Azove",
+        "slug": "azove-002041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002041",
+        "level": 3,
+        "name": {
+          "local": "Azove",
+          "en": "Azove",
+          "slug": "azove-002041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.947",
+      "lon": "1.704"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

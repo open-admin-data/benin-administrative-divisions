@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001649",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Barerou",
+      "en": "Barerou",
+      "slug": "barerou-001649"
+    },
+    "code": {
+      "id": "BJ-V001649",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001648",
+      "level": 3,
+      "name": {
+        "local": "Sanson",
+        "en": "Sanson",
+        "slug": "sanson-001648"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001648",
+        "level": 3,
+        "name": {
+          "local": "Sanson",
+          "en": "Sanson",
+          "slug": "sanson-001648"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.267",
+      "lon": "2.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001650",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpassatona",
+      "en": "Kpassatona",
+      "slug": "kpassatona-001650"
+    },
+    "code": {
+      "id": "BJ-V001650",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001648",
+      "level": 3,
+      "name": {
+        "local": "Sanson",
+        "en": "Sanson",
+        "slug": "sanson-001648"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001648",
+        "level": 3,
+        "name": {
+          "local": "Sanson",
+          "en": "Sanson",
+          "slug": "sanson-001648"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.267",
+      "lon": "2.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001651",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sanson",
+      "en": "Sanson",
+      "slug": "sanson-001651"
+    },
+    "code": {
+      "id": "BJ-V001651",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001648",
+      "level": 3,
+      "name": {
+        "local": "Sanson",
+        "en": "Sanson",
+        "slug": "sanson-001648"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001648",
+        "level": 3,
+        "name": {
+          "local": "Sanson",
+          "en": "Sanson",
+          "slug": "sanson-001648"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.267",
+      "lon": "2.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001652",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sebou",
+      "en": "Sebou",
+      "slug": "sebou-001652"
+    },
+    "code": {
+      "id": "BJ-V001652",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001648",
+      "level": 3,
+      "name": {
+        "local": "Sanson",
+        "en": "Sanson",
+        "slug": "sanson-001648"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001648",
+        "level": 3,
+        "name": {
+          "local": "Sanson",
+          "en": "Sanson",
+          "slug": "sanson-001648"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.267",
+      "lon": "2.433"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

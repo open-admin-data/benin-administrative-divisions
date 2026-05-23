@@ -1,0 +1,562 @@
+[
+  {
+    "id": "BJ-A000125",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Angaradebou",
+      "en": "Angaradebou",
+      "slug": "angaradebou-000125"
+    },
+    "code": {
+      "id": "BJ-A000125",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "3.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000132",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Bensekou",
+      "en": "Bensekou",
+      "slug": "bensekou-000132"
+    },
+    "code": {
+      "id": "BJ-A000132",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.986",
+      "lon": "3.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000136",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Donwari",
+      "en": "Donwari",
+      "slug": "donwari-000136"
+    },
+    "code": {
+      "id": "BJ-A000136",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "2.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000165",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kandi I",
+      "en": "Kandi I",
+      "slug": "kandi-i-000165"
+    },
+    "code": {
+      "id": "BJ-A000165",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "2.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000171",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kandi Ii",
+      "en": "Kandi Ii",
+      "slug": "kandi-ii-000171"
+    },
+    "code": {
+      "id": "BJ-A000171",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "2.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000175",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kandi Iii",
+      "en": "Kandi Iii",
+      "slug": "kandi-iii-000175"
+    },
+    "code": {
+      "id": "BJ-A000175",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.279",
+      "lon": "3.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000144",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kassakou",
+      "en": "Kassakou",
+      "slug": "kassakou-000144"
+    },
+    "code": {
+      "id": "BJ-A000144",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.08",
+      "lon": "2.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000148",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Saah",
+      "en": "Saah",
+      "slug": "saah-000148"
+    },
+    "code": {
+      "id": "BJ-A000148",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.174",
+      "lon": "3.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000153",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sam",
+      "en": "Sam",
+      "slug": "sam-000153"
+    },
+    "code": {
+      "id": "BJ-A000153",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.033",
+      "lon": "2.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000159",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sonsoro",
+      "en": "Sonsoro",
+      "slug": "sonsoro-000159"
+    },
+    "code": {
+      "id": "BJ-A000159",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.086",
+      "lon": "2.759"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

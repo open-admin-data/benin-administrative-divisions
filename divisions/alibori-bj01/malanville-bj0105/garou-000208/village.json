@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000209",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Garou I",
+      "en": "Garou I",
+      "slug": "garou-i-000209"
+    },
+    "code": {
+      "id": "BJ-V000209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000208",
+      "level": 3,
+      "name": {
+        "local": "Garou",
+        "en": "Garou",
+        "slug": "garou-000208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000208",
+        "level": 3,
+        "name": {
+          "local": "Garou",
+          "en": "Garou",
+          "slug": "garou-000208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "2.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000210",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Garou Ii",
+      "en": "Garou Ii",
+      "slug": "garou-ii-000210"
+    },
+    "code": {
+      "id": "BJ-V000210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000208",
+      "level": 3,
+      "name": {
+        "local": "Garou",
+        "en": "Garou",
+        "slug": "garou-000208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000208",
+        "level": 3,
+        "name": {
+          "local": "Garou",
+          "en": "Garou",
+          "slug": "garou-000208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "2.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000211",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Garou Tedji",
+      "en": "Garou Tedji",
+      "slug": "garou-tedji-000211"
+    },
+    "code": {
+      "id": "BJ-V000211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000208",
+      "level": 3,
+      "name": {
+        "local": "Garou",
+        "en": "Garou",
+        "slug": "garou-000208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000208",
+        "level": 3,
+        "name": {
+          "local": "Garou",
+          "en": "Garou",
+          "slug": "garou-000208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "2.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000212",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kambowo Tounga",
+      "en": "Kambowo Tounga",
+      "slug": "kambowo-tounga-000212"
+    },
+    "code": {
+      "id": "BJ-V000212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000208",
+      "level": 3,
+      "name": {
+        "local": "Garou",
+        "en": "Garou",
+        "slug": "garou-000208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000208",
+        "level": 3,
+        "name": {
+          "local": "Garou",
+          "en": "Garou",
+          "slug": "garou-000208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "2.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000213",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Momkassa",
+      "en": "Momkassa",
+      "slug": "momkassa-000213"
+    },
+    "code": {
+      "id": "BJ-V000213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000208",
+      "level": 3,
+      "name": {
+        "local": "Garou",
+        "en": "Garou",
+        "slug": "garou-000208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000208",
+        "level": 3,
+        "name": {
+          "local": "Garou",
+          "en": "Garou",
+          "slug": "garou-000208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "2.817"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

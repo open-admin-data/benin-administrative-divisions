@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ0401,Bembereke,Bembereke,bembereke-bj0401,BJ0401,5,42,10.243,2.748
+BJ0402,Kalale,Kalale,kalale-bj0402,BJ0402,6,43,10.363,3.306
+BJ0403,N'Dali,N'Dali,ndali-bj0403,BJ0403,5,19,9.861,2.718
+BJ0404,Nikki,Nikki,nikki-bj0404,BJ0404,7,59,9.934,3.204
+BJ0405,Parakou,Parakou,parakou-bj0405,BJ0405,3,0,9.35,2.617
+BJ0406,Perere,Perere,perere-bj0406,BJ0406,6,35,9.596,3.016
+BJ0407,Sinende,Sinende,sinende-bj0407,BJ0407,4,35,10.245,2.36
+BJ0408,Tchaourou,Tchaourou,tchaourou-bj0408,BJ0408,7,36,9.225,2.548

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003943",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kinta",
+    "en": "Kinta",
+    "slug": "kinta-003943"
+  },
+  "code": {
+    "id": "BJ-A003943",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1202",
+    "level": 2,
+    "name": {
+      "local": "Agbangnizoun",
+      "en": "Agbangnizoun",
+      "slug": "agbangnizoun-bj1202"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.1",
+    "lon": "2.017"
+  },
+  "metadata": {},
+  "source": {}
+}

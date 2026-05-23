@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000987",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aido",
+      "en": "Aido",
+      "slug": "aido-000987"
+    },
+    "code": {
+      "id": "BJ-V000987",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000986",
+      "level": 3,
+      "name": {
+        "local": "Djegbadji",
+        "en": "Djegbadji",
+        "slug": "djegbadji-000986"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000986",
+        "level": 3,
+        "name": {
+          "local": "Djegbadji",
+          "en": "Djegbadji",
+          "slug": "djegbadji-000986"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000988",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Degoue",
+      "en": "Degoue",
+      "slug": "degoue-000988"
+    },
+    "code": {
+      "id": "BJ-V000988",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000986",
+      "level": 3,
+      "name": {
+        "local": "Djegbadji",
+        "en": "Djegbadji",
+        "slug": "djegbadji-000986"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000986",
+        "level": 3,
+        "name": {
+          "local": "Djegbadji",
+          "en": "Djegbadji",
+          "slug": "djegbadji-000986"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000989",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djegbadji",
+      "en": "Djegbadji",
+      "slug": "djegbadji-000989"
+    },
+    "code": {
+      "id": "BJ-V000989",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000986",
+      "level": 3,
+      "name": {
+        "local": "Djegbadji",
+        "en": "Djegbadji",
+        "slug": "djegbadji-000986"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000986",
+        "level": 3,
+        "name": {
+          "local": "Djegbadji",
+          "en": "Djegbadji",
+          "slug": "djegbadji-000986"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000990",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djondji",
+      "en": "Djondji",
+      "slug": "djondji-000990"
+    },
+    "code": {
+      "id": "BJ-V000990",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000986",
+      "level": 3,
+      "name": {
+        "local": "Djegbadji",
+        "en": "Djegbadji",
+        "slug": "djegbadji-000986"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000986",
+        "level": 3,
+        "name": {
+          "local": "Djegbadji",
+          "en": "Djegbadji",
+          "slug": "djegbadji-000986"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000991",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouvenanfide",
+      "en": "Kouvenanfide",
+      "slug": "kouvenanfide-000991"
+    },
+    "code": {
+      "id": "BJ-V000991",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000986",
+      "level": 3,
+      "name": {
+        "local": "Djegbadji",
+        "en": "Djegbadji",
+        "slug": "djegbadji-000986"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000986",
+        "level": 3,
+        "name": {
+          "local": "Djegbadji",
+          "en": "Djegbadji",
+          "slug": "djegbadji-000986"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000992",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Meko",
+      "en": "Meko",
+      "slug": "meko-000992"
+    },
+    "code": {
+      "id": "BJ-V000992",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000986",
+      "level": 3,
+      "name": {
+        "local": "Djegbadji",
+        "en": "Djegbadji",
+        "slug": "djegbadji-000986"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000986",
+        "level": 3,
+        "name": {
+          "local": "Djegbadji",
+          "en": "Djegbadji",
+          "slug": "djegbadji-000986"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

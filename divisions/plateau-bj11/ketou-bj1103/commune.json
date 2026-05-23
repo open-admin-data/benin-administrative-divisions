@@ -1,0 +1,48 @@
+{
+  "id": "BJ1103",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Ketou",
+    "en": "Ketou",
+    "slug": "ketou-bj1103"
+  },
+  "code": {
+    "id": "BJ1103",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ11",
+    "level": 1,
+    "name": {
+      "local": "Plateau",
+      "en": "Plateau",
+      "slug": "plateau-bj11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 6,
+    "village": 38
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.433",
+    "lon": "2.606"
+  },
+  "metadata": {},
+  "source": {}
+}

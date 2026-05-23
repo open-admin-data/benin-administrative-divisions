@@ -1,0 +1,48 @@
+{
+  "id": "BJ0101",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Banikoara",
+    "en": "Banikoara",
+    "slug": "banikoara-bj0101"
+  },
+  "code": {
+    "id": "BJ0101",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ01",
+    "level": 1,
+    "name": {
+      "local": "Alibori",
+      "en": "Alibori",
+      "slug": "alibori-bj01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 10,
+    "village": 69
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.3",
+    "lon": "2.433"
+  },
+  "metadata": {},
+  "source": {}
+}

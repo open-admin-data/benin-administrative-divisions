@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001160",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gomey",
+      "en": "Gomey",
+      "slug": "gomey-001160"
+    },
+    "code": {
+      "id": "BJ-V001160",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001159",
+      "level": 3,
+      "name": {
+        "local": "Toffo Ague",
+        "en": "Toffo Ague",
+        "slug": "toffo-ague-001159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001159",
+        "level": 3,
+        "name": {
+          "local": "Toffo Ague",
+          "en": "Toffo Ague",
+          "slug": "toffo-ague-001159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001161",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounnouvie",
+      "en": "Hounnouvie",
+      "slug": "hounnouvie-001161"
+    },
+    "code": {
+      "id": "BJ-V001161",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001159",
+      "level": 3,
+      "name": {
+        "local": "Toffo Ague",
+        "en": "Toffo Ague",
+        "slug": "toffo-ague-001159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001159",
+        "level": 3,
+        "name": {
+          "local": "Toffo Ague",
+          "en": "Toffo Ague",
+          "slug": "toffo-ague-001159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001162",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedji",
+      "en": "Sedji",
+      "slug": "sedji-001162"
+    },
+    "code": {
+      "id": "BJ-V001162",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001159",
+      "level": 3,
+      "name": {
+        "local": "Toffo Ague",
+        "en": "Toffo Ague",
+        "slug": "toffo-ague-001159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001159",
+        "level": 3,
+        "name": {
+          "local": "Toffo Ague",
+          "en": "Toffo Ague",
+          "slug": "toffo-ague-001159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001163",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toffo Gare (gbaflessa)",
+      "en": "Toffo Gare (gbaflessa)",
+      "slug": "toffo-gare-gbaflessa-001163"
+    },
+    "code": {
+      "id": "BJ-V001163",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001159",
+      "level": 3,
+      "name": {
+        "local": "Toffo Ague",
+        "en": "Toffo Ague",
+        "slug": "toffo-ague-001159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001159",
+        "level": 3,
+        "name": {
+          "local": "Toffo Ague",
+          "en": "Toffo Ague",
+          "slug": "toffo-ague-001159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001164",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zeko",
+      "en": "Zeko",
+      "slug": "zeko-001164"
+    },
+    "code": {
+      "id": "BJ-V001164",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001159",
+      "level": 3,
+      "name": {
+        "local": "Toffo Ague",
+        "en": "Toffo Ague",
+        "slug": "toffo-ague-001159"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001159",
+        "level": 3,
+        "name": {
+          "local": "Toffo Ague",
+          "en": "Toffo Ague",
+          "slug": "toffo-ague-001159"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

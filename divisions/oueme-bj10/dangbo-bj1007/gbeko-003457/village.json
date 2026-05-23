@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003458",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbanta",
+      "en": "Agbanta",
+      "slug": "agbanta-003458"
+    },
+    "code": {
+      "id": "BJ-V003458",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003459",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alanwadan",
+      "en": "Alanwadan",
+      "slug": "alanwadan-003459"
+    },
+    "code": {
+      "id": "BJ-V003459",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003460",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danko",
+      "en": "Danko",
+      "slug": "danko-003460"
+    },
+    "code": {
+      "id": "BJ-V003460",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003461",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeko",
+      "en": "Gbeko",
+      "slug": "gbeko-003461"
+    },
+    "code": {
+      "id": "BJ-V003461",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003462",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeko B",
+      "en": "Gbeko B",
+      "slug": "gbeko-b-003462"
+    },
+    "code": {
+      "id": "BJ-V003462",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003463",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeko C",
+      "en": "Gbeko C",
+      "slug": "gbeko-c-003463"
+    },
+    "code": {
+      "id": "BJ-V003463",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003464",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeko D",
+      "en": "Gbeko D",
+      "slug": "gbeko-d-003464"
+    },
+    "code": {
+      "id": "BJ-V003464",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003465",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbessoume",
+      "en": "Gbessoume",
+      "slug": "gbessoume-003465"
+    },
+    "code": {
+      "id": "BJ-V003465",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003466",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seho Djigbe",
+      "en": "Seho Djigbe",
+      "slug": "seho-djigbe-003466"
+    },
+    "code": {
+      "id": "BJ-V003466",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003457",
+      "level": 3,
+      "name": {
+        "local": "Gbeko",
+        "en": "Gbeko",
+        "slug": "gbeko-003457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003457",
+        "level": 3,
+        "name": {
+          "local": "Gbeko",
+          "en": "Gbeko",
+          "slug": "gbeko-003457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

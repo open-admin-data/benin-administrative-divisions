@@ -1,0 +1,48 @@
+{
+  "id": "BJ0401",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bembereke",
+    "en": "Bembereke",
+    "slug": "bembereke-bj0401"
+  },
+  "code": {
+    "id": "BJ0401",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ04",
+    "level": 1,
+    "name": {
+      "local": "Borgou",
+      "en": "Borgou",
+      "slug": "borgou-bj04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 5,
+    "village": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.243",
+    "lon": "2.748"
+  },
+  "metadata": {},
+  "source": {}
+}

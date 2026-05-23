@@ -1,0 +1,48 @@
+{
+  "id": "BJ0606",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Toviklin",
+    "en": "Toviklin",
+    "slug": "toviklin-bj0606"
+  },
+  "code": {
+    "id": "BJ0606",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ06",
+    "level": 1,
+    "name": {
+      "local": "Couffo",
+      "en": "Couffo",
+      "slug": "couffo-bj06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 7,
+    "village": 57
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.9",
+    "lon": "1.815"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001804",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gome",
+      "en": "Gome",
+      "slug": "gome-001804"
+    },
+    "code": {
+      "id": "BJ-V001804",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001803",
+      "level": 3,
+      "name": {
+        "local": "Gome",
+        "en": "Gome",
+        "slug": "gome-001803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001803",
+        "level": 3,
+        "name": {
+          "local": "Gome",
+          "en": "Gome",
+          "slug": "gome-001803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.874",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001805",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Haya",
+      "en": "Haya",
+      "slug": "haya-001805"
+    },
+    "code": {
+      "id": "BJ-V001805",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001803",
+      "level": 3,
+      "name": {
+        "local": "Gome",
+        "en": "Gome",
+        "slug": "gome-001803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001803",
+        "level": 3,
+        "name": {
+          "local": "Gome",
+          "en": "Gome",
+          "slug": "gome-001803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.874",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001806",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tankossi",
+      "en": "Tankossi",
+      "slug": "tankossi-001806"
+    },
+    "code": {
+      "id": "BJ-V001806",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001803",
+      "level": 3,
+      "name": {
+        "local": "Gome",
+        "en": "Gome",
+        "slug": "gome-001803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001803",
+        "level": 3,
+        "name": {
+          "local": "Gome",
+          "en": "Gome",
+          "slug": "gome-001803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.874",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001807",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchatchegou",
+      "en": "Tchatchegou",
+      "slug": "tchatchegou-001807"
+    },
+    "code": {
+      "id": "BJ-V001807",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001803",
+      "level": 3,
+      "name": {
+        "local": "Gome",
+        "en": "Gome",
+        "slug": "gome-001803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001803",
+        "level": 3,
+        "name": {
+          "local": "Gome",
+          "en": "Gome",
+          "slug": "gome-001803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.874",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

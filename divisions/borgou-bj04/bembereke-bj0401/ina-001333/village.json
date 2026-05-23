@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001334",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gando",
+      "en": "Gando",
+      "slug": "gando-001334"
+    },
+    "code": {
+      "id": "BJ-V001334",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001335",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goua",
+      "en": "Goua",
+      "slug": "goua-001335"
+    },
+    "code": {
+      "id": "BJ-V001335",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001336",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guessou Sud",
+      "en": "Guessou Sud",
+      "slug": "guessou-sud-001336"
+    },
+    "code": {
+      "id": "BJ-V001336",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001337",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guessou Sud Peulh",
+      "en": "Guessou Sud Peulh",
+      "slug": "guessou-sud-peulh-001337"
+    },
+    "code": {
+      "id": "BJ-V001337",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001338",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ina I",
+      "en": "Ina I",
+      "slug": "ina-i-001338"
+    },
+    "code": {
+      "id": "BJ-V001338",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001339",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ina Ii",
+      "en": "Ina Ii",
+      "slug": "ina-ii-001339"
+    },
+    "code": {
+      "id": "BJ-V001339",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001340",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ina Iii",
+      "en": "Ina Iii",
+      "slug": "ina-iii-001340"
+    },
+    "code": {
+      "id": "BJ-V001340",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001341",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ina Peulh",
+      "en": "Ina Peulh",
+      "slug": "ina-peulh-001341"
+    },
+    "code": {
+      "id": "BJ-V001341",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001342",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Konou",
+      "en": "Konou",
+      "slug": "konou-001342"
+    },
+    "code": {
+      "id": "BJ-V001342",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001333",
+      "level": 3,
+      "name": {
+        "local": "Ina",
+        "en": "Ina",
+        "slug": "ina-001333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001333",
+        "level": 3,
+        "name": {
+          "local": "Ina",
+          "en": "Ina",
+          "slug": "ina-001333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.964",
+      "lon": "2.726"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

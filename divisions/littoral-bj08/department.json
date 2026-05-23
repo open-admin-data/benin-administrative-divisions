@@ -1,0 +1,31 @@
+{
+  "id": "BJ08",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Littoral",
+    "en": "Littoral",
+    "slug": "littoral-bj08"
+  },
+  "code": {
+    "id": "BJ08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 1,
+    "village": 82,
+    "arrondissement": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.372",
+    "lon": "2.425"
+  },
+  "metadata": {},
+  "source": {}
+}

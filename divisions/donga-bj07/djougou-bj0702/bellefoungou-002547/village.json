@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002548",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bellefoungou",
+      "en": "Bellefoungou",
+      "slug": "bellefoungou-002548"
+    },
+    "code": {
+      "id": "BJ-V002548",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002547",
+      "level": 3,
+      "name": {
+        "local": "Bellefoungou",
+        "en": "Bellefoungou",
+        "slug": "bellefoungou-002547"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002547",
+        "level": 3,
+        "name": {
+          "local": "Bellefoungou",
+          "en": "Bellefoungou",
+          "slug": "bellefoungou-002547"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002549",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpegounou",
+      "en": "Kpegounou",
+      "slug": "kpegounou-002549"
+    },
+    "code": {
+      "id": "BJ-V002549",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002547",
+      "level": 3,
+      "name": {
+        "local": "Bellefoungou",
+        "en": "Bellefoungou",
+        "slug": "bellefoungou-002547"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002547",
+        "level": 3,
+        "name": {
+          "local": "Bellefoungou",
+          "en": "Bellefoungou",
+          "slug": "bellefoungou-002547"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002550",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sosso",
+      "en": "Sosso",
+      "slug": "sosso-002550"
+    },
+    "code": {
+      "id": "BJ-V002550",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002547",
+      "level": 3,
+      "name": {
+        "local": "Bellefoungou",
+        "en": "Bellefoungou",
+        "slug": "bellefoungou-002547"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002547",
+        "level": 3,
+        "name": {
+          "local": "Bellefoungou",
+          "en": "Bellefoungou",
+          "slug": "bellefoungou-002547"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002551",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tolra",
+      "en": "Tolra",
+      "slug": "tolra-002551"
+    },
+    "code": {
+      "id": "BJ-V002551",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002547",
+      "level": 3,
+      "name": {
+        "local": "Bellefoungou",
+        "en": "Bellefoungou",
+        "slug": "bellefoungou-002547"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002547",
+        "level": 3,
+        "name": {
+          "local": "Bellefoungou",
+          "en": "Bellefoungou",
+          "slug": "bellefoungou-002547"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

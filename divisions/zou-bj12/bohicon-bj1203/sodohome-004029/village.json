@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V004030",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Edjegbemegon",
+      "en": "Edjegbemegon",
+      "slug": "edjegbemegon-004030"
+    },
+    "code": {
+      "id": "BJ-V004030",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004029",
+      "level": 3,
+      "name": {
+        "local": "Sodohome",
+        "en": "Sodohome",
+        "slug": "sodohome-004029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004029",
+        "level": 3,
+        "name": {
+          "local": "Sodohome",
+          "en": "Sodohome",
+          "slug": "sodohome-004029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004031",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokozoun",
+      "en": "Lokozoun",
+      "slug": "lokozoun-004031"
+    },
+    "code": {
+      "id": "BJ-V004031",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004029",
+      "level": 3,
+      "name": {
+        "local": "Sodohome",
+        "en": "Sodohome",
+        "slug": "sodohome-004029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004029",
+        "level": 3,
+        "name": {
+          "local": "Sodohome",
+          "en": "Sodohome",
+          "slug": "sodohome-004029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004032",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madje",
+      "en": "Madje",
+      "slug": "madje-004032"
+    },
+    "code": {
+      "id": "BJ-V004032",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004029",
+      "level": 3,
+      "name": {
+        "local": "Sodohome",
+        "en": "Sodohome",
+        "slug": "sodohome-004029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004029",
+        "level": 3,
+        "name": {
+          "local": "Sodohome",
+          "en": "Sodohome",
+          "slug": "sodohome-004029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004033",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sodohome",
+      "en": "Sodohome",
+      "slug": "sodohome-004033"
+    },
+    "code": {
+      "id": "BJ-V004033",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004029",
+      "level": 3,
+      "name": {
+        "local": "Sodohome",
+        "en": "Sodohome",
+        "slug": "sodohome-004029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004029",
+        "level": 3,
+        "name": {
+          "local": "Sodohome",
+          "en": "Sodohome",
+          "slug": "sodohome-004029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004034",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Todo",
+      "en": "Todo",
+      "slug": "todo-004034"
+    },
+    "code": {
+      "id": "BJ-V004034",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004029",
+      "level": 3,
+      "name": {
+        "local": "Sodohome",
+        "en": "Sodohome",
+        "slug": "sodohome-004029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004029",
+        "level": 3,
+        "name": {
+          "local": "Sodohome",
+          "en": "Sodohome",
+          "slug": "sodohome-004029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004035",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vehou",
+      "en": "Vehou",
+      "slug": "vehou-004035"
+    },
+    "code": {
+      "id": "BJ-V004035",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004029",
+      "level": 3,
+      "name": {
+        "local": "Sodohome",
+        "en": "Sodohome",
+        "slug": "sodohome-004029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004029",
+        "level": 3,
+        "name": {
+          "local": "Sodohome",
+          "en": "Sodohome",
+          "slug": "sodohome-004029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004036",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounkpa",
+      "en": "Zounkpa",
+      "slug": "zounkpa-004036"
+    },
+    "code": {
+      "id": "BJ-V004036",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004029",
+      "level": 3,
+      "name": {
+        "local": "Sodohome",
+        "en": "Sodohome",
+        "slug": "sodohome-004029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004029",
+        "level": 3,
+        "name": {
+          "local": "Sodohome",
+          "en": "Sodohome",
+          "slug": "sodohome-004029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

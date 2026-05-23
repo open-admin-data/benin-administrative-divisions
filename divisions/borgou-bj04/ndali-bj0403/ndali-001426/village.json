@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001427",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banhoun",
+      "en": "Banhoun",
+      "slug": "banhoun-001427"
+    },
+    "code": {
+      "id": "BJ-V001427",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001426",
+      "level": 3,
+      "name": {
+        "local": "N'dali",
+        "en": "N'dali",
+        "slug": "ndali-001426"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001426",
+        "level": 3,
+        "name": {
+          "local": "N'dali",
+          "en": "N'dali",
+          "slug": "ndali-001426"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.862",
+      "lon": "2.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001428",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "N'dali Peulh",
+      "en": "N'dali Peulh",
+      "slug": "ndali-peulh-001428"
+    },
+    "code": {
+      "id": "BJ-V001428",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001426",
+      "level": 3,
+      "name": {
+        "local": "N'dali",
+        "en": "N'dali",
+        "slug": "ndali-001426"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001426",
+        "level": 3,
+        "name": {
+          "local": "N'dali",
+          "en": "N'dali",
+          "slug": "ndali-001426"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.862",
+      "lon": "2.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001429",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakarou",
+      "en": "Sakarou",
+      "slug": "sakarou-001429"
+    },
+    "code": {
+      "id": "BJ-V001429",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001426",
+      "level": 3,
+      "name": {
+        "local": "N'dali",
+        "en": "N'dali",
+        "slug": "ndali-001426"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001426",
+        "level": 3,
+        "name": {
+          "local": "N'dali",
+          "en": "N'dali",
+          "slug": "ndali-001426"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.862",
+      "lon": "2.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001430",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Suanin",
+      "en": "Suanin",
+      "slug": "suanin-001430"
+    },
+    "code": {
+      "id": "BJ-V001430",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001426",
+      "level": 3,
+      "name": {
+        "local": "N'dali",
+        "en": "N'dali",
+        "slug": "ndali-001426"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001426",
+        "level": 3,
+        "name": {
+          "local": "N'dali",
+          "en": "N'dali",
+          "slug": "ndali-001426"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.862",
+      "lon": "2.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001431",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wari",
+      "en": "Wari",
+      "slug": "wari-001431"
+    },
+    "code": {
+      "id": "BJ-V001431",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001426",
+      "level": 3,
+      "name": {
+        "local": "N'dali",
+        "en": "N'dali",
+        "slug": "ndali-001426"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001426",
+        "level": 3,
+        "name": {
+          "local": "N'dali",
+          "en": "N'dali",
+          "slug": "ndali-001426"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.862",
+      "lon": "2.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001432",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Woba Karou",
+      "en": "Woba Karou",
+      "slug": "woba-karou-001432"
+    },
+    "code": {
+      "id": "BJ-V001432",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001426",
+      "level": 3,
+      "name": {
+        "local": "N'dali",
+        "en": "N'dali",
+        "slug": "ndali-001426"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001426",
+        "level": 3,
+        "name": {
+          "local": "N'dali",
+          "en": "N'dali",
+          "slug": "ndali-001426"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.862",
+      "lon": "2.719"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

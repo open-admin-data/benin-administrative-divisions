@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002368",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tchito",
+    "en": "Tchito",
+    "slug": "tchito-002368"
+  },
+  "code": {
+    "id": "BJ-A002368",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0605",
+    "level": 2,
+    "name": {
+      "local": "Lalo",
+      "en": "Lalo",
+      "slug": "lalo-bj0605"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0605",
+      "level": 2,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-bj0605"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.917",
+    "lon": "2.033"
+  },
+  "metadata": {},
+  "source": {}
+}

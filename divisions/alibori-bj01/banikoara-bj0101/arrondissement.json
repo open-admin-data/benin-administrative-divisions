@@ -1,0 +1,562 @@
+[
+  {
+    "id": "BJ-A000071",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Banikoara",
+      "en": "Banikoara",
+      "slug": "banikoara-000071"
+    },
+    "code": {
+      "id": "BJ-A000071",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.3",
+      "lon": "2.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000004",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Founougo",
+      "en": "Founougo",
+      "slug": "founougo-000004"
+    },
+    "code": {
+      "id": "BJ-A000004",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000016",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gomparou",
+      "en": "Gomparou",
+      "slug": "gomparou-000016"
+    },
+    "code": {
+      "id": "BJ-A000016",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.329",
+      "lon": "2.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000026",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Goumori",
+      "en": "Goumori",
+      "slug": "goumori-000026"
+    },
+    "code": {
+      "id": "BJ-A000026",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.183",
+      "lon": "2.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000035",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kokey",
+      "en": "Kokey",
+      "slug": "kokey-000035"
+    },
+    "code": {
+      "id": "BJ-A000035",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000040",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kokiborou",
+      "en": "Kokiborou",
+      "slug": "kokiborou-000040"
+    },
+    "code": {
+      "id": "BJ-A000040",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.2",
+      "lon": "2.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000045",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ounet",
+      "en": "Ounet",
+      "slug": "ounet-000045"
+    },
+    "code": {
+      "id": "BJ-A000045",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000051",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Somperekou",
+      "en": "Somperekou",
+      "slug": "somperekou-000051"
+    },
+    "code": {
+      "id": "BJ-A000051",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000059",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Soroko",
+      "en": "Soroko",
+      "slug": "soroko-000059"
+    },
+    "code": {
+      "id": "BJ-A000059",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000064",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Toura",
+      "en": "Toura",
+      "slug": "toura-000064"
+    },
+    "code": {
+      "id": "BJ-A000064",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.244",
+      "lon": "2.383"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

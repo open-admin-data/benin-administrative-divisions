@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003924",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agblome",
+      "en": "Agblome",
+      "slug": "agblome-003924"
+    },
+    "code": {
+      "id": "BJ-V003924",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003923",
+      "level": 3,
+      "name": {
+        "local": "Hounli",
+        "en": "Hounli",
+        "slug": "hounli-003923"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003923",
+        "level": 3,
+        "name": {
+          "local": "Hounli",
+          "en": "Hounli",
+          "slug": "hounli-003923"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.176",
+      "lon": "1.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003925",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agnangnan",
+      "en": "Agnangnan",
+      "slug": "agnangnan-003925"
+    },
+    "code": {
+      "id": "BJ-V003925",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003923",
+      "level": 3,
+      "name": {
+        "local": "Hounli",
+        "en": "Hounli",
+        "slug": "hounli-003923"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003923",
+        "level": 3,
+        "name": {
+          "local": "Hounli",
+          "en": "Hounli",
+          "slug": "hounli-003923"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.176",
+      "lon": "1.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003926",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounli",
+      "en": "Hounli",
+      "slug": "hounli-003926"
+    },
+    "code": {
+      "id": "BJ-V003926",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003923",
+      "level": 3,
+      "name": {
+        "local": "Hounli",
+        "en": "Hounli",
+        "slug": "hounli-003923"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003923",
+        "level": 3,
+        "name": {
+          "local": "Hounli",
+          "en": "Hounli",
+          "slug": "hounli-003923"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.176",
+      "lon": "1.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003927",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zassa",
+      "en": "Zassa",
+      "slug": "zassa-003927"
+    },
+    "code": {
+      "id": "BJ-V003927",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003923",
+      "level": 3,
+      "name": {
+        "local": "Hounli",
+        "en": "Hounli",
+        "slug": "hounli-003923"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003923",
+        "level": 3,
+        "name": {
+          "local": "Hounli",
+          "en": "Hounli",
+          "slug": "hounli-003923"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.176",
+      "lon": "1.986"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

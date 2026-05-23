@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003444",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbonan",
+      "en": "Agbonan",
+      "slug": "agbonan-003444"
+    },
+    "code": {
+      "id": "BJ-V003444",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003443",
+      "level": 3,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-003443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003443",
+        "level": 3,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-003443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003445",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchabita",
+      "en": "Atchabita",
+      "slug": "atchabita-003445"
+    },
+    "code": {
+      "id": "BJ-V003445",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003443",
+      "level": 3,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-003443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003443",
+        "level": 3,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-003443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003446",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayogo",
+      "en": "Ayogo",
+      "slug": "ayogo-003446"
+    },
+    "code": {
+      "id": "BJ-V003446",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003443",
+      "level": 3,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-003443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003443",
+        "level": 3,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-003443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003447",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azongbossa",
+      "en": "Azongbossa",
+      "slug": "azongbossa-003447"
+    },
+    "code": {
+      "id": "BJ-V003447",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003443",
+      "level": 3,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-003443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003443",
+        "level": 3,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-003443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003448",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bonou Centre",
+      "en": "Bonou Centre",
+      "slug": "bonou-centre-003448"
+    },
+    "code": {
+      "id": "BJ-V003448",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003443",
+      "level": 3,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-003443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003443",
+        "level": 3,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-003443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003449",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokosssa",
+      "en": "Lokosssa",
+      "slug": "lokosssa-003449"
+    },
+    "code": {
+      "id": "BJ-V003449",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003443",
+      "level": 3,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-003443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003443",
+        "level": 3,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-003443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003450",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouebossou",
+      "en": "Ouebossou",
+      "slug": "ouebossou-003450"
+    },
+    "code": {
+      "id": "BJ-V003450",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003443",
+      "level": 3,
+      "name": {
+        "local": "Bonou",
+        "en": "Bonou",
+        "slug": "bonou-003443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1006",
+        "level": 2,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-bj1006"
+        }
+      },
+      {
+        "id": "BJ-A003443",
+        "level": 3,
+        "name": {
+          "local": "Bonou",
+          "en": "Bonou",
+          "slug": "bonou-003443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.905",
+      "lon": "2.454"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

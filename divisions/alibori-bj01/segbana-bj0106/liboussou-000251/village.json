@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000252",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbessaka",
+      "en": "Gbessaka",
+      "slug": "gbessaka-000252"
+    },
+    "code": {
+      "id": "BJ-V000252",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000251",
+      "level": 3,
+      "name": {
+        "local": "Liboussou",
+        "en": "Liboussou",
+        "slug": "liboussou-000251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000251",
+        "level": 3,
+        "name": {
+          "local": "Liboussou",
+          "en": "Liboussou",
+          "slug": "liboussou-000251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.917",
+      "lon": "3.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000253",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kambara",
+      "en": "Kambara",
+      "slug": "kambara-000253"
+    },
+    "code": {
+      "id": "BJ-V000253",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000251",
+      "level": 3,
+      "name": {
+        "local": "Liboussou",
+        "en": "Liboussou",
+        "slug": "liboussou-000251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000251",
+        "level": 3,
+        "name": {
+          "local": "Liboussou",
+          "en": "Liboussou",
+          "slug": "liboussou-000251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.917",
+      "lon": "3.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000254",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lete",
+      "en": "Lete",
+      "slug": "lete-000254"
+    },
+    "code": {
+      "id": "BJ-V000254",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000251",
+      "level": 3,
+      "name": {
+        "local": "Liboussou",
+        "en": "Liboussou",
+        "slug": "liboussou-000251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000251",
+        "level": 3,
+        "name": {
+          "local": "Liboussou",
+          "en": "Liboussou",
+          "slug": "liboussou-000251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.917",
+      "lon": "3.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000255",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Liboussou",
+      "en": "Liboussou",
+      "slug": "liboussou-000255"
+    },
+    "code": {
+      "id": "BJ-V000255",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000251",
+      "level": 3,
+      "name": {
+        "local": "Liboussou",
+        "en": "Liboussou",
+        "slug": "liboussou-000251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      },
+      {
+        "id": "BJ-A000251",
+        "level": 3,
+        "name": {
+          "local": "Liboussou",
+          "en": "Liboussou",
+          "slug": "liboussou-000251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.917",
+      "lon": "3.483"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

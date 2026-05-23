@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001221",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjan Centre",
+      "en": "Adjan Centre",
+      "slug": "adjan-centre-001221"
+    },
+    "code": {
+      "id": "BJ-V001221",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001220",
+      "level": 3,
+      "name": {
+        "local": "Adjan",
+        "en": "Adjan",
+        "slug": "adjan-001220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001220",
+        "level": 3,
+        "name": {
+          "local": "Adjan",
+          "en": "Adjan",
+          "slug": "adjan-001220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.708",
+      "lon": "2.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001222",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Anagbo",
+      "en": "Anagbo",
+      "slug": "anagbo-001222"
+    },
+    "code": {
+      "id": "BJ-V001222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001220",
+      "level": 3,
+      "name": {
+        "local": "Adjan",
+        "en": "Adjan",
+        "slug": "adjan-001220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001220",
+        "level": 3,
+        "name": {
+          "local": "Adjan",
+          "en": "Adjan",
+          "slug": "adjan-001220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.708",
+      "lon": "2.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001223",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodji Aga",
+      "en": "Dodji Aga",
+      "slug": "dodji-aga-001223"
+    },
+    "code": {
+      "id": "BJ-V001223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001220",
+      "level": 3,
+      "name": {
+        "local": "Adjan",
+        "en": "Adjan",
+        "slug": "adjan-001220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001220",
+        "level": 3,
+        "name": {
+          "local": "Adjan",
+          "en": "Adjan",
+          "slug": "adjan-001220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.708",
+      "lon": "2.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001224",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeta",
+      "en": "Houeta",
+      "slug": "houeta-001224"
+    },
+    "code": {
+      "id": "BJ-V001224",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001220",
+      "level": 3,
+      "name": {
+        "local": "Adjan",
+        "en": "Adjan",
+        "slug": "adjan-001220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001220",
+        "level": 3,
+        "name": {
+          "local": "Adjan",
+          "en": "Adjan",
+          "slug": "adjan-001220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.708",
+      "lon": "2.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001225",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanta",
+      "en": "Tanta",
+      "slug": "tanta-001225"
+    },
+    "code": {
+      "id": "BJ-V001225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001220",
+      "level": 3,
+      "name": {
+        "local": "Adjan",
+        "en": "Adjan",
+        "slug": "adjan-001220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001220",
+        "level": 3,
+        "name": {
+          "local": "Adjan",
+          "en": "Adjan",
+          "slug": "adjan-001220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.708",
+      "lon": "2.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001226",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zanzoun",
+      "en": "Zanzoun",
+      "slug": "zanzoun-001226"
+    },
+    "code": {
+      "id": "BJ-V001226",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001220",
+      "level": 3,
+      "name": {
+        "local": "Adjan",
+        "en": "Adjan",
+        "slug": "adjan-001220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001220",
+        "level": 3,
+        "name": {
+          "local": "Adjan",
+          "en": "Adjan",
+          "slug": "adjan-001220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.708",
+      "lon": "2.269"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

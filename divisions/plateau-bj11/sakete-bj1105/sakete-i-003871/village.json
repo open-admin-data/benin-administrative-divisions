@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V003873",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Araromi Et Kadjola",
+      "en": "Araromi Et Kadjola",
+      "slug": "araromi-et-kadjola-003873"
+    },
+    "code": {
+      "id": "BJ-V003873",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003874",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dagbao",
+      "en": "Dagbao",
+      "slug": "dagbao-003874"
+    },
+    "code": {
+      "id": "BJ-V003874",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003875",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Degoun",
+      "en": "Degoun",
+      "slug": "degoun-003875"
+    },
+    "code": {
+      "id": "BJ-V003875",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003876",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djoko",
+      "en": "Djoko",
+      "slug": "djoko-003876"
+    },
+    "code": {
+      "id": "BJ-V003876",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003877",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbokoudai",
+      "en": "Gbokoudai",
+      "slug": "gbokoudai-003877"
+    },
+    "code": {
+      "id": "BJ-V003877",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003878",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Eye",
+      "en": "Igbo Eye",
+      "slug": "igbo-eye-003878"
+    },
+    "code": {
+      "id": "BJ-V003878",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003872",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kossi",
+      "en": "Kossi",
+      "slug": "kossi-003872"
+    },
+    "code": {
+      "id": "BJ-V003872",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003879",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Miroko",
+      "en": "Miroko",
+      "slug": "miroko-003879"
+    },
+    "code": {
+      "id": "BJ-V003879",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003880",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Moro",
+      "en": "Moro",
+      "slug": "moro-003880"
+    },
+    "code": {
+      "id": "BJ-V003880",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003881",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Odanyogoun",
+      "en": "Odanyogoun",
+      "slug": "odanyogoun-003881"
+    },
+    "code": {
+      "id": "BJ-V003881",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003882",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Odella",
+      "en": "Odella",
+      "slug": "odella-003882"
+    },
+    "code": {
+      "id": "BJ-V003882",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003883",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sodji",
+      "en": "Sodji",
+      "slug": "sodji-003883"
+    },
+    "code": {
+      "id": "BJ-V003883",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003871",
+      "level": 3,
+      "name": {
+        "local": "Sakete I",
+        "en": "Sakete I",
+        "slug": "sakete-i-003871"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003871",
+        "level": 3,
+        "name": {
+          "local": "Sakete I",
+          "en": "Sakete I",
+          "slug": "sakete-i-003871"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

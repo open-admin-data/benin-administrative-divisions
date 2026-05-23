@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000734",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cococodji",
+      "en": "Cococodji",
+      "slug": "cococodji-000734"
+    },
+    "code": {
+      "id": "BJ-V000734",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000735",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cocotomey",
+      "en": "Cocotomey",
+      "slug": "cocotomey-000735"
+    },
+    "code": {
+      "id": "BJ-V000735",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000736",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekoungbe",
+      "en": "Dekoungbe",
+      "slug": "dekoungbe-000736"
+    },
+    "code": {
+      "id": "BJ-V000736",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000737",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Godomey Gare (godomey N'gbeho)",
+      "en": "Godomey Gare (godomey N'gbeho)",
+      "slug": "godomey-gare-godomey-ngbeho-000737"
+    },
+    "code": {
+      "id": "BJ-V000737",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000741",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Godomey Togoudo",
+      "en": "Godomey Togoudo",
+      "slug": "godomey-togoudo-000741"
+    },
+    "code": {
+      "id": "BJ-V000741",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000738",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houalacomey",
+      "en": "Houalacomey",
+      "slug": "houalacomey-000738"
+    },
+    "code": {
+      "id": "BJ-V000738",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000739",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Salamey",
+      "en": "Salamey",
+      "slug": "salamey-000739"
+    },
+    "code": {
+      "id": "BJ-V000739",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000740",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togbin",
+      "en": "Togbin",
+      "slug": "togbin-000740"
+    },
+    "code": {
+      "id": "BJ-V000740",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000742",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ylomahouto",
+      "en": "Ylomahouto",
+      "slug": "ylomahouto-000742"
+    },
+    "code": {
+      "id": "BJ-V000742",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000733",
+      "level": 3,
+      "name": {
+        "local": "Godomey",
+        "en": "Godomey",
+        "slug": "godomey-000733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000733",
+        "level": 3,
+        "name": {
+          "local": "Godomey",
+          "en": "Godomey",
+          "slug": "godomey-000733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002010",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diho I",
+      "en": "Diho I",
+      "slug": "diho-i-002010"
+    },
+    "code": {
+      "id": "BJ-V002010",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002009",
+      "level": 3,
+      "name": {
+        "local": "Sakin",
+        "en": "Sakin",
+        "slug": "sakin-002009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002009",
+        "level": 3,
+        "name": {
+          "local": "Sakin",
+          "en": "Sakin",
+          "slug": "sakin-002009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002011",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diho Ii",
+      "en": "Diho Ii",
+      "slug": "diho-ii-002011"
+    },
+    "code": {
+      "id": "BJ-V002011",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002009",
+      "level": 3,
+      "name": {
+        "local": "Sakin",
+        "en": "Sakin",
+        "slug": "sakin-002009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002009",
+        "level": 3,
+        "name": {
+          "local": "Sakin",
+          "en": "Sakin",
+          "slug": "sakin-002009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002012",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouoghi Centre",
+      "en": "Ouoghi Centre",
+      "slug": "ouoghi-centre-002012"
+    },
+    "code": {
+      "id": "BJ-V002012",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002009",
+      "level": 3,
+      "name": {
+        "local": "Sakin",
+        "en": "Sakin",
+        "slug": "sakin-002009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002009",
+        "level": 3,
+        "name": {
+          "local": "Sakin",
+          "en": "Sakin",
+          "slug": "sakin-002009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002013",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouoghi Gare",
+      "en": "Ouoghi Gare",
+      "slug": "ouoghi-gare-002013"
+    },
+    "code": {
+      "id": "BJ-V002013",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002009",
+      "level": 3,
+      "name": {
+        "local": "Sakin",
+        "en": "Sakin",
+        "slug": "sakin-002009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002009",
+        "level": 3,
+        "name": {
+          "local": "Sakin",
+          "en": "Sakin",
+          "slug": "sakin-002009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

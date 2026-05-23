@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001095",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahomey Gbekpa",
+      "en": "Ahomey Gbekpa",
+      "slug": "ahomey-gbekpa-001095"
+    },
+    "code": {
+      "id": "BJ-V001095",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001094",
+      "level": 3,
+      "name": {
+        "local": "So Ava",
+        "en": "So Ava",
+        "slug": "so-ava-001094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001094",
+        "level": 3,
+        "name": {
+          "local": "So Ava",
+          "en": "So Ava",
+          "slug": "so-ava-001094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.497",
+      "lon": "2.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001096",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahomey Glon",
+      "en": "Ahomey Glon",
+      "slug": "ahomey-glon-001096"
+    },
+    "code": {
+      "id": "BJ-V001096",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001094",
+      "level": 3,
+      "name": {
+        "local": "So Ava",
+        "en": "So Ava",
+        "slug": "so-ava-001094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001094",
+        "level": 3,
+        "name": {
+          "local": "So Ava",
+          "en": "So Ava",
+          "slug": "so-ava-001094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.497",
+      "lon": "2.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001097",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogodo",
+      "en": "Dogodo",
+      "slug": "dogodo-001097"
+    },
+    "code": {
+      "id": "BJ-V001097",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001094",
+      "level": 3,
+      "name": {
+        "local": "So Ava",
+        "en": "So Ava",
+        "slug": "so-ava-001094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001094",
+        "level": 3,
+        "name": {
+          "local": "So Ava",
+          "en": "So Ava",
+          "slug": "so-ava-001094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.497",
+      "lon": "2.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001098",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sindomey",
+      "en": "Sindomey",
+      "slug": "sindomey-001098"
+    },
+    "code": {
+      "id": "BJ-V001098",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001094",
+      "level": 3,
+      "name": {
+        "local": "So Ava",
+        "en": "So Ava",
+        "slug": "so-ava-001094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001094",
+        "level": 3,
+        "name": {
+          "local": "So Ava",
+          "en": "So Ava",
+          "slug": "so-ava-001094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.497",
+      "lon": "2.401"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

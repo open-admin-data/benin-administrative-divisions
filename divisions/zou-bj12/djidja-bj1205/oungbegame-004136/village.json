@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V004137",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame",
+      "en": "Adame",
+      "slug": "adame-004137"
+    },
+    "code": {
+      "id": "BJ-V004137",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004138",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahito",
+      "en": "Ahito",
+      "slug": "ahito-004138"
+    },
+    "code": {
+      "id": "BJ-V004138",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004139",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aihouidji",
+      "en": "Aihouidji",
+      "slug": "aihouidji-004139"
+    },
+    "code": {
+      "id": "BJ-V004139",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004140",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kingbe",
+      "en": "Kingbe",
+      "slug": "kingbe-004140"
+    },
+    "code": {
+      "id": "BJ-V004140",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004141",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lotcho Ahuame",
+      "en": "Lotcho Ahuame",
+      "slug": "lotcho-ahuame-004141"
+    },
+    "code": {
+      "id": "BJ-V004141",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004142",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lotcho Daho",
+      "en": "Lotcho Daho",
+      "slug": "lotcho-daho-004142"
+    },
+    "code": {
+      "id": "BJ-V004142",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004143",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sozoun",
+      "en": "Sozoun",
+      "slug": "sozoun-004143"
+    },
+    "code": {
+      "id": "BJ-V004143",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004144",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tannouho",
+      "en": "Tannouho",
+      "slug": "tannouho-004144"
+    },
+    "code": {
+      "id": "BJ-V004144",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004136",
+      "level": 3,
+      "name": {
+        "local": "Oungbegame",
+        "en": "Oungbegame",
+        "slug": "oungbegame-004136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004136",
+        "level": 3,
+        "name": {
+          "local": "Oungbegame",
+          "en": "Oungbegame",
+          "slug": "oungbegame-004136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

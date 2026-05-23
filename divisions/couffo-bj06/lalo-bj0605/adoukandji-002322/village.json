@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002323",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adoukandji",
+      "en": "Adoukandji",
+      "slug": "adoukandji-002323"
+    },
+    "code": {
+      "id": "BJ-V002323",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002322",
+      "level": 3,
+      "name": {
+        "local": "Adoukandji",
+        "en": "Adoukandji",
+        "slug": "adoukandji-002322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002322",
+        "level": 3,
+        "name": {
+          "local": "Adoukandji",
+          "en": "Adoukandji",
+          "slug": "adoukandji-002322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002324",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouada",
+      "en": "Ahouada",
+      "slug": "ahouada-002324"
+    },
+    "code": {
+      "id": "BJ-V002324",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002322",
+      "level": 3,
+      "name": {
+        "local": "Adoukandji",
+        "en": "Adoukandji",
+        "slug": "adoukandji-002322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002322",
+        "level": 3,
+        "name": {
+          "local": "Adoukandji",
+          "en": "Adoukandji",
+          "slug": "adoukandji-002322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002325",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kingnenouhoue",
+      "en": "Kingnenouhoue",
+      "slug": "kingnenouhoue-002325"
+    },
+    "code": {
+      "id": "BJ-V002325",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002322",
+      "level": 3,
+      "name": {
+        "local": "Adoukandji",
+        "en": "Adoukandji",
+        "slug": "adoukandji-002322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002322",
+        "level": 3,
+        "name": {
+          "local": "Adoukandji",
+          "en": "Adoukandji",
+          "slug": "adoukandji-002322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002326",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lome",
+      "en": "Lome",
+      "slug": "lome-002326"
+    },
+    "code": {
+      "id": "BJ-V002326",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002322",
+      "level": 3,
+      "name": {
+        "local": "Adoukandji",
+        "en": "Adoukandji",
+        "slug": "adoukandji-002322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002322",
+        "level": 3,
+        "name": {
+          "local": "Adoukandji",
+          "en": "Adoukandji",
+          "slug": "adoukandji-002322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002327",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sewahoue",
+      "en": "Sewahoue",
+      "slug": "sewahoue-002327"
+    },
+    "code": {
+      "id": "BJ-V002327",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002322",
+      "level": 3,
+      "name": {
+        "local": "Adoukandji",
+        "en": "Adoukandji",
+        "slug": "adoukandji-002322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002322",
+        "level": 3,
+        "name": {
+          "local": "Adoukandji",
+          "en": "Adoukandji",
+          "slug": "adoukandji-002322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002328",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yamontou",
+      "en": "Yamontou",
+      "slug": "yamontou-002328"
+    },
+    "code": {
+      "id": "BJ-V002328",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002322",
+      "level": 3,
+      "name": {
+        "local": "Adoukandji",
+        "en": "Adoukandji",
+        "slug": "adoukandji-002322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002322",
+        "level": 3,
+        "name": {
+          "local": "Adoukandji",
+          "en": "Adoukandji",
+          "slug": "adoukandji-002322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V003303",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aniviekome",
+      "en": "Aniviekome",
+      "slug": "aniviekome-003303"
+    },
+    "code": {
+      "id": "BJ-V003303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003304",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djigbekome",
+      "en": "Djigbekome",
+      "slug": "djigbekome-003304"
+    },
+    "code": {
+      "id": "BJ-V003304",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003305",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Donoukpa",
+      "en": "Donoukpa",
+      "slug": "donoukpa-003305"
+    },
+    "code": {
+      "id": "BJ-V003305",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003306",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houndekome",
+      "en": "Houndekome",
+      "slug": "houndekome-003306"
+    },
+    "code": {
+      "id": "BJ-V003306",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003307",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kindji",
+      "en": "Kindji",
+      "slug": "kindji-003307"
+    },
+    "code": {
+      "id": "BJ-V003307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003308",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kintokome",
+      "en": "Kintokome",
+      "slug": "kintokome-003308"
+    },
+    "code": {
+      "id": "BJ-V003308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003309",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sohekome",
+      "en": "Sohekome",
+      "slug": "sohekome-003309"
+    },
+    "code": {
+      "id": "BJ-V003309",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003310",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Trankome",
+      "en": "Trankome",
+      "slug": "trankome-003310"
+    },
+    "code": {
+      "id": "BJ-V003310",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003302",
+      "level": 3,
+      "name": {
+        "local": "Zoungame",
+        "en": "Zoungame",
+        "slug": "zoungame-003302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1003",
+        "level": 2,
+        "name": {
+          "local": "Aguegues",
+          "en": "Aguegues",
+          "slug": "aguegues-bj1003"
+        }
+      },
+      {
+        "id": "BJ-A003302",
+        "level": 3,
+        "name": {
+          "local": "Zoungame",
+          "en": "Zoungame",
+          "slug": "zoungame-003302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.451",
+      "lon": "2.544"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

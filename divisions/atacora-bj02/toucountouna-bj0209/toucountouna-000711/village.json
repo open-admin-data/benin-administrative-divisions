@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V000712",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boribansifa",
+      "en": "Boribansifa",
+      "slug": "boribansifa-000712"
+    },
+    "code": {
+      "id": "BJ-V000712",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000713",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokokou",
+      "en": "Kokokou",
+      "slug": "kokokou-000713"
+    },
+    "code": {
+      "id": "BJ-V000713",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000714",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Moussitingou",
+      "en": "Moussitingou",
+      "slug": "moussitingou-000714"
+    },
+    "code": {
+      "id": "BJ-V000714",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000715",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tampatou",
+      "en": "Tampatou",
+      "slug": "tampatou-000715"
+    },
+    "code": {
+      "id": "BJ-V000715",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000716",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchakalakou",
+      "en": "Tchakalakou",
+      "slug": "tchakalakou-000716"
+    },
+    "code": {
+      "id": "BJ-V000716",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000717",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tectibayaou",
+      "en": "Tectibayaou",
+      "slug": "tectibayaou-000717"
+    },
+    "code": {
+      "id": "BJ-V000717",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000718",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toucountouna I",
+      "en": "Toucountouna I",
+      "slug": "toucountouna-i-000718"
+    },
+    "code": {
+      "id": "BJ-V000718",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000719",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toucountouna Ii",
+      "en": "Toucountouna Ii",
+      "slug": "toucountouna-ii-000719"
+    },
+    "code": {
+      "id": "BJ-V000719",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000711",
+      "level": 3,
+      "name": {
+        "local": "Toucountouna",
+        "en": "Toucountouna",
+        "slug": "toucountouna-000711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0209",
+        "level": 2,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-bj0209"
+        }
+      },
+      {
+        "id": "BJ-A000711",
+        "level": 3,
+        "name": {
+          "local": "Toucountouna",
+          "en": "Toucountouna",
+          "slug": "toucountouna-000711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

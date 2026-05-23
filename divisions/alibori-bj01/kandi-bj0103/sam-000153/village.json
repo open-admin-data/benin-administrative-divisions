@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000154",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boderou",
+      "en": "Boderou",
+      "slug": "boderou-000154"
+    },
+    "code": {
+      "id": "BJ-V000154",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000153",
+      "level": 3,
+      "name": {
+        "local": "Sam",
+        "en": "Sam",
+        "slug": "sam-000153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000153",
+        "level": 3,
+        "name": {
+          "local": "Sam",
+          "en": "Sam",
+          "slug": "sam-000153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.033",
+      "lon": "2.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000155",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbindarou",
+      "en": "Gbindarou",
+      "slug": "gbindarou-000155"
+    },
+    "code": {
+      "id": "BJ-V000155",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000153",
+      "level": 3,
+      "name": {
+        "local": "Sam",
+        "en": "Sam",
+        "slug": "sam-000153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000153",
+        "level": 3,
+        "name": {
+          "local": "Sam",
+          "en": "Sam",
+          "slug": "sam-000153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.033",
+      "lon": "2.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000156",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakatoussa",
+      "en": "Sakatoussa",
+      "slug": "sakatoussa-000156"
+    },
+    "code": {
+      "id": "BJ-V000156",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000153",
+      "level": 3,
+      "name": {
+        "local": "Sam",
+        "en": "Sam",
+        "slug": "sam-000153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000153",
+        "level": 3,
+        "name": {
+          "local": "Sam",
+          "en": "Sam",
+          "slug": "sam-000153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.033",
+      "lon": "2.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000157",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sam",
+      "en": "Sam",
+      "slug": "sam-000157"
+    },
+    "code": {
+      "id": "BJ-V000157",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000153",
+      "level": 3,
+      "name": {
+        "local": "Sam",
+        "en": "Sam",
+        "slug": "sam-000153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000153",
+        "level": 3,
+        "name": {
+          "local": "Sam",
+          "en": "Sam",
+          "slug": "sam-000153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.033",
+      "lon": "2.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000158",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tankongou",
+      "en": "Tankongou",
+      "slug": "tankongou-000158"
+    },
+    "code": {
+      "id": "BJ-V000158",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000153",
+      "level": 3,
+      "name": {
+        "local": "Sam",
+        "en": "Sam",
+        "slug": "sam-000153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000153",
+        "level": 3,
+        "name": {
+          "local": "Sam",
+          "en": "Sam",
+          "slug": "sam-000153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.033",
+      "lon": "2.733"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

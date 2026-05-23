@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000685",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouniessou",
+      "en": "Bouniessou",
+      "slug": "bouniessou-000685"
+    },
+    "code": {
+      "id": "BJ-V000685",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000686",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djidjire Beri",
+      "en": "Djidjire Beri",
+      "slug": "djidjire-beri-000686"
+    },
+    "code": {
+      "id": "BJ-V000686",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000687",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goro Bani",
+      "en": "Goro Bani",
+      "slug": "goro-bani-000687"
+    },
+    "code": {
+      "id": "BJ-V000687",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000688",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mamoussa",
+      "en": "Mamoussa",
+      "slug": "mamoussa-000688"
+    },
+    "code": {
+      "id": "BJ-V000688",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000689",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nanebou",
+      "en": "Nanebou",
+      "slug": "nanebou-000689"
+    },
+    "code": {
+      "id": "BJ-V000689",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000690",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Porka",
+      "en": "Porka",
+      "slug": "porka-000690"
+    },
+    "code": {
+      "id": "BJ-V000690",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000691",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchoutchoubou",
+      "en": "Tchoutchoubou",
+      "slug": "tchoutchoubou-000691"
+    },
+    "code": {
+      "id": "BJ-V000691",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000692",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tiele",
+      "en": "Tiele",
+      "slug": "tiele-000692"
+    },
+    "code": {
+      "id": "BJ-V000692",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000693",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yarka",
+      "en": "Yarka",
+      "slug": "yarka-000693"
+    },
+    "code": {
+      "id": "BJ-V000693",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000684",
+      "level": 3,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-000684"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000684",
+        "level": 3,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-000684"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.63",
+      "lon": "1.271"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

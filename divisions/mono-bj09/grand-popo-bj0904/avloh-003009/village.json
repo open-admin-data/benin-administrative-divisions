@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003010",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allongo",
+      "en": "Allongo",
+      "slug": "allongo-003010"
+    },
+    "code": {
+      "id": "BJ-V003010",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003009",
+      "level": 3,
+      "name": {
+        "local": "Avloh",
+        "en": "Avloh",
+        "slug": "avloh-003009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003009",
+        "level": 3,
+        "name": {
+          "local": "Avloh",
+          "en": "Avloh",
+          "slug": "avloh-003009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.295",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003011",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avloh Centre",
+      "en": "Avloh Centre",
+      "slug": "avloh-centre-003011"
+    },
+    "code": {
+      "id": "BJ-V003011",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003009",
+      "level": 3,
+      "name": {
+        "local": "Avloh",
+        "en": "Avloh",
+        "slug": "avloh-003009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003009",
+        "level": 3,
+        "name": {
+          "local": "Avloh",
+          "en": "Avloh",
+          "slug": "avloh-003009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.295",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003012",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avloh Plage",
+      "en": "Avloh Plage",
+      "slug": "avloh-plage-003012"
+    },
+    "code": {
+      "id": "BJ-V003012",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003009",
+      "level": 3,
+      "name": {
+        "local": "Avloh",
+        "en": "Avloh",
+        "slug": "avloh-003009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003009",
+        "level": 3,
+        "name": {
+          "local": "Avloh",
+          "en": "Avloh",
+          "slug": "avloh-003009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.295",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003013",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hakoue",
+      "en": "Hakoue",
+      "slug": "hakoue-003013"
+    },
+    "code": {
+      "id": "BJ-V003013",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003009",
+      "level": 3,
+      "name": {
+        "local": "Avloh",
+        "en": "Avloh",
+        "slug": "avloh-003009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003009",
+        "level": 3,
+        "name": {
+          "local": "Avloh",
+          "en": "Avloh",
+          "slug": "avloh-003009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.295",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003014",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koueta",
+      "en": "Koueta",
+      "slug": "koueta-003014"
+    },
+    "code": {
+      "id": "BJ-V003014",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003009",
+      "level": 3,
+      "name": {
+        "local": "Avloh",
+        "en": "Avloh",
+        "slug": "avloh-003009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003009",
+        "level": 3,
+        "name": {
+          "local": "Avloh",
+          "en": "Avloh",
+          "slug": "avloh-003009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.295",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003015",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpeko",
+      "en": "Kpeko",
+      "slug": "kpeko-003015"
+    },
+    "code": {
+      "id": "BJ-V003015",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003009",
+      "level": 3,
+      "name": {
+        "local": "Avloh",
+        "en": "Avloh",
+        "slug": "avloh-003009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003009",
+        "level": 3,
+        "name": {
+          "local": "Avloh",
+          "en": "Avloh",
+          "slug": "avloh-003009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.295",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

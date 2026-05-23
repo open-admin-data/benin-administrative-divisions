@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000584",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutie Chatido",
+      "en": "Koutie Chatido",
+      "slug": "koutie-chatido-000584"
+    },
+    "code": {
+      "id": "BJ-V000584",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000583",
+      "level": 3,
+      "name": {
+        "local": "Tchoumi Tchoumi",
+        "en": "Tchoumi Tchoumi",
+        "slug": "tchoumi-tchoumi-000583"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000583",
+        "level": 3,
+        "name": {
+          "local": "Tchoumi Tchoumi",
+          "en": "Tchoumi Tchoumi",
+          "slug": "tchoumi-tchoumi-000583"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000585",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Moupemou",
+      "en": "Moupemou",
+      "slug": "moupemou-000585"
+    },
+    "code": {
+      "id": "BJ-V000585",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000583",
+      "level": 3,
+      "name": {
+        "local": "Tchoumi Tchoumi",
+        "en": "Tchoumi Tchoumi",
+        "slug": "tchoumi-tchoumi-000583"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000583",
+        "level": 3,
+        "name": {
+          "local": "Tchoumi Tchoumi",
+          "en": "Tchoumi Tchoumi",
+          "slug": "tchoumi-tchoumi-000583"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000586",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takonta",
+      "en": "Takonta",
+      "slug": "takonta-000586"
+    },
+    "code": {
+      "id": "BJ-V000586",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000583",
+      "level": 3,
+      "name": {
+        "local": "Tchoumi Tchoumi",
+        "en": "Tchoumi Tchoumi",
+        "slug": "tchoumi-tchoumi-000583"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000583",
+        "level": 3,
+        "name": {
+          "local": "Tchoumi Tchoumi",
+          "en": "Tchoumi Tchoumi",
+          "slug": "tchoumi-tchoumi-000583"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000587",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchoumi Tchoumi",
+      "en": "Tchoumi Tchoumi",
+      "slug": "tchoumi-tchoumi-000587"
+    },
+    "code": {
+      "id": "BJ-V000587",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000583",
+      "level": 3,
+      "name": {
+        "local": "Tchoumi Tchoumi",
+        "en": "Tchoumi Tchoumi",
+        "slug": "tchoumi-tchoumi-000583"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000583",
+        "level": 3,
+        "name": {
+          "local": "Tchoumi Tchoumi",
+          "en": "Tchoumi Tchoumi",
+          "slug": "tchoumi-tchoumi-000583"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000588",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wimmou",
+      "en": "Wimmou",
+      "slug": "wimmou-000588"
+    },
+    "code": {
+      "id": "BJ-V000588",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000583",
+      "level": 3,
+      "name": {
+        "local": "Tchoumi Tchoumi",
+        "en": "Tchoumi Tchoumi",
+        "slug": "tchoumi-tchoumi-000583"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000583",
+        "level": 3,
+        "name": {
+          "local": "Tchoumi Tchoumi",
+          "en": "Tchoumi Tchoumi",
+          "slug": "tchoumi-tchoumi-000583"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

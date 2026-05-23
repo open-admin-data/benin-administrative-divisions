@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000665",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Taiakou",
+    "en": "Taiakou",
+    "slug": "taiakou-000665"
+  },
+  "code": {
+    "id": "BJ-A000665",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0208",
+    "level": 2,
+    "name": {
+      "local": "Tanguieta",
+      "en": "Tanguieta",
+      "slug": "tanguieta-bj0208"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0208",
+      "level": 2,
+      "name": {
+        "local": "Tanguieta",
+        "en": "Tanguieta",
+        "slug": "tanguieta-bj0208"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.546",
+    "lon": "1.213"
+  },
+  "metadata": {},
+  "source": {}
+}

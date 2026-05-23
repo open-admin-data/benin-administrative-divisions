@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003669",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Oko Akare",
+    "en": "Oko Akare",
+    "slug": "oko-akare-003669"
+  },
+  "code": {
+    "id": "BJ-A003669",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1101",
+    "level": 2,
+    "name": {
+      "local": "Adja-Ouere",
+      "en": "Adja-Ouere",
+      "slug": "adja-ouere-bj1101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.935",
+    "lon": "2.662"
+  },
+  "metadata": {},
+  "source": {}
+}

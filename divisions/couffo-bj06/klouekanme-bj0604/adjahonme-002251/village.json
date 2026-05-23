@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V002252",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjahonme Centre",
+      "en": "Adjahonme Centre",
+      "slug": "adjahonme-centre-002252"
+    },
+    "code": {
+      "id": "BJ-V002252",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002253",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dayehoue",
+      "en": "Dayehoue",
+      "slug": "dayehoue-002253"
+    },
+    "code": {
+      "id": "BJ-V002253",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002254",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Edahoue",
+      "en": "Edahoue",
+      "slug": "edahoue-002254"
+    },
+    "code": {
+      "id": "BJ-V002254",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002255",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Godohou",
+      "en": "Godohou",
+      "slug": "godohou-002255"
+    },
+    "code": {
+      "id": "BJ-V002255",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002256",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hohluime",
+      "en": "Hohluime",
+      "slug": "hohluime-002256"
+    },
+    "code": {
+      "id": "BJ-V002256",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002259",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hossouhoue",
+      "en": "Hossouhoue",
+      "slug": "hossouhoue-002259"
+    },
+    "code": {
+      "id": "BJ-V002259",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002258",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpevidji",
+      "en": "Kpevidji",
+      "slug": "kpevidji-002258"
+    },
+    "code": {
+      "id": "BJ-V002258",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002257",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Olouhoue",
+      "en": "Olouhoue",
+      "slug": "olouhoue-002257"
+    },
+    "code": {
+      "id": "BJ-V002257",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002260",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchokpohoue",
+      "en": "Tchokpohoue",
+      "slug": "tchokpohoue-002260"
+    },
+    "code": {
+      "id": "BJ-V002260",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002261",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toime Mitohoue",
+      "en": "Toime Mitohoue",
+      "slug": "toime-mitohoue-002261"
+    },
+    "code": {
+      "id": "BJ-V002261",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002251",
+      "level": 3,
+      "name": {
+        "local": "Adjahonme",
+        "en": "Adjahonme",
+        "slug": "adjahonme-002251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002251",
+        "level": 3,
+        "name": {
+          "local": "Adjahonme",
+          "en": "Adjahonme",
+          "slug": "adjahonme-002251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

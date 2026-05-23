@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004203",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame",
+      "en": "Adame",
+      "slug": "adame-004203"
+    },
+    "code": {
+      "id": "BJ-V004203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004202",
+      "level": 3,
+      "name": {
+        "local": "Sagon",
+        "en": "Sagon",
+        "slug": "sagon-004202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004202",
+        "level": 3,
+        "name": {
+          "local": "Sagon",
+          "en": "Sagon",
+          "slug": "sagon-004202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.167",
+      "lon": "2.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004205",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahize",
+      "en": "Ahize",
+      "slug": "ahize-004205"
+    },
+    "code": {
+      "id": "BJ-V004205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004202",
+      "level": 3,
+      "name": {
+        "local": "Sagon",
+        "en": "Sagon",
+        "slug": "sagon-004202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004202",
+        "level": 3,
+        "name": {
+          "local": "Sagon",
+          "en": "Sagon",
+          "slug": "sagon-004202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.167",
+      "lon": "2.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004204",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahogo",
+      "en": "Ahogo",
+      "slug": "ahogo-004204"
+    },
+    "code": {
+      "id": "BJ-V004204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004202",
+      "level": 3,
+      "name": {
+        "local": "Sagon",
+        "en": "Sagon",
+        "slug": "sagon-004202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004202",
+        "level": 3,
+        "name": {
+          "local": "Sagon",
+          "en": "Sagon",
+          "slug": "sagon-004202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.167",
+      "lon": "2.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004206",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dolivi",
+      "en": "Dolivi",
+      "slug": "dolivi-004206"
+    },
+    "code": {
+      "id": "BJ-V004206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004202",
+      "level": 3,
+      "name": {
+        "local": "Sagon",
+        "en": "Sagon",
+        "slug": "sagon-004202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004202",
+        "level": 3,
+        "name": {
+          "local": "Sagon",
+          "en": "Sagon",
+          "slug": "sagon-004202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.167",
+      "lon": "2.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004207",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedja",
+      "en": "Houedja",
+      "slug": "houedja-004207"
+    },
+    "code": {
+      "id": "BJ-V004207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004202",
+      "level": 3,
+      "name": {
+        "local": "Sagon",
+        "en": "Sagon",
+        "slug": "sagon-004202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004202",
+        "level": 3,
+        "name": {
+          "local": "Sagon",
+          "en": "Sagon",
+          "slug": "sagon-004202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.167",
+      "lon": "2.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004208",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tevedji",
+      "en": "Tevedji",
+      "slug": "tevedji-004208"
+    },
+    "code": {
+      "id": "BJ-V004208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004202",
+      "level": 3,
+      "name": {
+        "local": "Sagon",
+        "en": "Sagon",
+        "slug": "sagon-004202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004202",
+        "level": 3,
+        "name": {
+          "local": "Sagon",
+          "en": "Sagon",
+          "slug": "sagon-004202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.167",
+      "lon": "2.4"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

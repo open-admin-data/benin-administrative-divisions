@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ0101,Banikoara,Banikoara,banikoara-bj0101,BJ0101,10,69,11.3,2.433
+BJ0102,Gogounou,Gogounou,gogounou-bj0102,BJ0102,6,34,10.85,2.712
+BJ0103,Kandi,Kandi,kandi-bj0103,BJ0103,10,48,11.279,3.04
+BJ0104,Karimama,Karimama,karimama-bj0104,BJ0104,5,18,12.065,3.191
+BJ0105,Malanville,Malanville,malanville-bj0105,BJ0105,5,31,11.861,3.386
+BJ0106,Segbana,Segbana,segbana-bj0106,BJ0106,5,29,10.969,3.504

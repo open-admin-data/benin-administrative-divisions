@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002375",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bayekpa",
+      "en": "Bayekpa",
+      "slug": "bayekpa-002375"
+    },
+    "code": {
+      "id": "BJ-V002375",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002374",
+      "level": 3,
+      "name": {
+        "local": "Tohou",
+        "en": "Tohou",
+        "slug": "tohou-002374"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002374",
+        "level": 3,
+        "name": {
+          "local": "Tohou",
+          "en": "Tohou",
+          "slug": "tohou-002374"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002376",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goveta",
+      "en": "Goveta",
+      "slug": "goveta-002376"
+    },
+    "code": {
+      "id": "BJ-V002376",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002374",
+      "level": 3,
+      "name": {
+        "local": "Tohou",
+        "en": "Tohou",
+        "slug": "tohou-002374"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002374",
+        "level": 3,
+        "name": {
+          "local": "Tohou",
+          "en": "Tohou",
+          "slug": "tohou-002374"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002377",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hehoukpa",
+      "en": "Hehoukpa",
+      "slug": "hehoukpa-002377"
+    },
+    "code": {
+      "id": "BJ-V002377",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002374",
+      "level": 3,
+      "name": {
+        "local": "Tohou",
+        "en": "Tohou",
+        "slug": "tohou-002374"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002374",
+        "level": 3,
+        "name": {
+          "local": "Tohou",
+          "en": "Tohou",
+          "slug": "tohou-002374"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002378",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sawanou",
+      "en": "Sawanou",
+      "slug": "sawanou-002378"
+    },
+    "code": {
+      "id": "BJ-V002378",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002374",
+      "level": 3,
+      "name": {
+        "local": "Tohou",
+        "en": "Tohou",
+        "slug": "tohou-002374"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002374",
+        "level": 3,
+        "name": {
+          "local": "Tohou",
+          "en": "Tohou",
+          "slug": "tohou-002374"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002379",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohou",
+      "en": "Tohou",
+      "slug": "tohou-002379"
+    },
+    "code": {
+      "id": "BJ-V002379",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002374",
+      "level": 3,
+      "name": {
+        "local": "Tohou",
+        "en": "Tohou",
+        "slug": "tohou-002374"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002374",
+        "level": 3,
+        "name": {
+          "local": "Tohou",
+          "en": "Tohou",
+          "slug": "tohou-002374"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002380",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoundotan",
+      "en": "Zoundotan",
+      "slug": "zoundotan-002380"
+    },
+    "code": {
+      "id": "BJ-V002380",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002374",
+      "level": 3,
+      "name": {
+        "local": "Tohou",
+        "en": "Tohou",
+        "slug": "tohou-002374"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002374",
+        "level": 3,
+        "name": {
+          "local": "Tohou",
+          "en": "Tohou",
+          "slug": "tohou-002374"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

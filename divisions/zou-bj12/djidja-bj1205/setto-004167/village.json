@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004168",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbadagba",
+      "en": "Gbadagba",
+      "slug": "gbadagba-004168"
+    },
+    "code": {
+      "id": "BJ-V004168",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004167",
+      "level": 3,
+      "name": {
+        "local": "Setto",
+        "en": "Setto",
+        "slug": "setto-004167"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004167",
+        "level": 3,
+        "name": {
+          "local": "Setto",
+          "en": "Setto",
+          "slug": "setto-004167"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004169",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kassehlo",
+      "en": "Kassehlo",
+      "slug": "kassehlo-004169"
+    },
+    "code": {
+      "id": "BJ-V004169",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004167",
+      "level": 3,
+      "name": {
+        "local": "Setto",
+        "en": "Setto",
+        "slug": "setto-004167"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004167",
+        "level": 3,
+        "name": {
+          "local": "Setto",
+          "en": "Setto",
+          "slug": "setto-004167"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004170",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mangassa",
+      "en": "Mangassa",
+      "slug": "mangassa-004170"
+    },
+    "code": {
+      "id": "BJ-V004170",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004167",
+      "level": 3,
+      "name": {
+        "local": "Setto",
+        "en": "Setto",
+        "slug": "setto-004167"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004167",
+        "level": 3,
+        "name": {
+          "local": "Setto",
+          "en": "Setto",
+          "slug": "setto-004167"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004171",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Saloudji",
+      "en": "Saloudji",
+      "slug": "saloudji-004171"
+    },
+    "code": {
+      "id": "BJ-V004171",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004167",
+      "level": 3,
+      "name": {
+        "local": "Setto",
+        "en": "Setto",
+        "slug": "setto-004167"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004167",
+        "level": 3,
+        "name": {
+          "local": "Setto",
+          "en": "Setto",
+          "slug": "setto-004167"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004172",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Setto",
+      "en": "Setto",
+      "slug": "setto-004172"
+    },
+    "code": {
+      "id": "BJ-V004172",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004167",
+      "level": 3,
+      "name": {
+        "local": "Setto",
+        "en": "Setto",
+        "slug": "setto-004167"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004167",
+        "level": 3,
+        "name": {
+          "local": "Setto",
+          "en": "Setto",
+          "slug": "setto-004167"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004173",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokegon",
+      "en": "Tokegon",
+      "slug": "tokegon-004173"
+    },
+    "code": {
+      "id": "BJ-V004173",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004167",
+      "level": 3,
+      "name": {
+        "local": "Setto",
+        "en": "Setto",
+        "slug": "setto-004167"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004167",
+        "level": 3,
+        "name": {
+          "local": "Setto",
+          "en": "Setto",
+          "slug": "setto-004167"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

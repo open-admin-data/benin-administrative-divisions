@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003769",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atanka",
+      "en": "Atanka",
+      "slug": "atanka-003769"
+    },
+    "code": {
+      "id": "BJ-V003769",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003768",
+      "level": 3,
+      "name": {
+        "local": "Odometa",
+        "en": "Odometa",
+        "slug": "odometa-003768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003768",
+        "level": 3,
+        "name": {
+          "local": "Odometa",
+          "en": "Odometa",
+          "slug": "odometa-003768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.395",
+      "lon": "2.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003770",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atantchoukpa",
+      "en": "Atantchoukpa",
+      "slug": "atantchoukpa-003770"
+    },
+    "code": {
+      "id": "BJ-V003770",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003768",
+      "level": 3,
+      "name": {
+        "local": "Odometa",
+        "en": "Odometa",
+        "slug": "odometa-003768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003768",
+        "level": 3,
+        "name": {
+          "local": "Odometa",
+          "en": "Odometa",
+          "slug": "odometa-003768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.395",
+      "lon": "2.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003771",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bolorounfe",
+      "en": "Bolorounfe",
+      "slug": "bolorounfe-003771"
+    },
+    "code": {
+      "id": "BJ-V003771",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003768",
+      "level": 3,
+      "name": {
+        "local": "Odometa",
+        "en": "Odometa",
+        "slug": "odometa-003768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003768",
+        "level": 3,
+        "name": {
+          "local": "Odometa",
+          "en": "Odometa",
+          "slug": "odometa-003768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.395",
+      "lon": "2.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003772",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Odometa",
+      "en": "Odometa",
+      "slug": "odometa-003772"
+    },
+    "code": {
+      "id": "BJ-V003772",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003768",
+      "level": 3,
+      "name": {
+        "local": "Odometa",
+        "en": "Odometa",
+        "slug": "odometa-003768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003768",
+        "level": 3,
+        "name": {
+          "local": "Odometa",
+          "en": "Odometa",
+          "slug": "odometa-003768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.395",
+      "lon": "2.67"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

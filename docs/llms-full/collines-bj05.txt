@@ -1,0 +1,685 @@
+# Collines — Benin Administrative Divisions
+
+> 6 communes, 60 arrondissements, 290 villages
+> Code: BJ05
+> Coordinates: 8.111, 2.183
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Communes
+
+### Bante
+
+Code: BJ0501, Coordinates: 8.347, 1.865
+Arrondissements: 9, Villages: 34
+
+#### Agoua
+
+Code: BJ-A001669, Coordinates: 8.292, 1.961
+
+Villages:
+- Agoua N&#39;tchotche [BJ-V001672]
+- Kloubou [BJ-V001670]
+- N&#39;tchon [BJ-V001671]
+
+#### Akpassi
+
+Code: BJ-A001673, Coordinates: 8.433, 1.883
+
+Villages:
+- Banon [BJ-V001674]
+- Illagbo [BJ-V001675]
+- Illare [BJ-V001676]
+- Oloto [BJ-V001677]
+
+#### Atokoligbe
+
+Code: BJ-A001678, Coordinates: 8.347, 1.865
+
+Villages:
+- Agbon [BJ-V001679]
+- Aloba [BJ-V001680]
+- Atokolibe [BJ-V001681]
+- Malomi [BJ-V001682]
+
+#### Bante
+
+Code: BJ-A001707, Coordinates: 8.411, 1.887
+
+Villages:
+- Adjante [BJ-V001708]
+- Basson [BJ-V001709]
+- Gbegamey [BJ-V001710]
+- Ilelakoun [BJ-V001711]
+
+#### Bobe
+
+Code: BJ-A001683, Coordinates: 8.428, 1.997
+
+Villages:
+- Assaba [BJ-V001684]
+- Bobe [BJ-V001685]
+- Djagbalo [BJ-V001686]
+
+#### Gouka
+
+Code: BJ-A001687, Coordinates: 8.133, 1.967
+
+Villages:
+- Galata [BJ-V001688]
+- Gbedje [BJ-V001689]
+- Gouka [BJ-V001690]
+- Mamatchokpe [BJ-V001691]
+- Mayamon [BJ-V001692]
+- Sako [BJ-V001693]
+- Zohoungo Zogon [BJ-V001694]
+
+#### Koko
+
+Code: BJ-A001695, Coordinates: 10.217, 1.933
+
+Villages:
+- Akpaka [BJ-V001696]
+- Issale [BJ-V001698]
+- Itchocobo [BJ-V001697]
+
+#### Lougba
+
+Code: BJ-A001699, Coordinates: 8.379, 1.789
+
+Villages:
+- Gocha [BJ-V001701]
+- Lougba Agongni [BJ-V001700]
+- Lougba Kotakpa [BJ-V001702]
+
+#### Pira
+
+Code: BJ-A001703, Coordinates: 8.5, 1.733
+
+Villages:
+- Okouta Osse [BJ-V001706]
+- Pira Adjigo [BJ-V001704]
+- Pira Idi Ogou [BJ-V001705]
+
+### Dassa-Zoume
+
+Code: BJ0502, Coordinates: 7.691, 2.264
+Arrondissements: 10, Villages: 64
+
+#### Akofodjoule
+
+Code: BJ-A001713, Coordinates: 7.764, 2.365
+
+Villages:
+- Agondokpo [BJ-V001714]
+- Akofodjoule [BJ-V001715]
+- Atinkpaye [BJ-V001716]
+- Banigbe [BJ-V001717]
+- Betekoukou [BJ-V001718]
+
+#### Dassa I
+
+Code: BJ-A001773, Coordinates: 7.788, 2.205
+
+Villages:
+- Agbegbe [BJ-V001774]
+- Amangassa [BJ-V001775]
+- Essebre [BJ-V001776]
+- Essekpa [BJ-V001777]
+- Latin [BJ-V001778]
+- Zongo [BJ-V001779]
+
+#### Dassa Ii
+
+Code: BJ-A001780, Coordinates: 7.774, 2.192
+
+Villages:
+- Ayedero [BJ-V001781]
+- Betou [BJ-V001782]
+- Essekpere [BJ-V001783]
+- Idaho [BJ-V001784]
+- Iloule I [BJ-V001786]
+- Issalou [BJ-V001785]
+- Mahou [BJ-V001787]
+- Modji Gangan [BJ-V001788]
+- Moudja [BJ-V001789]
+- Moumoudji [BJ-V001790]
+
+#### Gbaffo
+
+Code: BJ-A001719, Coordinates: 7.691, 2.264
+
+Villages:
+- Awava [BJ-V001720]
+- Dovi Some [BJ-V001721]
+- Gbaffo [BJ-V001722]
+- Gnonkpingnon [BJ-V001723]
+
+#### Kere
+
+Code: BJ-A001724, Coordinates: 7.834, 2.193
+
+Villages:
+- Erokowari [BJ-V001725]
+- Igoho [BJ-V001726]
+- Itagui [BJ-V001727]
+- Kere [BJ-V001728]
+- Kpakpada Agbakossare [BJ-V001729]
+- Okemere [BJ-V001730]
+- Tangbe [BJ-V001731]
+
+#### Kpingni
+
+Code: BJ-A001732, Coordinates: 7.763, 2.185
+
+Villages:
+- Bakema [BJ-V001733]
+- Fita [BJ-V001734]
+- Kpingnin [BJ-V001735]
+- Togon [BJ-V001736]
+- Vedji [BJ-V001737]
+
+#### Lema
+
+Code: BJ-A001738, Coordinates: 7.744, 2.201
+No village data.
+
+#### Paouingnan
+
+Code: BJ-A001743, Coordinates: 7.691, 2.264
+
+Villages:
+- Agbogbome [BJ-V001744]
+- Agnande [BJ-V001745]
+- Assiyo [BJ-V001746]
+- Dome [BJ-V001747]
+- Gbedavo [BJ-V001748]
+- Gbowele [BJ-V001749]
+- Gounsoe [BJ-V001750]
+- Hounkpogon [BJ-V001751]
+- Kindji [BJ-V001752]
+- Lissa [BJ-V001753]
+- Oueme [BJ-V001754]
+- Ouissi [BJ-V001755]
+- Zouto Atcherigbe [BJ-V001756]
+
+#### Soclogbo
+
+Code: BJ-A001757, Coordinates: 7.775, 2.293
+
+Villages:
+- Agao [BJ-V001758]
+- Akoba [BJ-V001759]
+- Djigbe [BJ-V001760]
+- Dogbo [BJ-V001761]
+- Gbonou [BJ-V001762]
+- Miniffi [BJ-V001763]
+
+#### Tre
+
+Code: BJ-A001764, Coordinates: 7.733, 2.2
+
+Villages:
+- Adjokan [BJ-V001765]
+- Gankpetin [BJ-V001766]
+- Itchegou Tre [BJ-V001767]
+- Itchogue Sotre [BJ-V001768]
+- Kpekpede [BJ-V001769]
+- Laguema Tre [BJ-V001770]
+- Lema Tre [BJ-V001771]
+- Seme Tre [BJ-V001772]
+
+### Glazoue
+
+Code: BJ0503, Coordinates: 8.164, 2.238
+Arrondissements: 10, Villages: 44
+
+#### Aklankpa
+
+Code: BJ-A001792, Coordinates: 7.984, 2.228
+
+Villages:
+- Affizoungo I [BJ-V001793]
+- Affizoungo Ii [BJ-V001794]
+- Allawenoussa I [BJ-V001795]
+- Allawenoussa Ii [BJ-V001796]
+- Lagbo [BJ-V001797]
+- Sowignandji [BJ-V001798]
+
+#### Assante
+
+Code: BJ-A001799, Coordinates: 8.131, 2.255
+
+Villages:
+- Assante [BJ-V001800]
+- Gbanlin Hansoe [BJ-V001801]
+- Houin [BJ-V001802]
+
+#### Glazoue
+
+Code: BJ-A001844, Coordinates: 7.973, 2.241
+
+Villages:
+- Affecia [BJ-V001845]
+- Ayedero [BJ-V001846]
+- Ogoudako [BJ-V001847]
+- Orokoto [BJ-V001848]
+- Zongo [BJ-V001849]
+
+#### Gome
+
+Code: BJ-A001803, Coordinates: 7.874, 2.211
+
+Villages:
+- Gome [BJ-V001804]
+- Haya [BJ-V001805]
+- Tankossi [BJ-V001806]
+- Tchatchegou [BJ-V001807]
+
+#### Kpakpaza
+
+Code: BJ-A001808, Coordinates: 7.943, 2.196
+
+Villages:
+- Kpakpaza [BJ-V001809]
+- Sowe I [BJ-V001810]
+- Sowe Ii [BJ-V001811]
+- Yawa [BJ-V001812]
+
+#### Magoumi
+
+Code: BJ-A001813, Coordinates: 8.009, 2.202
+
+Villages:
+- Aidjesso [BJ-V001815]
+- Hai [BJ-V001816]
+- Houala [BJ-V001814]
+- Monso [BJ-V001817]
+- Oguirin [BJ-V001818]
+
+#### Ouedeme
+
+Code: BJ-A001819, Coordinates: 8.014, 2.174
+No village data.
+
+#### Sokponta
+
+Code: BJ-A001824, Coordinates: 7.9, 2.2
+
+Villages:
+- Camate [BJ-V001825]
+- Sokponta [BJ-V001826]
+- Tchakaloke [BJ-V001827]
+
+#### Thio
+
+Code: BJ-A001828, Coordinates: 7.998, 2.298
+
+Villages:
+- Abessouhoue [BJ-V001829]
+- Agouagon [BJ-V001830]
+- Akomya [BJ-V001831]
+- Assromihoue [BJ-V001832]
+- Bethel [BJ-V001833]
+- Hoko [BJ-V001834]
+- Kpassali [BJ-V001835]
+- Riffo [BJ-V001836]
+
+#### Zaffe
+
+Code: BJ-A001837, Coordinates: 7.944, 2.24
+
+Villages:
+- Adourekoman [BJ-V001838]
+- Egbessi [BJ-V001839]
+- Kabole [BJ-V001840]
+- Kpakpa Zoume [BJ-V001841]
+- Mendengbe [BJ-V001842]
+- Zaffe [BJ-V001843]
+
+### Ouesse
+
+Code: BJ0504, Coordinates: 8.448, 2.533
+Arrondissements: 9, Villages: 31
+
+#### Challa Ogoi
+
+Code: BJ-A001851, Coordinates: 8.403, 2.59
+
+Villages:
+- Agboro Idouya [BJ-V001855]
+- Agboro Kombon [BJ-V001857]
+- Botti Houegbo [BJ-V001852]
+- Challa Ogoi [BJ-V001853]
+- Gbede [BJ-V001854]
+- Kokoro [BJ-V001856]
+
+#### Djegbe
+
+Code: BJ-A001858, Coordinates: 8.303, 2.406
+No village data.
+
+#### Gbanlin
+
+Code: BJ-A001862, Coordinates: 8.495, 2.372
+
+Villages:
+- Gbanlin [BJ-V001863]
+- Idadjo [BJ-V001864]
+- Tosso [BJ-V001865]
+- Vossa [BJ-V001866]
+
+#### Kemon
+
+Code: BJ-A001867, Coordinates: 8.448, 2.533
+
+Villages:
+- Akpero [BJ-V001868]
+- Kemon Adelahoun [BJ-V001870]
+- Kemon Ado [BJ-V001869]
+
+#### Kilibo
+
+Code: BJ-A001871, Coordinates: 8.567, 2.6
+
+Villages:
+- Kilibo Adjougou [BJ-V001872]
+- Kilibo Gare [BJ-V001873]
+- Kilibo Olata [BJ-V001874]
+- Yaoui [BJ-V001875]
+
+#### Laminou
+
+Code: BJ-A001876, Coordinates: 8.494, 2.422
+
+Villages:
+- Attannondoho [BJ-V001877]
+- Botti [BJ-V001878]
+- Gbeme [BJ-V001879]
+- Kpassa [BJ-V001880]
+- Laminou [BJ-V001881]
+
+#### Odougba
+
+Code: BJ-A001882, Coordinates: 8.448, 2.533
+
+Villages:
+- Dokoundoho [BJ-V001883]
+- N&#39;gbehouedo [BJ-V001884]
+- Odougba [BJ-V001885]
+- Tchedjinnagnon [BJ-V001886]
+- Zogba Trekou [BJ-V001887]
+
+#### Ouesse
+
+Code: BJ-A001893, Coordinates: 8.757, 2.598
+No village data.
+
+#### Toui
+
+Code: BJ-A001888, Coordinates: 8.683, 2.6
+
+Villages:
+- Ogoutedo [BJ-V001889]
+- Toui Centre [BJ-V001890]
+- Toui Gare [BJ-V001891]
+- Toui Vap [BJ-V001892]
+
+### Savalou
+
+Code: BJ0505, Coordinates: 7.885, 1.866
+Arrondissements: 14, Villages: 79
+
+#### Djaloukou
+
+Code: BJ-A001900, Coordinates: 7.885, 1.866
+
+Villages:
+- Attakplakanme [BJ-V001901]
+- Djaloukou [BJ-V001902]
+- Djalouma [BJ-V001903]
+- Konkondji [BJ-V001904]
+
+#### Doume
+
+Code: BJ-A001905, Coordinates: 8.017, 1.645
+
+Villages:
+- Abala [BJ-V001906]
+- Afe Zoungo [BJ-V001908]
+- Amou [BJ-V001907]
+- Doume Lakoun [BJ-V001909]
+- Felma [BJ-V001910]
+- Iroukou [BJ-V001911]
+- Kanaoun [BJ-V001912]
+- Koffe Agbala [BJ-V001913]
+- Lekpa [BJ-V001914]
+
+#### Gobada
+
+Code: BJ-A001915, Coordinates: 7.817, 2.05
+
+Villages:
+- Gobada [BJ-V001916]
+- Govi [BJ-V001917]
+- Lama [BJ-V001918]
+- Zadowin [BJ-V001919]
+
+#### Kpataba
+
+Code: BJ-A001920, Coordinates: 8.055, 1.981
+
+Villages:
+- Codji [BJ-V001921]
+- Ekpa [BJ-V001922]
+- Koutago [BJ-V001923]
+- Lozin [BJ-V001924]
+- Miniki [BJ-V001925]
+- Mondji [BJ-V001926]
+
+#### Lahotan
+
+Code: BJ-A001927, Coordinates: 7.999, 2.077
+
+Villages:
+- Agbomadin [BJ-V001928]
+- Aouankanme [BJ-V001929]
+- Dame [BJ-V001930]
+- Komakidji [BJ-V001933]
+- Kpakpavissa [BJ-V001931]
+- Segbeya [BJ-V001932]
+
+#### Lema
+
+Code: BJ-A001934, Coordinates: 7.754, 1.689
+
+Villages:
+- Agbagoule [BJ-V001739]
+- Kitikpli [BJ-V001935]
+- Kpakpa [BJ-V001740]
+- Lema [BJ-V001741]
+- Lema [BJ-V001936]
+- Zankoumadon [BJ-V001742]
+- Zongo [BJ-V001937]
+
+#### Logozohoue
+
+Code: BJ-A001938, Coordinates: 7.885, 1.866
+
+Villages:
+- Bame [BJ-V001939]
+- Honnoukon [BJ-V001940]
+- Klougo [BJ-V001941]
+- Loukintowin [BJ-V001942]
+- Segui [BJ-V001943]
+- Sozoume [BJ-V001944]
+
+#### Monkpa
+
+Code: BJ-A001945, Coordinates: 7.923, 2.067
+
+Villages:
+- Aga [BJ-V001946]
+- Dodome [BJ-V001947]
+- Wala [BJ-V001948]
+
+#### Ottola
+
+Code: BJ-A001954, Coordinates: 8.154, 1.658
+
+Villages:
+- Akpaki [BJ-V001955]
+- Igberi [BJ-V001956]
+- Issale [BJ-V001957]
+
+#### Ouesse
+
+Code: BJ-A001949, Coordinates: 7.938, 1.962
+
+Villages:
+- Aglamidjodji [BJ-V001950]
+- Akete [BJ-V001951]
+- Atata [BJ-V001895]
+- Lakoko [BJ-V001896]
+- Odougou [BJ-V001894]
+- Ouesse [BJ-V001952]
+- Ouesse Centre [BJ-V001897]
+- Tchogodo [BJ-V001953]
+- Zogba Gahou [BJ-V001898]
+
+#### Savalou Aga
+
+Code: BJ-A001964, Coordinates: 7.885, 1.866
+
+Villages:
+- Dodome [BJ-V001965]
+- Honnoukon [BJ-V001966]
+- Kpakpassa [BJ-V001967]
+- Lowo [BJ-V001968]
+- Misse [BJ-V001969]
+- Zoudji [BJ-V001970]
+
+#### Savalou Agbado
+
+Code: BJ-A001971, Coordinates: 7.885, 1.866
+
+Villages:
+- Ahossedo [BJ-V001972]
+- Gbaffo Dogoudo [BJ-V001973]
+- Gbaffo Houegbo [BJ-V001974]
+- Zongo [BJ-V001975]
+- Zounzonkanme [BJ-V001976]
+
+#### Savalou Attake
+
+Code: BJ-A001977, Coordinates: 7.885, 1.866
+
+Villages:
+- Azokangoudo [BJ-V001978]
+- Honnoukon [BJ-V001980]
+- Kovedji [BJ-V001979]
+- Logbo [BJ-V001982]
+- N&#39;gbehan [BJ-V001983]
+- Sokpa [BJ-V001981]
+
+#### Tchetti
+
+Code: BJ-A001958, Coordinates: 7.828, 1.663
+
+Villages:
+- Adjoya [BJ-V001959]
+- Koffodoua [BJ-V001960]
+- Obicro [BJ-V001961]
+- Odo Agbon [BJ-V001962]
+- Tchetti [BJ-V001963]
+
+### Save
+
+Code: BJ0506, Coordinates: 8.008, 2.543
+Arrondissements: 8, Villages: 38
+
+#### Adido
+
+Code: BJ-A002014, Coordinates: 8.008, 2.543
+
+Villages:
+- Djaloumon [BJ-V002015]
+- Issale Otoun [BJ-V002016]
+- Kingou [BJ-V002017]
+- Tchoui [BJ-V002018]
+
+#### Besse
+
+Code: BJ-A001985, Coordinates: 8.033, 2.491
+
+Villages:
+- Djabata [BJ-V001986]
+- Igbodja [BJ-V001987]
+- Okpa [BJ-V001988]
+
+#### Boni
+
+Code: BJ-A002019, Coordinates: 8.008, 2.543
+
+Villages:
+- Agbadjo [BJ-V002020]
+- Agbaigodo [BJ-V002021]
+- Awo Seriki [BJ-V002022]
+- Djangbe [BJ-V002023]
+- Kilibo Ogbo [BJ-V002024]
+- Tchougbe [BJ-V002025]
+
+#### Kaboua
+
+Code: BJ-A001989, Coordinates: 8.25, 2.683
+
+Villages:
+- Alafia [BJ-V001990]
+- Atesse [BJ-V001991]
+- Bako [BJ-V001992]
+- Gogoro [BJ-V001993]
+- Montewo [BJ-V001995]
+- Oke Olou I [BJ-V001994]
+- Oke Olou Ii [BJ-V001996]
+- Okounfo [BJ-V001997]
+
+#### Offe
+
+Code: BJ-A001998, Coordinates: 8.008, 2.543
+
+Villages:
+- Atchakpa I [BJ-V001999]
+- Atchakpa Ii [BJ-V002000]
+- Ayedjoko [BJ-V002001]
+- Dani [BJ-V002002]
+- Gobe [BJ-V002003]
+
+#### Okpara
+
+Code: BJ-A002004, Coordinates: 8.008, 2.543
+
+Villages:
+- Akon Gbere [BJ-V002005]
+- Monka [BJ-V002006]
+- Oke Owo I [BJ-V002007]
+- Oke Owo Ii [BJ-V002008]
+
+#### Plateau
+
+Code: BJ-A002026, Coordinates: 8.008, 2.543
+
+Villages:
+- Depots [BJ-V002028]
+- Kpabayi [BJ-V002027]
+- Save Nouveau [BJ-V002029]
+- Zohoungo [BJ-V002030]
+
+#### Sakin
+
+Code: BJ-A002009, Coordinates: 8.008, 2.543
+
+Villages:
+- Diho I [BJ-V002010]
+- Diho Ii [BJ-V002011]
+- Ouoghi Centre [BJ-V002012]
+- Ouoghi Gare [BJ-V002013]
+

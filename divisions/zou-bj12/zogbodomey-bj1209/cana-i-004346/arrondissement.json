@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004346",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Cana I",
+    "en": "Cana I",
+    "slug": "cana-i-004346"
+  },
+  "code": {
+    "id": "BJ-A004346",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1209",
+    "level": 2,
+    "name": {
+      "local": "Zogbodomey",
+      "en": "Zogbodomey",
+      "slug": "zogbodomey-bj1209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1209",
+      "level": 2,
+      "name": {
+        "local": "Zogbodomey",
+        "en": "Zogbodomey",
+        "slug": "zogbodomey-bj1209"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.026",
+    "lon": "2.197"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002251",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Adjahonme",
+    "en": "Adjahonme",
+    "slug": "adjahonme-002251"
+  },
+  "code": {
+    "id": "BJ-A002251",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0604",
+    "level": 2,
+    "name": {
+      "local": "Klouekanme",
+      "en": "Klouekanme",
+      "slug": "klouekanme-bj0604"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.05",
+    "lon": "1.803"
+  },
+  "metadata": {},
+  "source": {}
+}

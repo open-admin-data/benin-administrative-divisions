@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002005",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akon Gbere",
+      "en": "Akon Gbere",
+      "slug": "akon-gbere-002005"
+    },
+    "code": {
+      "id": "BJ-V002005",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002004",
+      "level": 3,
+      "name": {
+        "local": "Okpara",
+        "en": "Okpara",
+        "slug": "okpara-002004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002004",
+        "level": 3,
+        "name": {
+          "local": "Okpara",
+          "en": "Okpara",
+          "slug": "okpara-002004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002006",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Monka",
+      "en": "Monka",
+      "slug": "monka-002006"
+    },
+    "code": {
+      "id": "BJ-V002006",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002004",
+      "level": 3,
+      "name": {
+        "local": "Okpara",
+        "en": "Okpara",
+        "slug": "okpara-002004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002004",
+        "level": 3,
+        "name": {
+          "local": "Okpara",
+          "en": "Okpara",
+          "slug": "okpara-002004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002007",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Owo I",
+      "en": "Oke Owo I",
+      "slug": "oke-owo-i-002007"
+    },
+    "code": {
+      "id": "BJ-V002007",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002004",
+      "level": 3,
+      "name": {
+        "local": "Okpara",
+        "en": "Okpara",
+        "slug": "okpara-002004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002004",
+        "level": 3,
+        "name": {
+          "local": "Okpara",
+          "en": "Okpara",
+          "slug": "okpara-002004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002008",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Owo Ii",
+      "en": "Oke Owo Ii",
+      "slug": "oke-owo-ii-002008"
+    },
+    "code": {
+      "id": "BJ-V002008",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002004",
+      "level": 3,
+      "name": {
+        "local": "Okpara",
+        "en": "Okpara",
+        "slug": "okpara-002004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002004",
+        "level": 3,
+        "name": {
+          "local": "Okpara",
+          "en": "Okpara",
+          "slug": "okpara-002004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

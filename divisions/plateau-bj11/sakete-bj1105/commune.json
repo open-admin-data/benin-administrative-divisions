@@ -1,0 +1,48 @@
+{
+  "id": "BJ1105",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Sakete",
+    "en": "Sakete",
+    "slug": "sakete-bj1105"
+  },
+  "code": {
+    "id": "BJ1105",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ11",
+    "level": 1,
+    "name": {
+      "local": "Plateau",
+      "en": "Plateau",
+      "slug": "plateau-bj11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 6,
+    "village": 49
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.771",
+    "lon": "2.658"
+  },
+  "metadata": {},
+  "source": {}
+}

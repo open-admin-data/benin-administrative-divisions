@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001838",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adourekoman",
+      "en": "Adourekoman",
+      "slug": "adourekoman-001838"
+    },
+    "code": {
+      "id": "BJ-V001838",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001837",
+      "level": 3,
+      "name": {
+        "local": "Zaffe",
+        "en": "Zaffe",
+        "slug": "zaffe-001837"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001837",
+        "level": 3,
+        "name": {
+          "local": "Zaffe",
+          "en": "Zaffe",
+          "slug": "zaffe-001837"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.944",
+      "lon": "2.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001839",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Egbessi",
+      "en": "Egbessi",
+      "slug": "egbessi-001839"
+    },
+    "code": {
+      "id": "BJ-V001839",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001837",
+      "level": 3,
+      "name": {
+        "local": "Zaffe",
+        "en": "Zaffe",
+        "slug": "zaffe-001837"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001837",
+        "level": 3,
+        "name": {
+          "local": "Zaffe",
+          "en": "Zaffe",
+          "slug": "zaffe-001837"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.944",
+      "lon": "2.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001840",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kabole",
+      "en": "Kabole",
+      "slug": "kabole-001840"
+    },
+    "code": {
+      "id": "BJ-V001840",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001837",
+      "level": 3,
+      "name": {
+        "local": "Zaffe",
+        "en": "Zaffe",
+        "slug": "zaffe-001837"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001837",
+        "level": 3,
+        "name": {
+          "local": "Zaffe",
+          "en": "Zaffe",
+          "slug": "zaffe-001837"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.944",
+      "lon": "2.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001841",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpa Zoume",
+      "en": "Kpakpa Zoume",
+      "slug": "kpakpa-zoume-001841"
+    },
+    "code": {
+      "id": "BJ-V001841",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001837",
+      "level": 3,
+      "name": {
+        "local": "Zaffe",
+        "en": "Zaffe",
+        "slug": "zaffe-001837"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001837",
+        "level": 3,
+        "name": {
+          "local": "Zaffe",
+          "en": "Zaffe",
+          "slug": "zaffe-001837"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.944",
+      "lon": "2.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001842",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mendengbe",
+      "en": "Mendengbe",
+      "slug": "mendengbe-001842"
+    },
+    "code": {
+      "id": "BJ-V001842",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001837",
+      "level": 3,
+      "name": {
+        "local": "Zaffe",
+        "en": "Zaffe",
+        "slug": "zaffe-001837"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001837",
+        "level": 3,
+        "name": {
+          "local": "Zaffe",
+          "en": "Zaffe",
+          "slug": "zaffe-001837"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.944",
+      "lon": "2.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001843",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zaffe",
+      "en": "Zaffe",
+      "slug": "zaffe-001843"
+    },
+    "code": {
+      "id": "BJ-V001843",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001837",
+      "level": 3,
+      "name": {
+        "local": "Zaffe",
+        "en": "Zaffe",
+        "slug": "zaffe-001837"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001837",
+        "level": 3,
+        "name": {
+          "local": "Zaffe",
+          "en": "Zaffe",
+          "slug": "zaffe-001837"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.944",
+      "lon": "2.24"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

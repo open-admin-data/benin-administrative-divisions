@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002821",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agla",
+      "en": "Agla",
+      "slug": "agla-002821"
+    },
+    "code": {
+      "id": "BJ-V002821",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002820",
+      "level": 3,
+      "name": {
+        "local": "13ème Arrondissement",
+        "en": "13ème Arrondissement",
+        "slug": "13me-arrondissement-002820"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002820",
+        "level": 3,
+        "name": {
+          "local": "13ème Arrondissement",
+          "en": "13ème Arrondissement",
+          "slug": "13me-arrondissement-002820"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002822",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahogbohoue",
+      "en": "Ahogbohoue",
+      "slug": "ahogbohoue-002822"
+    },
+    "code": {
+      "id": "BJ-V002822",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002820",
+      "level": 3,
+      "name": {
+        "local": "13ème Arrondissement",
+        "en": "13ème Arrondissement",
+        "slug": "13me-arrondissement-002820"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002820",
+        "level": 3,
+        "name": {
+          "local": "13ème Arrondissement",
+          "en": "13ème Arrondissement",
+          "slug": "13me-arrondissement-002820"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002823",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aibatin Ii",
+      "en": "Aibatin Ii",
+      "slug": "aibatin-ii-002823"
+    },
+    "code": {
+      "id": "BJ-V002823",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002820",
+      "level": 3,
+      "name": {
+        "local": "13ème Arrondissement",
+        "en": "13ème Arrondissement",
+        "slug": "13me-arrondissement-002820"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002820",
+        "level": 3,
+        "name": {
+          "local": "13ème Arrondissement",
+          "en": "13ème Arrondissement",
+          "slug": "13me-arrondissement-002820"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002824",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedegbe",
+      "en": "Gbedegbe",
+      "slug": "gbedegbe-002824"
+    },
+    "code": {
+      "id": "BJ-V002824",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002820",
+      "level": 3,
+      "name": {
+        "local": "13ème Arrondissement",
+        "en": "13ème Arrondissement",
+        "slug": "13me-arrondissement-002820"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002820",
+        "level": 3,
+        "name": {
+          "local": "13ème Arrondissement",
+          "en": "13ème Arrondissement",
+          "slug": "13me-arrondissement-002820"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002825",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houenoussou",
+      "en": "Houenoussou",
+      "slug": "houenoussou-002825"
+    },
+    "code": {
+      "id": "BJ-V002825",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002820",
+      "level": 3,
+      "name": {
+        "local": "13ème Arrondissement",
+        "en": "13ème Arrondissement",
+        "slug": "13me-arrondissement-002820"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002820",
+        "level": 3,
+        "name": {
+          "local": "13ème Arrondissement",
+          "en": "13ème Arrondissement",
+          "slug": "13me-arrondissement-002820"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002826",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missite",
+      "en": "Missite",
+      "slug": "missite-002826"
+    },
+    "code": {
+      "id": "BJ-V002826",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002820",
+      "level": 3,
+      "name": {
+        "local": "13ème Arrondissement",
+        "en": "13ème Arrondissement",
+        "slug": "13me-arrondissement-002820"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002820",
+        "level": 3,
+        "name": {
+          "local": "13ème Arrondissement",
+          "en": "13ème Arrondissement",
+          "slug": "13me-arrondissement-002820"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

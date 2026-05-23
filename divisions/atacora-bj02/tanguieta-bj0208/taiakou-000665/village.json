@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V000666",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bougou",
+      "en": "Bougou",
+      "slug": "bougou-000666"
+    },
+    "code": {
+      "id": "BJ-V000666",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000667",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Finta",
+      "en": "Finta",
+      "slug": "finta-000667"
+    },
+    "code": {
+      "id": "BJ-V000667",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000668",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kotchekongou",
+      "en": "Kotchekongou",
+      "slug": "kotchekongou-000668"
+    },
+    "code": {
+      "id": "BJ-V000668",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000669",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouayoti",
+      "en": "Kouayoti",
+      "slug": "kouayoti-000669"
+    },
+    "code": {
+      "id": "BJ-V000669",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000670",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutchoutchoungou",
+      "en": "Koutchoutchoungou",
+      "slug": "koutchoutchoungou-000670"
+    },
+    "code": {
+      "id": "BJ-V000670",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000671",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nafayoti",
+      "en": "Nafayoti",
+      "slug": "nafayoti-000671"
+    },
+    "code": {
+      "id": "BJ-V000671",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000672",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nontingou",
+      "en": "Nontingou",
+      "slug": "nontingou-000672"
+    },
+    "code": {
+      "id": "BJ-V000672",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000673",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouankou",
+      "en": "Ouankou",
+      "slug": "ouankou-000673"
+    },
+    "code": {
+      "id": "BJ-V000673",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000674",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tahongou",
+      "en": "Tahongou",
+      "slug": "tahongou-000674"
+    },
+    "code": {
+      "id": "BJ-V000674",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000675",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Taiacou",
+      "en": "Taiacou",
+      "slug": "taiacou-000675"
+    },
+    "code": {
+      "id": "BJ-V000675",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000676",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yehongou",
+      "en": "Yehongou",
+      "slug": "yehongou-000676"
+    },
+    "code": {
+      "id": "BJ-V000676",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000677",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yeyedi",
+      "en": "Yeyedi",
+      "slug": "yeyedi-000677"
+    },
+    "code": {
+      "id": "BJ-V000677",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000665",
+      "level": 3,
+      "name": {
+        "local": "Taiakou",
+        "en": "Taiakou",
+        "slug": "taiakou-000665"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000665",
+        "level": 3,
+        "name": {
+          "local": "Taiakou",
+          "en": "Taiakou",
+          "slug": "taiakou-000665"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "1.213"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

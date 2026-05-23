@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V004067",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahito",
+      "en": "Ahito",
+      "slug": "ahito-004067"
+    },
+    "code": {
+      "id": "BJ-V004067",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004066",
+      "level": 3,
+      "name": {
+        "local": "Gounli",
+        "en": "Gounli",
+        "slug": "gounli-004066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004066",
+        "level": 3,
+        "name": {
+          "local": "Gounli",
+          "en": "Gounli",
+          "slug": "gounli-004066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.219",
+      "lon": "2.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004068",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dome",
+      "en": "Dome",
+      "slug": "dome-004068"
+    },
+    "code": {
+      "id": "BJ-V004068",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004066",
+      "level": 3,
+      "name": {
+        "local": "Gounli",
+        "en": "Gounli",
+        "slug": "gounli-004066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004066",
+        "level": 3,
+        "name": {
+          "local": "Gounli",
+          "en": "Gounli",
+          "slug": "gounli-004066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.219",
+      "lon": "2.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004069",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounholi",
+      "en": "Hounholi",
+      "slug": "hounholi-004069"
+    },
+    "code": {
+      "id": "BJ-V004069",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004066",
+      "level": 3,
+      "name": {
+        "local": "Gounli",
+        "en": "Gounli",
+        "slug": "gounli-004066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004066",
+        "level": 3,
+        "name": {
+          "local": "Gounli",
+          "en": "Gounli",
+          "slug": "gounli-004066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.219",
+      "lon": "2.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004070",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpagoudo",
+      "en": "Kpagoudo",
+      "slug": "kpagoudo-004070"
+    },
+    "code": {
+      "id": "BJ-V004070",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004066",
+      "level": 3,
+      "name": {
+        "local": "Gounli",
+        "en": "Gounli",
+        "slug": "gounli-004066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1204",
+        "level": 2,
+        "name": {
+          "local": "Cove",
+          "en": "Cove",
+          "slug": "cove-bj1204"
+        }
+      },
+      {
+        "id": "BJ-A004066",
+        "level": 3,
+        "name": {
+          "local": "Gounli",
+          "en": "Gounli",
+          "slug": "gounli-004066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.219",
+      "lon": "2.339"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

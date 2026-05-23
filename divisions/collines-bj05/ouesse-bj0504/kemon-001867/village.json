@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001868",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpero",
+      "en": "Akpero",
+      "slug": "akpero-001868"
+    },
+    "code": {
+      "id": "BJ-V001868",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001867",
+      "level": 3,
+      "name": {
+        "local": "Kemon",
+        "en": "Kemon",
+        "slug": "kemon-001867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001867",
+        "level": 3,
+        "name": {
+          "local": "Kemon",
+          "en": "Kemon",
+          "slug": "kemon-001867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001870",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kemon Adelahoun",
+      "en": "Kemon Adelahoun",
+      "slug": "kemon-adelahoun-001870"
+    },
+    "code": {
+      "id": "BJ-V001870",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001867",
+      "level": 3,
+      "name": {
+        "local": "Kemon",
+        "en": "Kemon",
+        "slug": "kemon-001867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001867",
+        "level": 3,
+        "name": {
+          "local": "Kemon",
+          "en": "Kemon",
+          "slug": "kemon-001867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001869",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kemon Ado",
+      "en": "Kemon Ado",
+      "slug": "kemon-ado-001869"
+    },
+    "code": {
+      "id": "BJ-V001869",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001867",
+      "level": 3,
+      "name": {
+        "local": "Kemon",
+        "en": "Kemon",
+        "slug": "kemon-001867"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001867",
+        "level": 3,
+        "name": {
+          "local": "Kemon",
+          "en": "Kemon",
+          "slug": "kemon-001867"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

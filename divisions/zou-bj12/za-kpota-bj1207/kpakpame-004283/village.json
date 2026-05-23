@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V004284",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affossowogba",
+      "en": "Affossowogba",
+      "slug": "affossowogba-004284"
+    },
+    "code": {
+      "id": "BJ-V004284",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004283",
+      "level": 3,
+      "name": {
+        "local": "Kpakpame",
+        "en": "Kpakpame",
+        "slug": "kpakpame-004283"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004283",
+        "level": 3,
+        "name": {
+          "local": "Kpakpame",
+          "en": "Kpakpame",
+          "slug": "kpakpame-004283"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "2.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004285",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Davego",
+      "en": "Davego",
+      "slug": "davego-004285"
+    },
+    "code": {
+      "id": "BJ-V004285",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004283",
+      "level": 3,
+      "name": {
+        "local": "Kpakpame",
+        "en": "Kpakpame",
+        "slug": "kpakpame-004283"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004283",
+        "level": 3,
+        "name": {
+          "local": "Kpakpame",
+          "en": "Kpakpame",
+          "slug": "kpakpame-004283"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "2.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004286",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Drame",
+      "en": "Drame",
+      "slug": "drame-004286"
+    },
+    "code": {
+      "id": "BJ-V004286",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004283",
+      "level": 3,
+      "name": {
+        "local": "Kpakpame",
+        "en": "Kpakpame",
+        "slug": "kpakpame-004283"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004283",
+        "level": 3,
+        "name": {
+          "local": "Kpakpame",
+          "en": "Kpakpame",
+          "slug": "kpakpame-004283"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "2.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004288",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guingnin Mlinkpin",
+      "en": "Guingnin Mlinkpin",
+      "slug": "guingnin-mlinkpin-004288"
+    },
+    "code": {
+      "id": "BJ-V004288",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004283",
+      "level": 3,
+      "name": {
+        "local": "Kpakpame",
+        "en": "Kpakpame",
+        "slug": "kpakpame-004283"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004283",
+        "level": 3,
+        "name": {
+          "local": "Kpakpame",
+          "en": "Kpakpame",
+          "slug": "kpakpame-004283"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "2.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004287",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpame",
+      "en": "Kpakpame",
+      "slug": "kpakpame-004287"
+    },
+    "code": {
+      "id": "BJ-V004287",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004283",
+      "level": 3,
+      "name": {
+        "local": "Kpakpame",
+        "en": "Kpakpame",
+        "slug": "kpakpame-004283"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004283",
+        "level": 3,
+        "name": {
+          "local": "Kpakpame",
+          "en": "Kpakpame",
+          "slug": "kpakpame-004283"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "2.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004289",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Some",
+      "en": "Some",
+      "slug": "some-004289"
+    },
+    "code": {
+      "id": "BJ-V004289",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004283",
+      "level": 3,
+      "name": {
+        "local": "Kpakpame",
+        "en": "Kpakpame",
+        "slug": "kpakpame-004283"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004283",
+        "level": 3,
+        "name": {
+          "local": "Kpakpame",
+          "en": "Kpakpame",
+          "slug": "kpakpame-004283"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "2.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004290",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tangbe",
+      "en": "Tangbe",
+      "slug": "tangbe-004290"
+    },
+    "code": {
+      "id": "BJ-V004290",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004283",
+      "level": 3,
+      "name": {
+        "local": "Kpakpame",
+        "en": "Kpakpame",
+        "slug": "kpakpame-004283"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004283",
+        "level": 3,
+        "name": {
+          "local": "Kpakpame",
+          "en": "Kpakpame",
+          "slug": "kpakpame-004283"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "2.136"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

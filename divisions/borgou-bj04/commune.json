@@ -1,0 +1,386 @@
+[
+  {
+    "id": "BJ0401",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bembereke",
+      "en": "Bembereke",
+      "slug": "bembereke-bj0401"
+    },
+    "code": {
+      "id": "BJ0401",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 42
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.243",
+      "lon": "2.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0402",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Kalale",
+      "en": "Kalale",
+      "slug": "kalale-bj0402"
+    },
+    "code": {
+      "id": "BJ0402",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 43
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.363",
+      "lon": "3.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0403",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "N'Dali",
+      "en": "N'Dali",
+      "slug": "ndali-bj0403"
+    },
+    "code": {
+      "id": "BJ0403",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.861",
+      "lon": "2.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0404",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Nikki",
+      "en": "Nikki",
+      "slug": "nikki-bj0404"
+    },
+    "code": {
+      "id": "BJ0404",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 59
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.934",
+      "lon": "3.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0405",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Parakou",
+      "en": "Parakou",
+      "slug": "parakou-bj0405"
+    },
+    "code": {
+      "id": "BJ0405",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 3,
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0406",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Perere",
+      "en": "Perere",
+      "slug": "perere-bj0406"
+    },
+    "code": {
+      "id": "BJ0406",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 35
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.596",
+      "lon": "3.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0407",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Sinende",
+      "en": "Sinende",
+      "slug": "sinende-bj0407"
+    },
+    "code": {
+      "id": "BJ0407",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 4,
+      "village": 35
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.245",
+      "lon": "2.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0408",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Tchaourou",
+      "en": "Tchaourou",
+      "slug": "tchaourou-bj0408"
+    },
+    "code": {
+      "id": "BJ0408",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.225",
+      "lon": "2.548"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

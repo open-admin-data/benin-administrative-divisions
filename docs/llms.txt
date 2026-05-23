@@ -1,0 +1,78 @@
+# Benin Administrative Divisions
+
+> Open dataset of Benin's administrative hierarchy:
+> 12 departments, 77 communes, 545 arrondissements, 3,770 villages.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total departments: 12
+- Total communes: 77
+- Total arrondissements: 545
+- Total villages: 3,770
+- Coordinates: included (all levels)
+- Last updated: 2026-05-23
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All departments (JSON)](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/data/all-department.json)
+- [All communes (JSON)](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/data/all-commune.json)
+- [All arrondissements (JSON)](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/data/all-arrondissement.json)
+- [All villages (JSON)](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/data/all-village.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/data/schema.json)
+
+## Browse by Department
+
+- [Alibori](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/alibori-bj01/) — 6 communes, 41 arrondissements, 229 villages
+- [Atacora](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/atacora-bj02/) — 9 communes, 47 arrondissements, 384 villages
+- [Atlantique](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/atlantique-bj03/) — 8 communes, 74 arrondissements, 495 villages
+- [Borgou](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/borgou-bj04/) — 8 communes, 43 arrondissements, 269 villages
+- [Collines](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/collines-bj05/) — 6 communes, 60 arrondissements, 290 villages
+- [Couffo](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/couffo-bj06/) — 6 communes, 51 arrondissements, 372 villages
+- [Donga](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/donga-bj07/) — 4 communes, 26 arrondissements, 179 villages
+- [Littoral](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/littoral-bj08/) — 1 communes, 13 arrondissements, 82 villages
+- [Mono](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/mono-bj09/) — 6 communes, 35 arrondissements, 305 villages
+- [Oueme](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/oueme-bj10/) — 9 communes, 51 arrondissements, 503 villages
+- [Plateau](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/plateau-bj11/) — 5 communes, 29 arrondissements, 223 villages
+- [Zou](https://github.com/open-admin-data/benin-administrative-divisions/tree/main/divisions/zou-bj12/) — 9 communes, 75 arrondissements, 439 villages
+
+## Per-Department Full Data
+
+- [Alibori](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/alibori-bj01.txt)
+- [Atacora](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/atacora-bj02.txt)
+- [Atlantique](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/atlantique-bj03.txt)
+- [Borgou](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/borgou-bj04.txt)
+- [Collines](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/collines-bj05.txt)
+- [Couffo](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/couffo-bj06.txt)
+- [Donga](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/donga-bj07.txt)
+- [Littoral](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/littoral-bj08.txt)
+- [Mono](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/mono-bj09.txt)
+- [Oueme](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/oueme-bj10.txt)
+- [Plateau](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/plateau-bj11.txt)
+- [Zou](https://raw.githubusercontent.com/open-admin-data/benin-administrative-divisions/main/docs/llms-full/zou-bj12.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (department), 2 (commune), 3 (arrondissement), 4 (village)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Benin Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/benin-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003914",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dilli Kocho",
+      "en": "Dilli Kocho",
+      "slug": "dilli-kocho-003914"
+    },
+    "code": {
+      "id": "BJ-V003914",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003913",
+      "level": 3,
+      "name": {
+        "local": "Zounzonme",
+        "en": "Zounzonme",
+        "slug": "zounzonme-003913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003913",
+        "level": 3,
+        "name": {
+          "local": "Zounzonme",
+          "en": "Zounzonme",
+          "slug": "zounzonme-003913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.141",
+      "lon": "2.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003915",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbehizankon",
+      "en": "Gbehizankon",
+      "slug": "gbehizankon-003915"
+    },
+    "code": {
+      "id": "BJ-V003915",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003913",
+      "level": 3,
+      "name": {
+        "local": "Zounzonme",
+        "en": "Zounzonme",
+        "slug": "zounzonme-003913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003913",
+        "level": 3,
+        "name": {
+          "local": "Zounzonme",
+          "en": "Zounzonme",
+          "slug": "zounzonme-003913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.141",
+      "lon": "2.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003916",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Legbaholi",
+      "en": "Legbaholi",
+      "slug": "legbaholi-003916"
+    },
+    "code": {
+      "id": "BJ-V003916",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003913",
+      "level": 3,
+      "name": {
+        "local": "Zounzonme",
+        "en": "Zounzonme",
+        "slug": "zounzonme-003913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003913",
+        "level": 3,
+        "name": {
+          "local": "Zounzonme",
+          "en": "Zounzonme",
+          "slug": "zounzonme-003913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.141",
+      "lon": "2.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003917",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokokanme",
+      "en": "Lokokanme",
+      "slug": "lokokanme-003917"
+    },
+    "code": {
+      "id": "BJ-V003917",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003913",
+      "level": 3,
+      "name": {
+        "local": "Zounzonme",
+        "en": "Zounzonme",
+        "slug": "zounzonme-003913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003913",
+        "level": 3,
+        "name": {
+          "local": "Zounzonme",
+          "en": "Zounzonme",
+          "slug": "zounzonme-003913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.141",
+      "lon": "2.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003918",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounzonme",
+      "en": "Zounzonme",
+      "slug": "zounzonme-003918"
+    },
+    "code": {
+      "id": "BJ-V003918",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003913",
+      "level": 3,
+      "name": {
+        "local": "Zounzonme",
+        "en": "Zounzonme",
+        "slug": "zounzonme-003913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003913",
+        "level": 3,
+        "name": {
+          "local": "Zounzonme",
+          "en": "Zounzonme",
+          "slug": "zounzonme-003913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.141",
+      "lon": "2.008"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

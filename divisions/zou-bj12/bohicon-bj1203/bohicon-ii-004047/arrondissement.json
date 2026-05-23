@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004047",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Bohicon Ii",
+    "en": "Bohicon Ii",
+    "slug": "bohicon-ii-004047"
+  },
+  "code": {
+    "id": "BJ-A004047",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1203",
+    "level": 2,
+    "name": {
+      "local": "Bohicon",
+      "en": "Bohicon",
+      "slug": "bohicon-bj1203"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1203",
+      "level": 2,
+      "name": {
+        "local": "Bohicon",
+        "en": "Bohicon",
+        "slug": "bohicon-bj1203"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.2",
+    "lon": "2.064"
+  },
+  "metadata": {},
+  "source": {}
+}

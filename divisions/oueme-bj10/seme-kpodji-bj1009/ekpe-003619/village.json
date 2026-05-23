@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003620",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djeffa Glegbonou",
+      "en": "Djeffa Glegbonou",
+      "slug": "djeffa-glegbonou-003620"
+    },
+    "code": {
+      "id": "BJ-V003620",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003619",
+      "level": 3,
+      "name": {
+        "local": "Ekpe",
+        "en": "Ekpe",
+        "slug": "ekpe-003619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003619",
+        "level": 3,
+        "name": {
+          "local": "Ekpe",
+          "en": "Ekpe",
+          "slug": "ekpe-003619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.388",
+      "lon": "2.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003621",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djeffa Houedome",
+      "en": "Djeffa Houedome",
+      "slug": "djeffa-houedome-003621"
+    },
+    "code": {
+      "id": "BJ-V003621",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003619",
+      "level": 3,
+      "name": {
+        "local": "Ekpe",
+        "en": "Ekpe",
+        "slug": "ekpe-003619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003619",
+        "level": 3,
+        "name": {
+          "local": "Ekpe",
+          "en": "Ekpe",
+          "slug": "ekpe-003619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.388",
+      "lon": "2.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003622",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ekpe I",
+      "en": "Ekpe I",
+      "slug": "ekpe-i-003622"
+    },
+    "code": {
+      "id": "BJ-V003622",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003619",
+      "level": 3,
+      "name": {
+        "local": "Ekpe",
+        "en": "Ekpe",
+        "slug": "ekpe-003619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003619",
+        "level": 3,
+        "name": {
+          "local": "Ekpe",
+          "en": "Ekpe",
+          "slug": "ekpe-003619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.388",
+      "lon": "2.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003623",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ekpe Ii",
+      "en": "Ekpe Ii",
+      "slug": "ekpe-ii-003623"
+    },
+    "code": {
+      "id": "BJ-V003623",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003619",
+      "level": 3,
+      "name": {
+        "local": "Ekpe",
+        "en": "Ekpe",
+        "slug": "ekpe-003619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003619",
+        "level": 3,
+        "name": {
+          "local": "Ekpe",
+          "en": "Ekpe",
+          "slug": "ekpe-003619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.388",
+      "lon": "2.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003624",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ekpe Iii",
+      "en": "Ekpe Iii",
+      "slug": "ekpe-iii-003624"
+    },
+    "code": {
+      "id": "BJ-V003624",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003619",
+      "level": 3,
+      "name": {
+        "local": "Ekpe",
+        "en": "Ekpe",
+        "slug": "ekpe-003619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003619",
+        "level": 3,
+        "name": {
+          "local": "Ekpe",
+          "en": "Ekpe",
+          "slug": "ekpe-003619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.388",
+      "lon": "2.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003625",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchonvi",
+      "en": "Tchonvi",
+      "slug": "tchonvi-003625"
+    },
+    "code": {
+      "id": "BJ-V003625",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003619",
+      "level": 3,
+      "name": {
+        "local": "Ekpe",
+        "en": "Ekpe",
+        "slug": "ekpe-003619"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1009",
+        "level": 2,
+        "name": {
+          "local": "Seme-Kpodji",
+          "en": "Seme-Kpodji",
+          "slug": "seme-kpodji-bj1009"
+        }
+      },
+      {
+        "id": "BJ-A003619",
+        "level": 3,
+        "name": {
+          "local": "Ekpe",
+          "en": "Ekpe",
+          "slug": "ekpe-003619"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.388",
+      "lon": "2.542"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

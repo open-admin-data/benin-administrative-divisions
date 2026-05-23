@@ -1,0 +1,48 @@
+{
+  "id": "BJ0603",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Dogbo",
+    "en": "Dogbo",
+    "slug": "dogbo-bj0603"
+  },
+  "code": {
+    "id": "BJ0603",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ06",
+    "level": 1,
+    "name": {
+      "local": "Couffo",
+      "en": "Couffo",
+      "slug": "couffo-bj06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 7,
+    "village": 53
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.817",
+    "lon": "1.783"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A001166",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Avame",
+      "en": "Avame",
+      "slug": "avame-001166"
+    },
+    "code": {
+      "id": "BJ-A001166",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0307",
+      "level": 2,
+      "name": {
+        "local": "Tori-Bossito",
+        "en": "Tori-Bossito",
+        "slug": "tori-bossito-bj0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.506",
+      "lon": "2.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001171",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Azohoue Aliho",
+      "en": "Azohoue Aliho",
+      "slug": "azohoue-aliho-001171"
+    },
+    "code": {
+      "id": "BJ-A001171",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0307",
+      "level": 2,
+      "name": {
+        "local": "Tori-Bossito",
+        "en": "Tori-Bossito",
+        "slug": "tori-bossito-bj0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.59",
+      "lon": "2.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001175",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Azohoue Cada",
+      "en": "Azohoue Cada",
+      "slug": "azohoue-cada-001175"
+    },
+    "code": {
+      "id": "BJ-A001175",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0307",
+      "level": 2,
+      "name": {
+        "local": "Tori-Bossito",
+        "en": "Tori-Bossito",
+        "slug": "tori-bossito-bj0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001205",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tori Bossito",
+      "en": "Tori Bossito",
+      "slug": "tori-bossito-001205"
+    },
+    "code": {
+      "id": "BJ-A001205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0307",
+      "level": 2,
+      "name": {
+        "local": "Tori-Bossito",
+        "en": "Tori-Bossito",
+        "slug": "tori-bossito-bj0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001183",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tori Cada",
+      "en": "Tori Cada",
+      "slug": "tori-cada-001183"
+    },
+    "code": {
+      "id": "BJ-A001183",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0307",
+      "level": 2,
+      "name": {
+        "local": "Tori-Bossito",
+        "en": "Tori-Bossito",
+        "slug": "tori-bossito-bj0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.559",
+      "lon": "2.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001197",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tori Gare",
+      "en": "Tori Gare",
+      "slug": "tori-gare-001197"
+    },
+    "code": {
+      "id": "BJ-A001197",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0307",
+      "level": 2,
+      "name": {
+        "local": "Tori-Bossito",
+        "en": "Tori-Bossito",
+        "slug": "tori-bossito-bj0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.512",
+      "lon": "2.175"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

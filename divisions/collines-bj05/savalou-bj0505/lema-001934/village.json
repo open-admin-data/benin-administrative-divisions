@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001739",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbagoule",
+      "en": "Agbagoule",
+      "slug": "agbagoule-001739"
+    },
+    "code": {
+      "id": "BJ-V001739",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001934",
+      "level": 3,
+      "name": {
+        "local": "Lema",
+        "en": "Lema",
+        "slug": "lema-001934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001934",
+        "level": 3,
+        "name": {
+          "local": "Lema",
+          "en": "Lema",
+          "slug": "lema-001934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001935",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kitikpli",
+      "en": "Kitikpli",
+      "slug": "kitikpli-001935"
+    },
+    "code": {
+      "id": "BJ-V001935",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001934",
+      "level": 3,
+      "name": {
+        "local": "Lema",
+        "en": "Lema",
+        "slug": "lema-001934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001934",
+        "level": 3,
+        "name": {
+          "local": "Lema",
+          "en": "Lema",
+          "slug": "lema-001934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001740",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpa",
+      "en": "Kpakpa",
+      "slug": "kpakpa-001740"
+    },
+    "code": {
+      "id": "BJ-V001740",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001934",
+      "level": 3,
+      "name": {
+        "local": "Lema",
+        "en": "Lema",
+        "slug": "lema-001934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001934",
+        "level": 3,
+        "name": {
+          "local": "Lema",
+          "en": "Lema",
+          "slug": "lema-001934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001741",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lema",
+      "en": "Lema",
+      "slug": "lema-001741"
+    },
+    "code": {
+      "id": "BJ-V001741",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001934",
+      "level": 3,
+      "name": {
+        "local": "Lema",
+        "en": "Lema",
+        "slug": "lema-001934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001934",
+        "level": 3,
+        "name": {
+          "local": "Lema",
+          "en": "Lema",
+          "slug": "lema-001934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001936",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lema",
+      "en": "Lema",
+      "slug": "lema-001936"
+    },
+    "code": {
+      "id": "BJ-V001936",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001934",
+      "level": 3,
+      "name": {
+        "local": "Lema",
+        "en": "Lema",
+        "slug": "lema-001934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001934",
+        "level": 3,
+        "name": {
+          "local": "Lema",
+          "en": "Lema",
+          "slug": "lema-001934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001742",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zankoumadon",
+      "en": "Zankoumadon",
+      "slug": "zankoumadon-001742"
+    },
+    "code": {
+      "id": "BJ-V001742",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001934",
+      "level": 3,
+      "name": {
+        "local": "Lema",
+        "en": "Lema",
+        "slug": "lema-001934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001934",
+        "level": 3,
+        "name": {
+          "local": "Lema",
+          "en": "Lema",
+          "slug": "lema-001934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001937",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongo",
+      "en": "Zongo",
+      "slug": "zongo-001937"
+    },
+    "code": {
+      "id": "BJ-V001937",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001934",
+      "level": 3,
+      "name": {
+        "local": "Lema",
+        "en": "Lema",
+        "slug": "lema-001934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001934",
+        "level": 3,
+        "name": {
+          "local": "Lema",
+          "en": "Lema",
+          "slug": "lema-001934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

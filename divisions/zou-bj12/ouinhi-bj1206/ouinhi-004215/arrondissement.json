@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004215",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ouinhi",
+    "en": "Ouinhi",
+    "slug": "ouinhi-004215"
+  },
+  "code": {
+    "id": "BJ-A004215",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1206",
+    "level": 2,
+    "name": {
+      "local": "Ouinhi",
+      "en": "Ouinhi",
+      "slug": "ouinhi-bj1206"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1206",
+      "level": 2,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-bj1206"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.091",
+    "lon": "2.51"
+  },
+  "metadata": {},
+  "source": {}
+}

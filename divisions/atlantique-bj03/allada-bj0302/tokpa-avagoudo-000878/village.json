@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000879",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bolli",
+      "en": "Bolli",
+      "slug": "bolli-000879"
+    },
+    "code": {
+      "id": "BJ-V000879",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000878",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Avagoudo",
+        "en": "Tokpa Avagoudo",
+        "slug": "tokpa-avagoudo-000878"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000878",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Avagoudo",
+          "en": "Tokpa Avagoudo",
+          "slug": "tokpa-avagoudo-000878"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000880",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedji",
+      "en": "Gbedji",
+      "slug": "gbedji-000880"
+    },
+    "code": {
+      "id": "BJ-V000880",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000878",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Avagoudo",
+        "en": "Tokpa Avagoudo",
+        "slug": "tokpa-avagoudo-000878"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000878",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Avagoudo",
+          "en": "Tokpa Avagoudo",
+          "slug": "tokpa-avagoudo-000878"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000881",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngbado",
+      "en": "Houngbado",
+      "slug": "houngbado-000881"
+    },
+    "code": {
+      "id": "BJ-V000881",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000878",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Avagoudo",
+        "en": "Tokpa Avagoudo",
+        "slug": "tokpa-avagoudo-000878"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000878",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Avagoudo",
+          "en": "Tokpa Avagoudo",
+          "slug": "tokpa-avagoudo-000878"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000882",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kotovi",
+      "en": "Kotovi",
+      "slug": "kotovi-000882"
+    },
+    "code": {
+      "id": "BJ-V000882",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000878",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Avagoudo",
+        "en": "Tokpa Avagoudo",
+        "slug": "tokpa-avagoudo-000878"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000878",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Avagoudo",
+          "en": "Tokpa Avagoudo",
+          "slug": "tokpa-avagoudo-000878"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000883",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounledji",
+      "en": "Zounledji",
+      "slug": "zounledji-000883"
+    },
+    "code": {
+      "id": "BJ-V000883",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000878",
+      "level": 3,
+      "name": {
+        "local": "Tokpa Avagoudo",
+        "en": "Tokpa Avagoudo",
+        "slug": "tokpa-avagoudo-000878"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000878",
+        "level": 3,
+        "name": {
+          "local": "Tokpa Avagoudo",
+          "en": "Tokpa Avagoudo",
+          "slug": "tokpa-avagoudo-000878"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

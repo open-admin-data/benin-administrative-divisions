@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003898",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dokon",
+      "en": "Dokon",
+      "slug": "dokon-003898"
+    },
+    "code": {
+      "id": "BJ-V003898",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003897",
+      "level": 3,
+      "name": {
+        "local": "Agbokpa",
+        "en": "Agbokpa",
+        "slug": "agbokpa-003897"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003897",
+        "level": 3,
+        "name": {
+          "local": "Agbokpa",
+          "en": "Agbokpa",
+          "slug": "agbokpa-003897"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.215",
+      "lon": "2.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003899",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnansata",
+      "en": "Gnansata",
+      "slug": "gnansata-003899"
+    },
+    "code": {
+      "id": "BJ-V003899",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003897",
+      "level": 3,
+      "name": {
+        "local": "Agbokpa",
+        "en": "Agbokpa",
+        "slug": "agbokpa-003897"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003897",
+        "level": 3,
+        "name": {
+          "local": "Agbokpa",
+          "en": "Agbokpa",
+          "slug": "agbokpa-003897"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.215",
+      "lon": "2.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003900",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-003900"
+    },
+    "code": {
+      "id": "BJ-V003900",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003897",
+      "level": 3,
+      "name": {
+        "local": "Agbokpa",
+        "en": "Agbokpa",
+        "slug": "agbokpa-003897"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003897",
+        "level": 3,
+        "name": {
+          "local": "Agbokpa",
+          "en": "Agbokpa",
+          "slug": "agbokpa-003897"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.215",
+      "lon": "2.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003901",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonou Akouta",
+      "en": "Sonou Akouta",
+      "slug": "sonou-akouta-003901"
+    },
+    "code": {
+      "id": "BJ-V003901",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003897",
+      "level": 3,
+      "name": {
+        "local": "Agbokpa",
+        "en": "Agbokpa",
+        "slug": "agbokpa-003897"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003897",
+        "level": 3,
+        "name": {
+          "local": "Agbokpa",
+          "en": "Agbokpa",
+          "slug": "agbokpa-003897"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.215",
+      "lon": "2.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003902",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonou Fiye",
+      "en": "Sonou Fiye",
+      "slug": "sonou-fiye-003902"
+    },
+    "code": {
+      "id": "BJ-V003902",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003897",
+      "level": 3,
+      "name": {
+        "local": "Agbokpa",
+        "en": "Agbokpa",
+        "slug": "agbokpa-003897"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003897",
+        "level": 3,
+        "name": {
+          "local": "Agbokpa",
+          "en": "Agbokpa",
+          "slug": "agbokpa-003897"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.215",
+      "lon": "2.023"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

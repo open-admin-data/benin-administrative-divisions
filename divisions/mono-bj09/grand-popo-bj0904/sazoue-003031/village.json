@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003032",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adankpe",
+      "en": "Adankpe",
+      "slug": "adankpe-003032"
+    },
+    "code": {
+      "id": "BJ-V003032",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003031",
+      "level": 3,
+      "name": {
+        "local": "Sazoue",
+        "en": "Sazoue",
+        "slug": "sazoue-003031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003031",
+        "level": 3,
+        "name": {
+          "local": "Sazoue",
+          "en": "Sazoue",
+          "slug": "sazoue-003031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.354",
+      "lon": "1.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003033",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnito",
+      "en": "Gnito",
+      "slug": "gnito-003033"
+    },
+    "code": {
+      "id": "BJ-V003033",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003031",
+      "level": 3,
+      "name": {
+        "local": "Sazoue",
+        "en": "Sazoue",
+        "slug": "sazoue-003031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003031",
+        "level": 3,
+        "name": {
+          "local": "Sazoue",
+          "en": "Sazoue",
+          "slug": "sazoue-003031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.354",
+      "lon": "1.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003034",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sazue",
+      "en": "Sazue",
+      "slug": "sazue-003034"
+    },
+    "code": {
+      "id": "BJ-V003034",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003031",
+      "level": 3,
+      "name": {
+        "local": "Sazoue",
+        "en": "Sazoue",
+        "slug": "sazoue-003031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003031",
+        "level": 3,
+        "name": {
+          "local": "Sazoue",
+          "en": "Sazoue",
+          "slug": "sazoue-003031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.354",
+      "lon": "1.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003035",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vodome",
+      "en": "Vodome",
+      "slug": "vodome-003035"
+    },
+    "code": {
+      "id": "BJ-V003035",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003031",
+      "level": 3,
+      "name": {
+        "local": "Sazoue",
+        "en": "Sazoue",
+        "slug": "sazoue-003031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003031",
+        "level": 3,
+        "name": {
+          "local": "Sazoue",
+          "en": "Sazoue",
+          "slug": "sazoue-003031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.354",
+      "lon": "1.868"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

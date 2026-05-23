@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001278",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjago",
+      "en": "Adjago",
+      "slug": "adjago-001278"
+    },
+    "code": {
+      "id": "BJ-V001278",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001279",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbondjedo",
+      "en": "Agbondjedo",
+      "slug": "agbondjedo-001279"
+    },
+    "code": {
+      "id": "BJ-V001279",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001280",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Anavie",
+      "en": "Anavie",
+      "slug": "anavie-001280"
+    },
+    "code": {
+      "id": "BJ-V001280",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001281",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glegbodji I",
+      "en": "Glegbodji I",
+      "slug": "glegbodji-i-001281"
+    },
+    "code": {
+      "id": "BJ-V001281",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001282",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glegbodji Ii",
+      "en": "Glegbodji Ii",
+      "slug": "glegbodji-ii-001282"
+    },
+    "code": {
+      "id": "BJ-V001282",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001283",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeze",
+      "en": "Houeze",
+      "slug": "houeze-001283"
+    },
+    "code": {
+      "id": "BJ-V001283",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001284",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tangbo Aga",
+      "en": "Tangbo Aga",
+      "slug": "tangbo-aga-001284"
+    },
+    "code": {
+      "id": "BJ-V001284",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001285",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tangbo Do",
+      "en": "Tangbo Do",
+      "slug": "tangbo-do-001285"
+    },
+    "code": {
+      "id": "BJ-V001285",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001286",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yevi",
+      "en": "Yevi",
+      "slug": "yevi-001286"
+    },
+    "code": {
+      "id": "BJ-V001286",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001277",
+      "level": 3,
+      "name": {
+        "local": "Tangbo Djevie",
+        "en": "Tangbo Djevie",
+        "slug": "tangbo-djevie-001277"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001277",
+        "level": 3,
+        "name": {
+          "local": "Tangbo Djevie",
+          "en": "Tangbo Djevie",
+          "slug": "tangbo-djevie-001277"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.589",
+      "lon": "2.279"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

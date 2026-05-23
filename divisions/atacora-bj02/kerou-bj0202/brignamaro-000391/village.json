@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000392",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Berekossou",
+      "en": "Berekossou",
+      "slug": "berekossou-000392"
+    },
+    "code": {
+      "id": "BJ-V000392",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000391",
+      "level": 3,
+      "name": {
+        "local": "Brignamaro",
+        "en": "Brignamaro",
+        "slug": "brignamaro-000391"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000391",
+        "level": 3,
+        "name": {
+          "local": "Brignamaro",
+          "en": "Brignamaro",
+          "slug": "brignamaro-000391"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "2.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000393",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Brignamaro",
+      "en": "Brignamaro",
+      "slug": "brignamaro-000393"
+    },
+    "code": {
+      "id": "BJ-V000393",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000391",
+      "level": 3,
+      "name": {
+        "local": "Brignamaro",
+        "en": "Brignamaro",
+        "slug": "brignamaro-000391"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000391",
+        "level": 3,
+        "name": {
+          "local": "Brignamaro",
+          "en": "Brignamaro",
+          "slug": "brignamaro-000391"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "2.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000394",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gando Baka",
+      "en": "Gando Baka",
+      "slug": "gando-baka-000394"
+    },
+    "code": {
+      "id": "BJ-V000394",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000391",
+      "level": 3,
+      "name": {
+        "local": "Brignamaro",
+        "en": "Brignamaro",
+        "slug": "brignamaro-000391"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000391",
+        "level": 3,
+        "name": {
+          "local": "Brignamaro",
+          "en": "Brignamaro",
+          "slug": "brignamaro-000391"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "2.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000395",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kongourou",
+      "en": "Kongourou",
+      "slug": "kongourou-000395"
+    },
+    "code": {
+      "id": "BJ-V000395",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000391",
+      "level": 3,
+      "name": {
+        "local": "Brignamaro",
+        "en": "Brignamaro",
+        "slug": "brignamaro-000391"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000391",
+        "level": 3,
+        "name": {
+          "local": "Brignamaro",
+          "en": "Brignamaro",
+          "slug": "brignamaro-000391"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "2.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000396",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kossou",
+      "en": "Kossou",
+      "slug": "kossou-000396"
+    },
+    "code": {
+      "id": "BJ-V000396",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000391",
+      "level": 3,
+      "name": {
+        "local": "Brignamaro",
+        "en": "Brignamaro",
+        "slug": "brignamaro-000391"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000391",
+        "level": 3,
+        "name": {
+          "local": "Brignamaro",
+          "en": "Brignamaro",
+          "slug": "brignamaro-000391"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "2.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000397",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kossou Ouinra",
+      "en": "Kossou Ouinra",
+      "slug": "kossou-ouinra-000397"
+    },
+    "code": {
+      "id": "BJ-V000397",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000391",
+      "level": 3,
+      "name": {
+        "local": "Brignamaro",
+        "en": "Brignamaro",
+        "slug": "brignamaro-000391"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000391",
+        "level": 3,
+        "name": {
+          "local": "Brignamaro",
+          "en": "Brignamaro",
+          "slug": "brignamaro-000391"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "2.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000398",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yakrigorou",
+      "en": "Yakrigorou",
+      "slug": "yakrigorou-000398"
+    },
+    "code": {
+      "id": "BJ-V000398",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000391",
+      "level": 3,
+      "name": {
+        "local": "Brignamaro",
+        "en": "Brignamaro",
+        "slug": "brignamaro-000391"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000391",
+        "level": 3,
+        "name": {
+          "local": "Brignamaro",
+          "en": "Brignamaro",
+          "slug": "brignamaro-000391"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "2.072"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

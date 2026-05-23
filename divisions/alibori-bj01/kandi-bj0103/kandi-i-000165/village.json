@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000166",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Damadi",
+      "en": "Damadi",
+      "slug": "damadi-000166"
+    },
+    "code": {
+      "id": "BJ-V000166",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000165",
+      "level": 3,
+      "name": {
+        "local": "Kandi I",
+        "en": "Kandi I",
+        "slug": "kandi-i-000165"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000165",
+        "level": 3,
+        "name": {
+          "local": "Kandi I",
+          "en": "Kandi I",
+          "slug": "kandi-i-000165"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "2.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000167",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gando Kossikana",
+      "en": "Gando Kossikana",
+      "slug": "gando-kossikana-000167"
+    },
+    "code": {
+      "id": "BJ-V000167",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000165",
+      "level": 3,
+      "name": {
+        "local": "Kandi I",
+        "en": "Kandi I",
+        "slug": "kandi-i-000165"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000165",
+        "level": 3,
+        "name": {
+          "local": "Kandi I",
+          "en": "Kandi I",
+          "slug": "kandi-i-000165"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "2.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000168",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gansosso",
+      "en": "Gansosso",
+      "slug": "gansosso-000168"
+    },
+    "code": {
+      "id": "BJ-V000168",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000165",
+      "level": 3,
+      "name": {
+        "local": "Kandi I",
+        "en": "Kandi I",
+        "slug": "kandi-i-000165"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000165",
+        "level": 3,
+        "name": {
+          "local": "Kandi I",
+          "en": "Kandi I",
+          "slug": "kandi-i-000165"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "2.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000169",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kefere 1",
+      "en": "Kefere 1",
+      "slug": "kefere-1-000169"
+    },
+    "code": {
+      "id": "BJ-V000169",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000165",
+      "level": 3,
+      "name": {
+        "local": "Kandi I",
+        "en": "Kandi I",
+        "slug": "kandi-i-000165"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000165",
+        "level": 3,
+        "name": {
+          "local": "Kandi I",
+          "en": "Kandi I",
+          "slug": "kandi-i-000165"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "2.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000170",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pede",
+      "en": "Pede",
+      "slug": "pede-000170"
+    },
+    "code": {
+      "id": "BJ-V000170",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000165",
+      "level": 3,
+      "name": {
+        "local": "Kandi I",
+        "en": "Kandi I",
+        "slug": "kandi-i-000165"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000165",
+        "level": 3,
+        "name": {
+          "local": "Kandi I",
+          "en": "Kandi I",
+          "slug": "kandi-i-000165"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "2.932"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001137",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpe",
+      "en": "Akpe",
+      "slug": "akpe-001137"
+    },
+    "code": {
+      "id": "BJ-V001137",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001136",
+      "level": 3,
+      "name": {
+        "local": "Houegbo",
+        "en": "Houegbo",
+        "slug": "houegbo-001136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001136",
+        "level": 3,
+        "name": {
+          "local": "Houegbo",
+          "en": "Houegbo",
+          "slug": "houegbo-001136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001139",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegbo Gare",
+      "en": "Houegbo Gare",
+      "slug": "houegbo-gare-001139"
+    },
+    "code": {
+      "id": "BJ-V001139",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001136",
+      "level": 3,
+      "name": {
+        "local": "Houegbo",
+        "en": "Houegbo",
+        "slug": "houegbo-001136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001136",
+        "level": 3,
+        "name": {
+          "local": "Houegbo",
+          "en": "Houegbo",
+          "slug": "houegbo-001136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001138",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegbo Tohome",
+      "en": "Houegbo Tohome",
+      "slug": "houegbo-tohome-001138"
+    },
+    "code": {
+      "id": "BJ-V001138",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001136",
+      "level": 3,
+      "name": {
+        "local": "Houegbo",
+        "en": "Houegbo",
+        "slug": "houegbo-001136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001136",
+        "level": 3,
+        "name": {
+          "local": "Houegbo",
+          "en": "Houegbo",
+          "slug": "houegbo-001136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

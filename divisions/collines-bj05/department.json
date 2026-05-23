@@ -1,0 +1,31 @@
+{
+  "id": "BJ05",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Collines",
+    "en": "Collines",
+    "slug": "collines-bj05"
+  },
+  "code": {
+    "id": "BJ05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 6,
+    "village": 290,
+    "arrondissement": 60
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.111",
+    "lon": "2.183"
+  },
+  "metadata": {},
+  "source": {}
+}

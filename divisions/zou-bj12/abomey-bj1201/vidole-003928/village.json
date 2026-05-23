@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003929",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adandokpodji",
+      "en": "Adandokpodji",
+      "slug": "adandokpodji-003929"
+    },
+    "code": {
+      "id": "BJ-V003929",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003928",
+      "level": 3,
+      "name": {
+        "local": "Vidole",
+        "en": "Vidole",
+        "slug": "vidole-003928"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003928",
+        "level": 3,
+        "name": {
+          "local": "Vidole",
+          "en": "Vidole",
+          "slug": "vidole-003928"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.19",
+      "lon": "1.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003930",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbodjannangan",
+      "en": "Agbodjannangan",
+      "slug": "agbodjannangan-003930"
+    },
+    "code": {
+      "id": "BJ-V003930",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003928",
+      "level": 3,
+      "name": {
+        "local": "Vidole",
+        "en": "Vidole",
+        "slug": "vidole-003928"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003928",
+        "level": 3,
+        "name": {
+          "local": "Vidole",
+          "en": "Vidole",
+          "slug": "vidole-003928"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.19",
+      "lon": "1.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003931",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouaga",
+      "en": "Ahouaga",
+      "slug": "ahouaga-003931"
+    },
+    "code": {
+      "id": "BJ-V003931",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003928",
+      "level": 3,
+      "name": {
+        "local": "Vidole",
+        "en": "Vidole",
+        "slug": "vidole-003928"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003928",
+        "level": 3,
+        "name": {
+          "local": "Vidole",
+          "en": "Vidole",
+          "slug": "vidole-003928"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.19",
+      "lon": "1.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003932",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hountondji",
+      "en": "Hountondji",
+      "slug": "hountondji-003932"
+    },
+    "code": {
+      "id": "BJ-V003932",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003928",
+      "level": 3,
+      "name": {
+        "local": "Vidole",
+        "en": "Vidole",
+        "slug": "vidole-003928"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1201",
+        "level": 2,
+        "name": {
+          "local": "Abomey",
+          "en": "Abomey",
+          "slug": "abomey-bj1201"
+        }
+      },
+      {
+        "id": "BJ-A003928",
+        "level": 3,
+        "name": {
+          "local": "Vidole",
+          "en": "Vidole",
+          "slug": "vidole-003928"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.19",
+      "lon": "1.984"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

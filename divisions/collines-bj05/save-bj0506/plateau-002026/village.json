@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002028",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Depots",
+      "en": "Depots",
+      "slug": "depots-002028"
+    },
+    "code": {
+      "id": "BJ-V002028",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002026",
+      "level": 3,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-002026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002026",
+        "level": 3,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-002026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002027",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpabayi",
+      "en": "Kpabayi",
+      "slug": "kpabayi-002027"
+    },
+    "code": {
+      "id": "BJ-V002027",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002026",
+      "level": 3,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-002026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002026",
+        "level": 3,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-002026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002029",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Save Nouveau",
+      "en": "Save Nouveau",
+      "slug": "save-nouveau-002029"
+    },
+    "code": {
+      "id": "BJ-V002029",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002026",
+      "level": 3,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-002026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002026",
+        "level": 3,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-002026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002030",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohoungo",
+      "en": "Zohoungo",
+      "slug": "zohoungo-002030"
+    },
+    "code": {
+      "id": "BJ-V002030",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002026",
+      "level": 3,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-002026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A002026",
+        "level": 3,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-002026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "BJ1008",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Porto-Novo",
+    "en": "Porto-Novo",
+    "slug": "porto-novo-bj1008"
+  },
+  "code": {
+    "id": "BJ1008",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ10",
+    "level": 1,
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-bj10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 5,
+    "village": 189
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.483",
+    "lon": "2.617"
+  },
+  "metadata": {},
+  "source": {}
+}

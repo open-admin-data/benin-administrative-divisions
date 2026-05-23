@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001370",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alafiarou Ii",
+      "en": "Alafiarou Ii",
+      "slug": "alafiarou-ii-001370"
+    },
+    "code": {
+      "id": "BJ-V001370",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001369",
+      "level": 3,
+      "name": {
+        "local": "Derassi",
+        "en": "Derassi",
+        "slug": "derassi-001369"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001369",
+        "level": 3,
+        "name": {
+          "local": "Derassi",
+          "en": "Derassi",
+          "slug": "derassi-001369"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.162",
+      "lon": "3.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001371",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Derassi",
+      "en": "Derassi",
+      "slug": "derassi-001371"
+    },
+    "code": {
+      "id": "BJ-V001371",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001369",
+      "level": 3,
+      "name": {
+        "local": "Derassi",
+        "en": "Derassi",
+        "slug": "derassi-001369"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001369",
+        "level": 3,
+        "name": {
+          "local": "Derassi",
+          "en": "Derassi",
+          "slug": "derassi-001369"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.162",
+      "lon": "3.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001372",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guiri Gando",
+      "en": "Guiri Gando",
+      "slug": "guiri-gando-001372"
+    },
+    "code": {
+      "id": "BJ-V001372",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001369",
+      "level": 3,
+      "name": {
+        "local": "Derassi",
+        "en": "Derassi",
+        "slug": "derassi-001369"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001369",
+        "level": 3,
+        "name": {
+          "local": "Derassi",
+          "en": "Derassi",
+          "slug": "derassi-001369"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.162",
+      "lon": "3.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001373",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kakatenin",
+      "en": "Kakatenin",
+      "slug": "kakatenin-001373"
+    },
+    "code": {
+      "id": "BJ-V001373",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001369",
+      "level": 3,
+      "name": {
+        "local": "Derassi",
+        "en": "Derassi",
+        "slug": "derassi-001369"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001369",
+        "level": 3,
+        "name": {
+          "local": "Derassi",
+          "en": "Derassi",
+          "slug": "derassi-001369"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.162",
+      "lon": "3.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001374",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mareguita",
+      "en": "Mareguita",
+      "slug": "mareguita-001374"
+    },
+    "code": {
+      "id": "BJ-V001374",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001369",
+      "level": 3,
+      "name": {
+        "local": "Derassi",
+        "en": "Derassi",
+        "slug": "derassi-001369"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001369",
+        "level": 3,
+        "name": {
+          "local": "Derassi",
+          "en": "Derassi",
+          "slug": "derassi-001369"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.162",
+      "lon": "3.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001375",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Matchore",
+      "en": "Matchore",
+      "slug": "matchore-001375"
+    },
+    "code": {
+      "id": "BJ-V001375",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001369",
+      "level": 3,
+      "name": {
+        "local": "Derassi",
+        "en": "Derassi",
+        "slug": "derassi-001369"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001369",
+        "level": 3,
+        "name": {
+          "local": "Derassi",
+          "en": "Derassi",
+          "slug": "derassi-001369"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.162",
+      "lon": "3.262"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002125",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Demahouhoue",
+      "en": "Demahouhoue",
+      "slug": "demahouhoue-002125"
+    },
+    "code": {
+      "id": "BJ-V002125",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002124",
+      "level": 3,
+      "name": {
+        "local": "Gohomey",
+        "en": "Gohomey",
+        "slug": "gohomey-002124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002124",
+        "level": 3,
+        "name": {
+          "local": "Gohomey",
+          "en": "Gohomey",
+          "slug": "gohomey-002124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.842",
+      "lon": "1.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002126",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dowomey",
+      "en": "Dowomey",
+      "slug": "dowomey-002126"
+    },
+    "code": {
+      "id": "BJ-V002126",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002124",
+      "level": 3,
+      "name": {
+        "local": "Gohomey",
+        "en": "Gohomey",
+        "slug": "gohomey-002124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002124",
+        "level": 3,
+        "name": {
+          "local": "Gohomey",
+          "en": "Gohomey",
+          "slug": "gohomey-002124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.842",
+      "lon": "1.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002127",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gohomey",
+      "en": "Gohomey",
+      "slug": "gohomey-002127"
+    },
+    "code": {
+      "id": "BJ-V002127",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002124",
+      "level": 3,
+      "name": {
+        "local": "Gohomey",
+        "en": "Gohomey",
+        "slug": "gohomey-002124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002124",
+        "level": 3,
+        "name": {
+          "local": "Gohomey",
+          "en": "Gohomey",
+          "slug": "gohomey-002124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.842",
+      "lon": "1.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002128",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hagoumey",
+      "en": "Hagoumey",
+      "slug": "hagoumey-002128"
+    },
+    "code": {
+      "id": "BJ-V002128",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002124",
+      "level": 3,
+      "name": {
+        "local": "Gohomey",
+        "en": "Gohomey",
+        "slug": "gohomey-002124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002124",
+        "level": 3,
+        "name": {
+          "local": "Gohomey",
+          "en": "Gohomey",
+          "slug": "gohomey-002124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.842",
+      "lon": "1.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002129",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Loko Atoui",
+      "en": "Loko Atoui",
+      "slug": "loko-atoui-002129"
+    },
+    "code": {
+      "id": "BJ-V002129",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002124",
+      "level": 3,
+      "name": {
+        "local": "Gohomey",
+        "en": "Gohomey",
+        "slug": "gohomey-002124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002124",
+        "level": 3,
+        "name": {
+          "local": "Gohomey",
+          "en": "Gohomey",
+          "slug": "gohomey-002124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.842",
+      "lon": "1.741"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

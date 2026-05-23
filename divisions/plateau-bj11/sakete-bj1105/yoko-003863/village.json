@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003864",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbagla Yovogbedji",
+      "en": "Gbagla Yovogbedji",
+      "slug": "gbagla-yovogbedji-003864"
+    },
+    "code": {
+      "id": "BJ-V003864",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003863",
+      "level": 3,
+      "name": {
+        "local": "Yoko",
+        "en": "Yoko",
+        "slug": "yoko-003863"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003863",
+        "level": 3,
+        "name": {
+          "local": "Yoko",
+          "en": "Yoko",
+          "slug": "yoko-003863"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003865",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ilasso Nagot",
+      "en": "Ilasso Nagot",
+      "slug": "ilasso-nagot-003865"
+    },
+    "code": {
+      "id": "BJ-V003865",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003863",
+      "level": 3,
+      "name": {
+        "local": "Yoko",
+        "en": "Yoko",
+        "slug": "yoko-003863"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003863",
+        "level": 3,
+        "name": {
+          "local": "Yoko",
+          "en": "Yoko",
+          "slug": "yoko-003863"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003866",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ilasso Sahoro",
+      "en": "Ilasso Sahoro",
+      "slug": "ilasso-sahoro-003866"
+    },
+    "code": {
+      "id": "BJ-V003866",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003863",
+      "level": 3,
+      "name": {
+        "local": "Yoko",
+        "en": "Yoko",
+        "slug": "yoko-003863"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003863",
+        "level": 3,
+        "name": {
+          "local": "Yoko",
+          "en": "Yoko",
+          "slug": "yoko-003863"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003867",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sahoro Djedji",
+      "en": "Sahoro Djedji",
+      "slug": "sahoro-djedji-003867"
+    },
+    "code": {
+      "id": "BJ-V003867",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003863",
+      "level": 3,
+      "name": {
+        "local": "Yoko",
+        "en": "Yoko",
+        "slug": "yoko-003863"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003863",
+        "level": 3,
+        "name": {
+          "local": "Yoko",
+          "en": "Yoko",
+          "slug": "yoko-003863"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003868",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sahoro Nagot",
+      "en": "Sahoro Nagot",
+      "slug": "sahoro-nagot-003868"
+    },
+    "code": {
+      "id": "BJ-V003868",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003863",
+      "level": 3,
+      "name": {
+        "local": "Yoko",
+        "en": "Yoko",
+        "slug": "yoko-003863"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003863",
+        "level": 3,
+        "name": {
+          "local": "Yoko",
+          "en": "Yoko",
+          "slug": "yoko-003863"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003869",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sanrim Kpinle",
+      "en": "Sanrim Kpinle",
+      "slug": "sanrim-kpinle-003869"
+    },
+    "code": {
+      "id": "BJ-V003869",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003863",
+      "level": 3,
+      "name": {
+        "local": "Yoko",
+        "en": "Yoko",
+        "slug": "yoko-003863"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003863",
+        "level": 3,
+        "name": {
+          "local": "Yoko",
+          "en": "Yoko",
+          "slug": "yoko-003863"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003870",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yoko",
+      "en": "Yoko",
+      "slug": "yoko-003870"
+    },
+    "code": {
+      "id": "BJ-V003870",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003863",
+      "level": 3,
+      "name": {
+        "local": "Yoko",
+        "en": "Yoko",
+        "slug": "yoko-003863"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003863",
+        "level": 3,
+        "name": {
+          "local": "Yoko",
+          "en": "Yoko",
+          "slug": "yoko-003863"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

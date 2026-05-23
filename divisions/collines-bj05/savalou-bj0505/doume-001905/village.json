@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001906",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abala",
+      "en": "Abala",
+      "slug": "abala-001906"
+    },
+    "code": {
+      "id": "BJ-V001906",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001908",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Afe Zoungo",
+      "en": "Afe Zoungo",
+      "slug": "afe-zoungo-001908"
+    },
+    "code": {
+      "id": "BJ-V001908",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001907",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amou",
+      "en": "Amou",
+      "slug": "amou-001907"
+    },
+    "code": {
+      "id": "BJ-V001907",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001909",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doume Lakoun",
+      "en": "Doume Lakoun",
+      "slug": "doume-lakoun-001909"
+    },
+    "code": {
+      "id": "BJ-V001909",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001910",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Felma",
+      "en": "Felma",
+      "slug": "felma-001910"
+    },
+    "code": {
+      "id": "BJ-V001910",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001911",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Iroukou",
+      "en": "Iroukou",
+      "slug": "iroukou-001911"
+    },
+    "code": {
+      "id": "BJ-V001911",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001912",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kanaoun",
+      "en": "Kanaoun",
+      "slug": "kanaoun-001912"
+    },
+    "code": {
+      "id": "BJ-V001912",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001913",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koffe Agbala",
+      "en": "Koffe Agbala",
+      "slug": "koffe-agbala-001913"
+    },
+    "code": {
+      "id": "BJ-V001913",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001914",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lekpa",
+      "en": "Lekpa",
+      "slug": "lekpa-001914"
+    },
+    "code": {
+      "id": "BJ-V001914",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001905",
+      "level": 3,
+      "name": {
+        "local": "Doume",
+        "en": "Doume",
+        "slug": "doume-001905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001905",
+        "level": 3,
+        "name": {
+          "local": "Doume",
+          "en": "Doume",
+          "slug": "doume-001905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

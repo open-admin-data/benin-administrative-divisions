@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V002396",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjido",
+      "en": "Adjido",
+      "slug": "adjido-002396"
+    },
+    "code": {
+      "id": "BJ-V002396",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002397",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbozohoundji I",
+      "en": "Agbozohoundji I",
+      "slug": "agbozohoundji-i-002397"
+    },
+    "code": {
+      "id": "BJ-V002397",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002398",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchioume",
+      "en": "Atchioume",
+      "slug": "atchioume-002398"
+    },
+    "code": {
+      "id": "BJ-V002398",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002399",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awandji",
+      "en": "Awandji",
+      "slug": "awandji-002399"
+    },
+    "code": {
+      "id": "BJ-V002399",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002400",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dansouhoue",
+      "en": "Dansouhoue",
+      "slug": "dansouhoue-002400"
+    },
+    "code": {
+      "id": "BJ-V002400",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002401",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glidji",
+      "en": "Glidji",
+      "slug": "glidji-002401"
+    },
+    "code": {
+      "id": "BJ-V002401",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002402",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hedjame",
+      "en": "Hedjame",
+      "slug": "hedjame-002402"
+    },
+    "code": {
+      "id": "BJ-V002402",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002403",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji",
+      "en": "Kpodji",
+      "slug": "kpodji-002403"
+    },
+    "code": {
+      "id": "BJ-V002403",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002404",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maibou I",
+      "en": "Maibou I",
+      "slug": "maibou-i-002404"
+    },
+    "code": {
+      "id": "BJ-V002404",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002405",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maibou Ii",
+      "en": "Maibou Ii",
+      "slug": "maibou-ii-002405"
+    },
+    "code": {
+      "id": "BJ-V002405",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002395",
+      "level": 3,
+      "name": {
+        "local": "Adjido",
+        "en": "Adjido",
+        "slug": "adjido-002395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002395",
+        "level": 3,
+        "name": {
+          "local": "Adjido",
+          "en": "Adjido",
+          "slug": "adjido-002395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

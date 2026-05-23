@@ -1,0 +1,431 @@
+# Plateau — Benin Administrative Divisions
+
+> 5 communes, 29 arrondissements, 223 villages
+> Code: BJ11
+> Coordinates: 7.099, 2.641
+> Last updated: 2026-05-23. License: CC-BY-4.0.
+
+## Communes
+
+### Adja-Ouere
+
+Code: BJ1101, Coordinates: 7.015, 2.595
+Arrondissements: 6, Villages: 47
+
+#### Adja Ouere
+
+Code: BJ-A003685, Coordinates: 7.004, 2.61
+
+Villages:
+- Affacha [BJ-V003686]
+- Dogbo [BJ-V003687]
+- Gbagbata [BJ-V003688]
+- Houeli Gaba [BJ-V003690]
+- Igba [BJ-V003689]
+- Ikoffin [BJ-V003694]
+- Itchede [BJ-V003691]
+- Obeke Ouere [BJ-V003692]
+- Oke Odan [BJ-V003693]
+- Toffo [BJ-V003695]
+
+#### Ikpinle
+
+Code: BJ-A003643, Coordinates: 6.893, 2.621
+
+Villages:
+- Atan Ewe [BJ-V003644]
+- Atan Ouignan [BJ-V003645]
+- Fouditi [BJ-V003646]
+- Igbo Iroko [BJ-V003647]
+- Igbo Oro [BJ-V003648]
+- Ikpinle [BJ-V003649]
+- Ilako [BJ-V003650]
+- Ita Bolarinwa [BJ-V003651]
+
+#### Kpoulou
+
+Code: BJ-A003652, Coordinates: 6.997, 2.538
+
+Villages:
+- Houedame [BJ-V003653]
+- Kpouilou Itchakpo [BJ-V003656]
+- Kpoulou Idi Ekpe [BJ-V003655]
+- Kpoulou Itchougan [BJ-V003657]
+- Tohoui [BJ-V003654]
+- Trobossi [BJ-V003658]
+
+#### Masse
+
+Code: BJ-A003659, Coordinates: 7.17, 2.546
+
+Villages:
+- Abadago [BJ-V003660]
+- Ichougbo [BJ-V003662]
+- Igbo Ikoko [BJ-V003661]
+- Masse [BJ-V003663]
+- Mowobani [BJ-V003664]
+- Ogouro [BJ-V003665]
+- Oke Ola [BJ-V003667]
+- Oko Djeguede [BJ-V003668]
+- Tefi Oke Igbala [BJ-V003666]
+
+#### Oko Akare
+
+Code: BJ-A003669, Coordinates: 6.935, 2.662
+
+Villages:
+- Ita Egbebi [BJ-V003671]
+- Iwinka [BJ-V003676]
+- Kokorokonhoun [BJ-V003672]
+- Obanigbe Fouditi [BJ-V003670]
+- Ogoukpate [BJ-V003673]
+- Oko Akare [BJ-V003674]
+- Ologo [BJ-V003675]
+
+#### Tatonnoukon
+
+Code: BJ-A003677, Coordinates: 7.015, 2.595
+
+Villages:
+- Djidagba [BJ-V003678]
+- Itchagba Gbadodo [BJ-V003680]
+- Itchangni [BJ-V003679]
+- Logou [BJ-V003681]
+- Olohoungbodje [BJ-V003682]
+- Ouignan Gbadodo [BJ-V003683]
+- Tatonnoukon [BJ-V003684]
+
+### Ifangni
+
+Code: BJ1102, Coordinates: 6.638, 2.699
+Arrondissements: 6, Villages: 45
+
+#### Banigbe
+
+Code: BJ-A003697, Coordinates: 6.647, 2.706
+
+Villages:
+- Afomayi [BJ-V002341]
+- Akadja [BJ-V003698]
+- Banigbe [BJ-V002342]
+- Banigbe Gare [BJ-V003699]
+- Banigbe Lokossa [BJ-V003700]
+- Banigbe Nagot [BJ-V003701]
+- Dangban [BJ-V003702]
+- Doke [BJ-V003703]
+- Dolohoue [BJ-V002343]
+- Hego [BJ-V003704]
+- Koutchikanhoue [BJ-V002344]
+- Sedo [BJ-V003705]
+
+#### Daagbe
+
+Code: BJ-A003706, Coordinates: 6.577, 2.698
+
+Villages:
+- Adanmayi [BJ-V003707]
+- Daagbe Djedje [BJ-V003709]
+- Daagbe Nagot [BJ-V003710]
+- Djegou Djedje [BJ-V003712]
+- Djegou Nagot [BJ-V003713]
+- Gbloblo [BJ-V003708]
+- Odan [BJ-V003711]
+
+#### Ifangni
+
+Code: BJ-A003735, Coordinates: 6.592, 2.678
+
+Villages:
+- Ayetedjou [BJ-V003736]
+- Baodjo [BJ-V003737]
+- Ganmi [BJ-V003738]
+- Gbokoutou [BJ-V003739]
+- Ifangni [BJ-V003743]
+- Igolo [BJ-V003740]
+- Iguignanhoun [BJ-V003741]
+- Ita Soumba [BJ-V003742]
+
+#### Ko Koumolou
+
+Code: BJ-A003714, Coordinates: 6.638, 2.699
+
+Villages:
+- Kitigbo [BJ-V003715]
+- Ko Ayidjedo [BJ-V003716]
+- Ko Dogba [BJ-V003717]
+- Ko Koumolou [BJ-V003718]
+- Ko Ogou [BJ-V003719]
+
+#### Lagbe
+
+Code: BJ-A003720, Coordinates: 6.683, 2.693
+
+Villages:
+- Houmbo Djedje [BJ-V003721]
+- Houmbo Nagot [BJ-V003722]
+- Kouye [BJ-V003723]
+- Lagbe [BJ-V003724]
+- Sobe [BJ-V003725]
+- Sokou [BJ-V003726]
+- Zian [BJ-V003727]
+
+#### Tchaada
+
+Code: BJ-A003728, Coordinates: 6.591, 2.686
+
+Villages:
+- Dessah [BJ-V003729]
+- Ketou Gbecon [BJ-V003730]
+- Ketoukpe [BJ-V003731]
+- Ko Anagodo [BJ-V003732]
+- Mongba [BJ-V003733]
+- Tchaada [BJ-V003734]
+
+### Ketou
+
+Code: BJ1103, Coordinates: 7.433, 2.606
+Arrondissements: 6, Villages: 38
+
+#### Adakplame
+
+Code: BJ-A003745, Coordinates: 7.433, 2.606
+
+Villages:
+- Adakplame [BJ-V003746]
+- Agounlin Pahou [BJ-V003747]
+- Aguigadji [BJ-V003748]
+- Dogo [BJ-V003749]
+- Ewe [BJ-V003750]
+
+#### Idigny
+
+Code: BJ-A003751, Coordinates: 7.477, 2.716
+
+Villages:
+- Efehounte [BJ-V003752]
+- Idigny Centre [BJ-V003753]
+- Illadji [BJ-V003754]
+- Illara [BJ-V003755]
+- Illechin [BJ-V003756]
+- Illikimou [BJ-V003757]
+- Isselou [BJ-V003758]
+- Oba Tedo [BJ-V003759]
+
+#### Ketou
+
+Code: BJ-A003778, Coordinates: 7.364, 2.607
+
+Villages:
+- Atchoubi [BJ-V003779]
+- Dagbandji [BJ-V003780]
+- Idadje [BJ-V003781]
+- Idenan [BJ-V003782]
+- Idjabo [BJ-V003783]
+- Igui Ollou [BJ-V003784]
+- Irandigban [BJ-V003785]
+- Massafe [BJ-V003786]
+- Odi Aro [BJ-V003787]
+- Oguidigbo [BJ-V003788]
+
+#### Kpankou
+
+Code: BJ-A003760, Coordinates: 7.331, 2.588
+
+Villages:
+- Adjozounme [BJ-V003761]
+- Ayekou [BJ-V003762]
+- Gangnigon [BJ-V003763]
+- Kpankou Centre [BJ-V003764]
+- Mowodani [BJ-V003765]
+- Sodji [BJ-V003766]
+- Vedji [BJ-V003767]
+
+#### Odometa
+
+Code: BJ-A003768, Coordinates: 7.395, 2.67
+
+Villages:
+- Atanka [BJ-V003769]
+- Atantchoukpa [BJ-V003770]
+- Bolorounfe [BJ-V003771]
+- Odometa [BJ-V003772]
+
+#### Okpometa
+
+Code: BJ-A003773, Coordinates: 7.396, 2.671
+
+Villages:
+- Idjou [BJ-V003774]
+- Ofia [BJ-V003775]
+- Okpometa [BJ-V003776]
+- Omou [BJ-V003777]
+
+### Pobe
+
+Code: BJ1104, Coordinates: 7.08, 2.673
+Arrondissements: 5, Villages: 44
+
+#### Ahoyeye
+
+Code: BJ-A003790, Coordinates: 7.08, 2.673
+
+Villages:
+- Ahoyeye [BJ-V003791]
+- Banigbe [BJ-V003792]
+- Idi Oro [BJ-V003793]
+- Igbidi [BJ-V003794]
+- Issale Ibere [BJ-V003795]
+- Okeita [BJ-V003796]
+
+#### Igana
+
+Code: BJ-A003797, Coordinates: 7.05, 2.717
+
+Villages:
+- Agbele [BJ-V003798]
+- Akpate [BJ-V003799]
+- Eguelou [BJ-V003800]
+- Igana [BJ-V003801]
+- Ihoro [BJ-V003802]
+- Illemon [BJ-V003803]
+
+#### Issaba
+
+Code: BJ-A003804, Coordinates: 7.117, 2.617
+
+Villages:
+- Abba [BJ-V003805]
+- Gbanago [BJ-V003806]
+- Illoulofin [BJ-V003807]
+- Issaba [BJ-V003808]
+- Itchagba [BJ-V003809]
+- Itchakpo [BJ-V003810]
+- Itchede [BJ-V003811]
+- Itchoche [BJ-V003812]
+- Iwoye [BJ-V003813]
+- Ketty [BJ-V003814]
+- Onigbolo [BJ-V003815]
+- Ouignan Ile [BJ-V003816]
+
+#### Pobe
+
+Code: BJ-A003826, Coordinates: 6.976, 2.658
+
+Villages:
+- Adjagounle [BJ-V003828]
+- Adjissou [BJ-V003827]
+- Akouho [BJ-V003829]
+- Idogan [BJ-V003830]
+- Igboiche [BJ-V003831]
+- Illoussa [BJ-V003832]
+- Issale Affin Ii [BJ-V003834]
+- Issalin Affin I [BJ-V003833]
+- Mamangue [BJ-V003835]
+- Oke Ata [BJ-V003836]
+- Oke Ola [BJ-V003837]
+- Pobe Nord [BJ-V003838]
+
+#### Towe
+
+Code: BJ-A003817, Coordinates: 7.08, 2.673
+
+Villages:
+- Chaffou [BJ-V003818]
+- Ibate [BJ-V003819]
+- Iga [BJ-V003821]
+- Igbo Ede [BJ-V003820]
+- Igbo Ocho [BJ-V003822]
+- Lafenwa [BJ-V003823]
+- Otetan [BJ-V003824]
+- Towe [BJ-V003825]
+
+### Sakete
+
+Code: BJ1105, Coordinates: 6.771, 2.658
+Arrondissements: 6, Villages: 49
+
+#### Aguidi
+
+Code: BJ-A003840, Coordinates: 6.771, 2.684
+
+Villages:
+- Agada Hounme [BJ-V003841]
+- Akpechi [BJ-V003843]
+- Assa Idi Otche [BJ-V003844]
+- Idjigboro [BJ-V003845]
+- Ikpedjile [BJ-V003846]
+- Ilako Idi Oro [BJ-V003847]
+- Iloro Aguidi [BJ-V003842]
+- Kobedjo [BJ-V003848]
+- Modogan [BJ-V003849]
+
+#### Ita Djebou
+
+Code: BJ-A003850, Coordinates: 6.823, 2.61
+
+Villages:
+- Adjegounle [BJ-V003851]
+- Igba [BJ-V003853]
+- Igbo Abikou [BJ-V003852]
+- Igbo Ossan [BJ-V003854]
+
+#### Sakete I
+
+Code: BJ-A003871, Coordinates: 6.738, 2.655
+
+Villages:
+- Araromi Et Kadjola [BJ-V003873]
+- Dagbao [BJ-V003874]
+- Degoun [BJ-V003875]
+- Djoko [BJ-V003876]
+- Gbokoudai [BJ-V003877]
+- Igbo Eye [BJ-V003878]
+- Kossi [BJ-V003872]
+- Miroko [BJ-V003879]
+- Moro [BJ-V003880]
+- Odanyogoun [BJ-V003881]
+- Odella [BJ-V003882]
+- Sodji [BJ-V003883]
+
+#### Sakete Ii
+
+Code: BJ-A003884, Coordinates: 6.738, 2.655
+
+Villages:
+- Agonsa [BJ-V003885]
+- Degue [BJ-V003886]
+- Gbozounmon [BJ-V003887]
+- Hounme [BJ-V003888]
+- Issale Eko [BJ-V003889]
+- Ita Gbokou [BJ-V003890]
+- Odanregoun [BJ-V003891]
+- Wahi [BJ-V003892]
+- Yogoun Tohoun [BJ-V003893]
+- Ziman [BJ-V003894]
+
+#### Takon
+
+Code: BJ-A003855, Coordinates: 6.65, 2.617
+
+Villages:
+- Adjahoun Kolle [BJ-V003858]
+- Ayidjedo [BJ-V003857]
+- Ayita [BJ-V003856]
+- Dra [BJ-V003859]
+- Gbagla Nounagnon [BJ-V003860]
+- Houegbo [BJ-V003862]
+- Ita Ko (takon Centre) [BJ-V003861]
+
+#### Yoko
+
+Code: BJ-A003863, Coordinates: 6.7, 2.617
+
+Villages:
+- Gbagla Yovogbedji [BJ-V003864]
+- Ilasso Nagot [BJ-V003865]
+- Ilasso Sahoro [BJ-V003866]
+- Sahoro Djedji [BJ-V003867]
+- Sahoro Nagot [BJ-V003868]
+- Sanrim Kpinle [BJ-V003869]
+- Yoko [BJ-V003870]
+

@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "BJ-V003163",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjakome",
+      "en": "Adjakome",
+      "slug": "adjakome-003163"
+    },
+    "code": {
+      "id": "BJ-V003163",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003148",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agnivedji",
+      "en": "Agnivedji",
+      "slug": "agnivedji-003148"
+    },
+    "code": {
+      "id": "BJ-V003148",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003149",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonve",
+      "en": "Agonve",
+      "slug": "agonve-003149"
+    },
+    "code": {
+      "id": "BJ-V003149",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003150",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahoume Dekame",
+      "en": "Ahoume Dekame",
+      "slug": "ahoume-dekame-003150"
+    },
+    "code": {
+      "id": "BJ-V003150",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003151",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atikpeta",
+      "en": "Atikpeta",
+      "slug": "atikpeta-003151"
+    },
+    "code": {
+      "id": "BJ-V003151",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003152",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djehadji",
+      "en": "Djehadji",
+      "slug": "djehadji-003152"
+    },
+    "code": {
+      "id": "BJ-V003152",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003153",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doukonta",
+      "en": "Doukonta",
+      "slug": "doukonta-003153"
+    },
+    "code": {
+      "id": "BJ-V003153",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003154",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fongba",
+      "en": "Fongba",
+      "slug": "fongba-003154"
+    },
+    "code": {
+      "id": "BJ-V003154",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003155",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glo Guincome",
+      "en": "Glo Guincome",
+      "slug": "glo-guincome-003155"
+    },
+    "code": {
+      "id": "BJ-V003155",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003156",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guenoukon",
+      "en": "Guenoukon",
+      "slug": "guenoukon-003156"
+    },
+    "code": {
+      "id": "BJ-V003156",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003157",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sague Zounhoue",
+      "en": "Sague Zounhoue",
+      "slug": "sague-zounhoue-003157"
+    },
+    "code": {
+      "id": "BJ-V003157",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003158",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takon Zongo",
+      "en": "Takon Zongo",
+      "slug": "takon-zongo-003158"
+    },
+    "code": {
+      "id": "BJ-V003158",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003159",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchicome",
+      "en": "Tchicome",
+      "slug": "tchicome-003159"
+    },
+    "code": {
+      "id": "BJ-V003159",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003160",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Todoga",
+      "en": "Todoga",
+      "slug": "todoga-003160"
+    },
+    "code": {
+      "id": "BJ-V003160",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003161",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togueme",
+      "en": "Togueme",
+      "slug": "togueme-003161"
+    },
+    "code": {
+      "id": "BJ-V003161",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003162",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungame",
+      "en": "Zoungame",
+      "slug": "zoungame-003162"
+    },
+    "code": {
+      "id": "BJ-V003162",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003147",
+      "level": 3,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-003147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0906",
+        "level": 2,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-bj0906"
+        }
+      },
+      {
+        "id": "BJ-A003147",
+        "level": 3,
+        "name": {
+          "local": "Lokossa",
+          "en": "Lokossa",
+          "slug": "lokossa-003147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.676",
+      "lon": "1.777"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

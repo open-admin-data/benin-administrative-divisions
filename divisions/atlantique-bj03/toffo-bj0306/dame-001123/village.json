@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001124",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbotagon",
+      "en": "Agbotagon",
+      "slug": "agbotagon-001124"
+    },
+    "code": {
+      "id": "BJ-V001124",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001123",
+      "level": 3,
+      "name": {
+        "local": "Dame",
+        "en": "Dame",
+        "slug": "dame-001123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001123",
+        "level": 3,
+        "name": {
+          "local": "Dame",
+          "en": "Dame",
+          "slug": "dame-001123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001125",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agon",
+      "en": "Agon",
+      "slug": "agon-001125"
+    },
+    "code": {
+      "id": "BJ-V001125",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001123",
+      "level": 3,
+      "name": {
+        "local": "Dame",
+        "en": "Dame",
+        "slug": "dame-001123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001123",
+        "level": 3,
+        "name": {
+          "local": "Dame",
+          "en": "Dame",
+          "slug": "dame-001123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001126",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dame Centre",
+      "en": "Dame Centre",
+      "slug": "dame-centre-001126"
+    },
+    "code": {
+      "id": "BJ-V001126",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001123",
+      "level": 3,
+      "name": {
+        "local": "Dame",
+        "en": "Dame",
+        "slug": "dame-001123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001123",
+        "level": 3,
+        "name": {
+          "local": "Dame",
+          "en": "Dame",
+          "slug": "dame-001123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001127",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dolvi",
+      "en": "Dolvi",
+      "slug": "dolvi-001127"
+    },
+    "code": {
+      "id": "BJ-V001127",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001123",
+      "level": 3,
+      "name": {
+        "local": "Dame",
+        "en": "Dame",
+        "slug": "dame-001123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001123",
+        "level": 3,
+        "name": {
+          "local": "Dame",
+          "en": "Dame",
+          "slug": "dame-001123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000627",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bana",
+      "en": "Bana",
+      "slug": "bana-000627"
+    },
+    "code": {
+      "id": "BJ-V000627",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000628",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gonri",
+      "en": "Gonri",
+      "slug": "gonri-000628"
+    },
+    "code": {
+      "id": "BJ-V000628",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000629",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guimbererou",
+      "en": "Guimbererou",
+      "slug": "guimbererou-000629"
+    },
+    "code": {
+      "id": "BJ-V000629",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000631",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mare Orougan",
+      "en": "Mare Orougan",
+      "slug": "mare-orougan-000631"
+    },
+    "code": {
+      "id": "BJ-V000631",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000632",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nimgoussourou",
+      "en": "Nimgoussourou",
+      "slug": "nimgoussourou-000632"
+    },
+    "code": {
+      "id": "BJ-V000632",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000630",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouassa Kika",
+      "en": "Ouassa Kika",
+      "slug": "ouassa-kika-000630"
+    },
+    "code": {
+      "id": "BJ-V000630",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000636",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouassa Maro",
+      "en": "Ouassa Maro",
+      "slug": "ouassa-maro-000636"
+    },
+    "code": {
+      "id": "BJ-V000636",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000633",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinaou",
+      "en": "Sinaou",
+      "slug": "sinaou-000633"
+    },
+    "code": {
+      "id": "BJ-V000633",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000634",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tobre",
+      "en": "Tobre",
+      "slug": "tobre-000634"
+    },
+    "code": {
+      "id": "BJ-V000634",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000635",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tonri",
+      "en": "Tonri",
+      "slug": "tonri-000635"
+    },
+    "code": {
+      "id": "BJ-V000635",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000626",
+      "level": 3,
+      "name": {
+        "local": "Tobre",
+        "en": "Tobre",
+        "slug": "tobre-000626"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000626",
+        "level": 3,
+        "name": {
+          "local": "Tobre",
+          "en": "Tobre",
+          "slug": "tobre-000626"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "2.037"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

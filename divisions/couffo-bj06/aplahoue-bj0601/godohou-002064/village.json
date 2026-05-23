@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002066",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hontoui",
+      "en": "Hontoui",
+      "slug": "hontoui-002066"
+    },
+    "code": {
+      "id": "BJ-V002066",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002064",
+      "level": 3,
+      "name": {
+        "local": "Godohou",
+        "en": "Godohou",
+        "slug": "godohou-002064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002064",
+        "level": 3,
+        "name": {
+          "local": "Godohou",
+          "en": "Godohou",
+          "slug": "godohou-002064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002065",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji (djowe)",
+      "en": "Kpodji (djowe)",
+      "slug": "kpodji-djowe-002065"
+    },
+    "code": {
+      "id": "BJ-V002065",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002064",
+      "level": 3,
+      "name": {
+        "local": "Godohou",
+        "en": "Godohou",
+        "slug": "godohou-002064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002064",
+        "level": 3,
+        "name": {
+          "local": "Godohou",
+          "en": "Godohou",
+          "slug": "godohou-002064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002067",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinlita",
+      "en": "Sinlita",
+      "slug": "sinlita-002067"
+    },
+    "code": {
+      "id": "BJ-V002067",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002064",
+      "level": 3,
+      "name": {
+        "local": "Godohou",
+        "en": "Godohou",
+        "slug": "godohou-002064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002064",
+        "level": 3,
+        "name": {
+          "local": "Godohou",
+          "en": "Godohou",
+          "slug": "godohou-002064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002068",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takpatchiome",
+      "en": "Takpatchiome",
+      "slug": "takpatchiome-002068"
+    },
+    "code": {
+      "id": "BJ-V002068",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002064",
+      "level": 3,
+      "name": {
+        "local": "Godohou",
+        "en": "Godohou",
+        "slug": "godohou-002064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002064",
+        "level": 3,
+        "name": {
+          "local": "Godohou",
+          "en": "Godohou",
+          "slug": "godohou-002064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002069",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wakpe",
+      "en": "Wakpe",
+      "slug": "wakpe-002069"
+    },
+    "code": {
+      "id": "BJ-V002069",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002064",
+      "level": 3,
+      "name": {
+        "local": "Godohou",
+        "en": "Godohou",
+        "slug": "godohou-002064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002064",
+        "level": 3,
+        "name": {
+          "local": "Godohou",
+          "en": "Godohou",
+          "slug": "godohou-002064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002070",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zame",
+      "en": "Zame",
+      "slug": "zame-002070"
+    },
+    "code": {
+      "id": "BJ-V002070",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002064",
+      "level": 3,
+      "name": {
+        "local": "Godohou",
+        "en": "Godohou",
+        "slug": "godohou-002064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002064",
+        "level": 3,
+        "name": {
+          "local": "Godohou",
+          "en": "Godohou",
+          "slug": "godohou-002064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.033",
+      "lon": "1.783"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

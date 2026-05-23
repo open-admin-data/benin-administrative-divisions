@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004015",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouali",
+      "en": "Ahouali",
+      "slug": "ahouali-004015"
+    },
+    "code": {
+      "id": "BJ-V004015",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004014",
+      "level": 3,
+      "name": {
+        "local": "Ouassaho",
+        "en": "Ouassaho",
+        "slug": "ouassaho-004014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004014",
+        "level": 3,
+        "name": {
+          "local": "Ouassaho",
+          "en": "Ouassaho",
+          "slug": "ouassaho-004014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004016",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Attogouin",
+      "en": "Attogouin",
+      "slug": "attogouin-004016"
+    },
+    "code": {
+      "id": "BJ-V004016",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004014",
+      "level": 3,
+      "name": {
+        "local": "Ouassaho",
+        "en": "Ouassaho",
+        "slug": "ouassaho-004014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004014",
+        "level": 3,
+        "name": {
+          "local": "Ouassaho",
+          "en": "Ouassaho",
+          "slug": "ouassaho-004014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004017",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouassaho",
+      "en": "Ouassaho",
+      "slug": "ouassaho-004017"
+    },
+    "code": {
+      "id": "BJ-V004017",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004014",
+      "level": 3,
+      "name": {
+        "local": "Ouassaho",
+        "en": "Ouassaho",
+        "slug": "ouassaho-004014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004014",
+        "level": 3,
+        "name": {
+          "local": "Ouassaho",
+          "en": "Ouassaho",
+          "slug": "ouassaho-004014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004018",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Volli",
+      "en": "Volli",
+      "slug": "volli-004018"
+    },
+    "code": {
+      "id": "BJ-V004018",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004014",
+      "level": 3,
+      "name": {
+        "local": "Ouassaho",
+        "en": "Ouassaho",
+        "slug": "ouassaho-004014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004014",
+        "level": 3,
+        "name": {
+          "local": "Ouassaho",
+          "en": "Ouassaho",
+          "slug": "ouassaho-004014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004019",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounzonsa",
+      "en": "Zounzonsa",
+      "slug": "zounzonsa-004019"
+    },
+    "code": {
+      "id": "BJ-V004019",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004014",
+      "level": 3,
+      "name": {
+        "local": "Ouassaho",
+        "en": "Ouassaho",
+        "slug": "ouassaho-004014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004014",
+        "level": 3,
+        "name": {
+          "local": "Ouassaho",
+          "en": "Ouassaho",
+          "slug": "ouassaho-004014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001688",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Galata",
+      "en": "Galata",
+      "slug": "galata-001688"
+    },
+    "code": {
+      "id": "BJ-V001688",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001687",
+      "level": 3,
+      "name": {
+        "local": "Gouka",
+        "en": "Gouka",
+        "slug": "gouka-001687"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001687",
+        "level": 3,
+        "name": {
+          "local": "Gouka",
+          "en": "Gouka",
+          "slug": "gouka-001687"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.133",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001689",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedje",
+      "en": "Gbedje",
+      "slug": "gbedje-001689"
+    },
+    "code": {
+      "id": "BJ-V001689",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001687",
+      "level": 3,
+      "name": {
+        "local": "Gouka",
+        "en": "Gouka",
+        "slug": "gouka-001687"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001687",
+        "level": 3,
+        "name": {
+          "local": "Gouka",
+          "en": "Gouka",
+          "slug": "gouka-001687"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.133",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001690",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gouka",
+      "en": "Gouka",
+      "slug": "gouka-001690"
+    },
+    "code": {
+      "id": "BJ-V001690",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001687",
+      "level": 3,
+      "name": {
+        "local": "Gouka",
+        "en": "Gouka",
+        "slug": "gouka-001687"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001687",
+        "level": 3,
+        "name": {
+          "local": "Gouka",
+          "en": "Gouka",
+          "slug": "gouka-001687"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.133",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001691",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mamatchokpe",
+      "en": "Mamatchokpe",
+      "slug": "mamatchokpe-001691"
+    },
+    "code": {
+      "id": "BJ-V001691",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001687",
+      "level": 3,
+      "name": {
+        "local": "Gouka",
+        "en": "Gouka",
+        "slug": "gouka-001687"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001687",
+        "level": 3,
+        "name": {
+          "local": "Gouka",
+          "en": "Gouka",
+          "slug": "gouka-001687"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.133",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001692",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mayamon",
+      "en": "Mayamon",
+      "slug": "mayamon-001692"
+    },
+    "code": {
+      "id": "BJ-V001692",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001687",
+      "level": 3,
+      "name": {
+        "local": "Gouka",
+        "en": "Gouka",
+        "slug": "gouka-001687"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001687",
+        "level": 3,
+        "name": {
+          "local": "Gouka",
+          "en": "Gouka",
+          "slug": "gouka-001687"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.133",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001693",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sako",
+      "en": "Sako",
+      "slug": "sako-001693"
+    },
+    "code": {
+      "id": "BJ-V001693",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001687",
+      "level": 3,
+      "name": {
+        "local": "Gouka",
+        "en": "Gouka",
+        "slug": "gouka-001687"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001687",
+        "level": 3,
+        "name": {
+          "local": "Gouka",
+          "en": "Gouka",
+          "slug": "gouka-001687"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.133",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001694",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohoungo Zogon",
+      "en": "Zohoungo Zogon",
+      "slug": "zohoungo-zogon-001694"
+    },
+    "code": {
+      "id": "BJ-V001694",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001687",
+      "level": 3,
+      "name": {
+        "local": "Gouka",
+        "en": "Gouka",
+        "slug": "gouka-001687"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001687",
+        "level": 3,
+        "name": {
+          "local": "Gouka",
+          "en": "Gouka",
+          "slug": "gouka-001687"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.133",
+      "lon": "1.967"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

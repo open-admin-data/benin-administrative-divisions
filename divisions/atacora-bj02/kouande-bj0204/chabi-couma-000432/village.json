@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000433",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Chabi Kouma",
+      "en": "Chabi Kouma",
+      "slug": "chabi-kouma-000433"
+    },
+    "code": {
+      "id": "BJ-V000433",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000432",
+      "level": 3,
+      "name": {
+        "local": "Chabi Couma",
+        "en": "Chabi Couma",
+        "slug": "chabi-couma-000432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000432",
+        "level": 3,
+        "name": {
+          "local": "Chabi Couma",
+          "en": "Chabi Couma",
+          "slug": "chabi-couma-000432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000434",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gantieco",
+      "en": "Gantieco",
+      "slug": "gantieco-000434"
+    },
+    "code": {
+      "id": "BJ-V000434",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000432",
+      "level": 3,
+      "name": {
+        "local": "Chabi Couma",
+        "en": "Chabi Couma",
+        "slug": "chabi-couma-000432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000432",
+        "level": 3,
+        "name": {
+          "local": "Chabi Couma",
+          "en": "Chabi Couma",
+          "slug": "chabi-couma-000432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000435",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Papatia",
+      "en": "Papatia",
+      "slug": "papatia-000435"
+    },
+    "code": {
+      "id": "BJ-V000435",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000432",
+      "level": 3,
+      "name": {
+        "local": "Chabi Couma",
+        "en": "Chabi Couma",
+        "slug": "chabi-couma-000432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000432",
+        "level": 3,
+        "name": {
+          "local": "Chabi Couma",
+          "en": "Chabi Couma",
+          "slug": "chabi-couma-000432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000436",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakasson Ditamari",
+      "en": "Sakasson Ditamari",
+      "slug": "sakasson-ditamari-000436"
+    },
+    "code": {
+      "id": "BJ-V000436",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000432",
+      "level": 3,
+      "name": {
+        "local": "Chabi Couma",
+        "en": "Chabi Couma",
+        "slug": "chabi-couma-000432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000432",
+        "level": 3,
+        "name": {
+          "local": "Chabi Couma",
+          "en": "Chabi Couma",
+          "slug": "chabi-couma-000432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000437",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakasson Dompargo",
+      "en": "Sakasson Dompargo",
+      "slug": "sakasson-dompargo-000437"
+    },
+    "code": {
+      "id": "BJ-V000437",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000432",
+      "level": 3,
+      "name": {
+        "local": "Chabi Couma",
+        "en": "Chabi Couma",
+        "slug": "chabi-couma-000432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000432",
+        "level": 3,
+        "name": {
+          "local": "Chabi Couma",
+          "en": "Chabi Couma",
+          "slug": "chabi-couma-000432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000438",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Weme",
+      "en": "Weme",
+      "slug": "weme-000438"
+    },
+    "code": {
+      "id": "BJ-V000438",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000432",
+      "level": 3,
+      "name": {
+        "local": "Chabi Couma",
+        "en": "Chabi Couma",
+        "slug": "chabi-couma-000432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000432",
+        "level": 3,
+        "name": {
+          "local": "Chabi Couma",
+          "en": "Chabi Couma",
+          "slug": "chabi-couma-000432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

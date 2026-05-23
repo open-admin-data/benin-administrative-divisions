@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000184",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Birni Lafia",
+    "en": "Birni Lafia",
+    "slug": "birni-lafia-000184"
+  },
+  "code": {
+    "id": "BJ-A000184",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0104",
+    "level": 2,
+    "name": {
+      "local": "Karimama",
+      "en": "Karimama",
+      "slug": "karimama-bj0104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0104",
+      "level": 2,
+      "name": {
+        "local": "Karimama",
+        "en": "Karimama",
+        "slug": "karimama-bj0104"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.912",
+    "lon": "2.711"
+  },
+  "metadata": {},
+  "source": {}
+}

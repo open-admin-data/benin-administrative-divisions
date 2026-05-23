@@ -1,0 +1,226 @@
+[
+  {
+    "id": "BJ-A004192",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dasso",
+      "en": "Dasso",
+      "slug": "dasso-004192"
+    },
+    "code": {
+      "id": "BJ-A004192",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1206",
+      "level": 2,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-bj1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004215",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ouinhi",
+      "en": "Ouinhi",
+      "slug": "ouinhi-004215"
+    },
+    "code": {
+      "id": "BJ-A004215",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1206",
+      "level": 2,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-bj1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.091",
+      "lon": "2.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004202",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sagon",
+      "en": "Sagon",
+      "slug": "sagon-004202"
+    },
+    "code": {
+      "id": "BJ-A004202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1206",
+      "level": 2,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-bj1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.167",
+      "lon": "2.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004209",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tohoue",
+      "en": "Tohoue",
+      "slug": "tohoue-004209"
+    },
+    "code": {
+      "id": "BJ-A004209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1206",
+      "level": 2,
+      "name": {
+        "local": "Ouinhi",
+        "en": "Ouinhi",
+        "slug": "ouinhi-bj1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.825",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

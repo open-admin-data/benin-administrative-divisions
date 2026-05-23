@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001815",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aidjesso",
+      "en": "Aidjesso",
+      "slug": "aidjesso-001815"
+    },
+    "code": {
+      "id": "BJ-V001815",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001813",
+      "level": 3,
+      "name": {
+        "local": "Magoumi",
+        "en": "Magoumi",
+        "slug": "magoumi-001813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001813",
+        "level": 3,
+        "name": {
+          "local": "Magoumi",
+          "en": "Magoumi",
+          "slug": "magoumi-001813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.009",
+      "lon": "2.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001816",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hai",
+      "en": "Hai",
+      "slug": "hai-001816"
+    },
+    "code": {
+      "id": "BJ-V001816",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001813",
+      "level": 3,
+      "name": {
+        "local": "Magoumi",
+        "en": "Magoumi",
+        "slug": "magoumi-001813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001813",
+        "level": 3,
+        "name": {
+          "local": "Magoumi",
+          "en": "Magoumi",
+          "slug": "magoumi-001813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.009",
+      "lon": "2.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001814",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houala",
+      "en": "Houala",
+      "slug": "houala-001814"
+    },
+    "code": {
+      "id": "BJ-V001814",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001813",
+      "level": 3,
+      "name": {
+        "local": "Magoumi",
+        "en": "Magoumi",
+        "slug": "magoumi-001813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001813",
+        "level": 3,
+        "name": {
+          "local": "Magoumi",
+          "en": "Magoumi",
+          "slug": "magoumi-001813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.009",
+      "lon": "2.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001817",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Monso",
+      "en": "Monso",
+      "slug": "monso-001817"
+    },
+    "code": {
+      "id": "BJ-V001817",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001813",
+      "level": 3,
+      "name": {
+        "local": "Magoumi",
+        "en": "Magoumi",
+        "slug": "magoumi-001813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001813",
+        "level": 3,
+        "name": {
+          "local": "Magoumi",
+          "en": "Magoumi",
+          "slug": "magoumi-001813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.009",
+      "lon": "2.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001818",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oguirin",
+      "en": "Oguirin",
+      "slug": "oguirin-001818"
+    },
+    "code": {
+      "id": "BJ-V001818",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001813",
+      "level": 3,
+      "name": {
+        "local": "Magoumi",
+        "en": "Magoumi",
+        "slug": "magoumi-001813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001813",
+        "level": 3,
+        "name": {
+          "local": "Magoumi",
+          "en": "Magoumi",
+          "slug": "magoumi-001813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.009",
+      "lon": "2.202"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V000505",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Borifieri",
+      "en": "Borifieri",
+      "slug": "borifieri-000505"
+    },
+    "code": {
+      "id": "BJ-V000505",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000506",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Holli",
+      "en": "Holli",
+      "slug": "holli-000506"
+    },
+    "code": {
+      "id": "BJ-V000506",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000507",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kotari",
+      "en": "Kotari",
+      "slug": "kotari-000507"
+    },
+    "code": {
+      "id": "BJ-V000507",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000508",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouarihoun",
+      "en": "Kouarihoun",
+      "slug": "kouarihoun-000508"
+    },
+    "code": {
+      "id": "BJ-V000508",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000509",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mahontiga",
+      "en": "Mahontiga",
+      "slug": "mahontiga-000509"
+    },
+    "code": {
+      "id": "BJ-V000509",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000510",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nodi",
+      "en": "Nodi",
+      "slug": "nodi-000510"
+    },
+    "code": {
+      "id": "BJ-V000510",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000511",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tampori Pogue",
+      "en": "Tampori Pogue",
+      "slug": "tampori-pogue-000511"
+    },
+    "code": {
+      "id": "BJ-V000511",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000512",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yedekanhoun",
+      "en": "Yedekanhoun",
+      "slug": "yedekanhoun-000512"
+    },
+    "code": {
+      "id": "BJ-V000512",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000504",
+      "level": 3,
+      "name": {
+        "local": "Nodi",
+        "en": "Nodi",
+        "slug": "nodi-000504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000504",
+        "level": 3,
+        "name": {
+          "local": "Nodi",
+          "en": "Nodi",
+          "slug": "nodi-000504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

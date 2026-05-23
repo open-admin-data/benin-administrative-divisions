@@ -1,0 +1,821 @@
+[
+  {
+    "id": "BJ-V001206",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayidohoue",
+      "en": "Ayidohoue",
+      "slug": "ayidohoue-001206"
+    },
+    "code": {
+      "id": "BJ-V001206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001207",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbovie",
+      "en": "Gbovie",
+      "slug": "gbovie-001207"
+    },
+    "code": {
+      "id": "BJ-V001207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001209",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hekandji Ii",
+      "en": "Hekandji Ii",
+      "slug": "hekandji-ii-001209"
+    },
+    "code": {
+      "id": "BJ-V001209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001208",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hekindji I",
+      "en": "Hekindji I",
+      "slug": "hekindji-i-001208"
+    },
+    "code": {
+      "id": "BJ-V001208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001210",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Honvie",
+      "en": "Honvie",
+      "slug": "honvie-001210"
+    },
+    "code": {
+      "id": "BJ-V001210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001211",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngbagba",
+      "en": "Houngbagba",
+      "slug": "houngbagba-001211"
+    },
+    "code": {
+      "id": "BJ-V001211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001212",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maguevie",
+      "en": "Maguevie",
+      "slug": "maguevie-001212"
+    },
+    "code": {
+      "id": "BJ-V001212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001213",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tocoli",
+      "en": "Tocoli",
+      "slug": "tocoli-001213"
+    },
+    "code": {
+      "id": "BJ-V001213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001214",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togoudo",
+      "en": "Togoudo",
+      "slug": "togoudo-001214"
+    },
+    "code": {
+      "id": "BJ-V001214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001215",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tori Bossito I",
+      "en": "Tori Bossito I",
+      "slug": "tori-bossito-i-001215"
+    },
+    "code": {
+      "id": "BJ-V001215",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001216",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tori Bossito Ii",
+      "en": "Tori Bossito Ii",
+      "slug": "tori-bossito-ii-001216"
+    },
+    "code": {
+      "id": "BJ-V001216",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001217",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wanho",
+      "en": "Wanho",
+      "slug": "wanho-001217"
+    },
+    "code": {
+      "id": "BJ-V001217",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001218",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounme",
+      "en": "Zounme",
+      "slug": "zounme-001218"
+    },
+    "code": {
+      "id": "BJ-V001218",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001205",
+      "level": 3,
+      "name": {
+        "local": "Tori Bossito",
+        "en": "Tori Bossito",
+        "slug": "tori-bossito-001205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001205",
+        "level": 3,
+        "name": {
+          "local": "Tori Bossito",
+          "en": "Tori Bossito",
+          "slug": "tori-bossito-001205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "2.177"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

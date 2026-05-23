@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001921",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Codji",
+      "en": "Codji",
+      "slug": "codji-001921"
+    },
+    "code": {
+      "id": "BJ-V001921",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001920",
+      "level": 3,
+      "name": {
+        "local": "Kpataba",
+        "en": "Kpataba",
+        "slug": "kpataba-001920"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001920",
+        "level": 3,
+        "name": {
+          "local": "Kpataba",
+          "en": "Kpataba",
+          "slug": "kpataba-001920"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "1.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001922",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ekpa",
+      "en": "Ekpa",
+      "slug": "ekpa-001922"
+    },
+    "code": {
+      "id": "BJ-V001922",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001920",
+      "level": 3,
+      "name": {
+        "local": "Kpataba",
+        "en": "Kpataba",
+        "slug": "kpataba-001920"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001920",
+        "level": 3,
+        "name": {
+          "local": "Kpataba",
+          "en": "Kpataba",
+          "slug": "kpataba-001920"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "1.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001923",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutago",
+      "en": "Koutago",
+      "slug": "koutago-001923"
+    },
+    "code": {
+      "id": "BJ-V001923",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001920",
+      "level": 3,
+      "name": {
+        "local": "Kpataba",
+        "en": "Kpataba",
+        "slug": "kpataba-001920"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001920",
+        "level": 3,
+        "name": {
+          "local": "Kpataba",
+          "en": "Kpataba",
+          "slug": "kpataba-001920"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "1.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001924",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lozin",
+      "en": "Lozin",
+      "slug": "lozin-001924"
+    },
+    "code": {
+      "id": "BJ-V001924",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001920",
+      "level": 3,
+      "name": {
+        "local": "Kpataba",
+        "en": "Kpataba",
+        "slug": "kpataba-001920"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001920",
+        "level": 3,
+        "name": {
+          "local": "Kpataba",
+          "en": "Kpataba",
+          "slug": "kpataba-001920"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "1.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001925",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Miniki",
+      "en": "Miniki",
+      "slug": "miniki-001925"
+    },
+    "code": {
+      "id": "BJ-V001925",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001920",
+      "level": 3,
+      "name": {
+        "local": "Kpataba",
+        "en": "Kpataba",
+        "slug": "kpataba-001920"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001920",
+        "level": 3,
+        "name": {
+          "local": "Kpataba",
+          "en": "Kpataba",
+          "slug": "kpataba-001920"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "1.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001926",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mondji",
+      "en": "Mondji",
+      "slug": "mondji-001926"
+    },
+    "code": {
+      "id": "BJ-V001926",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001920",
+      "level": 3,
+      "name": {
+        "local": "Kpataba",
+        "en": "Kpataba",
+        "slug": "kpataba-001920"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001920",
+        "level": 3,
+        "name": {
+          "local": "Kpataba",
+          "en": "Kpataba",
+          "slug": "kpataba-001920"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "1.981"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

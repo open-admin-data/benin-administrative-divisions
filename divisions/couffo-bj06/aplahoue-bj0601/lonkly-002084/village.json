@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002085",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aboloumey",
+      "en": "Aboloumey",
+      "slug": "aboloumey-002085"
+    },
+    "code": {
+      "id": "BJ-V002085",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002084",
+      "level": 3,
+      "name": {
+        "local": "Lonkly",
+        "en": "Lonkly",
+        "slug": "lonkly-002084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002084",
+        "level": 3,
+        "name": {
+          "local": "Lonkly",
+          "en": "Lonkly",
+          "slug": "lonkly-002084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.14",
+      "lon": "1.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002086",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbanate",
+      "en": "Agbanate",
+      "slug": "agbanate-002086"
+    },
+    "code": {
+      "id": "BJ-V002086",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002084",
+      "level": 3,
+      "name": {
+        "local": "Lonkly",
+        "en": "Lonkly",
+        "slug": "lonkly-002084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002084",
+        "level": 3,
+        "name": {
+          "local": "Lonkly",
+          "en": "Lonkly",
+          "slug": "lonkly-002084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.14",
+      "lon": "1.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002087",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Badjame",
+      "en": "Badjame",
+      "slug": "badjame-002087"
+    },
+    "code": {
+      "id": "BJ-V002087",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002084",
+      "level": 3,
+      "name": {
+        "local": "Lonkly",
+        "en": "Lonkly",
+        "slug": "lonkly-002084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002084",
+        "level": 3,
+        "name": {
+          "local": "Lonkly",
+          "en": "Lonkly",
+          "slug": "lonkly-002084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.14",
+      "lon": "1.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002088",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Eglime",
+      "en": "Eglime",
+      "slug": "eglime-002088"
+    },
+    "code": {
+      "id": "BJ-V002088",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002084",
+      "level": 3,
+      "name": {
+        "local": "Lonkly",
+        "en": "Lonkly",
+        "slug": "lonkly-002084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002084",
+        "level": 3,
+        "name": {
+          "local": "Lonkly",
+          "en": "Lonkly",
+          "slug": "lonkly-002084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.14",
+      "lon": "1.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002089",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hoky",
+      "en": "Hoky",
+      "slug": "hoky-002089"
+    },
+    "code": {
+      "id": "BJ-V002089",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002084",
+      "level": 3,
+      "name": {
+        "local": "Lonkly",
+        "en": "Lonkly",
+        "slug": "lonkly-002084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002084",
+        "level": 3,
+        "name": {
+          "local": "Lonkly",
+          "en": "Lonkly",
+          "slug": "lonkly-002084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.14",
+      "lon": "1.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002090",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lonkly",
+      "en": "Lonkly",
+      "slug": "lonkly-002090"
+    },
+    "code": {
+      "id": "BJ-V002090",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002084",
+      "level": 3,
+      "name": {
+        "local": "Lonkly",
+        "en": "Lonkly",
+        "slug": "lonkly-002084"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002084",
+        "level": 3,
+        "name": {
+          "local": "Lonkly",
+          "en": "Lonkly",
+          "slug": "lonkly-002084"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.14",
+      "lon": "1.665"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

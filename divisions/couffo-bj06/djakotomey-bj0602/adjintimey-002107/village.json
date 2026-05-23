@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002109",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agohoue Ballimey",
+      "en": "Agohoue Ballimey",
+      "slug": "agohoue-ballimey-002109"
+    },
+    "code": {
+      "id": "BJ-V002109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002107",
+      "level": 3,
+      "name": {
+        "local": "Adjintimey",
+        "en": "Adjintimey",
+        "slug": "adjintimey-002107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002107",
+        "level": 3,
+        "name": {
+          "local": "Adjintimey",
+          "en": "Adjintimey",
+          "slug": "adjintimey-002107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.832",
+      "lon": "1.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002110",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doumahou",
+      "en": "Doumahou",
+      "slug": "doumahou-002110"
+    },
+    "code": {
+      "id": "BJ-V002110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002107",
+      "level": 3,
+      "name": {
+        "local": "Adjintimey",
+        "en": "Adjintimey",
+        "slug": "adjintimey-002107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002107",
+        "level": 3,
+        "name": {
+          "local": "Adjintimey",
+          "en": "Adjintimey",
+          "slug": "adjintimey-002107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.832",
+      "lon": "1.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002111",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbotohoue",
+      "en": "Gbotohoue",
+      "slug": "gbotohoue-002111"
+    },
+    "code": {
+      "id": "BJ-V002111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002107",
+      "level": 3,
+      "name": {
+        "local": "Adjintimey",
+        "en": "Adjintimey",
+        "slug": "adjintimey-002107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002107",
+        "level": 3,
+        "name": {
+          "local": "Adjintimey",
+          "en": "Adjintimey",
+          "slug": "adjintimey-002107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.832",
+      "lon": "1.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002112",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hekpe",
+      "en": "Hekpe",
+      "slug": "hekpe-002112"
+    },
+    "code": {
+      "id": "BJ-V002112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002107",
+      "level": 3,
+      "name": {
+        "local": "Adjintimey",
+        "en": "Adjintimey",
+        "slug": "adjintimey-002107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002107",
+        "level": 3,
+        "name": {
+          "local": "Adjintimey",
+          "en": "Adjintimey",
+          "slug": "adjintimey-002107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.832",
+      "lon": "1.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002108",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sebiohoue",
+      "en": "Sebiohoue",
+      "slug": "sebiohoue-002108"
+    },
+    "code": {
+      "id": "BJ-V002108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002107",
+      "level": 3,
+      "name": {
+        "local": "Adjintimey",
+        "en": "Adjintimey",
+        "slug": "adjintimey-002107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002107",
+        "level": 3,
+        "name": {
+          "local": "Adjintimey",
+          "en": "Adjintimey",
+          "slug": "adjintimey-002107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.832",
+      "lon": "1.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

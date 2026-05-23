@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001392",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kalale",
+    "en": "Kalale",
+    "slug": "kalale-001392"
+  },
+  "code": {
+    "id": "BJ-A001392",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0402",
+    "level": 2,
+    "name": {
+      "local": "Kalale",
+      "en": "Kalale",
+      "slug": "kalale-bj0402"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0402",
+      "level": 2,
+      "name": {
+        "local": "Kalale",
+        "en": "Kalale",
+        "slug": "kalale-bj0402"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.3",
+    "lon": "3.332"
+  },
+  "metadata": {},
+  "source": {}
+}

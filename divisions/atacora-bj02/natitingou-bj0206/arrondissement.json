@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-A000545",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kotapounga",
+      "en": "Kotapounga",
+      "slug": "kotapounga-000545"
+    },
+    "code": {
+      "id": "BJ-A000545",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000555",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kouaba",
+      "en": "Kouaba",
+      "slug": "kouaba-000555"
+    },
+    "code": {
+      "id": "BJ-A000555",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "1.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000567",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kouandata",
+      "en": "Kouandata",
+      "slug": "kouandata-000567"
+    },
+    "code": {
+      "id": "BJ-A000567",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.1",
+      "lon": "1.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000589",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Natitingou I",
+      "en": "Natitingou I",
+      "slug": "natitingou-i-000589"
+    },
+    "code": {
+      "id": "BJ-A000589",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000596",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Natitingou Ii",
+      "en": "Natitingou Ii",
+      "slug": "natitingou-ii-000596"
+    },
+    "code": {
+      "id": "BJ-A000596",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000603",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Natitingou Iii",
+      "en": "Natitingou Iii",
+      "slug": "natitingou-iii-000603"
+    },
+    "code": {
+      "id": "BJ-A000603",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000611",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Natitingou Iv",
+      "en": "Natitingou Iv",
+      "slug": "natitingou-iv-000611"
+    },
+    "code": {
+      "id": "BJ-A000611",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000573",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Perma",
+      "en": "Perma",
+      "slug": "perma-000573"
+    },
+    "code": {
+      "id": "BJ-A000573",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000583",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tchoumi Tchoumi",
+      "en": "Tchoumi Tchoumi",
+      "slug": "tchoumi-tchoumi-000583"
+    },
+    "code": {
+      "id": "BJ-A000583",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

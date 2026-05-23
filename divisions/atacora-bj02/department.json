@@ -1,0 +1,31 @@
+{
+  "id": "BJ02",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Atacora",
+    "en": "Atacora",
+    "slug": "atacora-bj02"
+  },
+  "code": {
+    "id": "BJ02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 9,
+    "village": 384,
+    "arrondissement": 47
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.702",
+    "lon": "1.52"
+  },
+  "metadata": {},
+  "source": {}
+}

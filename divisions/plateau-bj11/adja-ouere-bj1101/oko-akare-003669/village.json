@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003671",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ita Egbebi",
+      "en": "Ita Egbebi",
+      "slug": "ita-egbebi-003671"
+    },
+    "code": {
+      "id": "BJ-V003671",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003669",
+      "level": 3,
+      "name": {
+        "local": "Oko Akare",
+        "en": "Oko Akare",
+        "slug": "oko-akare-003669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003669",
+        "level": 3,
+        "name": {
+          "local": "Oko Akare",
+          "en": "Oko Akare",
+          "slug": "oko-akare-003669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003676",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Iwinka",
+      "en": "Iwinka",
+      "slug": "iwinka-003676"
+    },
+    "code": {
+      "id": "BJ-V003676",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003669",
+      "level": 3,
+      "name": {
+        "local": "Oko Akare",
+        "en": "Oko Akare",
+        "slug": "oko-akare-003669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003669",
+        "level": 3,
+        "name": {
+          "local": "Oko Akare",
+          "en": "Oko Akare",
+          "slug": "oko-akare-003669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003672",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokorokonhoun",
+      "en": "Kokorokonhoun",
+      "slug": "kokorokonhoun-003672"
+    },
+    "code": {
+      "id": "BJ-V003672",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003669",
+      "level": 3,
+      "name": {
+        "local": "Oko Akare",
+        "en": "Oko Akare",
+        "slug": "oko-akare-003669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003669",
+        "level": 3,
+        "name": {
+          "local": "Oko Akare",
+          "en": "Oko Akare",
+          "slug": "oko-akare-003669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003670",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Obanigbe Fouditi",
+      "en": "Obanigbe Fouditi",
+      "slug": "obanigbe-fouditi-003670"
+    },
+    "code": {
+      "id": "BJ-V003670",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003669",
+      "level": 3,
+      "name": {
+        "local": "Oko Akare",
+        "en": "Oko Akare",
+        "slug": "oko-akare-003669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003669",
+        "level": 3,
+        "name": {
+          "local": "Oko Akare",
+          "en": "Oko Akare",
+          "slug": "oko-akare-003669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003673",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ogoukpate",
+      "en": "Ogoukpate",
+      "slug": "ogoukpate-003673"
+    },
+    "code": {
+      "id": "BJ-V003673",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003669",
+      "level": 3,
+      "name": {
+        "local": "Oko Akare",
+        "en": "Oko Akare",
+        "slug": "oko-akare-003669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003669",
+        "level": 3,
+        "name": {
+          "local": "Oko Akare",
+          "en": "Oko Akare",
+          "slug": "oko-akare-003669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003674",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oko Akare",
+      "en": "Oko Akare",
+      "slug": "oko-akare-003674"
+    },
+    "code": {
+      "id": "BJ-V003674",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003669",
+      "level": 3,
+      "name": {
+        "local": "Oko Akare",
+        "en": "Oko Akare",
+        "slug": "oko-akare-003669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003669",
+        "level": 3,
+        "name": {
+          "local": "Oko Akare",
+          "en": "Oko Akare",
+          "slug": "oko-akare-003669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003675",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ologo",
+      "en": "Ologo",
+      "slug": "ologo-003675"
+    },
+    "code": {
+      "id": "BJ-V003675",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003669",
+      "level": 3,
+      "name": {
+        "local": "Oko Akare",
+        "en": "Oko Akare",
+        "slug": "oko-akare-003669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003669",
+        "level": 3,
+        "name": {
+          "local": "Oko Akare",
+          "en": "Oko Akare",
+          "slug": "oko-akare-003669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.935",
+      "lon": "2.662"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

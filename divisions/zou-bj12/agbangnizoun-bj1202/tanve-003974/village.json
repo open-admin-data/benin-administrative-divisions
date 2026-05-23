@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003975",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekanme",
+      "en": "Dekanme",
+      "slug": "dekanme-003975"
+    },
+    "code": {
+      "id": "BJ-V003975",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003974",
+      "level": 3,
+      "name": {
+        "local": "Tanve",
+        "en": "Tanve",
+        "slug": "tanve-003974"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003974",
+        "level": 3,
+        "name": {
+          "local": "Tanve",
+          "en": "Tanve",
+          "slug": "tanve-003974"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003976",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goli",
+      "en": "Goli",
+      "slug": "goli-003976"
+    },
+    "code": {
+      "id": "BJ-V003976",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003974",
+      "level": 3,
+      "name": {
+        "local": "Tanve",
+        "en": "Tanve",
+        "slug": "tanve-003974"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003974",
+        "level": 3,
+        "name": {
+          "local": "Tanve",
+          "en": "Tanve",
+          "slug": "tanve-003974"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003977",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hodja",
+      "en": "Hodja",
+      "slug": "hodja-003977"
+    },
+    "code": {
+      "id": "BJ-V003977",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003974",
+      "level": 3,
+      "name": {
+        "local": "Tanve",
+        "en": "Tanve",
+        "slug": "tanve-003974"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003974",
+        "level": 3,
+        "name": {
+          "local": "Tanve",
+          "en": "Tanve",
+          "slug": "tanve-003974"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003978",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houala",
+      "en": "Houala",
+      "slug": "houala-003978"
+    },
+    "code": {
+      "id": "BJ-V003978",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003974",
+      "level": 3,
+      "name": {
+        "local": "Tanve",
+        "en": "Tanve",
+        "slug": "tanve-003974"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003974",
+        "level": 3,
+        "name": {
+          "local": "Tanve",
+          "en": "Tanve",
+          "slug": "tanve-003974"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003979",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji Aga",
+      "en": "Kpodji Aga",
+      "slug": "kpodji-aga-003979"
+    },
+    "code": {
+      "id": "BJ-V003979",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003974",
+      "level": 3,
+      "name": {
+        "local": "Tanve",
+        "en": "Tanve",
+        "slug": "tanve-003974"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003974",
+        "level": 3,
+        "name": {
+          "local": "Tanve",
+          "en": "Tanve",
+          "slug": "tanve-003974"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003980",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanve",
+      "en": "Tanve",
+      "slug": "tanve-003980"
+    },
+    "code": {
+      "id": "BJ-V003980",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003974",
+      "level": 3,
+      "name": {
+        "local": "Tanve",
+        "en": "Tanve",
+        "slug": "tanve-003974"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003974",
+        "level": 3,
+        "name": {
+          "local": "Tanve",
+          "en": "Tanve",
+          "slug": "tanve-003974"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003981",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohoueto",
+      "en": "Tohoueto",
+      "slug": "tohoueto-003981"
+    },
+    "code": {
+      "id": "BJ-V003981",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003974",
+      "level": 3,
+      "name": {
+        "local": "Tanve",
+        "en": "Tanve",
+        "slug": "tanve-003974"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003974",
+        "level": 3,
+        "name": {
+          "local": "Tanve",
+          "en": "Tanve",
+          "slug": "tanve-003974"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

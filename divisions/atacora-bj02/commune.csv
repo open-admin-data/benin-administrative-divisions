@@ -1,0 +1,10 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ0201,Boukombe,Boukombe,boukombe-bj0201,BJ0201,7,71,10.22,1.105
+BJ0202,Kerou,Kerou,kerou-bj0202,BJ0202,4,28,10.968,2.003
+BJ0203,Kobli,Kobli,kobli-bj0203,BJ0203,4,26,10.486,1.009
+BJ0204,Kouande,Kouande,kouande-bj0204,BJ0204,6,51,10.424,1.765
+BJ0205,Materi,Materi,materi-bj0205,BJ0205,6,56,10.815,1.058
+BJ0206,Natitingou,Natitingou,natitingou-bj0206,BJ0206,9,65,10.307,1.375
+BJ0207,Pehunco,Pehunco,pehunco-bj0207,BJ0207,3,26,10.289,2.037
+BJ0208,Tanguieta,Tanguieta,tanguieta-bj0208,BJ0208,5,39,10.949,1.397
+BJ0209,Toucountouna,Toucountouna,toucountouna-bj0209,BJ0209,3,22,10.499,1.376

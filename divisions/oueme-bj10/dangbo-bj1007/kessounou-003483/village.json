@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003484",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glahounsa",
+      "en": "Glahounsa",
+      "slug": "glahounsa-003484"
+    },
+    "code": {
+      "id": "BJ-V003484",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003483",
+      "level": 3,
+      "name": {
+        "local": "Kessounou",
+        "en": "Kessounou",
+        "slug": "kessounou-003483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003483",
+        "level": 3,
+        "name": {
+          "local": "Kessounou",
+          "en": "Kessounou",
+          "slug": "kessounou-003483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003485",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hetin Glehoue",
+      "en": "Hetin Glehoue",
+      "slug": "hetin-glehoue-003485"
+    },
+    "code": {
+      "id": "BJ-V003485",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003483",
+      "level": 3,
+      "name": {
+        "local": "Kessounou",
+        "en": "Kessounou",
+        "slug": "kessounou-003483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003483",
+        "level": 3,
+        "name": {
+          "local": "Kessounou",
+          "en": "Kessounou",
+          "slug": "kessounou-003483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003486",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hetin Sota",
+      "en": "Hetin Sota",
+      "slug": "hetin-sota-003486"
+    },
+    "code": {
+      "id": "BJ-V003486",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003483",
+      "level": 3,
+      "name": {
+        "local": "Kessounou",
+        "en": "Kessounou",
+        "slug": "kessounou-003483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003483",
+        "level": 3,
+        "name": {
+          "local": "Kessounou",
+          "en": "Kessounou",
+          "slug": "kessounou-003483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003488",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kessounnou I",
+      "en": "Kessounnou I",
+      "slug": "kessounnou-i-003488"
+    },
+    "code": {
+      "id": "BJ-V003488",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003483",
+      "level": 3,
+      "name": {
+        "local": "Kessounou",
+        "en": "Kessounou",
+        "slug": "kessounou-003483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003483",
+        "level": 3,
+        "name": {
+          "local": "Kessounou",
+          "en": "Kessounou",
+          "slug": "kessounou-003483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003487",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kodonou",
+      "en": "Kodonou",
+      "slug": "kodonou-003487"
+    },
+    "code": {
+      "id": "BJ-V003487",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003483",
+      "level": 3,
+      "name": {
+        "local": "Kessounou",
+        "en": "Kessounou",
+        "slug": "kessounou-003483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003483",
+        "level": 3,
+        "name": {
+          "local": "Kessounou",
+          "en": "Kessounou",
+          "slug": "kessounou-003483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

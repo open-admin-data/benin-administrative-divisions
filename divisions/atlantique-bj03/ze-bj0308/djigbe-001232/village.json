@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001233",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agoundji",
+      "en": "Agoundji",
+      "slug": "agoundji-001233"
+    },
+    "code": {
+      "id": "BJ-V001233",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001232",
+      "level": 3,
+      "name": {
+        "local": "Djigbe",
+        "en": "Djigbe",
+        "slug": "djigbe-001232"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001232",
+        "level": 3,
+        "name": {
+          "local": "Djigbe",
+          "en": "Djigbe",
+          "slug": "djigbe-001232"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.866",
+      "lon": "2.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001234",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djigbe Ague",
+      "en": "Djigbe Ague",
+      "slug": "djigbe-ague-001234"
+    },
+    "code": {
+      "id": "BJ-V001234",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001232",
+      "level": 3,
+      "name": {
+        "local": "Djigbe",
+        "en": "Djigbe",
+        "slug": "djigbe-001232"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001232",
+        "level": 3,
+        "name": {
+          "local": "Djigbe",
+          "en": "Djigbe",
+          "slug": "djigbe-001232"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.866",
+      "lon": "2.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001235",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djigbe Gbodje",
+      "en": "Djigbe Gbodje",
+      "slug": "djigbe-gbodje-001235"
+    },
+    "code": {
+      "id": "BJ-V001235",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001232",
+      "level": 3,
+      "name": {
+        "local": "Djigbe",
+        "en": "Djigbe",
+        "slug": "djigbe-001232"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001232",
+        "level": 3,
+        "name": {
+          "local": "Djigbe",
+          "en": "Djigbe",
+          "slug": "djigbe-001232"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.866",
+      "lon": "2.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001236",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sessevali",
+      "en": "Sessevali",
+      "slug": "sessevali-001236"
+    },
+    "code": {
+      "id": "BJ-V001236",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001232",
+      "level": 3,
+      "name": {
+        "local": "Djigbe",
+        "en": "Djigbe",
+        "slug": "djigbe-001232"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001232",
+        "level": 3,
+        "name": {
+          "local": "Djigbe",
+          "en": "Djigbe",
+          "slug": "djigbe-001232"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.866",
+      "lon": "2.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001237",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wo Togoudo",
+      "en": "Wo Togoudo",
+      "slug": "wo-togoudo-001237"
+    },
+    "code": {
+      "id": "BJ-V001237",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001232",
+      "level": 3,
+      "name": {
+        "local": "Djigbe",
+        "en": "Djigbe",
+        "slug": "djigbe-001232"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001232",
+        "level": 3,
+        "name": {
+          "local": "Djigbe",
+          "en": "Djigbe",
+          "slug": "djigbe-001232"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.866",
+      "lon": "2.366"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

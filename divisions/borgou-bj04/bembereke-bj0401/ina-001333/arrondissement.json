@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001333",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ina",
+    "en": "Ina",
+    "slug": "ina-001333"
+  },
+  "code": {
+    "id": "BJ-A001333",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0401",
+    "level": 2,
+    "name": {
+      "local": "Bembereke",
+      "en": "Bembereke",
+      "slug": "bembereke-bj0401"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0401",
+      "level": 2,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-bj0401"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.964",
+    "lon": "2.726"
+  },
+  "metadata": {},
+  "source": {}
+}

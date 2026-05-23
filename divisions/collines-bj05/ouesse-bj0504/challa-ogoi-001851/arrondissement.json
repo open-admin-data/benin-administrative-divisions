@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001851",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Challa Ogoi",
+    "en": "Challa Ogoi",
+    "slug": "challa-ogoi-001851"
+  },
+  "code": {
+    "id": "BJ-A001851",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0504",
+    "level": 2,
+    "name": {
+      "local": "Ouesse",
+      "en": "Ouesse",
+      "slug": "ouesse-bj0504"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0504",
+      "level": 2,
+      "name": {
+        "local": "Ouesse",
+        "en": "Ouesse",
+        "slug": "ouesse-bj0504"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.403",
+    "lon": "2.59"
+  },
+  "metadata": {},
+  "source": {}
+}

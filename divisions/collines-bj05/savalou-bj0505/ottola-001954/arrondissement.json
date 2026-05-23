@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001954",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ottola",
+    "en": "Ottola",
+    "slug": "ottola-001954"
+  },
+  "code": {
+    "id": "BJ-A001954",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0505",
+    "level": 2,
+    "name": {
+      "local": "Savalou",
+      "en": "Savalou",
+      "slug": "savalou-bj0505"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.154",
+    "lon": "1.658"
+  },
+  "metadata": {},
+  "source": {}
+}

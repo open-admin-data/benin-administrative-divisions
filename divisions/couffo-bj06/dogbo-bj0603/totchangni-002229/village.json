@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V002230",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allada",
+      "en": "Allada",
+      "slug": "allada-002230"
+    },
+    "code": {
+      "id": "BJ-V002230",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002229",
+      "level": 3,
+      "name": {
+        "local": "Totchangni",
+        "en": "Totchangni",
+        "slug": "totchangni-002229"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002229",
+        "level": 3,
+        "name": {
+          "local": "Totchangni",
+          "en": "Totchangni",
+          "slug": "totchangni-002229"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002231",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnigbe",
+      "en": "Gnigbe",
+      "slug": "gnigbe-002231"
+    },
+    "code": {
+      "id": "BJ-V002231",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002229",
+      "level": 3,
+      "name": {
+        "local": "Totchangni",
+        "en": "Totchangni",
+        "slug": "totchangni-002229"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002229",
+        "level": 3,
+        "name": {
+          "local": "Totchangni",
+          "en": "Totchangni",
+          "slug": "totchangni-002229"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002232",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Totchangni",
+      "en": "Totchangni",
+      "slug": "totchangni-002232"
+    },
+    "code": {
+      "id": "BJ-V002232",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002229",
+      "level": 3,
+      "name": {
+        "local": "Totchangni",
+        "en": "Totchangni",
+        "slug": "totchangni-002229"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002229",
+        "level": 3,
+        "name": {
+          "local": "Totchangni",
+          "en": "Totchangni",
+          "slug": "totchangni-002229"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

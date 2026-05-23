@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004267",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allahe",
+      "en": "Allahe",
+      "slug": "allahe-004267"
+    },
+    "code": {
+      "id": "BJ-V004267",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004266",
+      "level": 3,
+      "name": {
+        "local": "Allahe",
+        "en": "Allahe",
+        "slug": "allahe-004266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004266",
+        "level": 3,
+        "name": {
+          "local": "Allahe",
+          "en": "Allahe",
+          "slug": "allahe-004266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.165",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004268",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogbanlin",
+      "en": "Dogbanlin",
+      "slug": "dogbanlin-004268"
+    },
+    "code": {
+      "id": "BJ-V004268",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004266",
+      "level": 3,
+      "name": {
+        "local": "Allahe",
+        "en": "Allahe",
+        "slug": "allahe-004266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004266",
+        "level": 3,
+        "name": {
+          "local": "Allahe",
+          "en": "Allahe",
+          "slug": "allahe-004266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.165",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004269",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganhoua",
+      "en": "Ganhoua",
+      "slug": "ganhoua-004269"
+    },
+    "code": {
+      "id": "BJ-V004269",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004266",
+      "level": 3,
+      "name": {
+        "local": "Allahe",
+        "en": "Allahe",
+        "slug": "allahe-004266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004266",
+        "level": 3,
+        "name": {
+          "local": "Allahe",
+          "en": "Allahe",
+          "slug": "allahe-004266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.165",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004270",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "He Hounly",
+      "en": "He Hounly",
+      "slug": "he-hounly-004270"
+    },
+    "code": {
+      "id": "BJ-V004270",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004266",
+      "level": 3,
+      "name": {
+        "local": "Allahe",
+        "en": "Allahe",
+        "slug": "allahe-004266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004266",
+        "level": 3,
+        "name": {
+          "local": "Allahe",
+          "en": "Allahe",
+          "slug": "allahe-004266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.165",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004271",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zahla",
+      "en": "Zahla",
+      "slug": "zahla-004271"
+    },
+    "code": {
+      "id": "BJ-V004271",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004266",
+      "level": 3,
+      "name": {
+        "local": "Allahe",
+        "en": "Allahe",
+        "slug": "allahe-004266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1207",
+        "level": 2,
+        "name": {
+          "local": "Za-Kpota",
+          "en": "Za-Kpota",
+          "slug": "za-kpota-bj1207"
+        }
+      },
+      {
+        "id": "BJ-A004266",
+        "level": 3,
+        "name": {
+          "local": "Allahe",
+          "en": "Allahe",
+          "slug": "allahe-004266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.165",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

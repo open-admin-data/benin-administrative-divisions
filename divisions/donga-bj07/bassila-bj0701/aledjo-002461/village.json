@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002462",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akarade",
+      "en": "Akarade",
+      "slug": "akarade-002462"
+    },
+    "code": {
+      "id": "BJ-V002462",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002461",
+      "level": 3,
+      "name": {
+        "local": "Aledjo",
+        "en": "Aledjo",
+        "slug": "aledjo-002461"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002461",
+        "level": 3,
+        "name": {
+          "local": "Aledjo",
+          "en": "Aledjo",
+          "slug": "aledjo-002461"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002463",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aledjo",
+      "en": "Aledjo",
+      "slug": "aledjo-002463"
+    },
+    "code": {
+      "id": "BJ-V002463",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002461",
+      "level": 3,
+      "name": {
+        "local": "Aledjo",
+        "en": "Aledjo",
+        "slug": "aledjo-002461"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002461",
+        "level": 3,
+        "name": {
+          "local": "Aledjo",
+          "en": "Aledjo",
+          "slug": "aledjo-002461"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002464",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boutou",
+      "en": "Boutou",
+      "slug": "boutou-002464"
+    },
+    "code": {
+      "id": "BJ-V002464",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002461",
+      "level": 3,
+      "name": {
+        "local": "Aledjo",
+        "en": "Aledjo",
+        "slug": "aledjo-002461"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002461",
+        "level": 3,
+        "name": {
+          "local": "Aledjo",
+          "en": "Aledjo",
+          "slug": "aledjo-002461"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002465",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kadegue",
+      "en": "Kadegue",
+      "slug": "kadegue-002465"
+    },
+    "code": {
+      "id": "BJ-V002465",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002461",
+      "level": 3,
+      "name": {
+        "local": "Aledjo",
+        "en": "Aledjo",
+        "slug": "aledjo-002461"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002461",
+        "level": 3,
+        "name": {
+          "local": "Aledjo",
+          "en": "Aledjo",
+          "slug": "aledjo-002461"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002466",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kaoute",
+      "en": "Kaoute",
+      "slug": "kaoute-002466"
+    },
+    "code": {
+      "id": "BJ-V002466",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002461",
+      "level": 3,
+      "name": {
+        "local": "Aledjo",
+        "en": "Aledjo",
+        "slug": "aledjo-002461"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002461",
+        "level": 3,
+        "name": {
+          "local": "Aledjo",
+          "en": "Aledjo",
+          "slug": "aledjo-002461"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002467",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Partago",
+      "en": "Partago",
+      "slug": "partago-002467"
+    },
+    "code": {
+      "id": "BJ-V002467",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002461",
+      "level": 3,
+      "name": {
+        "local": "Aledjo",
+        "en": "Aledjo",
+        "slug": "aledjo-002461"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002461",
+        "level": 3,
+        "name": {
+          "local": "Aledjo",
+          "en": "Aledjo",
+          "slug": "aledjo-002461"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002468",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchimberi",
+      "en": "Tchimberi",
+      "slug": "tchimberi-002468"
+    },
+    "code": {
+      "id": "BJ-V002468",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002461",
+      "level": 3,
+      "name": {
+        "local": "Aledjo",
+        "en": "Aledjo",
+        "slug": "aledjo-002461"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002461",
+        "level": 3,
+        "name": {
+          "local": "Aledjo",
+          "en": "Aledjo",
+          "slug": "aledjo-002461"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.35",
+      "lon": "1.45"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

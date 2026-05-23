@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000638",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beket",
+      "en": "Beket",
+      "slug": "beket-000638"
+    },
+    "code": {
+      "id": "BJ-V000638",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000639",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beket Gah",
+      "en": "Beket Gah",
+      "slug": "beket-gah-000639"
+    },
+    "code": {
+      "id": "BJ-V000639",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000640",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouerou",
+      "en": "Bouerou",
+      "slug": "bouerou-000640"
+    },
+    "code": {
+      "id": "BJ-V000640",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000643",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pehunco Gah",
+      "en": "Pehunco Gah",
+      "slug": "pehunco-gah-000643"
+    },
+    "code": {
+      "id": "BJ-V000643",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000641",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pehunco I",
+      "en": "Pehunco I",
+      "slug": "pehunco-i-000641"
+    },
+    "code": {
+      "id": "BJ-V000641",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000642",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pehunco Ii",
+      "en": "Pehunco Ii",
+      "slug": "pehunco-ii-000642"
+    },
+    "code": {
+      "id": "BJ-V000642",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000644",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinaourarou",
+      "en": "Sinaourarou",
+      "slug": "sinaourarou-000644"
+    },
+    "code": {
+      "id": "BJ-V000644",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000645",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinaourarou Gah",
+      "en": "Sinaourarou Gah",
+      "slug": "sinaourarou-gah-000645"
+    },
+    "code": {
+      "id": "BJ-V000645",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000646",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soaodou",
+      "en": "Soaodou",
+      "slug": "soaodou-000646"
+    },
+    "code": {
+      "id": "BJ-V000646",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000647",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soassararou",
+      "en": "Soassararou",
+      "slug": "soassararou-000647"
+    },
+    "code": {
+      "id": "BJ-V000647",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000648",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Somparerou Gah",
+      "en": "Somparerou Gah",
+      "slug": "somparerou-gah-000648"
+    },
+    "code": {
+      "id": "BJ-V000648",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000637",
+      "level": 3,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-000637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0207",
+        "level": 2,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-bj0207"
+        }
+      },
+      {
+        "id": "BJ-A000637",
+        "level": 3,
+        "name": {
+          "local": "Pehunco",
+          "en": "Pehunco",
+          "slug": "pehunco-000637"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "2.019"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

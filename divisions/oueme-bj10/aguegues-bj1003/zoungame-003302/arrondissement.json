@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003302",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Zoungame",
+    "en": "Zoungame",
+    "slug": "zoungame-003302"
+  },
+  "code": {
+    "id": "BJ-A003302",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1003",
+    "level": 2,
+    "name": {
+      "local": "Aguegues",
+      "en": "Aguegues",
+      "slug": "aguegues-bj1003"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1003",
+      "level": 2,
+      "name": {
+        "local": "Aguegues",
+        "en": "Aguegues",
+        "slug": "aguegues-bj1003"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.451",
+    "lon": "2.544"
+  },
+  "metadata": {},
+  "source": {}
+}

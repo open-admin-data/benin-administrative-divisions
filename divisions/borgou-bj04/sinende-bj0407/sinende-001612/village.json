@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V001613",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diadia",
+      "en": "Diadia",
+      "slug": "diadia-001613"
+    },
+    "code": {
+      "id": "BJ-V001613",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001614",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Didi",
+      "en": "Didi",
+      "slug": "didi-001614"
+    },
+    "code": {
+      "id": "BJ-V001614",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001615",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnanro Bariba",
+      "en": "Gnanro Bariba",
+      "slug": "gnanro-bariba-001615"
+    },
+    "code": {
+      "id": "BJ-V001615",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001616",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnanro Gando",
+      "en": "Gnanro Gando",
+      "slug": "gnanro-gando-001616"
+    },
+    "code": {
+      "id": "BJ-V001616",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001618",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gouropu Kperou",
+      "en": "Gouropu Kperou",
+      "slug": "gouropu-kperou-001618"
+    },
+    "code": {
+      "id": "BJ-V001618",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001617",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gourou",
+      "en": "Gourou",
+      "slug": "gourou-001617"
+    },
+    "code": {
+      "id": "BJ-V001617",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001619",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guessou Bani",
+      "en": "Guessou Bani",
+      "slug": "guessou-bani-001619"
+    },
+    "code": {
+      "id": "BJ-V001619",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001620",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kossia",
+      "en": "Kossia",
+      "slug": "kossia-001620"
+    },
+    "code": {
+      "id": "BJ-V001620",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001621",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lemanou",
+      "en": "Lemanou",
+      "slug": "lemanou-001621"
+    },
+    "code": {
+      "id": "BJ-V001621",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001622",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinende Peulh",
+      "en": "Sinende Peulh",
+      "slug": "sinende-peulh-001622"
+    },
+    "code": {
+      "id": "BJ-V001622",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001612",
+      "level": 3,
+      "name": {
+        "local": "Sinende",
+        "en": "Sinende",
+        "slug": "sinende-001612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001612",
+        "level": 3,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-001612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.344",
+      "lon": "2.382"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

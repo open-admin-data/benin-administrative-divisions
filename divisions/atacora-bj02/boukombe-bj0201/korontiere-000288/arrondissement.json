@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000288",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Korontiere",
+    "en": "Korontiere",
+    "slug": "korontiere-000288"
+  },
+  "code": {
+    "id": "BJ-A000288",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0201",
+    "level": 2,
+    "name": {
+      "local": "Boukombe",
+      "en": "Boukombe",
+      "slug": "boukombe-bj0201"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0201",
+      "level": 2,
+      "name": {
+        "local": "Boukombe",
+        "en": "Boukombe",
+        "slug": "boukombe-bj0201"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.267",
+    "lon": "0.996"
+  },
+  "metadata": {},
+  "source": {}
+}

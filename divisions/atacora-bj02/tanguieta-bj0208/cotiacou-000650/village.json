@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000651",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bounta",
+      "en": "Bounta",
+      "slug": "bounta-000651"
+    },
+    "code": {
+      "id": "BJ-V000651",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000650",
+      "level": 3,
+      "name": {
+        "local": "Cotiacou",
+        "en": "Cotiacou",
+        "slug": "cotiacou-000650"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000650",
+        "level": 3,
+        "name": {
+          "local": "Cotiacou",
+          "en": "Cotiacou",
+          "slug": "cotiacou-000650"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000652",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Coroncore",
+      "en": "Coroncore",
+      "slug": "coroncore-000652"
+    },
+    "code": {
+      "id": "BJ-V000652",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000650",
+      "level": 3,
+      "name": {
+        "local": "Cotiacou",
+        "en": "Cotiacou",
+        "slug": "cotiacou-000650"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000650",
+        "level": 3,
+        "name": {
+          "local": "Cotiacou",
+          "en": "Cotiacou",
+          "slug": "cotiacou-000650"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000653",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cotiakou",
+      "en": "Cotiakou",
+      "slug": "cotiakou-000653"
+    },
+    "code": {
+      "id": "BJ-V000653",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000650",
+      "level": 3,
+      "name": {
+        "local": "Cotiacou",
+        "en": "Cotiacou",
+        "slug": "cotiacou-000650"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000650",
+        "level": 3,
+        "name": {
+          "local": "Cotiacou",
+          "en": "Cotiacou",
+          "slug": "cotiacou-000650"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000654",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Manoungou",
+      "en": "Manoungou",
+      "slug": "manoungou-000654"
+    },
+    "code": {
+      "id": "BJ-V000654",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000650",
+      "level": 3,
+      "name": {
+        "local": "Cotiacou",
+        "en": "Cotiacou",
+        "slug": "cotiacou-000650"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000650",
+        "level": 3,
+        "name": {
+          "local": "Cotiacou",
+          "en": "Cotiacou",
+          "slug": "cotiacou-000650"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000655",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nowerere",
+      "en": "Nowerere",
+      "slug": "nowerere-000655"
+    },
+    "code": {
+      "id": "BJ-V000655",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000650",
+      "level": 3,
+      "name": {
+        "local": "Cotiacou",
+        "en": "Cotiacou",
+        "slug": "cotiacou-000650"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000650",
+        "level": 3,
+        "name": {
+          "local": "Cotiacou",
+          "en": "Cotiacou",
+          "slug": "cotiacou-000650"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000656",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tora",
+      "en": "Tora",
+      "slug": "tora-000656"
+    },
+    "code": {
+      "id": "BJ-V000656",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000650",
+      "level": 3,
+      "name": {
+        "local": "Cotiacou",
+        "en": "Cotiacou",
+        "slug": "cotiacou-000650"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000650",
+        "level": 3,
+        "name": {
+          "local": "Cotiacou",
+          "en": "Cotiacou",
+          "slug": "cotiacou-000650"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

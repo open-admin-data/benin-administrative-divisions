@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A001542",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gninsy",
+      "en": "Gninsy",
+      "slug": "gninsy-001542"
+    },
+    "code": {
+      "id": "BJ-A001542",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001550",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Guinagourou",
+      "en": "Guinagourou",
+      "slug": "guinagourou-001550"
+    },
+    "code": {
+      "id": "BJ-A001550",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.566",
+      "lon": "2.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001560",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpane",
+      "en": "Kpane",
+      "slug": "kpane-001560"
+    },
+    "code": {
+      "id": "BJ-A001560",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.596",
+      "lon": "3.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001564",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Pebie",
+      "en": "Pebie",
+      "slug": "pebie-001564"
+    },
+    "code": {
+      "id": "BJ-A001564",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.596",
+      "lon": "3.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001575",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Perere",
+      "en": "Perere",
+      "slug": "perere-001575"
+    },
+    "code": {
+      "id": "BJ-A001575",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001569",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sontou",
+      "en": "Sontou",
+      "slug": "sontou-001569"
+    },
+    "code": {
+      "id": "BJ-A001569",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0406",
+      "level": 2,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-bj0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.718",
+      "lon": "2.85"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

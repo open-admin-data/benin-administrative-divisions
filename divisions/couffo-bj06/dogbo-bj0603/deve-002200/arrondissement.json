@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002200",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Deve",
+    "en": "Deve",
+    "slug": "deve-002200"
+  },
+  "code": {
+    "id": "BJ-A002200",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0603",
+    "level": 2,
+    "name": {
+      "local": "Dogbo",
+      "en": "Dogbo",
+      "slug": "dogbo-bj0603"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.783",
+    "lon": "1.775"
+  },
+  "metadata": {},
+  "source": {}
+}

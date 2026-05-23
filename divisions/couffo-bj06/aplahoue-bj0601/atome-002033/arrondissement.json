@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002033",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Atome",
+    "en": "Atome",
+    "slug": "atome-002033"
+  },
+  "code": {
+    "id": "BJ-A002033",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0601",
+    "level": 2,
+    "name": {
+      "local": "Aplahoue",
+      "en": "Aplahoue",
+      "slug": "aplahoue-bj0601"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0601",
+      "level": 2,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-bj0601"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.316",
+    "lon": "1.7"
+  },
+  "metadata": {},
+  "source": {}
+}

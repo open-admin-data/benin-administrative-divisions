@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004079",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Lainta Cogbe",
+    "en": "Lainta Cogbe",
+    "slug": "lainta-cogbe-004079"
+  },
+  "code": {
+    "id": "BJ-A004079",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1204",
+    "level": 2,
+    "name": {
+      "local": "Cove",
+      "en": "Cove",
+      "slug": "cove-bj1204"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1204",
+      "level": 2,
+      "name": {
+        "local": "Cove",
+        "en": "Cove",
+        "slug": "cove-bj1204"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.171",
+    "lon": "2.345"
+  },
+  "metadata": {},
+  "source": {}
+}

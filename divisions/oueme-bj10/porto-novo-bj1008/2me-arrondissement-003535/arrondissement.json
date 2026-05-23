@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003535",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "2ème Arrondissement",
+    "en": "2ème Arrondissement",
+    "slug": "2me-arrondissement-003535"
+  },
+  "code": {
+    "id": "BJ-A003535",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1008",
+    "level": 2,
+    "name": {
+      "local": "Porto-Novo",
+      "en": "Porto-Novo",
+      "slug": "porto-novo-bj1008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1008",
+      "level": 2,
+      "name": {
+        "local": "Porto-Novo",
+        "en": "Porto-Novo",
+        "slug": "porto-novo-bj1008"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.484",
+    "lon": "2.62"
+  },
+  "metadata": {},
+  "source": {}
+}

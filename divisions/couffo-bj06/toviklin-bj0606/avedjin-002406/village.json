@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002407",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dandjekpohoue",
+      "en": "Dandjekpohoue",
+      "slug": "dandjekpohoue-002407"
+    },
+    "code": {
+      "id": "BJ-V002407",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002406",
+      "level": 3,
+      "name": {
+        "local": "Avedjin",
+        "en": "Avedjin",
+        "slug": "avedjin-002406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002406",
+        "level": 3,
+        "name": {
+          "local": "Avedjin",
+          "en": "Avedjin",
+          "slug": "avedjin-002406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002408",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Natabouhoue",
+      "en": "Natabouhoue",
+      "slug": "natabouhoue-002408"
+    },
+    "code": {
+      "id": "BJ-V002408",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002406",
+      "level": 3,
+      "name": {
+        "local": "Avedjin",
+        "en": "Avedjin",
+        "slug": "avedjin-002406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002406",
+        "level": 3,
+        "name": {
+          "local": "Avedjin",
+          "en": "Avedjin",
+          "slug": "avedjin-002406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002409",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sognonnouhoue",
+      "en": "Sognonnouhoue",
+      "slug": "sognonnouhoue-002409"
+    },
+    "code": {
+      "id": "BJ-V002409",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002406",
+      "level": 3,
+      "name": {
+        "local": "Avedjin",
+        "en": "Avedjin",
+        "slug": "avedjin-002406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002406",
+        "level": 3,
+        "name": {
+          "local": "Avedjin",
+          "en": "Avedjin",
+          "slug": "avedjin-002406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002410",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohounhoue",
+      "en": "Tohounhoue",
+      "slug": "tohounhoue-002410"
+    },
+    "code": {
+      "id": "BJ-V002410",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002406",
+      "level": 3,
+      "name": {
+        "local": "Avedjin",
+        "en": "Avedjin",
+        "slug": "avedjin-002406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002406",
+        "level": 3,
+        "name": {
+          "local": "Avedjin",
+          "en": "Avedjin",
+          "slug": "avedjin-002406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

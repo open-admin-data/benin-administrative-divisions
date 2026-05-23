@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001465",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Chindaroukpara",
+      "en": "Chindaroukpara",
+      "slug": "chindaroukpara-001465"
+    },
+    "code": {
+      "id": "BJ-V001465",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001464",
+      "level": 3,
+      "name": {
+        "local": "Suya",
+        "en": "Suya",
+        "slug": "suya-001464"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001464",
+        "level": 3,
+        "name": {
+          "local": "Suya",
+          "en": "Suya",
+          "slug": "suya-001464"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001466",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Daroukpara",
+      "en": "Daroukpara",
+      "slug": "daroukpara-001466"
+    },
+    "code": {
+      "id": "BJ-V001466",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001464",
+      "level": 3,
+      "name": {
+        "local": "Suya",
+        "en": "Suya",
+        "slug": "suya-001464"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001464",
+        "level": 3,
+        "name": {
+          "local": "Suya",
+          "en": "Suya",
+          "slug": "suya-001464"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001467",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganchon",
+      "en": "Ganchon",
+      "slug": "ganchon-001467"
+    },
+    "code": {
+      "id": "BJ-V001467",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001464",
+      "level": 3,
+      "name": {
+        "local": "Suya",
+        "en": "Suya",
+        "slug": "suya-001464"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001464",
+        "level": 3,
+        "name": {
+          "local": "Suya",
+          "en": "Suya",
+          "slug": "suya-001464"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001468",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soumarou",
+      "en": "Soumarou",
+      "slug": "soumarou-001468"
+    },
+    "code": {
+      "id": "BJ-V001468",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001464",
+      "level": 3,
+      "name": {
+        "local": "Suya",
+        "en": "Suya",
+        "slug": "suya-001464"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001464",
+        "level": 3,
+        "name": {
+          "local": "Suya",
+          "en": "Suya",
+          "slug": "suya-001464"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001469",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Suya",
+      "en": "Suya",
+      "slug": "suya-001469"
+    },
+    "code": {
+      "id": "BJ-V001469",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001464",
+      "level": 3,
+      "name": {
+        "local": "Suya",
+        "en": "Suya",
+        "slug": "suya-001464"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001464",
+        "level": 3,
+        "name": {
+          "local": "Suya",
+          "en": "Suya",
+          "slug": "suya-001464"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

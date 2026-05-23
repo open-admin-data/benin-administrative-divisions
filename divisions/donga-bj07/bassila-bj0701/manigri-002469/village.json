@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002470",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbere",
+      "en": "Igbere",
+      "slug": "igbere-002470"
+    },
+    "code": {
+      "id": "BJ-V002470",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002469",
+      "level": 3,
+      "name": {
+        "local": "Manigri",
+        "en": "Manigri",
+        "slug": "manigri-002469"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002469",
+        "level": 3,
+        "name": {
+          "local": "Manigri",
+          "en": "Manigri",
+          "slug": "manigri-002469"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002471",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Manigri Ikanni",
+      "en": "Manigri Ikanni",
+      "slug": "manigri-ikanni-002471"
+    },
+    "code": {
+      "id": "BJ-V002471",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002469",
+      "level": 3,
+      "name": {
+        "local": "Manigri",
+        "en": "Manigri",
+        "slug": "manigri-002469"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002469",
+        "level": 3,
+        "name": {
+          "local": "Manigri",
+          "en": "Manigri",
+          "slug": "manigri-002469"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002472",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Manigri Oke",
+      "en": "Manigri Oke",
+      "slug": "manigri-oke-002472"
+    },
+    "code": {
+      "id": "BJ-V002472",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002469",
+      "level": 3,
+      "name": {
+        "local": "Manigri",
+        "en": "Manigri",
+        "slug": "manigri-002469"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002469",
+        "level": 3,
+        "name": {
+          "local": "Manigri",
+          "en": "Manigri",
+          "slug": "manigri-002469"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002473",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wannou",
+      "en": "Wannou",
+      "slug": "wannou-002473"
+    },
+    "code": {
+      "id": "BJ-V002473",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002469",
+      "level": 3,
+      "name": {
+        "local": "Manigri",
+        "en": "Manigri",
+        "slug": "manigri-002469"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002469",
+        "level": 3,
+        "name": {
+          "local": "Manigri",
+          "en": "Manigri",
+          "slug": "manigri-002469"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

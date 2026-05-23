@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002262",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ahogbeya",
+    "en": "Ahogbeya",
+    "slug": "ahogbeya-002262"
+  },
+  "code": {
+    "id": "BJ-A002262",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0604",
+    "level": 2,
+    "name": {
+      "local": "Klouekanme",
+      "en": "Klouekanme",
+      "slug": "klouekanme-bj0604"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.015",
+    "lon": "1.895"
+  },
+  "metadata": {},
+  "source": {}
+}

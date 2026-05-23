@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004021",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djohounta",
+      "en": "Djohounta",
+      "slug": "djohounta-004021"
+    },
+    "code": {
+      "id": "BJ-V004021",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004020",
+      "level": 3,
+      "name": {
+        "local": "Passagon",
+        "en": "Passagon",
+        "slug": "passagon-004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004020",
+        "level": 3,
+        "name": {
+          "local": "Passagon",
+          "en": "Passagon",
+          "slug": "passagon-004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.3",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004022",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hellou",
+      "en": "Hellou",
+      "slug": "hellou-004022"
+    },
+    "code": {
+      "id": "BJ-V004022",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004020",
+      "level": 3,
+      "name": {
+        "local": "Passagon",
+        "en": "Passagon",
+        "slug": "passagon-004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004020",
+        "level": 3,
+        "name": {
+          "local": "Passagon",
+          "en": "Passagon",
+          "slug": "passagon-004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.3",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004023",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lotcho",
+      "en": "Lotcho",
+      "slug": "lotcho-004023"
+    },
+    "code": {
+      "id": "BJ-V004023",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004020",
+      "level": 3,
+      "name": {
+        "local": "Passagon",
+        "en": "Passagon",
+        "slug": "passagon-004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004020",
+        "level": 3,
+        "name": {
+          "local": "Passagon",
+          "en": "Passagon",
+          "slug": "passagon-004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.3",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004024",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokpadelli",
+      "en": "Sokpadelli",
+      "slug": "sokpadelli-004024"
+    },
+    "code": {
+      "id": "BJ-V004024",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004020",
+      "level": 3,
+      "name": {
+        "local": "Passagon",
+        "en": "Passagon",
+        "slug": "passagon-004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004020",
+        "level": 3,
+        "name": {
+          "local": "Passagon",
+          "en": "Passagon",
+          "slug": "passagon-004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.3",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004025",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tovigome",
+      "en": "Tovigome",
+      "slug": "tovigome-004025"
+    },
+    "code": {
+      "id": "BJ-V004025",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004020",
+      "level": 3,
+      "name": {
+        "local": "Passagon",
+        "en": "Passagon",
+        "slug": "passagon-004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004020",
+        "level": 3,
+        "name": {
+          "local": "Passagon",
+          "en": "Passagon",
+          "slug": "passagon-004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.3",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

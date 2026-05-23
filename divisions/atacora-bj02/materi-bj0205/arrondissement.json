@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A000482",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dassari",
+      "en": "Dassari",
+      "slug": "dassari-000482"
+    },
+    "code": {
+      "id": "BJ-A000482",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.816",
+      "lon": "1.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000494",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gouande",
+      "en": "Gouande",
+      "slug": "gouande-000494"
+    },
+    "code": {
+      "id": "BJ-A000494",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "0.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000533",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Materi",
+      "en": "Materi",
+      "slug": "materi-000533"
+    },
+    "code": {
+      "id": "BJ-A000533",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000504",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Nodi",
+      "en": "Nodi",
+      "slug": "nodi-000504"
+    },
+    "code": {
+      "id": "BJ-A000504",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000513",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tantega",
+      "en": "Tantega",
+      "slug": "tantega-000513"
+    },
+    "code": {
+      "id": "BJ-A000513",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000526",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tchianhoun Cossi",
+      "en": "Tchianhoun Cossi",
+      "slug": "tchianhoun-cossi-000526"
+    },
+    "code": {
+      "id": "BJ-A000526",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "1.058"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

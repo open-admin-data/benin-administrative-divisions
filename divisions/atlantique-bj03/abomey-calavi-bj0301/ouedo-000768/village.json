@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000769",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjagbo",
+      "en": "Adjagbo",
+      "slug": "adjagbo-000769"
+    },
+    "code": {
+      "id": "BJ-V000769",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000768",
+      "level": 3,
+      "name": {
+        "local": "Ouedo",
+        "en": "Ouedo",
+        "slug": "ouedo-000768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000768",
+        "level": 3,
+        "name": {
+          "local": "Ouedo",
+          "en": "Ouedo",
+          "slug": "ouedo-000768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000770",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouato",
+      "en": "Ahouato",
+      "slug": "ahouato-000770"
+    },
+    "code": {
+      "id": "BJ-V000770",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000768",
+      "level": 3,
+      "name": {
+        "local": "Ouedo",
+        "en": "Ouedo",
+        "slug": "ouedo-000768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000768",
+        "level": 3,
+        "name": {
+          "local": "Ouedo",
+          "en": "Ouedo",
+          "slug": "ouedo-000768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000771",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allansankome",
+      "en": "Allansankome",
+      "slug": "allansankome-000771"
+    },
+    "code": {
+      "id": "BJ-V000771",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000768",
+      "level": 3,
+      "name": {
+        "local": "Ouedo",
+        "en": "Ouedo",
+        "slug": "ouedo-000768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000768",
+        "level": 3,
+        "name": {
+          "local": "Ouedo",
+          "en": "Ouedo",
+          "slug": "ouedo-000768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000772",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dassekome",
+      "en": "Dassekome",
+      "slug": "dassekome-000772"
+    },
+    "code": {
+      "id": "BJ-V000772",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000768",
+      "level": 3,
+      "name": {
+        "local": "Ouedo",
+        "en": "Ouedo",
+        "slug": "ouedo-000768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000768",
+        "level": 3,
+        "name": {
+          "local": "Ouedo",
+          "en": "Ouedo",
+          "slug": "ouedo-000768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000773",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpossidja",
+      "en": "Kpossidja",
+      "slug": "kpossidja-000773"
+    },
+    "code": {
+      "id": "BJ-V000773",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000768",
+      "level": 3,
+      "name": {
+        "local": "Ouedo",
+        "en": "Ouedo",
+        "slug": "ouedo-000768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000768",
+        "level": 3,
+        "name": {
+          "local": "Ouedo",
+          "en": "Ouedo",
+          "slug": "ouedo-000768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000774",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouedo",
+      "en": "Ouedo",
+      "slug": "ouedo-000774"
+    },
+    "code": {
+      "id": "BJ-V000774",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000768",
+      "level": 3,
+      "name": {
+        "local": "Ouedo",
+        "en": "Ouedo",
+        "slug": "ouedo-000768"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000768",
+        "level": 3,
+        "name": {
+          "local": "Ouedo",
+          "en": "Ouedo",
+          "slug": "ouedo-000768"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

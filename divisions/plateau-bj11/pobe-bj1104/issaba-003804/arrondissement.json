@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003804",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Issaba",
+    "en": "Issaba",
+    "slug": "issaba-003804"
+  },
+  "code": {
+    "id": "BJ-A003804",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1104",
+    "level": 2,
+    "name": {
+      "local": "Pobe",
+      "en": "Pobe",
+      "slug": "pobe-bj1104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1104",
+      "level": 2,
+      "name": {
+        "local": "Pobe",
+        "en": "Pobe",
+        "slug": "pobe-bj1104"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.117",
+    "lon": "2.617"
+  },
+  "metadata": {},
+  "source": {}
+}

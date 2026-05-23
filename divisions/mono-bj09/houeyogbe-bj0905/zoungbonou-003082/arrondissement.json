@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003082",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Zoungbonou",
+    "en": "Zoungbonou",
+    "slug": "zoungbonou-003082"
+  },
+  "code": {
+    "id": "BJ-A003082",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0905",
+    "level": 2,
+    "name": {
+      "local": "Houeyogbe",
+      "en": "Houeyogbe",
+      "slug": "houeyogbe-bj0905"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0905",
+      "level": 2,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-bj0905"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.565",
+    "lon": "1.818"
+  },
+  "metadata": {},
+  "source": {}
+}

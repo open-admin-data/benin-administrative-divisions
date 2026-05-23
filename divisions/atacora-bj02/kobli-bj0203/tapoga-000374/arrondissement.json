@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000374",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tapoga",
+    "en": "Tapoga",
+    "slug": "tapoga-000374"
+  },
+  "code": {
+    "id": "BJ-A000374",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0203",
+    "level": 2,
+    "name": {
+      "local": "Kobli",
+      "en": "Kobli",
+      "slug": "kobli-bj0203"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0203",
+      "level": 2,
+      "name": {
+        "local": "Kobli",
+        "en": "Kobli",
+        "slug": "kobli-bj0203"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.472",
+    "lon": "0.93"
+  },
+  "metadata": {},
+  "source": {}
+}

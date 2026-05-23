@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002390",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbefandji",
+      "en": "Gbefandji",
+      "slug": "gbefandji-002390"
+    },
+    "code": {
+      "id": "BJ-V002390",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002388",
+      "level": 3,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-002388"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002388",
+        "level": 3,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-002388"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.93",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002391",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gouloko",
+      "en": "Gouloko",
+      "slug": "gouloko-002391"
+    },
+    "code": {
+      "id": "BJ-V002391",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002388",
+      "level": 3,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-002388"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002388",
+        "level": 3,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-002388"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.93",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002392",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutime",
+      "en": "Koutime",
+      "slug": "koutime-002392"
+    },
+    "code": {
+      "id": "BJ-V002392",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002388",
+      "level": 3,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-002388"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002388",
+        "level": 3,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-002388"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.93",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002389",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lalo Centre",
+      "en": "Lalo Centre",
+      "slug": "lalo-centre-002389"
+    },
+    "code": {
+      "id": "BJ-V002389",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002388",
+      "level": 3,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-002388"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002388",
+        "level": 3,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-002388"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.93",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002393",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zonmondji",
+      "en": "Zonmondji",
+      "slug": "zonmondji-002393"
+    },
+    "code": {
+      "id": "BJ-V002393",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002388",
+      "level": 3,
+      "name": {
+        "local": "Lalo",
+        "en": "Lalo",
+        "slug": "lalo-002388"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002388",
+        "level": 3,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-002388"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.93",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

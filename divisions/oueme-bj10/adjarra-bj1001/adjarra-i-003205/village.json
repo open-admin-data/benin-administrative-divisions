@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003206",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adovie I",
+      "en": "Adovie I",
+      "slug": "adovie-i-003206"
+    },
+    "code": {
+      "id": "BJ-V003206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003205",
+      "level": 3,
+      "name": {
+        "local": "Adjarra I",
+        "en": "Adjarra I",
+        "slug": "adjarra-i-003205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003205",
+        "level": 3,
+        "name": {
+          "local": "Adjarra I",
+          "en": "Adjarra I",
+          "slug": "adjarra-i-003205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003207",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adovie Ii",
+      "en": "Adovie Ii",
+      "slug": "adovie-ii-003207"
+    },
+    "code": {
+      "id": "BJ-V003207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003205",
+      "level": 3,
+      "name": {
+        "local": "Adjarra I",
+        "en": "Adjarra I",
+        "slug": "adjarra-i-003205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003205",
+        "level": 3,
+        "name": {
+          "local": "Adjarra I",
+          "en": "Adjarra I",
+          "slug": "adjarra-i-003205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003209",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aholouko",
+      "en": "Aholouko",
+      "slug": "aholouko-003209"
+    },
+    "code": {
+      "id": "BJ-V003209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003205",
+      "level": 3,
+      "name": {
+        "local": "Adjarra I",
+        "en": "Adjarra I",
+        "slug": "adjarra-i-003205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003205",
+        "level": 3,
+        "name": {
+          "local": "Adjarra I",
+          "en": "Adjarra I",
+          "slug": "adjarra-i-003205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003208",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouandji",
+      "en": "Ahouandji",
+      "slug": "ahouandji-003208"
+    },
+    "code": {
+      "id": "BJ-V003208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003205",
+      "level": 3,
+      "name": {
+        "local": "Adjarra I",
+        "en": "Adjarra I",
+        "slug": "adjarra-i-003205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003205",
+        "level": 3,
+        "name": {
+          "local": "Adjarra I",
+          "en": "Adjarra I",
+          "slug": "adjarra-i-003205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003210",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounhoueko",
+      "en": "Hounhoueko",
+      "slug": "hounhoueko-003210"
+    },
+    "code": {
+      "id": "BJ-V003210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003205",
+      "level": 3,
+      "name": {
+        "local": "Adjarra I",
+        "en": "Adjarra I",
+        "slug": "adjarra-i-003205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003205",
+        "level": 3,
+        "name": {
+          "local": "Adjarra I",
+          "en": "Adjarra I",
+          "slug": "adjarra-i-003205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003211",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounsinvie",
+      "en": "Hounsinvie",
+      "slug": "hounsinvie-003211"
+    },
+    "code": {
+      "id": "BJ-V003211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003205",
+      "level": 3,
+      "name": {
+        "local": "Adjarra I",
+        "en": "Adjarra I",
+        "slug": "adjarra-i-003205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003205",
+        "level": 3,
+        "name": {
+          "local": "Adjarra I",
+          "en": "Adjarra I",
+          "slug": "adjarra-i-003205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003212",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounve",
+      "en": "Hounve",
+      "slug": "hounve-003212"
+    },
+    "code": {
+      "id": "BJ-V003212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003205",
+      "level": 3,
+      "name": {
+        "local": "Adjarra I",
+        "en": "Adjarra I",
+        "slug": "adjarra-i-003205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003205",
+        "level": 3,
+        "name": {
+          "local": "Adjarra I",
+          "en": "Adjarra I",
+          "slug": "adjarra-i-003205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V000469",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bassilou",
+      "en": "Bassilou",
+      "slug": "bassilou-000469"
+    },
+    "code": {
+      "id": "BJ-V000469",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000470",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beket Bourame",
+      "en": "Beket Bourame",
+      "slug": "beket-bourame-000470"
+    },
+    "code": {
+      "id": "BJ-V000470",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000471",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beket Peulh",
+      "en": "Beket Peulh",
+      "slug": "beket-peulh-000471"
+    },
+    "code": {
+      "id": "BJ-V000471",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000472",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bore",
+      "en": "Bore",
+      "slug": "bore-000472"
+    },
+    "code": {
+      "id": "BJ-V000472",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000473",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Darou Wirou",
+      "en": "Darou Wirou",
+      "slug": "darou-wirou-000473"
+    },
+    "code": {
+      "id": "BJ-V000473",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000474",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Makrou Gourou",
+      "en": "Makrou Gourou",
+      "slug": "makrou-gourou-000474"
+    },
+    "code": {
+      "id": "BJ-V000474",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000475",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maro",
+      "en": "Maro",
+      "slug": "maro-000475"
+    },
+    "code": {
+      "id": "BJ-V000475",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000476",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mary",
+      "en": "Mary",
+      "slug": "mary-000476"
+    },
+    "code": {
+      "id": "BJ-V000476",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000477",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekogourou",
+      "en": "Sekogourou",
+      "slug": "sekogourou-000477"
+    },
+    "code": {
+      "id": "BJ-V000477",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000478",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sekogourou Peuhl",
+      "en": "Sekogourou Peuhl",
+      "slug": "sekogourou-peuhl-000478"
+    },
+    "code": {
+      "id": "BJ-V000478",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000479",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinakpaworou",
+      "en": "Sinakpaworou",
+      "slug": "sinakpaworou-000479"
+    },
+    "code": {
+      "id": "BJ-V000479",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000480",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongo",
+      "en": "Zongo",
+      "slug": "zongo-000480"
+    },
+    "code": {
+      "id": "BJ-V000480",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000468",
+      "level": 3,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-000468"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000468",
+        "level": 3,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-000468"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.726",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V002764",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dagbedji",
+      "en": "Dagbedji",
+      "slug": "dagbedji-002764"
+    },
+    "code": {
+      "id": "BJ-V002764",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002765",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Enagnon",
+      "en": "Enagnon",
+      "slug": "enagnon-002765"
+    },
+    "code": {
+      "id": "BJ-V002765",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002766",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fignon",
+      "en": "Fignon",
+      "slug": "fignon-002766"
+    },
+    "code": {
+      "id": "BJ-V002766",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002757",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedomidji (maro Militaire)",
+      "en": "Gbedomidji (maro Militaire)",
+      "slug": "gbedomidji-maro-militaire-002757"
+    },
+    "code": {
+      "id": "BJ-V002757",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002758",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbenan",
+      "en": "Gbenan",
+      "slug": "gbenan-002758"
+    },
+    "code": {
+      "id": "BJ-V002758",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002759",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbewa (batito)",
+      "en": "Gbewa (batito)",
+      "slug": "gbewa-batito-002759"
+    },
+    "code": {
+      "id": "BJ-V002759",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002767",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missite",
+      "en": "Missite",
+      "slug": "missite-002767"
+    },
+    "code": {
+      "id": "BJ-V002767",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002760",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedami",
+      "en": "Sedami",
+      "slug": "sedami-002760"
+    },
+    "code": {
+      "id": "BJ-V002760",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002761",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedjro",
+      "en": "Sedjro",
+      "slug": "sedjro-002761"
+    },
+    "code": {
+      "id": "BJ-V002761",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002768",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sehogan",
+      "en": "Sehogan",
+      "slug": "sehogan-002768"
+    },
+    "code": {
+      "id": "BJ-V002768",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002762",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Todote",
+      "en": "Todote",
+      "slug": "todote-002762"
+    },
+    "code": {
+      "id": "BJ-V002762",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002763",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yevedo",
+      "en": "Yevedo",
+      "slug": "yevedo-002763"
+    },
+    "code": {
+      "id": "BJ-V002763",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002756",
+      "level": 3,
+      "name": {
+        "local": "7ème Arrondissement",
+        "en": "7ème Arrondissement",
+        "slug": "7me-arrondissement-002756"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002756",
+        "level": 3,
+        "name": {
+          "local": "7ème Arrondissement",
+          "en": "7ème Arrondissement",
+          "slug": "7me-arrondissement-002756"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

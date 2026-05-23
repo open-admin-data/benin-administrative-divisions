@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004266",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Allahe",
+    "en": "Allahe",
+    "slug": "allahe-004266"
+  },
+  "code": {
+    "id": "BJ-A004266",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1207",
+    "level": 2,
+    "name": {
+      "local": "Za-Kpota",
+      "en": "Za-Kpota",
+      "slug": "za-kpota-bj1207"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1207",
+      "level": 2,
+      "name": {
+        "local": "Za-Kpota",
+        "en": "Za-Kpota",
+        "slug": "za-kpota-bj1207"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.165",
+    "lon": "2.26"
+  },
+  "metadata": {},
+  "source": {}
+}

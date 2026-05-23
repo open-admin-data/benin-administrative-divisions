@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001733",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bakema",
+      "en": "Bakema",
+      "slug": "bakema-001733"
+    },
+    "code": {
+      "id": "BJ-V001733",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001732",
+      "level": 3,
+      "name": {
+        "local": "Kpingni",
+        "en": "Kpingni",
+        "slug": "kpingni-001732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001732",
+        "level": 3,
+        "name": {
+          "local": "Kpingni",
+          "en": "Kpingni",
+          "slug": "kpingni-001732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "2.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001734",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fita",
+      "en": "Fita",
+      "slug": "fita-001734"
+    },
+    "code": {
+      "id": "BJ-V001734",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001732",
+      "level": 3,
+      "name": {
+        "local": "Kpingni",
+        "en": "Kpingni",
+        "slug": "kpingni-001732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001732",
+        "level": 3,
+        "name": {
+          "local": "Kpingni",
+          "en": "Kpingni",
+          "slug": "kpingni-001732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "2.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001735",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpingnin",
+      "en": "Kpingnin",
+      "slug": "kpingnin-001735"
+    },
+    "code": {
+      "id": "BJ-V001735",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001732",
+      "level": 3,
+      "name": {
+        "local": "Kpingni",
+        "en": "Kpingni",
+        "slug": "kpingni-001732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001732",
+        "level": 3,
+        "name": {
+          "local": "Kpingni",
+          "en": "Kpingni",
+          "slug": "kpingni-001732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "2.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001736",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togon",
+      "en": "Togon",
+      "slug": "togon-001736"
+    },
+    "code": {
+      "id": "BJ-V001736",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001732",
+      "level": 3,
+      "name": {
+        "local": "Kpingni",
+        "en": "Kpingni",
+        "slug": "kpingni-001732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001732",
+        "level": 3,
+        "name": {
+          "local": "Kpingni",
+          "en": "Kpingni",
+          "slug": "kpingni-001732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "2.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001737",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vedji",
+      "en": "Vedji",
+      "slug": "vedji-001737"
+    },
+    "code": {
+      "id": "BJ-V001737",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001732",
+      "level": 3,
+      "name": {
+        "local": "Kpingni",
+        "en": "Kpingni",
+        "slug": "kpingni-001732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001732",
+        "level": 3,
+        "name": {
+          "local": "Kpingni",
+          "en": "Kpingni",
+          "slug": "kpingni-001732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "2.185"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V003805",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abba",
+      "en": "Abba",
+      "slug": "abba-003805"
+    },
+    "code": {
+      "id": "BJ-V003805",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003806",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbanago",
+      "en": "Gbanago",
+      "slug": "gbanago-003806"
+    },
+    "code": {
+      "id": "BJ-V003806",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003807",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Illoulofin",
+      "en": "Illoulofin",
+      "slug": "illoulofin-003807"
+    },
+    "code": {
+      "id": "BJ-V003807",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003808",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Issaba",
+      "en": "Issaba",
+      "slug": "issaba-003808"
+    },
+    "code": {
+      "id": "BJ-V003808",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003809",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchagba",
+      "en": "Itchagba",
+      "slug": "itchagba-003809"
+    },
+    "code": {
+      "id": "BJ-V003809",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003810",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchakpo",
+      "en": "Itchakpo",
+      "slug": "itchakpo-003810"
+    },
+    "code": {
+      "id": "BJ-V003810",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003811",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchede",
+      "en": "Itchede",
+      "slug": "itchede-003811"
+    },
+    "code": {
+      "id": "BJ-V003811",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003812",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchoche",
+      "en": "Itchoche",
+      "slug": "itchoche-003812"
+    },
+    "code": {
+      "id": "BJ-V003812",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003813",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Iwoye",
+      "en": "Iwoye",
+      "slug": "iwoye-003813"
+    },
+    "code": {
+      "id": "BJ-V003813",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003814",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ketty",
+      "en": "Ketty",
+      "slug": "ketty-003814"
+    },
+    "code": {
+      "id": "BJ-V003814",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003815",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Onigbolo",
+      "en": "Onigbolo",
+      "slug": "onigbolo-003815"
+    },
+    "code": {
+      "id": "BJ-V003815",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003816",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouignan Ile",
+      "en": "Ouignan Ile",
+      "slug": "ouignan-ile-003816"
+    },
+    "code": {
+      "id": "BJ-V003816",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003804",
+      "level": 3,
+      "name": {
+        "local": "Issaba",
+        "en": "Issaba",
+        "slug": "issaba-003804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1104",
+        "level": 2,
+        "name": {
+          "local": "Pobe",
+          "en": "Pobe",
+          "slug": "pobe-bj1104"
+        }
+      },
+      {
+        "id": "BJ-A003804",
+        "level": 3,
+        "name": {
+          "local": "Issaba",
+          "en": "Issaba",
+          "slug": "issaba-003804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.117",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

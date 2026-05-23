@@ -1,0 +1,48 @@
+{
+  "id": "BJ0402",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Kalale",
+    "en": "Kalale",
+    "slug": "kalale-bj0402"
+  },
+  "code": {
+    "id": "BJ0402",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ04",
+    "level": 1,
+    "name": {
+      "local": "Borgou",
+      "en": "Borgou",
+      "slug": "borgou-bj04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 6,
+    "village": 43
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.363",
+    "lon": "3.306"
+  },
+  "metadata": {},
+  "source": {}
+}

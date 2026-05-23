@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003313",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agondozoun",
+      "en": "Agondozoun",
+      "slug": "agondozoun-003313"
+    },
+    "code": {
+      "id": "BJ-V003313",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003312",
+      "level": 3,
+      "name": {
+        "local": "Gome Sota",
+        "en": "Gome Sota",
+        "slug": "gome-sota-003312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A003312",
+        "level": 3,
+        "name": {
+          "local": "Gome Sota",
+          "en": "Gome Sota",
+          "slug": "gome-sota-003312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003314",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gome Doko",
+      "en": "Gome Doko",
+      "slug": "gome-doko-003314"
+    },
+    "code": {
+      "id": "BJ-V003314",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003312",
+      "level": 3,
+      "name": {
+        "local": "Gome Sota",
+        "en": "Gome Sota",
+        "slug": "gome-sota-003312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A003312",
+        "level": 3,
+        "name": {
+          "local": "Gome Sota",
+          "en": "Gome Sota",
+          "slug": "gome-sota-003312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003315",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gome Sota",
+      "en": "Gome Sota",
+      "slug": "gome-sota-003315"
+    },
+    "code": {
+      "id": "BJ-V003315",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003312",
+      "level": 3,
+      "name": {
+        "local": "Gome Sota",
+        "en": "Gome Sota",
+        "slug": "gome-sota-003312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A003312",
+        "level": 3,
+        "name": {
+          "local": "Gome Sota",
+          "en": "Gome Sota",
+          "slug": "gome-sota-003312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003316",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounli",
+      "en": "Hounli",
+      "slug": "hounli-003316"
+    },
+    "code": {
+      "id": "BJ-V003316",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003312",
+      "level": 3,
+      "name": {
+        "local": "Gome Sota",
+        "en": "Gome Sota",
+        "slug": "gome-sota-003312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A003312",
+        "level": 3,
+        "name": {
+          "local": "Gome Sota",
+          "en": "Gome Sota",
+          "slug": "gome-sota-003312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003317",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchoukou Kpevi",
+      "en": "Tchoukou Kpevi",
+      "slug": "tchoukou-kpevi-003317"
+    },
+    "code": {
+      "id": "BJ-V003317",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003312",
+      "level": 3,
+      "name": {
+        "local": "Gome Sota",
+        "en": "Gome Sota",
+        "slug": "gome-sota-003312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A003312",
+        "level": 3,
+        "name": {
+          "local": "Gome Sota",
+          "en": "Gome Sota",
+          "slug": "gome-sota-003312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003318",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoundji",
+      "en": "Zoundji",
+      "slug": "zoundji-003318"
+    },
+    "code": {
+      "id": "BJ-V003318",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003312",
+      "level": 3,
+      "name": {
+        "local": "Gome Sota",
+        "en": "Gome Sota",
+        "slug": "gome-sota-003312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A003312",
+        "level": 3,
+        "name": {
+          "local": "Gome Sota",
+          "en": "Gome Sota",
+          "slug": "gome-sota-003312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V002586",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Founga",
+      "en": "Founga",
+      "slug": "founga-002586"
+    },
+    "code": {
+      "id": "BJ-V002586",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002587",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gah",
+      "en": "Gah",
+      "slug": "gah-002587"
+    },
+    "code": {
+      "id": "BJ-V002587",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002588",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kamourou",
+      "en": "Kamourou",
+      "slug": "kamourou-002588"
+    },
+    "code": {
+      "id": "BJ-V002588",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002589",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Killir",
+      "en": "Killir",
+      "slug": "killir-002589"
+    },
+    "code": {
+      "id": "BJ-V002589",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002590",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madina",
+      "en": "Madina",
+      "slug": "madina-002590"
+    },
+    "code": {
+      "id": "BJ-V002590",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002591",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Petoni Poho",
+      "en": "Petoni Poho",
+      "slug": "petoni-poho-002591"
+    },
+    "code": {
+      "id": "BJ-V002591",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002592",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sassirou",
+      "en": "Sassirou",
+      "slug": "sassirou-002592"
+    },
+    "code": {
+      "id": "BJ-V002592",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002593",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Serlo",
+      "en": "Serlo",
+      "slug": "serlo-002593"
+    },
+    "code": {
+      "id": "BJ-V002593",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002594",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soubroukou",
+      "en": "Soubroukou",
+      "slug": "soubroukou-002594"
+    },
+    "code": {
+      "id": "BJ-V002594",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002595",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Taifa",
+      "en": "Taifa",
+      "slug": "taifa-002595"
+    },
+    "code": {
+      "id": "BJ-V002595",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002596",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongo",
+      "en": "Zongo",
+      "slug": "zongo-002596"
+    },
+    "code": {
+      "id": "BJ-V002596",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002585",
+      "level": 3,
+      "name": {
+        "local": "Djougou I",
+        "en": "Djougou I",
+        "slug": "djougou-i-002585"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002585",
+        "level": 3,
+        "name": {
+          "local": "Djougou I",
+          "en": "Djougou I",
+          "slug": "djougou-i-002585"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001641",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kabo",
+      "en": "Kabo",
+      "slug": "kabo-001641"
+    },
+    "code": {
+      "id": "BJ-V001641",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001640",
+      "level": 3,
+      "name": {
+        "local": "Kika",
+        "en": "Kika",
+        "slug": "kika-001640"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001640",
+        "level": 3,
+        "name": {
+          "local": "Kika",
+          "en": "Kika",
+          "slug": "kika-001640"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001642",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kika I",
+      "en": "Kika I",
+      "slug": "kika-i-001642"
+    },
+    "code": {
+      "id": "BJ-V001642",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001640",
+      "level": 3,
+      "name": {
+        "local": "Kika",
+        "en": "Kika",
+        "slug": "kika-001640"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001640",
+        "level": 3,
+        "name": {
+          "local": "Kika",
+          "en": "Kika",
+          "slug": "kika-001640"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001643",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kika Ii",
+      "en": "Kika Ii",
+      "slug": "kika-ii-001643"
+    },
+    "code": {
+      "id": "BJ-V001643",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001640",
+      "level": 3,
+      "name": {
+        "local": "Kika",
+        "en": "Kika",
+        "slug": "kika-001640"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001640",
+        "level": 3,
+        "name": {
+          "local": "Kika",
+          "en": "Kika",
+          "slug": "kika-001640"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001644",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpari",
+      "en": "Kpari",
+      "slug": "kpari-001644"
+    },
+    "code": {
+      "id": "BJ-V001644",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001640",
+      "level": 3,
+      "name": {
+        "local": "Kika",
+        "en": "Kika",
+        "slug": "kika-001640"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001640",
+        "level": 3,
+        "name": {
+          "local": "Kika",
+          "en": "Kika",
+          "slug": "kika-001640"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001646",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpassa",
+      "en": "Kpassa",
+      "slug": "kpassa-001646"
+    },
+    "code": {
+      "id": "BJ-V001646",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001640",
+      "level": 3,
+      "name": {
+        "local": "Kika",
+        "en": "Kika",
+        "slug": "kika-001640"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001640",
+        "level": 3,
+        "name": {
+          "local": "Kika",
+          "en": "Kika",
+          "slug": "kika-001640"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001645",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Monrawonkourou",
+      "en": "Monrawonkourou",
+      "slug": "monrawonkourou-001645"
+    },
+    "code": {
+      "id": "BJ-V001645",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001640",
+      "level": 3,
+      "name": {
+        "local": "Kika",
+        "en": "Kika",
+        "slug": "kika-001640"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001640",
+        "level": 3,
+        "name": {
+          "local": "Kika",
+          "en": "Kika",
+          "slug": "kika-001640"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001647",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tandou",
+      "en": "Tandou",
+      "slug": "tandou-001647"
+    },
+    "code": {
+      "id": "BJ-V001647",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001640",
+      "level": 3,
+      "name": {
+        "local": "Kika",
+        "en": "Kika",
+        "slug": "kika-001640"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001640",
+        "level": 3,
+        "name": {
+          "local": "Kika",
+          "en": "Kika",
+          "slug": "kika-001640"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ0301,Abomey-Calavi,Abomey-Calavi,abomey-calavi-bj0301,BJ0301,9,71,6.522,2.325
+BJ0302,Allada,Allada,allada-bj0302,BJ0302,12,85,6.65,2.15
+BJ0303,Kpomasse,Kpomasse,kpomasse-bj0303,BJ0303,9,68,6.48,2.027
+BJ0304,Ouidah,Ouidah,ouidah-bj0304,BJ0304,10,60,6.367,2.083
+BJ0305,So-Ava,So-Ava,so-ava-bj0305,BJ0305,7,42,6.516,2.452
+BJ0306,Toffo,Toffo,toffo-bj0306,BJ0306,10,49,6.85,2.083
+BJ0307,Tori-Bossito,Tori-Bossito,tori-bossito-bj0307,BJ0307,6,47,6.53,2.151
+BJ0308,Ze,Ze,ze-bj0308,BJ0308,11,73,6.763,2.322

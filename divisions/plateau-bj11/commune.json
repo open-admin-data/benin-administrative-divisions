@@ -1,0 +1,242 @@
+[
+  {
+    "id": "BJ1101",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Adja-Ouere",
+      "en": "Adja-Ouere",
+      "slug": "adja-ouere-bj1101"
+    },
+    "code": {
+      "id": "BJ1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 47
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1102",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ifangni",
+      "en": "Ifangni",
+      "slug": "ifangni-bj1102"
+    },
+    "code": {
+      "id": "BJ1102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.638",
+      "lon": "2.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1103",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ketou",
+      "en": "Ketou",
+      "slug": "ketou-bj1103"
+    },
+    "code": {
+      "id": "BJ1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "2.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1104",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Pobe",
+      "en": "Pobe",
+      "slug": "pobe-bj1104"
+    },
+    "code": {
+      "id": "BJ1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 44
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.08",
+      "lon": "2.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1105",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Sakete",
+      "en": "Sakete",
+      "slug": "sakete-bj1105"
+    },
+    "code": {
+      "id": "BJ1105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 49
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.658"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

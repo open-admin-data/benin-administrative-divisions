@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003720",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Lagbe",
+    "en": "Lagbe",
+    "slug": "lagbe-003720"
+  },
+  "code": {
+    "id": "BJ-A003720",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1102",
+    "level": 2,
+    "name": {
+      "local": "Ifangni",
+      "en": "Ifangni",
+      "slug": "ifangni-bj1102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1102",
+      "level": 2,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-bj1102"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.683",
+    "lon": "2.693"
+  },
+  "metadata": {},
+  "source": {}
+}

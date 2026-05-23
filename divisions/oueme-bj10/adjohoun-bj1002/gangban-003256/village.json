@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003257",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonlin",
+      "en": "Agonlin",
+      "slug": "agonlin-003257"
+    },
+    "code": {
+      "id": "BJ-V003257",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003256",
+      "level": 3,
+      "name": {
+        "local": "Gangban",
+        "en": "Gangban",
+        "slug": "gangban-003256"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003256",
+        "level": 3,
+        "name": {
+          "local": "Gangban",
+          "en": "Gangban",
+          "slug": "gangban-003256"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003258",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouandjannanfon",
+      "en": "Ahouandjannanfon",
+      "slug": "ahouandjannanfon-003258"
+    },
+    "code": {
+      "id": "BJ-V003258",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003256",
+      "level": 3,
+      "name": {
+        "local": "Gangban",
+        "en": "Gangban",
+        "slug": "gangban-003256"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003256",
+        "level": 3,
+        "name": {
+          "local": "Gangban",
+          "en": "Gangban",
+          "slug": "gangban-003256"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003259",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dannou",
+      "en": "Dannou",
+      "slug": "dannou-003259"
+    },
+    "code": {
+      "id": "BJ-V003259",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003256",
+      "level": 3,
+      "name": {
+        "local": "Gangban",
+        "en": "Gangban",
+        "slug": "gangban-003256"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003256",
+        "level": 3,
+        "name": {
+          "local": "Gangban",
+          "en": "Gangban",
+          "slug": "gangban-003256"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003260",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gangban",
+      "en": "Gangban",
+      "slug": "gangban-003260"
+    },
+    "code": {
+      "id": "BJ-V003260",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003256",
+      "level": 3,
+      "name": {
+        "local": "Gangban",
+        "en": "Gangban",
+        "slug": "gangban-003256"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003256",
+        "level": 3,
+        "name": {
+          "local": "Gangban",
+          "en": "Gangban",
+          "slug": "gangban-003256"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003261",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gogbo",
+      "en": "Gogbo",
+      "slug": "gogbo-003261"
+    },
+    "code": {
+      "id": "BJ-V003261",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003256",
+      "level": 3,
+      "name": {
+        "local": "Gangban",
+        "en": "Gangban",
+        "slug": "gangban-003256"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003256",
+        "level": 3,
+        "name": {
+          "local": "Gangban",
+          "en": "Gangban",
+          "slug": "gangban-003256"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003262",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lowe",
+      "en": "Lowe",
+      "slug": "lowe-003262"
+    },
+    "code": {
+      "id": "BJ-V003262",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003256",
+      "level": 3,
+      "name": {
+        "local": "Gangban",
+        "en": "Gangban",
+        "slug": "gangban-003256"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003256",
+        "level": 3,
+        "name": {
+          "local": "Gangban",
+          "en": "Gangban",
+          "slug": "gangban-003256"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.705",
+      "lon": "2.496"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

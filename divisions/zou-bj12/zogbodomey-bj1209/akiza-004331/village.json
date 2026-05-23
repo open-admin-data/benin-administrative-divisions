@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V004333",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akiza",
+      "en": "Akiza",
+      "slug": "akiza-004333"
+    },
+    "code": {
+      "id": "BJ-V004333",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004334",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Denou",
+      "en": "Denou",
+      "slug": "denou-004334"
+    },
+    "code": {
+      "id": "BJ-V004334",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004335",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Don Akadjamey",
+      "en": "Don Akadjamey",
+      "slug": "don-akadjamey-004335"
+    },
+    "code": {
+      "id": "BJ-V004335",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004332",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Don Azonlin",
+      "en": "Don Azonlin",
+      "slug": "don-azonlin-004332"
+    },
+    "code": {
+      "id": "BJ-V004332",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004336",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gueme",
+      "en": "Gueme",
+      "slug": "gueme-004336"
+    },
+    "code": {
+      "id": "BJ-V004336",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004337",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seme",
+      "en": "Seme",
+      "slug": "seme-004337"
+    },
+    "code": {
+      "id": "BJ-V004337",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004338",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togbin",
+      "en": "Togbin",
+      "slug": "togbin-004338"
+    },
+    "code": {
+      "id": "BJ-V004338",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004339",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tovlame",
+      "en": "Tovlame",
+      "slug": "tovlame-004339"
+    },
+    "code": {
+      "id": "BJ-V004339",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004331",
+      "level": 3,
+      "name": {
+        "local": "Akiza",
+        "en": "Akiza",
+        "slug": "akiza-004331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004331",
+        "level": 3,
+        "name": {
+          "local": "Akiza",
+          "en": "Akiza",
+          "slug": "akiza-004331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.95",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

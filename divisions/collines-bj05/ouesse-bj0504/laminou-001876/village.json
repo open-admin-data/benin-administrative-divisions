@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001877",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Attannondoho",
+      "en": "Attannondoho",
+      "slug": "attannondoho-001877"
+    },
+    "code": {
+      "id": "BJ-V001877",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001876",
+      "level": 3,
+      "name": {
+        "local": "Laminou",
+        "en": "Laminou",
+        "slug": "laminou-001876"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001876",
+        "level": 3,
+        "name": {
+          "local": "Laminou",
+          "en": "Laminou",
+          "slug": "laminou-001876"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.494",
+      "lon": "2.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001878",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Botti",
+      "en": "Botti",
+      "slug": "botti-001878"
+    },
+    "code": {
+      "id": "BJ-V001878",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001876",
+      "level": 3,
+      "name": {
+        "local": "Laminou",
+        "en": "Laminou",
+        "slug": "laminou-001876"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001876",
+        "level": 3,
+        "name": {
+          "local": "Laminou",
+          "en": "Laminou",
+          "slug": "laminou-001876"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.494",
+      "lon": "2.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001879",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeme",
+      "en": "Gbeme",
+      "slug": "gbeme-001879"
+    },
+    "code": {
+      "id": "BJ-V001879",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001876",
+      "level": 3,
+      "name": {
+        "local": "Laminou",
+        "en": "Laminou",
+        "slug": "laminou-001876"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001876",
+        "level": 3,
+        "name": {
+          "local": "Laminou",
+          "en": "Laminou",
+          "slug": "laminou-001876"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.494",
+      "lon": "2.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001880",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpassa",
+      "en": "Kpassa",
+      "slug": "kpassa-001880"
+    },
+    "code": {
+      "id": "BJ-V001880",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001876",
+      "level": 3,
+      "name": {
+        "local": "Laminou",
+        "en": "Laminou",
+        "slug": "laminou-001876"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001876",
+        "level": 3,
+        "name": {
+          "local": "Laminou",
+          "en": "Laminou",
+          "slug": "laminou-001876"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.494",
+      "lon": "2.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001881",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Laminou",
+      "en": "Laminou",
+      "slug": "laminou-001881"
+    },
+    "code": {
+      "id": "BJ-V001881",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001876",
+      "level": 3,
+      "name": {
+        "local": "Laminou",
+        "en": "Laminou",
+        "slug": "laminou-001876"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001876",
+        "level": 3,
+        "name": {
+          "local": "Laminou",
+          "en": "Laminou",
+          "slug": "laminou-001876"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.494",
+      "lon": "2.422"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

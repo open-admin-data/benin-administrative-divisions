@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003477",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpame",
+      "en": "Akpame",
+      "slug": "akpame-003477"
+    },
+    "code": {
+      "id": "BJ-V003477",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003476",
+      "level": 3,
+      "name": {
+        "local": "Hozin",
+        "en": "Hozin",
+        "slug": "hozin-003476"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003476",
+        "level": 3,
+        "name": {
+          "local": "Hozin",
+          "en": "Hozin",
+          "slug": "hozin-003476"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003478",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djigbe",
+      "en": "Djigbe",
+      "slug": "djigbe-003478"
+    },
+    "code": {
+      "id": "BJ-V003478",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003476",
+      "level": 3,
+      "name": {
+        "local": "Hozin",
+        "en": "Hozin",
+        "slug": "hozin-003476"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003476",
+        "level": 3,
+        "name": {
+          "local": "Hozin",
+          "en": "Hozin",
+          "slug": "hozin-003476"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003479",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hondji",
+      "en": "Hondji",
+      "slug": "hondji-003479"
+    },
+    "code": {
+      "id": "BJ-V003479",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003476",
+      "level": 3,
+      "name": {
+        "local": "Hozin",
+        "en": "Hozin",
+        "slug": "hozin-003476"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003476",
+        "level": 3,
+        "name": {
+          "local": "Hozin",
+          "en": "Hozin",
+          "slug": "hozin-003476"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003480",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hozin",
+      "en": "Hozin",
+      "slug": "hozin-003480"
+    },
+    "code": {
+      "id": "BJ-V003480",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003476",
+      "level": 3,
+      "name": {
+        "local": "Hozin",
+        "en": "Hozin",
+        "slug": "hozin-003476"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003476",
+        "level": 3,
+        "name": {
+          "local": "Hozin",
+          "en": "Hozin",
+          "slug": "hozin-003476"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003481",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lake",
+      "en": "Lake",
+      "slug": "lake-003481"
+    },
+    "code": {
+      "id": "BJ-V003481",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003476",
+      "level": 3,
+      "name": {
+        "local": "Hozin",
+        "en": "Hozin",
+        "slug": "hozin-003476"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003476",
+        "level": 3,
+        "name": {
+          "local": "Hozin",
+          "en": "Hozin",
+          "slug": "hozin-003476"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003482",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpa Koudjota",
+      "en": "Tokpa Koudjota",
+      "slug": "tokpa-koudjota-003482"
+    },
+    "code": {
+      "id": "BJ-V003482",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003476",
+      "level": 3,
+      "name": {
+        "local": "Hozin",
+        "en": "Hozin",
+        "slug": "hozin-003476"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003476",
+        "level": 3,
+        "name": {
+          "local": "Hozin",
+          "en": "Hozin",
+          "slug": "hozin-003476"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.55"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

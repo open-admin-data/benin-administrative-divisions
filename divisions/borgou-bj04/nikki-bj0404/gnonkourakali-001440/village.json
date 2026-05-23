@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001441",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbari",
+      "en": "Gbari",
+      "slug": "gbari-001441"
+    },
+    "code": {
+      "id": "BJ-V001441",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001440",
+      "level": 3,
+      "name": {
+        "local": "Gnonkourakali",
+        "en": "Gnonkourakali",
+        "slug": "gnonkourakali-001440"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001440",
+        "level": 3,
+        "name": {
+          "local": "Gnonkourakali",
+          "en": "Gnonkourakali",
+          "slug": "gnonkourakali-001440"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001442",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnonkourakali",
+      "en": "Gnonkourakali",
+      "slug": "gnonkourakali-001442"
+    },
+    "code": {
+      "id": "BJ-V001442",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001440",
+      "level": 3,
+      "name": {
+        "local": "Gnonkourakali",
+        "en": "Gnonkourakali",
+        "slug": "gnonkourakali-001440"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001440",
+        "level": 3,
+        "name": {
+          "local": "Gnonkourakali",
+          "en": "Gnonkourakali",
+          "slug": "gnonkourakali-001440"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001445",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guema",
+      "en": "Guema",
+      "slug": "guema-001445"
+    },
+    "code": {
+      "id": "BJ-V001445",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001440",
+      "level": 3,
+      "name": {
+        "local": "Gnonkourakali",
+        "en": "Gnonkourakali",
+        "slug": "gnonkourakali-001440"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001440",
+        "level": 3,
+        "name": {
+          "local": "Gnonkourakali",
+          "en": "Gnonkourakali",
+          "slug": "gnonkourakali-001440"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001443",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guinrou",
+      "en": "Guinrou",
+      "slug": "guinrou-001443"
+    },
+    "code": {
+      "id": "BJ-V001443",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001440",
+      "level": 3,
+      "name": {
+        "local": "Gnonkourakali",
+        "en": "Gnonkourakali",
+        "slug": "gnonkourakali-001440"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001440",
+        "level": 3,
+        "name": {
+          "local": "Gnonkourakali",
+          "en": "Gnonkourakali",
+          "slug": "gnonkourakali-001440"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001444",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guinrou Peulh",
+      "en": "Guinrou Peulh",
+      "slug": "guinrou-peulh-001444"
+    },
+    "code": {
+      "id": "BJ-V001444",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001440",
+      "level": 3,
+      "name": {
+        "local": "Gnonkourakali",
+        "en": "Gnonkourakali",
+        "slug": "gnonkourakali-001440"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001440",
+        "level": 3,
+        "name": {
+          "local": "Gnonkourakali",
+          "en": "Gnonkourakali",
+          "slug": "gnonkourakali-001440"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001446",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soubo",
+      "en": "Soubo",
+      "slug": "soubo-001446"
+    },
+    "code": {
+      "id": "BJ-V001446",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001440",
+      "level": 3,
+      "name": {
+        "local": "Gnonkourakali",
+        "en": "Gnonkourakali",
+        "slug": "gnonkourakali-001440"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001440",
+        "level": 3,
+        "name": {
+          "local": "Gnonkourakali",
+          "en": "Gnonkourakali",
+          "slug": "gnonkourakali-001440"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001447",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Woroumagassarou",
+      "en": "Woroumagassarou",
+      "slug": "woroumagassarou-001447"
+    },
+    "code": {
+      "id": "BJ-V001447",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001440",
+      "level": 3,
+      "name": {
+        "local": "Gnonkourakali",
+        "en": "Gnonkourakali",
+        "slug": "gnonkourakali-001440"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001440",
+        "level": 3,
+        "name": {
+          "local": "Gnonkourakali",
+          "en": "Gnonkourakali",
+          "slug": "gnonkourakali-001440"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

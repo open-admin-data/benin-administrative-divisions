@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-A000795",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Abomey Calavi",
+      "en": "Abomey Calavi",
+      "slug": "abomey-calavi-000795"
+    },
+    "code": {
+      "id": "BJ-A000795",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.454",
+      "lon": "2.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000722",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Akassato",
+      "en": "Akassato",
+      "slug": "akassato-000722"
+    },
+    "code": {
+      "id": "BJ-A000722",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000743",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Glo Djigbe",
+      "en": "Glo Djigbe",
+      "slug": "glo-djigbe-000743"
+    },
+    "code": {
+      "id": "BJ-A000743",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.522",
+      "lon": "2.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000733",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Godomey",
+      "en": "Godomey",
+      "slug": "godomey-000733"
+    },
+    "code": {
+      "id": "BJ-A000733",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.385",
+      "lon": "2.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000753",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Hevie",
+      "en": "Hevie",
+      "slug": "hevie-000753"
+    },
+    "code": {
+      "id": "BJ-A000753",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.414",
+      "lon": "2.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000759",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpanroun",
+      "en": "Kpanroun",
+      "slug": "kpanroun-000759"
+    },
+    "code": {
+      "id": "BJ-A000759",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.674",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000768",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ouedo",
+      "en": "Ouedo",
+      "slug": "ouedo-000768"
+    },
+    "code": {
+      "id": "BJ-A000768",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "2.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000775",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Togba",
+      "en": "Togba",
+      "slug": "togba-000775"
+    },
+    "code": {
+      "id": "BJ-A000775",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000783",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zinvie",
+      "en": "Zinvie",
+      "slug": "zinvie-000783"
+    },
+    "code": {
+      "id": "BJ-A000783",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0301",
+      "level": 2,
+      "name": {
+        "local": "Abomey-Calavi",
+        "en": "Abomey-Calavi",
+        "slug": "abomey-calavi-bj0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.613",
+      "lon": "2.357"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

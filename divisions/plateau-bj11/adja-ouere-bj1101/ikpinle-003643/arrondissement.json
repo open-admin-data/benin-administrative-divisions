@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003643",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ikpinle",
+    "en": "Ikpinle",
+    "slug": "ikpinle-003643"
+  },
+  "code": {
+    "id": "BJ-A003643",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1101",
+    "level": 2,
+    "name": {
+      "local": "Adja-Ouere",
+      "en": "Adja-Ouere",
+      "slug": "adja-ouere-bj1101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1101",
+      "level": 2,
+      "name": {
+        "local": "Adja-Ouere",
+        "en": "Adja-Ouere",
+        "slug": "adja-ouere-bj1101"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.893",
+    "lon": "2.621"
+  },
+  "metadata": {},
+  "source": {}
+}

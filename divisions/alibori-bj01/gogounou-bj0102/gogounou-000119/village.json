@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000120",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gogounou",
+      "en": "Gogounou",
+      "slug": "gogounou-000120"
+    },
+    "code": {
+      "id": "BJ-V000120",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000119",
+      "level": 3,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-000119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000119",
+        "level": 3,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-000119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.839",
+      "lon": "2.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000121",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kossenin",
+      "en": "Kossenin",
+      "slug": "kossenin-000121"
+    },
+    "code": {
+      "id": "BJ-V000121",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000119",
+      "level": 3,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-000119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000119",
+        "level": 3,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-000119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.839",
+      "lon": "2.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000122",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouere",
+      "en": "Ouere",
+      "slug": "ouere-000122"
+    },
+    "code": {
+      "id": "BJ-V000122",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000119",
+      "level": 3,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-000119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000119",
+        "level": 3,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-000119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.839",
+      "lon": "2.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000123",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouere Peulh",
+      "en": "Ouere Peulh",
+      "slug": "ouere-peulh-000123"
+    },
+    "code": {
+      "id": "BJ-V000123",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000119",
+      "level": 3,
+      "name": {
+        "local": "Gogounou",
+        "en": "Gogounou",
+        "slug": "gogounou-000119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000119",
+        "level": 3,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-000119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.839",
+      "lon": "2.835"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

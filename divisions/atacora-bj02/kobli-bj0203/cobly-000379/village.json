@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000380",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Badapodi(kountiegou)",
+      "en": "Badapodi(kountiegou)",
+      "slug": "badapodikountiegou-000380"
+    },
+    "code": {
+      "id": "BJ-V000380",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000381",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cobly",
+      "en": "Cobly",
+      "slug": "cobly-000381"
+    },
+    "code": {
+      "id": "BJ-V000381",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000382",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukontouga",
+      "en": "Koukontouga",
+      "slug": "koukontouga-000382"
+    },
+    "code": {
+      "id": "BJ-V000382",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000383",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpetienou",
+      "en": "Kpetienou",
+      "slug": "kpetienou-000383"
+    },
+    "code": {
+      "id": "BJ-V000383",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000384",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nanagade",
+      "en": "Nanagade",
+      "slug": "nanagade-000384"
+    },
+    "code": {
+      "id": "BJ-V000384",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000385",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nouangou",
+      "en": "Nouangou",
+      "slug": "nouangou-000385"
+    },
+    "code": {
+      "id": "BJ-V000385",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000386",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouorou",
+      "en": "Ouorou",
+      "slug": "ouorou-000386"
+    },
+    "code": {
+      "id": "BJ-V000386",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000387",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Touga",
+      "en": "Touga",
+      "slug": "touga-000387"
+    },
+    "code": {
+      "id": "BJ-V000387",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000388",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yimpissiri I",
+      "en": "Yimpissiri I",
+      "slug": "yimpissiri-i-000388"
+    },
+    "code": {
+      "id": "BJ-V000388",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000389",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yimpissiri Ii",
+      "en": "Yimpissiri Ii",
+      "slug": "yimpissiri-ii-000389"
+    },
+    "code": {
+      "id": "BJ-V000389",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000379",
+      "level": 3,
+      "name": {
+        "local": "Cobly",
+        "en": "Cobly",
+        "slug": "cobly-000379"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0203",
+        "level": 2,
+        "name": {
+          "local": "Kobli",
+          "en": "Kobli",
+          "slug": "kobli-bj0203"
+        }
+      },
+      {
+        "id": "BJ-A000379",
+        "level": 3,
+        "name": {
+          "local": "Cobly",
+          "en": "Cobly",
+          "slug": "cobly-000379"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.472",
+      "lon": "0.93"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

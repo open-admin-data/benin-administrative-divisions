@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001972",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahossedo",
+      "en": "Ahossedo",
+      "slug": "ahossedo-001972"
+    },
+    "code": {
+      "id": "BJ-V001972",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001971",
+      "level": 3,
+      "name": {
+        "local": "Savalou Agbado",
+        "en": "Savalou Agbado",
+        "slug": "savalou-agbado-001971"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001971",
+        "level": 3,
+        "name": {
+          "local": "Savalou Agbado",
+          "en": "Savalou Agbado",
+          "slug": "savalou-agbado-001971"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001973",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbaffo Dogoudo",
+      "en": "Gbaffo Dogoudo",
+      "slug": "gbaffo-dogoudo-001973"
+    },
+    "code": {
+      "id": "BJ-V001973",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001971",
+      "level": 3,
+      "name": {
+        "local": "Savalou Agbado",
+        "en": "Savalou Agbado",
+        "slug": "savalou-agbado-001971"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001971",
+        "level": 3,
+        "name": {
+          "local": "Savalou Agbado",
+          "en": "Savalou Agbado",
+          "slug": "savalou-agbado-001971"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001974",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbaffo Houegbo",
+      "en": "Gbaffo Houegbo",
+      "slug": "gbaffo-houegbo-001974"
+    },
+    "code": {
+      "id": "BJ-V001974",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001971",
+      "level": 3,
+      "name": {
+        "local": "Savalou Agbado",
+        "en": "Savalou Agbado",
+        "slug": "savalou-agbado-001971"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001971",
+        "level": 3,
+        "name": {
+          "local": "Savalou Agbado",
+          "en": "Savalou Agbado",
+          "slug": "savalou-agbado-001971"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001975",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongo",
+      "en": "Zongo",
+      "slug": "zongo-001975"
+    },
+    "code": {
+      "id": "BJ-V001975",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001971",
+      "level": 3,
+      "name": {
+        "local": "Savalou Agbado",
+        "en": "Savalou Agbado",
+        "slug": "savalou-agbado-001971"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001971",
+        "level": 3,
+        "name": {
+          "local": "Savalou Agbado",
+          "en": "Savalou Agbado",
+          "slug": "savalou-agbado-001971"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001976",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounzonkanme",
+      "en": "Zounzonkanme",
+      "slug": "zounzonkanme-001976"
+    },
+    "code": {
+      "id": "BJ-V001976",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001971",
+      "level": 3,
+      "name": {
+        "local": "Savalou Agbado",
+        "en": "Savalou Agbado",
+        "slug": "savalou-agbado-001971"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001971",
+        "level": 3,
+        "name": {
+          "local": "Savalou Agbado",
+          "en": "Savalou Agbado",
+          "slug": "savalou-agbado-001971"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

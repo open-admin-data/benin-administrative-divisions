@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000041",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokiborou A",
+      "en": "Kokiborou A",
+      "slug": "kokiborou-a-000041"
+    },
+    "code": {
+      "id": "BJ-V000041",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000040",
+      "level": 3,
+      "name": {
+        "local": "Kokiborou",
+        "en": "Kokiborou",
+        "slug": "kokiborou-000040"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000040",
+        "level": 3,
+        "name": {
+          "local": "Kokiborou",
+          "en": "Kokiborou",
+          "slug": "kokiborou-000040"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.2",
+      "lon": "2.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000042",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokiborou B",
+      "en": "Kokiborou B",
+      "slug": "kokiborou-b-000042"
+    },
+    "code": {
+      "id": "BJ-V000042",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000040",
+      "level": 3,
+      "name": {
+        "local": "Kokiborou",
+        "en": "Kokiborou",
+        "slug": "kokiborou-000040"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000040",
+        "level": 3,
+        "name": {
+          "local": "Kokiborou",
+          "en": "Kokiborou",
+          "slug": "kokiborou-000040"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.2",
+      "lon": "2.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000043",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokiborou Peulh",
+      "en": "Kokiborou Peulh",
+      "slug": "kokiborou-peulh-000043"
+    },
+    "code": {
+      "id": "BJ-V000043",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000040",
+      "level": 3,
+      "name": {
+        "local": "Kokiborou",
+        "en": "Kokiborou",
+        "slug": "kokiborou-000040"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000040",
+        "level": 3,
+        "name": {
+          "local": "Kokiborou",
+          "en": "Kokiborou",
+          "slug": "kokiborou-000040"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.2",
+      "lon": "2.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000044",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sirikou",
+      "en": "Sirikou",
+      "slug": "sirikou-000044"
+    },
+    "code": {
+      "id": "BJ-V000044",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000040",
+      "level": 3,
+      "name": {
+        "local": "Kokiborou",
+        "en": "Kokiborou",
+        "slug": "kokiborou-000040"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000040",
+        "level": 3,
+        "name": {
+          "local": "Kokiborou",
+          "en": "Kokiborou",
+          "slug": "kokiborou-000040"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.2",
+      "lon": "2.317"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

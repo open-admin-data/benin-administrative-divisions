@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.arrondissement,children_count.village,geo.lat,geo.lon
+BJ0701,Bassila,Bassila,bassila-bj0701,BJ0701,4,31,9.017,1.667
+BJ0703,Copargo,Copargo,copargo-bj0703,BJ0703,4,28,9.838,1.548
+BJ0702,Djougou,Djougou,djougou-bj0702,BJ0702,12,76,9.705,1.667
+BJ0704,Ouake,Ouake,ouake-bj0704,BJ0704,6,44,9.608,1.44

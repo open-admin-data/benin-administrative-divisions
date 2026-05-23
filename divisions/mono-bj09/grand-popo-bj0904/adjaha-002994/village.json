@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002995",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjaha",
+      "en": "Adjaha",
+      "slug": "adjaha-002995"
+    },
+    "code": {
+      "id": "BJ-V002995",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002994",
+      "level": 3,
+      "name": {
+        "local": "Adjaha",
+        "en": "Adjaha",
+        "slug": "adjaha-002994"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A002994",
+        "level": 3,
+        "name": {
+          "local": "Adjaha",
+          "en": "Adjaha",
+          "slug": "adjaha-002994"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.333",
+      "lon": "1.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002997",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Conho",
+      "en": "Conho",
+      "slug": "conho-002997"
+    },
+    "code": {
+      "id": "BJ-V002997",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002994",
+      "level": 3,
+      "name": {
+        "local": "Adjaha",
+        "en": "Adjaha",
+        "slug": "adjaha-002994"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A002994",
+        "level": 3,
+        "name": {
+          "local": "Adjaha",
+          "en": "Adjaha",
+          "slug": "adjaha-002994"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.333",
+      "lon": "1.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002996",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cotocoli",
+      "en": "Cotocoli",
+      "slug": "cotocoli-002996"
+    },
+    "code": {
+      "id": "BJ-V002996",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002994",
+      "level": 3,
+      "name": {
+        "local": "Adjaha",
+        "en": "Adjaha",
+        "slug": "adjaha-002994"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A002994",
+        "level": 3,
+        "name": {
+          "local": "Adjaha",
+          "en": "Adjaha",
+          "slug": "adjaha-002994"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.333",
+      "lon": "1.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002998",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpovidji",
+      "en": "Kpovidji",
+      "slug": "kpovidji-002998"
+    },
+    "code": {
+      "id": "BJ-V002998",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002994",
+      "level": 3,
+      "name": {
+        "local": "Adjaha",
+        "en": "Adjaha",
+        "slug": "adjaha-002994"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A002994",
+        "level": 3,
+        "name": {
+          "local": "Adjaha",
+          "en": "Adjaha",
+          "slug": "adjaha-002994"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.333",
+      "lon": "1.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002999",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seho Condji",
+      "en": "Seho Condji",
+      "slug": "seho-condji-002999"
+    },
+    "code": {
+      "id": "BJ-V002999",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002994",
+      "level": 3,
+      "name": {
+        "local": "Adjaha",
+        "en": "Adjaha",
+        "slug": "adjaha-002994"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A002994",
+        "level": 3,
+        "name": {
+          "local": "Adjaha",
+          "en": "Adjaha",
+          "slug": "adjaha-002994"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.333",
+      "lon": "1.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003000",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Todjonoukoin",
+      "en": "Todjonoukoin",
+      "slug": "todjonoukoin-003000"
+    },
+    "code": {
+      "id": "BJ-V003000",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002994",
+      "level": 3,
+      "name": {
+        "local": "Adjaha",
+        "en": "Adjaha",
+        "slug": "adjaha-002994"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A002994",
+        "level": 3,
+        "name": {
+          "local": "Adjaha",
+          "en": "Adjaha",
+          "slug": "adjaha-002994"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.333",
+      "lon": "1.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003001",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpa Aizo",
+      "en": "Tokpa Aizo",
+      "slug": "tokpa-aizo-003001"
+    },
+    "code": {
+      "id": "BJ-V003001",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002994",
+      "level": 3,
+      "name": {
+        "local": "Adjaha",
+        "en": "Adjaha",
+        "slug": "adjaha-002994"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A002994",
+        "level": 3,
+        "name": {
+          "local": "Adjaha",
+          "en": "Adjaha",
+          "slug": "adjaha-002994"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.333",
+      "lon": "1.85"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

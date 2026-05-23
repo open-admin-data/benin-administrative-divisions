@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003850",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ita Djebou",
+    "en": "Ita Djebou",
+    "slug": "ita-djebou-003850"
+  },
+  "code": {
+    "id": "BJ-A003850",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1105",
+    "level": 2,
+    "name": {
+      "local": "Sakete",
+      "en": "Sakete",
+      "slug": "sakete-bj1105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.823",
+    "lon": "2.61"
+  },
+  "metadata": {},
+  "source": {}
+}

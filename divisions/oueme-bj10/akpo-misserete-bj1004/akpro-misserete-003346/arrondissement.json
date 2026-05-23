@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003346",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Akpro Misserete",
+    "en": "Akpro Misserete",
+    "slug": "akpro-misserete-003346"
+  },
+  "code": {
+    "id": "BJ-A003346",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1004",
+    "level": 2,
+    "name": {
+      "local": "Akpo-Misserete",
+      "en": "Akpo-Misserete",
+      "slug": "akpo-misserete-bj1004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1004",
+      "level": 2,
+      "name": {
+        "local": "Akpo-Misserete",
+        "en": "Akpo-Misserete",
+        "slug": "akpo-misserete-bj1004"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.572",
+    "lon": "2.591"
+  },
+  "metadata": {},
+  "source": {}
+}

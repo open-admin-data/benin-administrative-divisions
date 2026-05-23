@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001458",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganrou Bariba",
+      "en": "Ganrou Bariba",
+      "slug": "ganrou-bariba-001458"
+    },
+    "code": {
+      "id": "BJ-V001458",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001457",
+      "level": 3,
+      "name": {
+        "local": "Serekale",
+        "en": "Serekale",
+        "slug": "serekale-001457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001457",
+        "level": 3,
+        "name": {
+          "local": "Serekale",
+          "en": "Serekale",
+          "slug": "serekale-001457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001459",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganrou Peulh",
+      "en": "Ganrou Peulh",
+      "slug": "ganrou-peulh-001459"
+    },
+    "code": {
+      "id": "BJ-V001459",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001457",
+      "level": 3,
+      "name": {
+        "local": "Serekale",
+        "en": "Serekale",
+        "slug": "serekale-001457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001457",
+        "level": 3,
+        "name": {
+          "local": "Serekale",
+          "en": "Serekale",
+          "slug": "serekale-001457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001460",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kassakpere",
+      "en": "Kassakpere",
+      "slug": "kassakpere-001460"
+    },
+    "code": {
+      "id": "BJ-V001460",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001457",
+      "level": 3,
+      "name": {
+        "local": "Serekale",
+        "en": "Serekale",
+        "slug": "serekale-001457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001457",
+        "level": 3,
+        "name": {
+          "local": "Serekale",
+          "en": "Serekale",
+          "slug": "serekale-001457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001461",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouenra Peulh",
+      "en": "Ouenra Peulh",
+      "slug": "ouenra-peulh-001461"
+    },
+    "code": {
+      "id": "BJ-V001461",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001457",
+      "level": 3,
+      "name": {
+        "local": "Serekale",
+        "en": "Serekale",
+        "slug": "serekale-001457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001457",
+        "level": 3,
+        "name": {
+          "local": "Serekale",
+          "en": "Serekale",
+          "slug": "serekale-001457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001462",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Serekale Centre",
+      "en": "Serekale Centre",
+      "slug": "serekale-centre-001462"
+    },
+    "code": {
+      "id": "BJ-V001462",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001457",
+      "level": 3,
+      "name": {
+        "local": "Serekale",
+        "en": "Serekale",
+        "slug": "serekale-001457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001457",
+        "level": 3,
+        "name": {
+          "local": "Serekale",
+          "en": "Serekale",
+          "slug": "serekale-001457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001463",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Serewondirou",
+      "en": "Serewondirou",
+      "slug": "serewondirou-001463"
+    },
+    "code": {
+      "id": "BJ-V001463",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001457",
+      "level": 3,
+      "name": {
+        "local": "Serekale",
+        "en": "Serekale",
+        "slug": "serekale-001457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001457",
+        "level": 3,
+        "name": {
+          "local": "Serekale",
+          "en": "Serekale",
+          "slug": "serekale-001457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002779",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fifadji",
+      "en": "Fifadji",
+      "slug": "fifadji-002779"
+    },
+    "code": {
+      "id": "BJ-V002779",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002778",
+      "level": 3,
+      "name": {
+        "local": "9ème Arrondissement",
+        "en": "9ème Arrondissement",
+        "slug": "9me-arrondissement-002778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002778",
+        "level": 3,
+        "name": {
+          "local": "9ème Arrondissement",
+          "en": "9ème Arrondissement",
+          "slug": "9me-arrondissement-002778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.391",
+      "lon": "2.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002780",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vossa Kpodji",
+      "en": "Vossa Kpodji",
+      "slug": "vossa-kpodji-002780"
+    },
+    "code": {
+      "id": "BJ-V002780",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002778",
+      "level": 3,
+      "name": {
+        "local": "9ème Arrondissement",
+        "en": "9ème Arrondissement",
+        "slug": "9me-arrondissement-002778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002778",
+        "level": 3,
+        "name": {
+          "local": "9ème Arrondissement",
+          "en": "9ème Arrondissement",
+          "slug": "9me-arrondissement-002778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.391",
+      "lon": "2.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002781",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zogbo",
+      "en": "Zogbo",
+      "slug": "zogbo-002781"
+    },
+    "code": {
+      "id": "BJ-V002781",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002778",
+      "level": 3,
+      "name": {
+        "local": "9ème Arrondissement",
+        "en": "9ème Arrondissement",
+        "slug": "9me-arrondissement-002778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002778",
+        "level": 3,
+        "name": {
+          "local": "9ème Arrondissement",
+          "en": "9ème Arrondissement",
+          "slug": "9me-arrondissement-002778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.391",
+      "lon": "2.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002782",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zogbohoue",
+      "en": "Zogbohoue",
+      "slug": "zogbohoue-002782"
+    },
+    "code": {
+      "id": "BJ-V002782",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002778",
+      "level": 3,
+      "name": {
+        "local": "9ème Arrondissement",
+        "en": "9ème Arrondissement",
+        "slug": "9me-arrondissement-002778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002778",
+        "level": 3,
+        "name": {
+          "local": "9ème Arrondissement",
+          "en": "9ème Arrondissement",
+          "slug": "9me-arrondissement-002778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.391",
+      "lon": "2.386"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

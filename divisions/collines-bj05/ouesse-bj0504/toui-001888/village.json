@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001889",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ogoutedo",
+      "en": "Ogoutedo",
+      "slug": "ogoutedo-001889"
+    },
+    "code": {
+      "id": "BJ-V001889",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001888",
+      "level": 3,
+      "name": {
+        "local": "Toui",
+        "en": "Toui",
+        "slug": "toui-001888"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001888",
+        "level": 3,
+        "name": {
+          "local": "Toui",
+          "en": "Toui",
+          "slug": "toui-001888"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.683",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001890",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toui Centre",
+      "en": "Toui Centre",
+      "slug": "toui-centre-001890"
+    },
+    "code": {
+      "id": "BJ-V001890",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001888",
+      "level": 3,
+      "name": {
+        "local": "Toui",
+        "en": "Toui",
+        "slug": "toui-001888"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001888",
+        "level": 3,
+        "name": {
+          "local": "Toui",
+          "en": "Toui",
+          "slug": "toui-001888"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.683",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001891",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toui Gare",
+      "en": "Toui Gare",
+      "slug": "toui-gare-001891"
+    },
+    "code": {
+      "id": "BJ-V001891",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001888",
+      "level": 3,
+      "name": {
+        "local": "Toui",
+        "en": "Toui",
+        "slug": "toui-001888"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001888",
+        "level": 3,
+        "name": {
+          "local": "Toui",
+          "en": "Toui",
+          "slug": "toui-001888"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.683",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001892",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toui Vap",
+      "en": "Toui Vap",
+      "slug": "toui-vap-001892"
+    },
+    "code": {
+      "id": "BJ-V001892",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001888",
+      "level": 3,
+      "name": {
+        "local": "Toui",
+        "en": "Toui",
+        "slug": "toui-001888"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001888",
+        "level": 3,
+        "name": {
+          "local": "Toui",
+          "en": "Toui",
+          "slug": "toui-001888"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.683",
+      "lon": "2.6"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

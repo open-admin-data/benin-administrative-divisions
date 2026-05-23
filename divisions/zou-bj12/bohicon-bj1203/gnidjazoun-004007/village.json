@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004008",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame Adato",
+      "en": "Adame Adato",
+      "slug": "adame-adato-004008"
+    },
+    "code": {
+      "id": "BJ-V004008",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004007",
+      "level": 3,
+      "name": {
+        "local": "Gnidjazoun",
+        "en": "Gnidjazoun",
+        "slug": "gnidjazoun-004007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004007",
+        "level": 3,
+        "name": {
+          "local": "Gnidjazoun",
+          "en": "Gnidjazoun",
+          "slug": "gnidjazoun-004007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004010",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Arrond: Lissezoun",
+      "en": "Arrond: Lissezoun",
+      "slug": "arrond-lissezoun-004010"
+    },
+    "code": {
+      "id": "BJ-V004010",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004007",
+      "level": 3,
+      "name": {
+        "local": "Gnidjazoun",
+        "en": "Gnidjazoun",
+        "slug": "gnidjazoun-004007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004007",
+        "level": 3,
+        "name": {
+          "local": "Gnidjazoun",
+          "en": "Gnidjazoun",
+          "slug": "gnidjazoun-004007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004011",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dakpa",
+      "en": "Dakpa",
+      "slug": "dakpa-004011"
+    },
+    "code": {
+      "id": "BJ-V004011",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004007",
+      "level": 3,
+      "name": {
+        "local": "Gnidjazoun",
+        "en": "Gnidjazoun",
+        "slug": "gnidjazoun-004007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004007",
+        "level": 3,
+        "name": {
+          "local": "Gnidjazoun",
+          "en": "Gnidjazoun",
+          "slug": "gnidjazoun-004007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004009",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnidjazoun",
+      "en": "Gnidjazoun",
+      "slug": "gnidjazoun-004009"
+    },
+    "code": {
+      "id": "BJ-V004009",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004007",
+      "level": 3,
+      "name": {
+        "local": "Gnidjazoun",
+        "en": "Gnidjazoun",
+        "slug": "gnidjazoun-004007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004007",
+        "level": 3,
+        "name": {
+          "local": "Gnidjazoun",
+          "en": "Gnidjazoun",
+          "slug": "gnidjazoun-004007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004012",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houndon",
+      "en": "Houndon",
+      "slug": "houndon-004012"
+    },
+    "code": {
+      "id": "BJ-V004012",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004007",
+      "level": 3,
+      "name": {
+        "local": "Gnidjazoun",
+        "en": "Gnidjazoun",
+        "slug": "gnidjazoun-004007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004007",
+        "level": 3,
+        "name": {
+          "local": "Gnidjazoun",
+          "en": "Gnidjazoun",
+          "slug": "gnidjazoun-004007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004013",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lissezounon",
+      "en": "Lissezounon",
+      "slug": "lissezounon-004013"
+    },
+    "code": {
+      "id": "BJ-V004013",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004007",
+      "level": 3,
+      "name": {
+        "local": "Gnidjazoun",
+        "en": "Gnidjazoun",
+        "slug": "gnidjazoun-004007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004007",
+        "level": 3,
+        "name": {
+          "local": "Gnidjazoun",
+          "en": "Gnidjazoun",
+          "slug": "gnidjazoun-004007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

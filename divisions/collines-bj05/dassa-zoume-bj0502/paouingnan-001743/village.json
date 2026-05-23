@@ -1,0 +1,821 @@
+[
+  {
+    "id": "BJ-V001744",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbogbome",
+      "en": "Agbogbome",
+      "slug": "agbogbome-001744"
+    },
+    "code": {
+      "id": "BJ-V001744",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001745",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agnande",
+      "en": "Agnande",
+      "slug": "agnande-001745"
+    },
+    "code": {
+      "id": "BJ-V001745",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001746",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assiyo",
+      "en": "Assiyo",
+      "slug": "assiyo-001746"
+    },
+    "code": {
+      "id": "BJ-V001746",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001747",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dome",
+      "en": "Dome",
+      "slug": "dome-001747"
+    },
+    "code": {
+      "id": "BJ-V001747",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001748",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbedavo",
+      "en": "Gbedavo",
+      "slug": "gbedavo-001748"
+    },
+    "code": {
+      "id": "BJ-V001748",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001749",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbowele",
+      "en": "Gbowele",
+      "slug": "gbowele-001749"
+    },
+    "code": {
+      "id": "BJ-V001749",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001750",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gounsoe",
+      "en": "Gounsoe",
+      "slug": "gounsoe-001750"
+    },
+    "code": {
+      "id": "BJ-V001750",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001751",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounkpogon",
+      "en": "Hounkpogon",
+      "slug": "hounkpogon-001751"
+    },
+    "code": {
+      "id": "BJ-V001751",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001752",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kindji",
+      "en": "Kindji",
+      "slug": "kindji-001752"
+    },
+    "code": {
+      "id": "BJ-V001752",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001753",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lissa",
+      "en": "Lissa",
+      "slug": "lissa-001753"
+    },
+    "code": {
+      "id": "BJ-V001753",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001754",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-001754"
+    },
+    "code": {
+      "id": "BJ-V001754",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001755",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouissi",
+      "en": "Ouissi",
+      "slug": "ouissi-001755"
+    },
+    "code": {
+      "id": "BJ-V001755",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001756",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zouto Atcherigbe",
+      "en": "Zouto Atcherigbe",
+      "slug": "zouto-atcherigbe-001756"
+    },
+    "code": {
+      "id": "BJ-V001756",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001743",
+      "level": 3,
+      "name": {
+        "local": "Paouingnan",
+        "en": "Paouingnan",
+        "slug": "paouingnan-001743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001743",
+        "level": 3,
+        "name": {
+          "local": "Paouingnan",
+          "en": "Paouingnan",
+          "slug": "paouingnan-001743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

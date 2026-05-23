@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002580",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alfa Kpara",
+      "en": "Alfa Kpara",
+      "slug": "alfa-kpara-002580"
+    },
+    "code": {
+      "id": "BJ-V002580",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002579",
+      "level": 3,
+      "name": {
+        "local": "Serou",
+        "en": "Serou",
+        "slug": "serou-002579"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002579",
+        "level": 3,
+        "name": {
+          "local": "Serou",
+          "en": "Serou",
+          "slug": "serou-002579"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002581",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouloum",
+      "en": "Bouloum",
+      "slug": "bouloum-002581"
+    },
+    "code": {
+      "id": "BJ-V002581",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002579",
+      "level": 3,
+      "name": {
+        "local": "Serou",
+        "en": "Serou",
+        "slug": "serou-002579"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002579",
+        "level": 3,
+        "name": {
+          "local": "Serou",
+          "en": "Serou",
+          "slug": "serou-002579"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002582",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bounvari",
+      "en": "Bounvari",
+      "slug": "bounvari-002582"
+    },
+    "code": {
+      "id": "BJ-V002582",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002579",
+      "level": 3,
+      "name": {
+        "local": "Serou",
+        "en": "Serou",
+        "slug": "serou-002579"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002579",
+        "level": 3,
+        "name": {
+          "local": "Serou",
+          "en": "Serou",
+          "slug": "serou-002579"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002583",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dewa",
+      "en": "Dewa",
+      "slug": "dewa-002583"
+    },
+    "code": {
+      "id": "BJ-V002583",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002579",
+      "level": 3,
+      "name": {
+        "local": "Serou",
+        "en": "Serou",
+        "slug": "serou-002579"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002579",
+        "level": 3,
+        "name": {
+          "local": "Serou",
+          "en": "Serou",
+          "slug": "serou-002579"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002584",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Serou",
+      "en": "Serou",
+      "slug": "serou-002584"
+    },
+    "code": {
+      "id": "BJ-V002584",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002579",
+      "level": 3,
+      "name": {
+        "local": "Serou",
+        "en": "Serou",
+        "slug": "serou-002579"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002579",
+        "level": 3,
+        "name": {
+          "local": "Serou",
+          "en": "Serou",
+          "slug": "serou-002579"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.695",
+      "lon": "1.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

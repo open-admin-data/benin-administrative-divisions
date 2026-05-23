@@ -1,0 +1,282 @@
+[
+  {
+    "id": "BJ-A000245",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Libante",
+      "en": "Libante",
+      "slug": "libante-000245"
+    },
+    "code": {
+      "id": "BJ-A000245",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.787",
+      "lon": "3.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000251",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Liboussou",
+      "en": "Liboussou",
+      "slug": "liboussou-000251"
+    },
+    "code": {
+      "id": "BJ-A000251",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.917",
+      "lon": "3.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000256",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lougou",
+      "en": "Lougou",
+      "slug": "lougou-000256"
+    },
+    "code": {
+      "id": "BJ-A000256",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "2.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000273",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Segbana",
+      "en": "Segbana",
+      "slug": "segbana-000273"
+    },
+    "code": {
+      "id": "BJ-A000273",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.929",
+      "lon": "3.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000266",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sokotindji",
+      "en": "Sokotindji",
+      "slug": "sokotindji-000266"
+    },
+    "code": {
+      "id": "BJ-A000266",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0106",
+        "level": 2,
+        "name": {
+          "local": "Segbana",
+          "en": "Segbana",
+          "slug": "segbana-bj0106"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.849",
+      "lon": "3.428"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

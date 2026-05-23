@@ -1,0 +1,786 @@
+[
+  {
+    "id": "BJ-A001900",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Djaloukou",
+      "en": "Djaloukou",
+      "slug": "djaloukou-001900"
+    },
+    "code": {
+      "id": "BJ-A001900",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001905",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Doume",
+      "en": "Doume",
+      "slug": "doume-001905"
+    },
+    "code": {
+      "id": "BJ-A001905",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "1.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001915",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gobada",
+      "en": "Gobada",
+      "slug": "gobada-001915"
+    },
+    "code": {
+      "id": "BJ-A001915",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.817",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001920",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpataba",
+      "en": "Kpataba",
+      "slug": "kpataba-001920"
+    },
+    "code": {
+      "id": "BJ-A001920",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "1.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001927",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lahotan",
+      "en": "Lahotan",
+      "slug": "lahotan-001927"
+    },
+    "code": {
+      "id": "BJ-A001927",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "2.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001934",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lema",
+      "en": "Lema",
+      "slug": "lema-001934"
+    },
+    "code": {
+      "id": "BJ-A001934",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "1.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001938",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Logozohoue",
+      "en": "Logozohoue",
+      "slug": "logozohoue-001938"
+    },
+    "code": {
+      "id": "BJ-A001938",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001945",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Monkpa",
+      "en": "Monkpa",
+      "slug": "monkpa-001945"
+    },
+    "code": {
+      "id": "BJ-A001945",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.923",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001954",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ottola",
+      "en": "Ottola",
+      "slug": "ottola-001954"
+    },
+    "code": {
+      "id": "BJ-A001954",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.154",
+      "lon": "1.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001949",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ouesse",
+      "en": "Ouesse",
+      "slug": "ouesse-001949"
+    },
+    "code": {
+      "id": "BJ-A001949",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.938",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001964",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Savalou Aga",
+      "en": "Savalou Aga",
+      "slug": "savalou-aga-001964"
+    },
+    "code": {
+      "id": "BJ-A001964",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001971",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Savalou Agbado",
+      "en": "Savalou Agbado",
+      "slug": "savalou-agbado-001971"
+    },
+    "code": {
+      "id": "BJ-A001971",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001977",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Savalou Attake",
+      "en": "Savalou Attake",
+      "slug": "savalou-attake-001977"
+    },
+    "code": {
+      "id": "BJ-A001977",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "1.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A001958",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tchetti",
+      "en": "Tchetti",
+      "slug": "tchetti-001958"
+    },
+    "code": {
+      "id": "BJ-A001958",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.828",
+      "lon": "1.663"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

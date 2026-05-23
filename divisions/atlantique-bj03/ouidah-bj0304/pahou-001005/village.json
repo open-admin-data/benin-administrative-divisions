@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001006",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjovicodji(akadjame)",
+      "en": "Adjovicodji(akadjame)",
+      "slug": "adjovicodjiakadjame-001006"
+    },
+    "code": {
+      "id": "BJ-V001006",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001008",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjra Adovie",
+      "en": "Adjra Adovie",
+      "slug": "adjra-adovie-001008"
+    },
+    "code": {
+      "id": "BJ-V001008",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001007",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjra Hounve",
+      "en": "Adjra Hounve",
+      "slug": "adjra-hounve-001007"
+    },
+    "code": {
+      "id": "BJ-V001007",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001009",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouicodji",
+      "en": "Ahouicodji",
+      "slug": "ahouicodji-001009"
+    },
+    "code": {
+      "id": "BJ-V001009",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001010",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahozon",
+      "en": "Ahozon",
+      "slug": "ahozon-001010"
+    },
+    "code": {
+      "id": "BJ-V001010",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001011",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houndjava",
+      "en": "Houndjava",
+      "slug": "houndjava-001011"
+    },
+    "code": {
+      "id": "BJ-V001011",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001012",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounkanmede",
+      "en": "Hounkanmede",
+      "slug": "hounkanmede-001012"
+    },
+    "code": {
+      "id": "BJ-V001012",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001013",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpovie",
+      "en": "Kpovie",
+      "slug": "kpovie-001013"
+    },
+    "code": {
+      "id": "BJ-V001013",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001014",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pahou",
+      "en": "Pahou",
+      "slug": "pahou-001014"
+    },
+    "code": {
+      "id": "BJ-V001014",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001005",
+      "level": 3,
+      "name": {
+        "local": "Pahou",
+        "en": "Pahou",
+        "slug": "pahou-001005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001005",
+        "level": 3,
+        "name": {
+          "local": "Pahou",
+          "en": "Pahou",
+          "slug": "pahou-001005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.383",
+      "lon": "2.217"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

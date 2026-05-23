@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000225",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Madecali",
+    "en": "Madecali",
+    "slug": "madecali-000225"
+  },
+  "code": {
+    "id": "BJ-A000225",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0105",
+    "level": 2,
+    "name": {
+      "local": "Malanville",
+      "en": "Malanville",
+      "slug": "malanville-bj0105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.642",
+    "lon": "3.248"
+  },
+  "metadata": {},
+  "source": {}
+}

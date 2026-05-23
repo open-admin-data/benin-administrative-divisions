@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002962",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Akodeha",
+    "en": "Akodeha",
+    "slug": "akodeha-002962"
+  },
+  "code": {
+    "id": "BJ-A002962",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0903",
+    "level": 2,
+    "name": {
+      "local": "Come",
+      "en": "Come",
+      "slug": "come-bj0903"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0903",
+      "level": 2,
+      "name": {
+        "local": "Come",
+        "en": "Come",
+        "slug": "come-bj0903"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.459",
+    "lon": "1.918"
+  },
+  "metadata": {},
+  "source": {}
+}

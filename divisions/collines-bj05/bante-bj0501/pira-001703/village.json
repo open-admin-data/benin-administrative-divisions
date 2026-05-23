@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001706",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okouta Osse",
+      "en": "Okouta Osse",
+      "slug": "okouta-osse-001706"
+    },
+    "code": {
+      "id": "BJ-V001706",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001703",
+      "level": 3,
+      "name": {
+        "local": "Pira",
+        "en": "Pira",
+        "slug": "pira-001703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001703",
+        "level": 3,
+        "name": {
+          "local": "Pira",
+          "en": "Pira",
+          "slug": "pira-001703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.5",
+      "lon": "1.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001704",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pira Adjigo",
+      "en": "Pira Adjigo",
+      "slug": "pira-adjigo-001704"
+    },
+    "code": {
+      "id": "BJ-V001704",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001703",
+      "level": 3,
+      "name": {
+        "local": "Pira",
+        "en": "Pira",
+        "slug": "pira-001703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001703",
+        "level": 3,
+        "name": {
+          "local": "Pira",
+          "en": "Pira",
+          "slug": "pira-001703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.5",
+      "lon": "1.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001705",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pira Idi Ogou",
+      "en": "Pira Idi Ogou",
+      "slug": "pira-idi-ogou-001705"
+    },
+    "code": {
+      "id": "BJ-V001705",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001703",
+      "level": 3,
+      "name": {
+        "local": "Pira",
+        "en": "Pira",
+        "slug": "pira-001703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001703",
+        "level": 3,
+        "name": {
+          "local": "Pira",
+          "en": "Pira",
+          "slug": "pira-001703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.5",
+      "lon": "1.733"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

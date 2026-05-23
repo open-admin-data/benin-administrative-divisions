@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000101",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dougou (ilougou)",
+      "en": "Dougou (ilougou)",
+      "slug": "dougou-ilougou-000101"
+    },
+    "code": {
+      "id": "BJ-V000101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000100",
+      "level": 3,
+      "name": {
+        "local": "Ouara",
+        "en": "Ouara",
+        "slug": "ouara-000100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000100",
+        "level": 3,
+        "name": {
+          "local": "Ouara",
+          "en": "Ouara",
+          "slug": "ouara-000100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.85",
+      "lon": "2.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000103",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouara",
+      "en": "Ouara",
+      "slug": "ouara-000103"
+    },
+    "code": {
+      "id": "BJ-V000103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000100",
+      "level": 3,
+      "name": {
+        "local": "Ouara",
+        "en": "Ouara",
+        "slug": "ouara-000100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000100",
+        "level": 3,
+        "name": {
+          "local": "Ouara",
+          "en": "Ouara",
+          "slug": "ouara-000100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.85",
+      "lon": "2.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000104",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouara Peulh",
+      "en": "Ouara Peulh",
+      "slug": "ouara-peulh-000104"
+    },
+    "code": {
+      "id": "BJ-V000104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000100",
+      "level": 3,
+      "name": {
+        "local": "Ouara",
+        "en": "Ouara",
+        "slug": "ouara-000100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000100",
+        "level": 3,
+        "name": {
+          "local": "Ouara",
+          "en": "Ouara",
+          "slug": "ouara-000100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.85",
+      "lon": "2.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000102",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soukarou",
+      "en": "Soukarou",
+      "slug": "soukarou-000102"
+    },
+    "code": {
+      "id": "BJ-V000102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000100",
+      "level": 3,
+      "name": {
+        "local": "Ouara",
+        "en": "Ouara",
+        "slug": "ouara-000100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0102",
+        "level": 2,
+        "name": {
+          "local": "Gogounou",
+          "en": "Gogounou",
+          "slug": "gogounou-bj0102"
+        }
+      },
+      {
+        "id": "BJ-A000100",
+        "level": 3,
+        "name": {
+          "local": "Ouara",
+          "en": "Ouara",
+          "slug": "ouara-000100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.85",
+      "lon": "2.712"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

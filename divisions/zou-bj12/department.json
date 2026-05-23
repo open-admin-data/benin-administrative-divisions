@@ -1,0 +1,31 @@
+{
+  "id": "BJ12",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Zou",
+    "en": "Zou",
+    "slug": "zou-bj12"
+  },
+  "code": {
+    "id": "BJ12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 9,
+    "village": 439,
+    "arrondissement": 75
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.286",
+    "lon": "2.125"
+  },
+  "metadata": {},
+  "source": {}
+}

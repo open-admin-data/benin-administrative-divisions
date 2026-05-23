@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V002277",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ablome Davihoue",
+      "en": "Ablome Davihoue",
+      "slug": "ablome-davihoue-002277"
+    },
+    "code": {
+      "id": "BJ-V002277",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002279",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbogannou(fdegnonhoue)",
+      "en": "Agbogannou(fdegnonhoue)",
+      "slug": "agbogannoufdegnonhoue-002279"
+    },
+    "code": {
+      "id": "BJ-V002279",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002280",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouegangbe Edahoue",
+      "en": "Ahouegangbe Edahoue",
+      "slug": "ahouegangbe-edahoue-002280"
+    },
+    "code": {
+      "id": "BJ-V002280",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002281",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akime",
+      "en": "Akime",
+      "slug": "akime-002281"
+    },
+    "code": {
+      "id": "BJ-V002281",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002282",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aveganme",
+      "en": "Aveganme",
+      "slug": "aveganme-002282"
+    },
+    "code": {
+      "id": "BJ-V002282",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002283",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekandji",
+      "en": "Dekandji",
+      "slug": "dekandji-002283"
+    },
+    "code": {
+      "id": "BJ-V002283",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002284",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djotto",
+      "en": "Djotto",
+      "slug": "djotto-002284"
+    },
+    "code": {
+      "id": "BJ-V002284",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002285",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glolihoue",
+      "en": "Glolihoue",
+      "slug": "glolihoue-002285"
+    },
+    "code": {
+      "id": "BJ-V002285",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002286",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nigbo",
+      "en": "Nigbo",
+      "slug": "nigbo-002286"
+    },
+    "code": {
+      "id": "BJ-V002286",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002287",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nigbogan",
+      "en": "Nigbogan",
+      "slug": "nigbogan-002287"
+    },
+    "code": {
+      "id": "BJ-V002287",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002288",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yenawa",
+      "en": "Yenawa",
+      "slug": "yenawa-002288"
+    },
+    "code": {
+      "id": "BJ-V002288",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002276",
+      "level": 3,
+      "name": {
+        "local": "Djotto",
+        "en": "Djotto",
+        "slug": "djotto-002276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002276",
+        "level": 3,
+        "name": {
+          "local": "Djotto",
+          "en": "Djotto",
+          "slug": "djotto-002276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

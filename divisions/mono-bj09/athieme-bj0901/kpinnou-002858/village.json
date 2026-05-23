@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002859",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avedji",
+      "en": "Avedji",
+      "slug": "avedji-002859"
+    },
+    "code": {
+      "id": "BJ-V002859",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002860",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azonlihoue",
+      "en": "Azonlihoue",
+      "slug": "azonlihoue-002860"
+    },
+    "code": {
+      "id": "BJ-V002860",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002861",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bocohoue",
+      "en": "Bocohoue",
+      "slug": "bocohoue-002861"
+    },
+    "code": {
+      "id": "BJ-V002861",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002862",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Condji Agnanme",
+      "en": "Condji Agnanme",
+      "slug": "condji-agnanme-002862"
+    },
+    "code": {
+      "id": "BJ-V002862",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002863",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Don Agbodougbe",
+      "en": "Don Agbodougbe",
+      "slug": "don-agbodougbe-002863"
+    },
+    "code": {
+      "id": "BJ-V002863",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002864",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Don Condji",
+      "en": "Don Condji",
+      "slug": "don-condji-002864"
+    },
+    "code": {
+      "id": "BJ-V002864",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002865",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hahame",
+      "en": "Hahame",
+      "slug": "hahame-002865"
+    },
+    "code": {
+      "id": "BJ-V002865",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002866",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpinnou",
+      "en": "Kpinnou",
+      "slug": "kpinnou-002866"
+    },
+    "code": {
+      "id": "BJ-V002866",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002858",
+      "level": 3,
+      "name": {
+        "local": "Kpinnou",
+        "en": "Kpinnou",
+        "slug": "kpinnou-002858"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002858",
+        "level": 3,
+        "name": {
+          "local": "Kpinnou",
+          "en": "Kpinnou",
+          "slug": "kpinnou-002858"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.584",
+      "lon": "1.771"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

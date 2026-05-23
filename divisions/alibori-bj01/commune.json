@@ -1,0 +1,290 @@
+[
+  {
+    "id": "BJ0101",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Banikoara",
+      "en": "Banikoara",
+      "slug": "banikoara-bj0101"
+    },
+    "code": {
+      "id": "BJ0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 10,
+      "village": 69
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.3",
+      "lon": "2.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0102",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Gogounou",
+      "en": "Gogounou",
+      "slug": "gogounou-bj0102"
+    },
+    "code": {
+      "id": "BJ0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.85",
+      "lon": "2.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0103",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Kandi",
+      "en": "Kandi",
+      "slug": "kandi-bj0103"
+    },
+    "code": {
+      "id": "BJ0103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 10,
+      "village": 48
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.279",
+      "lon": "3.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0104",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Karimama",
+      "en": "Karimama",
+      "slug": "karimama-bj0104"
+    },
+    "code": {
+      "id": "BJ0104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.065",
+      "lon": "3.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0105",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Malanville",
+      "en": "Malanville",
+      "slug": "malanville-bj0105"
+    },
+    "code": {
+      "id": "BJ0105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 31
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.861",
+      "lon": "3.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0106",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Segbana",
+      "en": "Segbana",
+      "slug": "segbana-bj0106"
+    },
+    "code": {
+      "id": "BJ0106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.969",
+      "lon": "3.504"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

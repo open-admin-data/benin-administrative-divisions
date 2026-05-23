@@ -1,0 +1,48 @@
+{
+  "id": "BJ0505",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Savalou",
+    "en": "Savalou",
+    "slug": "savalou-bj0505"
+  },
+  "code": {
+    "id": "BJ0505",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ05",
+    "level": 1,
+    "name": {
+      "local": "Collines",
+      "en": "Collines",
+      "slug": "collines-bj05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 14,
+    "village": 79
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.885",
+    "lon": "1.866"
+  },
+  "metadata": {},
+  "source": {}
+}

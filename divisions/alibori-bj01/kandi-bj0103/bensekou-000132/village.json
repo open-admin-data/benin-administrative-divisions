@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000133",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bensekou",
+      "en": "Bensekou",
+      "slug": "bensekou-000133"
+    },
+    "code": {
+      "id": "BJ-V000133",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000132",
+      "level": 3,
+      "name": {
+        "local": "Bensekou",
+        "en": "Bensekou",
+        "slug": "bensekou-000132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000132",
+        "level": 3,
+        "name": {
+          "local": "Bensekou",
+          "en": "Bensekou",
+          "slug": "bensekou-000132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.986",
+      "lon": "3.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000134",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gogbede",
+      "en": "Gogbede",
+      "slug": "gogbede-000134"
+    },
+    "code": {
+      "id": "BJ-V000134",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000132",
+      "level": 3,
+      "name": {
+        "local": "Bensekou",
+        "en": "Bensekou",
+        "slug": "bensekou-000132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000132",
+        "level": 3,
+        "name": {
+          "local": "Bensekou",
+          "en": "Bensekou",
+          "slug": "bensekou-000132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.986",
+      "lon": "3.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000135",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutakroukou",
+      "en": "Koutakroukou",
+      "slug": "koutakroukou-000135"
+    },
+    "code": {
+      "id": "BJ-V000135",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000132",
+      "level": 3,
+      "name": {
+        "local": "Bensekou",
+        "en": "Bensekou",
+        "slug": "bensekou-000132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0103",
+        "level": 2,
+        "name": {
+          "local": "Kandi",
+          "en": "Kandi",
+          "slug": "kandi-bj0103"
+        }
+      },
+      {
+        "id": "BJ-A000132",
+        "level": 3,
+        "name": {
+          "local": "Bensekou",
+          "en": "Bensekou",
+          "slug": "bensekou-000132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.986",
+      "lon": "3.151"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

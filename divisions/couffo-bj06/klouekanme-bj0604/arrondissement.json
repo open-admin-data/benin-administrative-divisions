@@ -1,0 +1,450 @@
+[
+  {
+    "id": "BJ-A002251",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adjahonme",
+      "en": "Adjahonme",
+      "slug": "adjahonme-002251"
+    },
+    "code": {
+      "id": "BJ-A002251",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.05",
+      "lon": "1.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002262",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ahogbeya",
+      "en": "Ahogbeya",
+      "slug": "ahogbeya-002262"
+    },
+    "code": {
+      "id": "BJ-A002262",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002271",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Aya Hohoue",
+      "en": "Aya Hohoue",
+      "slug": "aya-hohoue-002271"
+    },
+    "code": {
+      "id": "BJ-A002271",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.967",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002276",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Djotto",
+      "en": "Djotto",
+      "slug": "djotto-002276"
+    },
+    "code": {
+      "id": "BJ-A002276",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.999",
+      "lon": "1.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002289",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Hondji",
+      "en": "Hondji",
+      "slug": "hondji-002289"
+    },
+    "code": {
+      "id": "BJ-A002289",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002310",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Klouekanme",
+      "en": "Klouekanme",
+      "slug": "klouekanme-002310"
+    },
+    "code": {
+      "id": "BJ-A002310",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.98",
+      "lon": "1.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002295",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lanta",
+      "en": "Lanta",
+      "slug": "lanta-002295"
+    },
+    "code": {
+      "id": "BJ-A002295",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002302",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tchikpe",
+      "en": "Tchikpe",
+      "slug": "tchikpe-002302"
+    },
+    "code": {
+      "id": "BJ-A002302",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.97",
+      "lon": "1.89"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

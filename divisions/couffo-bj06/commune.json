@@ -1,0 +1,290 @@
+[
+  {
+    "id": "BJ0601",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Aplahoue",
+      "en": "Aplahoue",
+      "slug": "aplahoue-bj0601"
+    },
+    "code": {
+      "id": "BJ0601",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 66
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.192",
+      "lon": "1.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0602",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Djakotomey",
+      "en": "Djakotomey",
+      "slug": "djakotomey-bj0602"
+    },
+    "code": {
+      "id": "BJ0602",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 11,
+      "village": 78
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.872",
+      "lon": "1.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0603",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Dogbo",
+      "en": "Dogbo",
+      "slug": "dogbo-bj0603"
+    },
+    "code": {
+      "id": "BJ0603",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 53
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.817",
+      "lon": "1.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0604",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Klouekanme",
+      "en": "Klouekanme",
+      "slug": "klouekanme-bj0604"
+    },
+    "code": {
+      "id": "BJ0604",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 8,
+      "village": 61
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.068",
+      "lon": "1.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0605",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Lalo",
+      "en": "Lalo",
+      "slug": "lalo-bj0605"
+    },
+    "code": {
+      "id": "BJ0605",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 11,
+      "village": 57
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.917",
+      "lon": "1.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ0606",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Toviklin",
+      "en": "Toviklin",
+      "slug": "toviklin-bj0606"
+    },
+    "code": {
+      "id": "BJ0606",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 57
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001543",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boro",
+      "en": "Boro",
+      "slug": "boro-001543"
+    },
+    "code": {
+      "id": "BJ-V001543",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001542",
+      "level": 3,
+      "name": {
+        "local": "Gninsy",
+        "en": "Gninsy",
+        "slug": "gninsy-001542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001542",
+        "level": 3,
+        "name": {
+          "local": "Gninsy",
+          "en": "Gninsy",
+          "slug": "gninsy-001542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001544",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diguidirou",
+      "en": "Diguidirou",
+      "slug": "diguidirou-001544"
+    },
+    "code": {
+      "id": "BJ-V001544",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001542",
+      "level": 3,
+      "name": {
+        "local": "Gninsy",
+        "en": "Gninsy",
+        "slug": "gninsy-001542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001542",
+        "level": 3,
+        "name": {
+          "local": "Gninsy",
+          "en": "Gninsy",
+          "slug": "gninsy-001542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001545",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diguidirou Peulh",
+      "en": "Diguidirou Peulh",
+      "slug": "diguidirou-peulh-001545"
+    },
+    "code": {
+      "id": "BJ-V001545",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001542",
+      "level": 3,
+      "name": {
+        "local": "Gninsy",
+        "en": "Gninsy",
+        "slug": "gninsy-001542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001542",
+        "level": 3,
+        "name": {
+          "local": "Gninsy",
+          "en": "Gninsy",
+          "slug": "gninsy-001542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001546",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gninsy",
+      "en": "Gninsy",
+      "slug": "gninsy-001546"
+    },
+    "code": {
+      "id": "BJ-V001546",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001542",
+      "level": 3,
+      "name": {
+        "local": "Gninsy",
+        "en": "Gninsy",
+        "slug": "gninsy-001542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001542",
+        "level": 3,
+        "name": {
+          "local": "Gninsy",
+          "en": "Gninsy",
+          "slug": "gninsy-001542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001547",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gninsy Gando",
+      "en": "Gninsy Gando",
+      "slug": "gninsy-gando-001547"
+    },
+    "code": {
+      "id": "BJ-V001547",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001542",
+      "level": 3,
+      "name": {
+        "local": "Gninsy",
+        "en": "Gninsy",
+        "slug": "gninsy-001542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001542",
+        "level": 3,
+        "name": {
+          "local": "Gninsy",
+          "en": "Gninsy",
+          "slug": "gninsy-001542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001548",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gninsy Peulh",
+      "en": "Gninsy Peulh",
+      "slug": "gninsy-peulh-001548"
+    },
+    "code": {
+      "id": "BJ-V001548",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001542",
+      "level": 3,
+      "name": {
+        "local": "Gninsy",
+        "en": "Gninsy",
+        "slug": "gninsy-001542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001542",
+        "level": 3,
+        "name": {
+          "local": "Gninsy",
+          "en": "Gninsy",
+          "slug": "gninsy-001542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001549",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sandilo",
+      "en": "Sandilo",
+      "slug": "sandilo-001549"
+    },
+    "code": {
+      "id": "BJ-V001549",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001542",
+      "level": 3,
+      "name": {
+        "local": "Gninsy",
+        "en": "Gninsy",
+        "slug": "gninsy-001542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001542",
+        "level": 3,
+        "name": {
+          "local": "Gninsy",
+          "en": "Gninsy",
+          "slug": "gninsy-001542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.613",
+      "lon": "3.053"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

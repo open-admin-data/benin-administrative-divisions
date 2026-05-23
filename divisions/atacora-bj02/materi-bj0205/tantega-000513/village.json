@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V000514",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bampora",
+      "en": "Bampora",
+      "slug": "bampora-000514"
+    },
+    "code": {
+      "id": "BJ-V000514",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000515",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bogodori",
+      "en": "Bogodori",
+      "slug": "bogodori-000515"
+    },
+    "code": {
+      "id": "BJ-V000515",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000516",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dabogouhoun",
+      "en": "Dabogouhoun",
+      "slug": "dabogouhoun-000516"
+    },
+    "code": {
+      "id": "BJ-V000516",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000517",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kandjo",
+      "en": "Kandjo",
+      "slug": "kandjo-000517"
+    },
+    "code": {
+      "id": "BJ-V000517",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000518",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Konehandri",
+      "en": "Konehandri",
+      "slug": "konehandri-000518"
+    },
+    "code": {
+      "id": "BJ-V000518",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000519",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koussega",
+      "en": "Koussega",
+      "slug": "koussega-000519"
+    },
+    "code": {
+      "id": "BJ-V000519",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000520",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madoga",
+      "en": "Madoga",
+      "slug": "madoga-000520"
+    },
+    "code": {
+      "id": "BJ-V000520",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000521",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nambouli",
+      "en": "Nambouli",
+      "slug": "nambouli-000521"
+    },
+    "code": {
+      "id": "BJ-V000521",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000522",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pouniari",
+      "en": "Pouniari",
+      "slug": "pouniari-000522"
+    },
+    "code": {
+      "id": "BJ-V000522",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000523",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tambogou Koundri",
+      "en": "Tambogou Koundri",
+      "slug": "tambogou-koundri-000523"
+    },
+    "code": {
+      "id": "BJ-V000523",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000524",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanhoun",
+      "en": "Tanhoun",
+      "slug": "tanhoun-000524"
+    },
+    "code": {
+      "id": "BJ-V000524",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000525",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tantega",
+      "en": "Tantega",
+      "slug": "tantega-000525"
+    },
+    "code": {
+      "id": "BJ-V000525",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000513",
+      "level": 3,
+      "name": {
+        "local": "Tantega",
+        "en": "Tantega",
+        "slug": "tantega-000513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000513",
+        "level": 3,
+        "name": {
+          "local": "Tantega",
+          "en": "Tantega",
+          "slug": "tantega-000513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "1.026"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

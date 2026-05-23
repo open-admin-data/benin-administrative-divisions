@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V002420",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abloganme",
+      "en": "Abloganme",
+      "slug": "abloganme-002420"
+    },
+    "code": {
+      "id": "BJ-V002420",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002421",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affomadi",
+      "en": "Affomadi",
+      "slug": "affomadi-002421"
+    },
+    "code": {
+      "id": "BJ-V002421",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002422",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbozohoudji Ii",
+      "en": "Agbozohoudji Ii",
+      "slug": "agbozohoudji-ii-002422"
+    },
+    "code": {
+      "id": "BJ-V002422",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002423",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hewogbe",
+      "en": "Hewogbe",
+      "slug": "hewogbe-002423"
+    },
+    "code": {
+      "id": "BJ-V002423",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002424",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedogli",
+      "en": "Houedogli",
+      "slug": "houedogli-002424"
+    },
+    "code": {
+      "id": "BJ-V002424",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002425",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegangbe",
+      "en": "Houegangbe",
+      "slug": "houegangbe-002425"
+    },
+    "code": {
+      "id": "BJ-V002425",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002426",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpahouihoue",
+      "en": "Kpahouihoue",
+      "slug": "kpahouihoue-002426"
+    },
+    "code": {
+      "id": "BJ-V002426",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002427",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lagbahome",
+      "en": "Lagbahome",
+      "slug": "lagbahome-002427"
+    },
+    "code": {
+      "id": "BJ-V002427",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002428",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lagbakada",
+      "en": "Lagbakada",
+      "slug": "lagbakada-002428"
+    },
+    "code": {
+      "id": "BJ-V002428",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002429",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tadokome",
+      "en": "Tadokome",
+      "slug": "tadokome-002429"
+    },
+    "code": {
+      "id": "BJ-V002429",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002430",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchankada",
+      "en": "Tchankada",
+      "slug": "tchankada-002430"
+    },
+    "code": {
+      "id": "BJ-V002430",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002431",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zougoume(houedogli)",
+      "en": "Zougoume(houedogli)",
+      "slug": "zougoumehouedogli-002431"
+    },
+    "code": {
+      "id": "BJ-V002431",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002419",
+      "level": 3,
+      "name": {
+        "local": "Houedogli",
+        "en": "Houedogli",
+        "slug": "houedogli-002419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0606",
+        "level": 2,
+        "name": {
+          "local": "Toviklin",
+          "en": "Toviklin",
+          "slug": "toviklin-bj0606"
+        }
+      },
+      {
+        "id": "BJ-A002419",
+        "level": 3,
+        "name": {
+          "local": "Houedogli",
+          "en": "Houedogli",
+          "slug": "houedogli-002419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.9",
+      "lon": "1.815"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

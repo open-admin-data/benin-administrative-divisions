@@ -1,0 +1,31 @@
+{
+  "id": "BJ09",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Mono",
+    "en": "Mono",
+    "slug": "mono-bj09"
+  },
+  "code": {
+    "id": "BJ09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 6,
+    "village": 305,
+    "arrondissement": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.502",
+    "lon": "1.839"
+  },
+  "metadata": {},
+  "source": {}
+}

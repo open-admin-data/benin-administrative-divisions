@@ -1,0 +1,821 @@
+[
+  {
+    "id": "BJ-V002799",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allobatin",
+      "en": "Allobatin",
+      "slug": "allobatin-002799"
+    },
+    "code": {
+      "id": "BJ-V002799",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002800",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayidote",
+      "en": "Ayidote",
+      "slug": "ayidote-002800"
+    },
+    "code": {
+      "id": "BJ-V002800",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002801",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Finagnon",
+      "en": "Finagnon",
+      "slug": "finagnon-002801"
+    },
+    "code": {
+      "id": "BJ-V002801",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002792",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbediga I",
+      "en": "Gbediga I",
+      "slug": "gbediga-i-002792"
+    },
+    "code": {
+      "id": "BJ-V002792",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002793",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbediga Ii",
+      "en": "Gbediga Ii",
+      "slug": "gbediga-ii-002793"
+    },
+    "code": {
+      "id": "BJ-V002793",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002794",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegamey I",
+      "en": "Gbegamey I",
+      "slug": "gbegamey-i-002794"
+    },
+    "code": {
+      "id": "BJ-V002794",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002795",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegamey Ii",
+      "en": "Gbegamey Ii",
+      "slug": "gbegamey-ii-002795"
+    },
+    "code": {
+      "id": "BJ-V002795",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002796",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegamey Iii",
+      "en": "Gbegamey Iii",
+      "slug": "gbegamey-iii-002796"
+    },
+    "code": {
+      "id": "BJ-V002796",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002797",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegamey Iv",
+      "en": "Gbegamey Iv",
+      "slug": "gbegamey-iv-002797"
+    },
+    "code": {
+      "id": "BJ-V002797",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002802",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeyiho I",
+      "en": "Houeyiho I",
+      "slug": "houeyiho-i-002802"
+    },
+    "code": {
+      "id": "BJ-V002802",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002803",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeyiho Ii",
+      "en": "Houeyiho Ii",
+      "slug": "houeyiho-ii-002803"
+    },
+    "code": {
+      "id": "BJ-V002803",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002798",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "St Jean (miffongou)",
+      "en": "St Jean (miffongou)",
+      "slug": "st-jean-miffongou-002798"
+    },
+    "code": {
+      "id": "BJ-V002798",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002804",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vodje Centre",
+      "en": "Vodje Centre",
+      "slug": "vodje-centre-002804"
+    },
+    "code": {
+      "id": "BJ-V002804",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002791",
+      "level": 3,
+      "name": {
+        "local": "11ème Arrondissement",
+        "en": "11ème Arrondissement",
+        "slug": "11me-arrondissement-002791"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      },
+      {
+        "id": "BJ-A002791",
+        "level": 3,
+        "name": {
+          "local": "11ème Arrondissement",
+          "en": "11ème Arrondissement",
+          "slug": "11me-arrondissement-002791"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

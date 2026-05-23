@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003490",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akokponawa",
+      "en": "Akokponawa",
+      "slug": "akokponawa-003490"
+    },
+    "code": {
+      "id": "BJ-V003490",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003489",
+      "level": 3,
+      "name": {
+        "local": "Zoungue",
+        "en": "Zoungue",
+        "slug": "zoungue-003489"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003489",
+        "level": 3,
+        "name": {
+          "local": "Zoungue",
+          "en": "Zoungue",
+          "slug": "zoungue-003489"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003491",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fingninkanme",
+      "en": "Fingninkanme",
+      "slug": "fingninkanme-003491"
+    },
+    "code": {
+      "id": "BJ-V003491",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003489",
+      "level": 3,
+      "name": {
+        "local": "Zoungue",
+        "en": "Zoungue",
+        "slug": "zoungue-003489"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003489",
+        "level": 3,
+        "name": {
+          "local": "Zoungue",
+          "en": "Zoungue",
+          "slug": "zoungue-003489"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003492",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mitro",
+      "en": "Mitro",
+      "slug": "mitro-003492"
+    },
+    "code": {
+      "id": "BJ-V003492",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003489",
+      "level": 3,
+      "name": {
+        "local": "Zoungue",
+        "en": "Zoungue",
+        "slug": "zoungue-003489"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003489",
+        "level": 3,
+        "name": {
+          "local": "Zoungue",
+          "en": "Zoungue",
+          "slug": "zoungue-003489"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003493",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yokon",
+      "en": "Yokon",
+      "slug": "yokon-003493"
+    },
+    "code": {
+      "id": "BJ-V003493",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003489",
+      "level": 3,
+      "name": {
+        "local": "Zoungue",
+        "en": "Zoungue",
+        "slug": "zoungue-003489"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003489",
+        "level": 3,
+        "name": {
+          "local": "Zoungue",
+          "en": "Zoungue",
+          "slug": "zoungue-003489"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003494",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungue",
+      "en": "Zoungue",
+      "slug": "zoungue-003494"
+    },
+    "code": {
+      "id": "BJ-V003494",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003489",
+      "level": 3,
+      "name": {
+        "local": "Zoungue",
+        "en": "Zoungue",
+        "slug": "zoungue-003489"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003489",
+        "level": 3,
+        "name": {
+          "local": "Zoungue",
+          "en": "Zoungue",
+          "slug": "zoungue-003489"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003495",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungue B",
+      "en": "Zoungue B",
+      "slug": "zoungue-b-003495"
+    },
+    "code": {
+      "id": "BJ-V003495",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003489",
+      "level": 3,
+      "name": {
+        "local": "Zoungue",
+        "en": "Zoungue",
+        "slug": "zoungue-003489"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003489",
+        "level": 3,
+        "name": {
+          "local": "Zoungue",
+          "en": "Zoungue",
+          "slug": "zoungue-003489"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003496",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounta",
+      "en": "Zounta",
+      "slug": "zounta-003496"
+    },
+    "code": {
+      "id": "BJ-V003496",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003489",
+      "level": 3,
+      "name": {
+        "local": "Zoungue",
+        "en": "Zoungue",
+        "slug": "zoungue-003489"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003489",
+        "level": 3,
+        "name": {
+          "local": "Zoungue",
+          "en": "Zoungue",
+          "slug": "zoungue-003489"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

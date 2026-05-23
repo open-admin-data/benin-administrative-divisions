@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000458",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boroukou Peulh",
+      "en": "Boroukou Peulh",
+      "slug": "boroukou-peulh-000458"
+    },
+    "code": {
+      "id": "BJ-V000458",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000459",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekerou",
+      "en": "Dekerou",
+      "slug": "dekerou-000459"
+    },
+    "code": {
+      "id": "BJ-V000459",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000460",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganikperou",
+      "en": "Ganikperou",
+      "slug": "ganikperou-000460"
+    },
+    "code": {
+      "id": "BJ-V000460",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000461",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Niarissinra",
+      "en": "Niarissinra",
+      "slug": "niarissinra-000461"
+    },
+    "code": {
+      "id": "BJ-V000461",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000462",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Niaro Gninon",
+      "en": "Niaro Gninon",
+      "slug": "niaro-gninon-000462"
+    },
+    "code": {
+      "id": "BJ-V000462",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000464",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Niekene Bansou",
+      "en": "Niekene Bansou",
+      "slug": "niekene-bansou-000464"
+    },
+    "code": {
+      "id": "BJ-V000464",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000465",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oroukayo",
+      "en": "Oroukayo",
+      "slug": "oroukayo-000465"
+    },
+    "code": {
+      "id": "BJ-V000465",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000466",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pelima",
+      "en": "Pelima",
+      "slug": "pelima-000466"
+    },
+    "code": {
+      "id": "BJ-V000466",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000467",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pessourou",
+      "en": "Pessourou",
+      "slug": "pessourou-000467"
+    },
+    "code": {
+      "id": "BJ-V000467",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000463",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinkparoun",
+      "en": "Sinkparoun",
+      "slug": "sinkparoun-000463"
+    },
+    "code": {
+      "id": "BJ-V000463",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000457",
+      "level": 3,
+      "name": {
+        "local": "Oroukayo",
+        "en": "Oroukayo",
+        "slug": "oroukayo-000457"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000457",
+        "level": 3,
+        "name": {
+          "local": "Oroukayo",
+          "en": "Oroukayo",
+          "slug": "oroukayo-000457"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "1.653"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

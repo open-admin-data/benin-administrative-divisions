@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002302",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tchikpe",
+    "en": "Tchikpe",
+    "slug": "tchikpe-002302"
+  },
+  "code": {
+    "id": "BJ-A002302",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0604",
+    "level": 2,
+    "name": {
+      "local": "Klouekanme",
+      "en": "Klouekanme",
+      "slug": "klouekanme-bj0604"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0604",
+      "level": 2,
+      "name": {
+        "local": "Klouekanme",
+        "en": "Klouekanme",
+        "slug": "klouekanme-bj0604"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.97",
+    "lon": "1.89"
+  },
+  "metadata": {},
+  "source": {}
+}

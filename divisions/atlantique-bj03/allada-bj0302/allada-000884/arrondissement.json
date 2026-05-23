@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000884",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Allada",
+    "en": "Allada",
+    "slug": "allada-000884"
+  },
+  "code": {
+    "id": "BJ-A000884",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0302",
+    "level": 2,
+    "name": {
+      "local": "Allada",
+      "en": "Allada",
+      "slug": "allada-bj0302"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.667",
+    "lon": "2.146"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004109",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aotrele",
+      "en": "Aotrele",
+      "slug": "aotrele-004109"
+    },
+    "code": {
+      "id": "BJ-V004109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004108",
+      "level": 3,
+      "name": {
+        "local": "Agouna",
+        "en": "Agouna",
+        "slug": "agouna-004108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004108",
+        "level": 3,
+        "name": {
+          "local": "Agouna",
+          "en": "Agouna",
+          "slug": "agouna-004108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.567",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004110",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Denou",
+      "en": "Denou",
+      "slug": "denou-004110"
+    },
+    "code": {
+      "id": "BJ-V004110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004108",
+      "level": 3,
+      "name": {
+        "local": "Agouna",
+        "en": "Agouna",
+        "slug": "agouna-004108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004108",
+        "level": 3,
+        "name": {
+          "local": "Agouna",
+          "en": "Agouna",
+          "slug": "agouna-004108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.567",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004111",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gangan",
+      "en": "Gangan",
+      "slug": "gangan-004111"
+    },
+    "code": {
+      "id": "BJ-V004111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004108",
+      "level": 3,
+      "name": {
+        "local": "Agouna",
+        "en": "Agouna",
+        "slug": "agouna-004108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004108",
+        "level": 3,
+        "name": {
+          "local": "Agouna",
+          "en": "Agouna",
+          "slug": "agouna-004108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.567",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004112",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koekoekanme",
+      "en": "Koekoekanme",
+      "slug": "koekoekanme-004112"
+    },
+    "code": {
+      "id": "BJ-V004112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004108",
+      "level": 3,
+      "name": {
+        "local": "Agouna",
+        "en": "Agouna",
+        "slug": "agouna-004108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004108",
+        "level": 3,
+        "name": {
+          "local": "Agouna",
+          "en": "Agouna",
+          "slug": "agouna-004108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.567",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004113",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutagba",
+      "en": "Koutagba",
+      "slug": "koutagba-004113"
+    },
+    "code": {
+      "id": "BJ-V004113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004108",
+      "level": 3,
+      "name": {
+        "local": "Agouna",
+        "en": "Agouna",
+        "slug": "agouna-004108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004108",
+        "level": 3,
+        "name": {
+          "local": "Agouna",
+          "en": "Agouna",
+          "slug": "agouna-004108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.567",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004114",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sankpiti",
+      "en": "Sankpiti",
+      "slug": "sankpiti-004114"
+    },
+    "code": {
+      "id": "BJ-V004114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004108",
+      "level": 3,
+      "name": {
+        "local": "Agouna",
+        "en": "Agouna",
+        "slug": "agouna-004108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004108",
+        "level": 3,
+        "name": {
+          "local": "Agouna",
+          "en": "Agouna",
+          "slug": "agouna-004108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.567",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

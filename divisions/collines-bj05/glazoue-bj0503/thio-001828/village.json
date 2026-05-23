@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V001829",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abessouhoue",
+      "en": "Abessouhoue",
+      "slug": "abessouhoue-001829"
+    },
+    "code": {
+      "id": "BJ-V001829",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001830",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agouagon",
+      "en": "Agouagon",
+      "slug": "agouagon-001830"
+    },
+    "code": {
+      "id": "BJ-V001830",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001831",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akomya",
+      "en": "Akomya",
+      "slug": "akomya-001831"
+    },
+    "code": {
+      "id": "BJ-V001831",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001832",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assromihoue",
+      "en": "Assromihoue",
+      "slug": "assromihoue-001832"
+    },
+    "code": {
+      "id": "BJ-V001832",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001833",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bethel",
+      "en": "Bethel",
+      "slug": "bethel-001833"
+    },
+    "code": {
+      "id": "BJ-V001833",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001834",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hoko",
+      "en": "Hoko",
+      "slug": "hoko-001834"
+    },
+    "code": {
+      "id": "BJ-V001834",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001835",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpassali",
+      "en": "Kpassali",
+      "slug": "kpassali-001835"
+    },
+    "code": {
+      "id": "BJ-V001835",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001836",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Riffo",
+      "en": "Riffo",
+      "slug": "riffo-001836"
+    },
+    "code": {
+      "id": "BJ-V001836",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001828",
+      "level": 3,
+      "name": {
+        "local": "Thio",
+        "en": "Thio",
+        "slug": "thio-001828"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001828",
+        "level": 3,
+        "name": {
+          "local": "Thio",
+          "en": "Thio",
+          "slug": "thio-001828"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "2.298"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

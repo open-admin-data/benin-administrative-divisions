@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000065",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atabenou",
+      "en": "Atabenou",
+      "slug": "atabenou-000065"
+    },
+    "code": {
+      "id": "BJ-V000065",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000064",
+      "level": 3,
+      "name": {
+        "local": "Toura",
+        "en": "Toura",
+        "slug": "toura-000064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000064",
+        "level": 3,
+        "name": {
+          "local": "Toura",
+          "en": "Toura",
+          "slug": "toura-000064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.244",
+      "lon": "2.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000066",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tintinmou Bariba",
+      "en": "Tintinmou Bariba",
+      "slug": "tintinmou-bariba-000066"
+    },
+    "code": {
+      "id": "BJ-V000066",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000064",
+      "level": 3,
+      "name": {
+        "local": "Toura",
+        "en": "Toura",
+        "slug": "toura-000064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000064",
+        "level": 3,
+        "name": {
+          "local": "Toura",
+          "en": "Toura",
+          "slug": "toura-000064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.244",
+      "lon": "2.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000067",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tintinmou Peulh",
+      "en": "Tintinmou Peulh",
+      "slug": "tintinmou-peulh-000067"
+    },
+    "code": {
+      "id": "BJ-V000067",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000064",
+      "level": 3,
+      "name": {
+        "local": "Toura",
+        "en": "Toura",
+        "slug": "toura-000064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000064",
+        "level": 3,
+        "name": {
+          "local": "Toura",
+          "en": "Toura",
+          "slug": "toura-000064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.244",
+      "lon": "2.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000068",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toura A",
+      "en": "Toura A",
+      "slug": "toura-a-000068"
+    },
+    "code": {
+      "id": "BJ-V000068",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000064",
+      "level": 3,
+      "name": {
+        "local": "Toura",
+        "en": "Toura",
+        "slug": "toura-000064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000064",
+        "level": 3,
+        "name": {
+          "local": "Toura",
+          "en": "Toura",
+          "slug": "toura-000064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.244",
+      "lon": "2.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000069",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toura B",
+      "en": "Toura B",
+      "slug": "toura-b-000069"
+    },
+    "code": {
+      "id": "BJ-V000069",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000064",
+      "level": 3,
+      "name": {
+        "local": "Toura",
+        "en": "Toura",
+        "slug": "toura-000064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000064",
+        "level": 3,
+        "name": {
+          "local": "Toura",
+          "en": "Toura",
+          "slug": "toura-000064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.244",
+      "lon": "2.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000070",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toura Peulh",
+      "en": "Toura Peulh",
+      "slug": "toura-peulh-000070"
+    },
+    "code": {
+      "id": "BJ-V000070",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000064",
+      "level": 3,
+      "name": {
+        "local": "Toura",
+        "en": "Toura",
+        "slug": "toura-000064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000064",
+        "level": 3,
+        "name": {
+          "local": "Toura",
+          "en": "Toura",
+          "slug": "toura-000064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.244",
+      "lon": "2.383"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

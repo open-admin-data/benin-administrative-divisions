@@ -1,0 +1,48 @@
+{
+  "id": "BJ1005",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Avrankou",
+    "en": "Avrankou",
+    "slug": "avrankou-bj1005"
+  },
+  "code": {
+    "id": "BJ1005",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ10",
+    "level": 1,
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-bj10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 7,
+    "village": 52
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.565",
+    "lon": "2.652"
+  },
+  "metadata": {},
+  "source": {}
+}

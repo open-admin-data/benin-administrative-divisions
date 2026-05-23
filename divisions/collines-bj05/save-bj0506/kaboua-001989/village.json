@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V001990",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alafia",
+      "en": "Alafia",
+      "slug": "alafia-001990"
+    },
+    "code": {
+      "id": "BJ-V001990",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001991",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atesse",
+      "en": "Atesse",
+      "slug": "atesse-001991"
+    },
+    "code": {
+      "id": "BJ-V001991",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001992",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bako",
+      "en": "Bako",
+      "slug": "bako-001992"
+    },
+    "code": {
+      "id": "BJ-V001992",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001993",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gogoro",
+      "en": "Gogoro",
+      "slug": "gogoro-001993"
+    },
+    "code": {
+      "id": "BJ-V001993",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001995",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Montewo",
+      "en": "Montewo",
+      "slug": "montewo-001995"
+    },
+    "code": {
+      "id": "BJ-V001995",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001994",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Olou I",
+      "en": "Oke Olou I",
+      "slug": "oke-olou-i-001994"
+    },
+    "code": {
+      "id": "BJ-V001994",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001996",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Olou Ii",
+      "en": "Oke Olou Ii",
+      "slug": "oke-olou-ii-001996"
+    },
+    "code": {
+      "id": "BJ-V001996",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001997",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okounfo",
+      "en": "Okounfo",
+      "slug": "okounfo-001997"
+    },
+    "code": {
+      "id": "BJ-V001997",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001989",
+      "level": 3,
+      "name": {
+        "local": "Kaboua",
+        "en": "Kaboua",
+        "slug": "kaboua-001989"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001989",
+        "level": 3,
+        "name": {
+          "local": "Kaboua",
+          "en": "Kaboua",
+          "slug": "kaboua-001989"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

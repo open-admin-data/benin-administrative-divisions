@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002143",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dassouhoue",
+      "en": "Dassouhoue",
+      "slug": "dassouhoue-002143"
+    },
+    "code": {
+      "id": "BJ-V002143",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002142",
+      "level": 3,
+      "name": {
+        "local": "Kinkinhoue",
+        "en": "Kinkinhoue",
+        "slug": "kinkinhoue-002142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002142",
+        "level": 3,
+        "name": {
+          "local": "Kinkinhoue",
+          "en": "Kinkinhoue",
+          "slug": "kinkinhoue-002142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.916",
+      "lon": "1.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002148",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Etonhoue",
+      "en": "Etonhoue",
+      "slug": "etonhoue-002148"
+    },
+    "code": {
+      "id": "BJ-V002148",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002142",
+      "level": 3,
+      "name": {
+        "local": "Kinkinhoue",
+        "en": "Kinkinhoue",
+        "slug": "kinkinhoue-002142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002142",
+        "level": 3,
+        "name": {
+          "local": "Kinkinhoue",
+          "en": "Kinkinhoue",
+          "slug": "kinkinhoue-002142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.916",
+      "lon": "1.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002144",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kessahouedji",
+      "en": "Kessahouedji",
+      "slug": "kessahouedji-002144"
+    },
+    "code": {
+      "id": "BJ-V002144",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002142",
+      "level": 3,
+      "name": {
+        "local": "Kinkinhoue",
+        "en": "Kinkinhoue",
+        "slug": "kinkinhoue-002142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002142",
+        "level": 3,
+        "name": {
+          "local": "Kinkinhoue",
+          "en": "Kinkinhoue",
+          "slug": "kinkinhoue-002142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.916",
+      "lon": "1.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002145",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kinkinhoue",
+      "en": "Kinkinhoue",
+      "slug": "kinkinhoue-002145"
+    },
+    "code": {
+      "id": "BJ-V002145",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002142",
+      "level": 3,
+      "name": {
+        "local": "Kinkinhoue",
+        "en": "Kinkinhoue",
+        "slug": "kinkinhoue-002142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002142",
+        "level": 3,
+        "name": {
+          "local": "Kinkinhoue",
+          "en": "Kinkinhoue",
+          "slug": "kinkinhoue-002142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.916",
+      "lon": "1.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002146",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbehoue",
+      "en": "Segbehoue",
+      "slug": "segbehoue-002146"
+    },
+    "code": {
+      "id": "BJ-V002146",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002142",
+      "level": 3,
+      "name": {
+        "local": "Kinkinhoue",
+        "en": "Kinkinhoue",
+        "slug": "kinkinhoue-002142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002142",
+        "level": 3,
+        "name": {
+          "local": "Kinkinhoue",
+          "en": "Kinkinhoue",
+          "slug": "kinkinhoue-002142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.916",
+      "lon": "1.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002147",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seglahoue",
+      "en": "Seglahoue",
+      "slug": "seglahoue-002147"
+    },
+    "code": {
+      "id": "BJ-V002147",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002142",
+      "level": 3,
+      "name": {
+        "local": "Kinkinhoue",
+        "en": "Kinkinhoue",
+        "slug": "kinkinhoue-002142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002142",
+        "level": 3,
+        "name": {
+          "local": "Kinkinhoue",
+          "en": "Kinkinhoue",
+          "slug": "kinkinhoue-002142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.916",
+      "lon": "1.718"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

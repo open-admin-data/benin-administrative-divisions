@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002633",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjede",
+      "en": "Adjede",
+      "slug": "adjede-002633"
+    },
+    "code": {
+      "id": "BJ-V002633",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002630",
+      "level": 3,
+      "name": {
+        "local": "Konde",
+        "en": "Konde",
+        "slug": "konde-002630"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002630",
+        "level": 3,
+        "name": {
+          "local": "Konde",
+          "en": "Konde",
+          "slug": "konde-002630"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.608",
+      "lon": "1.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002631",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akoussite",
+      "en": "Akoussite",
+      "slug": "akoussite-002631"
+    },
+    "code": {
+      "id": "BJ-V002631",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002630",
+      "level": 3,
+      "name": {
+        "local": "Konde",
+        "en": "Konde",
+        "slug": "konde-002630"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002630",
+        "level": 3,
+        "name": {
+          "local": "Konde",
+          "en": "Konde",
+          "slug": "konde-002630"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.608",
+      "lon": "1.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002632",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assode",
+      "en": "Assode",
+      "slug": "assode-002632"
+    },
+    "code": {
+      "id": "BJ-V002632",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002630",
+      "level": 3,
+      "name": {
+        "local": "Konde",
+        "en": "Konde",
+        "slug": "konde-002630"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002630",
+        "level": 3,
+        "name": {
+          "local": "Konde",
+          "en": "Konde",
+          "slug": "konde-002630"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.608",
+      "lon": "1.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002634",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kom'de",
+      "en": "Kom'de",
+      "slug": "komde-002634"
+    },
+    "code": {
+      "id": "BJ-V002634",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002630",
+      "level": 3,
+      "name": {
+        "local": "Konde",
+        "en": "Konde",
+        "slug": "konde-002630"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002630",
+        "level": 3,
+        "name": {
+          "local": "Konde",
+          "en": "Konde",
+          "slug": "konde-002630"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.608",
+      "lon": "1.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002635",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wekete",
+      "en": "Wekete",
+      "slug": "wekete-002635"
+    },
+    "code": {
+      "id": "BJ-V002635",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002630",
+      "level": 3,
+      "name": {
+        "local": "Konde",
+        "en": "Konde",
+        "slug": "konde-002630"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002630",
+        "level": 3,
+        "name": {
+          "local": "Konde",
+          "en": "Konde",
+          "slug": "konde-002630"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.608",
+      "lon": "1.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002636",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yamsale",
+      "en": "Yamsale",
+      "slug": "yamsale-002636"
+    },
+    "code": {
+      "id": "BJ-V002636",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002630",
+      "level": 3,
+      "name": {
+        "local": "Konde",
+        "en": "Konde",
+        "slug": "konde-002630"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      },
+      {
+        "id": "BJ-A002630",
+        "level": 3,
+        "name": {
+          "local": "Konde",
+          "en": "Konde",
+          "slug": "konde-002630"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.608",
+      "lon": "1.44"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

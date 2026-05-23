@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002553",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bougou I",
+      "en": "Bougou I",
+      "slug": "bougou-i-002553"
+    },
+    "code": {
+      "id": "BJ-V002553",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002552",
+      "level": 3,
+      "name": {
+        "local": "Bougou",
+        "en": "Bougou",
+        "slug": "bougou-002552"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002552",
+        "level": 3,
+        "name": {
+          "local": "Bougou",
+          "en": "Bougou",
+          "slug": "bougou-002552"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002554",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bougou Ii",
+      "en": "Bougou Ii",
+      "slug": "bougou-ii-002554"
+    },
+    "code": {
+      "id": "BJ-V002554",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002552",
+      "level": 3,
+      "name": {
+        "local": "Bougou",
+        "en": "Bougou",
+        "slug": "bougou-002552"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002552",
+        "level": 3,
+        "name": {
+          "local": "Bougou",
+          "en": "Bougou",
+          "slug": "bougou-002552"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002555",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpandouga",
+      "en": "Kpandouga",
+      "slug": "kpandouga-002555"
+    },
+    "code": {
+      "id": "BJ-V002555",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002552",
+      "level": 3,
+      "name": {
+        "local": "Bougou",
+        "en": "Bougou",
+        "slug": "bougou-002552"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002552",
+        "level": 3,
+        "name": {
+          "local": "Bougou",
+          "en": "Bougou",
+          "slug": "bougou-002552"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002556",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpaouya",
+      "en": "Kpaouya",
+      "slug": "kpaouya-002556"
+    },
+    "code": {
+      "id": "BJ-V002556",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002552",
+      "level": 3,
+      "name": {
+        "local": "Bougou",
+        "en": "Bougou",
+        "slug": "bougou-002552"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002552",
+        "level": 3,
+        "name": {
+          "local": "Bougou",
+          "en": "Bougou",
+          "slug": "bougou-002552"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10",
+      "lon": "1.467"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

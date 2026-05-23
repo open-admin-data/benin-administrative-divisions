@@ -1,0 +1,48 @@
+{
+  "id": "BJ1001",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Adjarra",
+    "en": "Adjarra",
+    "slug": "adjarra-bj1001"
+  },
+  "code": {
+    "id": "BJ1001",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ10",
+    "level": 1,
+    "name": {
+      "local": "Oueme",
+      "en": "Oueme",
+      "slug": "oueme-bj10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 6,
+    "village": 48
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.533",
+    "lon": "2.617"
+  },
+  "metadata": {},
+  "source": {}
+}

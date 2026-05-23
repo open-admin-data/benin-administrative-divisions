@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V001585",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fo Bouko I",
+      "en": "Fo Bouko I",
+      "slug": "fo-bouko-i-001585"
+    },
+    "code": {
+      "id": "BJ-V001585",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001587",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fo Boure",
+      "en": "Fo Boure",
+      "slug": "fo-boure-001587"
+    },
+    "code": {
+      "id": "BJ-V001587",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001588",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fo Boure Peulh",
+      "en": "Fo Boure Peulh",
+      "slug": "fo-boure-peulh-001588"
+    },
+    "code": {
+      "id": "BJ-V001588",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001586",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Narerou",
+      "en": "Narerou",
+      "slug": "narerou-001586"
+    },
+    "code": {
+      "id": "BJ-V001586",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001589",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakarou",
+      "en": "Sakarou",
+      "slug": "sakarou-001589"
+    },
+    "code": {
+      "id": "BJ-V001589",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001590",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Serou",
+      "en": "Serou",
+      "slug": "serou-001590"
+    },
+    "code": {
+      "id": "BJ-V001590",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001591",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokka",
+      "en": "Sokka",
+      "slug": "sokka-001591"
+    },
+    "code": {
+      "id": "BJ-V001591",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001592",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toume",
+      "en": "Toume",
+      "slug": "toume-001592"
+    },
+    "code": {
+      "id": "BJ-V001592",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001584",
+      "level": 3,
+      "name": {
+        "local": "Fo Boure",
+        "en": "Fo Boure",
+        "slug": "fo-boure-001584"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0407",
+        "level": 2,
+        "name": {
+          "local": "Sinende",
+          "en": "Sinende",
+          "slug": "sinende-bj0407"
+        }
+      },
+      {
+        "id": "BJ-A001584",
+        "level": 3,
+        "name": {
+          "local": "Fo Boure",
+          "en": "Fo Boure",
+          "slug": "fo-boure-001584"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "2.402"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

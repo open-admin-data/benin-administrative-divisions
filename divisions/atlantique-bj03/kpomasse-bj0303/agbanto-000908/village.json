@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000909",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbanto I",
+      "en": "Agbanto I",
+      "slug": "agbanto-i-000909"
+    },
+    "code": {
+      "id": "BJ-V000909",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000908",
+      "level": 3,
+      "name": {
+        "local": "Agbanto",
+        "en": "Agbanto",
+        "slug": "agbanto-000908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000908",
+        "level": 3,
+        "name": {
+          "local": "Agbanto",
+          "en": "Agbanto",
+          "slug": "agbanto-000908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.39",
+      "lon": "1.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000910",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbanto Ii",
+      "en": "Agbanto Ii",
+      "slug": "agbanto-ii-000910"
+    },
+    "code": {
+      "id": "BJ-V000910",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000908",
+      "level": 3,
+      "name": {
+        "local": "Agbanto",
+        "en": "Agbanto",
+        "slug": "agbanto-000908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000908",
+        "level": 3,
+        "name": {
+          "local": "Agbanto",
+          "en": "Agbanto",
+          "slug": "agbanto-000908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.39",
+      "lon": "1.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000911",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonvodji Daho",
+      "en": "Agonvodji Daho",
+      "slug": "agonvodji-daho-000911"
+    },
+    "code": {
+      "id": "BJ-V000911",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000908",
+      "level": 3,
+      "name": {
+        "local": "Agbanto",
+        "en": "Agbanto",
+        "slug": "agbanto-000908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000908",
+        "level": 3,
+        "name": {
+          "local": "Agbanto",
+          "en": "Agbanto",
+          "slug": "agbanto-000908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.39",
+      "lon": "1.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000912",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonvodji Kpevi",
+      "en": "Agonvodji Kpevi",
+      "slug": "agonvodji-kpevi-000912"
+    },
+    "code": {
+      "id": "BJ-V000912",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000908",
+      "level": 3,
+      "name": {
+        "local": "Agbanto",
+        "en": "Agbanto",
+        "slug": "agbanto-000908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000908",
+        "level": 3,
+        "name": {
+          "local": "Agbanto",
+          "en": "Agbanto",
+          "slug": "agbanto-000908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.39",
+      "lon": "1.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000913",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gogotinkponme",
+      "en": "Gogotinkponme",
+      "slug": "gogotinkponme-000913"
+    },
+    "code": {
+      "id": "BJ-V000913",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000908",
+      "level": 3,
+      "name": {
+        "local": "Agbanto",
+        "en": "Agbanto",
+        "slug": "agbanto-000908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000908",
+        "level": 3,
+        "name": {
+          "local": "Agbanto",
+          "en": "Agbanto",
+          "slug": "agbanto-000908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.39",
+      "lon": "1.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000914",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nazoume",
+      "en": "Nazoume",
+      "slug": "nazoume-000914"
+    },
+    "code": {
+      "id": "BJ-V000914",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000908",
+      "level": 3,
+      "name": {
+        "local": "Agbanto",
+        "en": "Agbanto",
+        "slug": "agbanto-000908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000908",
+        "level": 3,
+        "name": {
+          "local": "Agbanto",
+          "en": "Agbanto",
+          "slug": "agbanto-000908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.39",
+      "lon": "1.946"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

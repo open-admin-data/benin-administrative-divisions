@@ -1,0 +1,128 @@
+[
+  {
+    "id": "BJ-V004027",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchonme",
+      "en": "Atchonme",
+      "slug": "atchonme-004027"
+    },
+    "code": {
+      "id": "BJ-V004027",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004026",
+      "level": 3,
+      "name": {
+        "local": "Saclo",
+        "en": "Saclo",
+        "slug": "saclo-004026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004026",
+        "level": 3,
+        "name": {
+          "local": "Saclo",
+          "en": "Saclo",
+          "slug": "saclo-004026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004028",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Saclo",
+      "en": "Saclo",
+      "slug": "saclo-004028"
+    },
+    "code": {
+      "id": "BJ-V004028",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004026",
+      "level": 3,
+      "name": {
+        "local": "Saclo",
+        "en": "Saclo",
+        "slug": "saclo-004026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1203",
+        "level": 2,
+        "name": {
+          "local": "Bohicon",
+          "en": "Bohicon",
+          "slug": "bohicon-bj1203"
+        }
+      },
+      {
+        "id": "BJ-A004026",
+        "level": 3,
+        "name": {
+          "local": "Saclo",
+          "en": "Saclo",
+          "slug": "saclo-004026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,674 @@
+[
+  {
+    "id": "BJ-A000803",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agbanou",
+      "en": "Agbanou",
+      "slug": "agbanou-000803"
+    },
+    "code": {
+      "id": "BJ-A000803",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000815",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ahouannonzoun",
+      "en": "Ahouannonzoun",
+      "slug": "ahouannonzoun-000815"
+    },
+    "code": {
+      "id": "BJ-A000815",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000884",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Allada",
+      "en": "Allada",
+      "slug": "allada-000884"
+    },
+    "code": {
+      "id": "BJ-A000884",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.667",
+      "lon": "2.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000822",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Attogon",
+      "en": "Attogon",
+      "slug": "attogon-000822"
+    },
+    "code": {
+      "id": "BJ-A000822",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000826",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Avakpa",
+      "en": "Avakpa",
+      "slug": "avakpa-000826"
+    },
+    "code": {
+      "id": "BJ-A000826",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000830",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ayou",
+      "en": "Ayou",
+      "slug": "ayou-000830"
+    },
+    "code": {
+      "id": "BJ-A000830",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000842",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Hinvi",
+      "en": "Hinvi",
+      "slug": "hinvi-000842"
+    },
+    "code": {
+      "id": "BJ-A000842",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000847",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lissegazoun",
+      "en": "Lissegazoun",
+      "slug": "lissegazoun-000847"
+    },
+    "code": {
+      "id": "BJ-A000847",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.617",
+      "lon": "2.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000857",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lon Agonmey",
+      "en": "Lon Agonmey",
+      "slug": "lon-agonmey-000857"
+    },
+    "code": {
+      "id": "BJ-A000857",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000865",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sekou",
+      "en": "Sekou",
+      "slug": "sekou-000865"
+    },
+    "code": {
+      "id": "BJ-A000865",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000896",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Togoudo",
+      "en": "Togoudo",
+      "slug": "togoudo-000896"
+    },
+    "code": {
+      "id": "BJ-A000896",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000878",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tokpa Avagoudo",
+      "en": "Tokpa Avagoudo",
+      "slug": "tokpa-avagoudo-000878"
+    },
+    "code": {
+      "id": "BJ-A000878",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.683",
+      "lon": "2.115"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

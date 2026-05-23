@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000185",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Birni Lafia",
+      "en": "Birni Lafia",
+      "slug": "birni-lafia-000185"
+    },
+    "code": {
+      "id": "BJ-V000185",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000184",
+      "level": 3,
+      "name": {
+        "local": "Birni Lafia",
+        "en": "Birni Lafia",
+        "slug": "birni-lafia-000184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000184",
+        "level": 3,
+        "name": {
+          "local": "Birni Lafia",
+          "en": "Birni Lafia",
+          "slug": "birni-lafia-000184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000186",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Karigui",
+      "en": "Karigui",
+      "slug": "karigui-000186"
+    },
+    "code": {
+      "id": "BJ-V000186",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000184",
+      "level": 3,
+      "name": {
+        "local": "Birni Lafia",
+        "en": "Birni Lafia",
+        "slug": "birni-lafia-000184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000184",
+        "level": 3,
+        "name": {
+          "local": "Birni Lafia",
+          "en": "Birni Lafia",
+          "slug": "birni-lafia-000184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000187",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toundi Koaria",
+      "en": "Toundi Koaria",
+      "slug": "toundi-koaria-000187"
+    },
+    "code": {
+      "id": "BJ-V000187",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000184",
+      "level": 3,
+      "name": {
+        "local": "Birni Lafia",
+        "en": "Birni Lafia",
+        "slug": "birni-lafia-000184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0104",
+        "level": 2,
+        "name": {
+          "local": "Karimama",
+          "en": "Karimama",
+          "slug": "karimama-bj0104"
+        }
+      },
+      {
+        "id": "BJ-A000184",
+        "level": 3,
+        "name": {
+          "local": "Birni Lafia",
+          "en": "Birni Lafia",
+          "slug": "birni-lafia-000184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.912",
+      "lon": "2.711"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

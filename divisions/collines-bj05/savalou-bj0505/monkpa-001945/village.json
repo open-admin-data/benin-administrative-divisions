@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001946",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aga",
+      "en": "Aga",
+      "slug": "aga-001946"
+    },
+    "code": {
+      "id": "BJ-V001946",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001945",
+      "level": 3,
+      "name": {
+        "local": "Monkpa",
+        "en": "Monkpa",
+        "slug": "monkpa-001945"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001945",
+        "level": 3,
+        "name": {
+          "local": "Monkpa",
+          "en": "Monkpa",
+          "slug": "monkpa-001945"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.923",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001947",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodome",
+      "en": "Dodome",
+      "slug": "dodome-001947"
+    },
+    "code": {
+      "id": "BJ-V001947",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001945",
+      "level": 3,
+      "name": {
+        "local": "Monkpa",
+        "en": "Monkpa",
+        "slug": "monkpa-001945"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001945",
+        "level": 3,
+        "name": {
+          "local": "Monkpa",
+          "en": "Monkpa",
+          "slug": "monkpa-001945"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.923",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001948",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wala",
+      "en": "Wala",
+      "slug": "wala-001948"
+    },
+    "code": {
+      "id": "BJ-V001948",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001945",
+      "level": 3,
+      "name": {
+        "local": "Monkpa",
+        "en": "Monkpa",
+        "slug": "monkpa-001945"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001945",
+        "level": 3,
+        "name": {
+          "local": "Monkpa",
+          "en": "Monkpa",
+          "slug": "monkpa-001945"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.923",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

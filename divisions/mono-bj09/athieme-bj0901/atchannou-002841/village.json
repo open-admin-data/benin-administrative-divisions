@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V002842",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akonana",
+      "en": "Akonana",
+      "slug": "akonana-002842"
+    },
+    "code": {
+      "id": "BJ-V002842",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002843",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allounkoui",
+      "en": "Allounkoui",
+      "slug": "allounkoui-002843"
+    },
+    "code": {
+      "id": "BJ-V002843",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002844",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchannou",
+      "en": "Atchannou",
+      "slug": "atchannou-002844"
+    },
+    "code": {
+      "id": "BJ-V002844",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002845",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avegodoe",
+      "en": "Avegodoe",
+      "slug": "avegodoe-002845"
+    },
+    "code": {
+      "id": "BJ-V002845",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002846",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goudon",
+      "en": "Goudon",
+      "slug": "goudon-002846"
+    },
+    "code": {
+      "id": "BJ-V002846",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002847",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hokpame",
+      "en": "Hokpame",
+      "slug": "hokpame-002847"
+    },
+    "code": {
+      "id": "BJ-V002847",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002848",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegle",
+      "en": "Houegle",
+      "slug": "houegle-002848"
+    },
+    "code": {
+      "id": "BJ-V002848",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002849",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounkpon",
+      "en": "Hounkpon",
+      "slug": "hounkpon-002849"
+    },
+    "code": {
+      "id": "BJ-V002849",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002850",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Konouhoue",
+      "en": "Konouhoue",
+      "slug": "konouhoue-002850"
+    },
+    "code": {
+      "id": "BJ-V002850",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002851",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tadokome",
+      "en": "Tadokome",
+      "slug": "tadokome-002851"
+    },
+    "code": {
+      "id": "BJ-V002851",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002841",
+      "level": 3,
+      "name": {
+        "local": "Atchannou",
+        "en": "Atchannou",
+        "slug": "atchannou-002841"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0901",
+        "level": 2,
+        "name": {
+          "local": "Athieme",
+          "en": "Athieme",
+          "slug": "athieme-bj0901"
+        }
+      },
+      {
+        "id": "BJ-A002841",
+        "level": 3,
+        "name": {
+          "local": "Atchannou",
+          "en": "Atchannou",
+          "slug": "atchannou-002841"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.545",
+      "lon": "1.756"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

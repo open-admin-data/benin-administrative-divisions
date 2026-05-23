@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V003984",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodji",
+      "en": "Dodji",
+      "slug": "dodji-003984"
+    },
+    "code": {
+      "id": "BJ-V003984",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003982",
+      "level": 3,
+      "name": {
+        "local": "Zoungoudo",
+        "en": "Zoungoudo",
+        "slug": "zoungoudo-003982"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003982",
+        "level": 3,
+        "name": {
+          "local": "Zoungoudo",
+          "en": "Zoungoudo",
+          "slug": "zoungoudo-003982"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003985",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kanzoun",
+      "en": "Kanzoun",
+      "slug": "kanzoun-003985"
+    },
+    "code": {
+      "id": "BJ-V003985",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003982",
+      "level": 3,
+      "name": {
+        "local": "Zoungoudo",
+        "en": "Zoungoudo",
+        "slug": "zoungoudo-003982"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003982",
+        "level": 3,
+        "name": {
+          "local": "Zoungoudo",
+          "en": "Zoungoudo",
+          "slug": "zoungoudo-003982"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003983",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoto Agongo",
+      "en": "Kpoto Agongo",
+      "slug": "kpoto-agongo-003983"
+    },
+    "code": {
+      "id": "BJ-V003983",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003982",
+      "level": 3,
+      "name": {
+        "local": "Zoungoudo",
+        "en": "Zoungoudo",
+        "slug": "zoungoudo-003982"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003982",
+        "level": 3,
+        "name": {
+          "local": "Zoungoudo",
+          "en": "Zoungoudo",
+          "slug": "zoungoudo-003982"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003986",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoto Tokpa",
+      "en": "Kpoto Tokpa",
+      "slug": "kpoto-tokpa-003986"
+    },
+    "code": {
+      "id": "BJ-V003986",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003982",
+      "level": 3,
+      "name": {
+        "local": "Zoungoudo",
+        "en": "Zoungoudo",
+        "slug": "zoungoudo-003982"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003982",
+        "level": 3,
+        "name": {
+          "local": "Zoungoudo",
+          "en": "Zoungoudo",
+          "slug": "zoungoudo-003982"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003987",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungoudo",
+      "en": "Zoungoudo",
+      "slug": "zoungoudo-003987"
+    },
+    "code": {
+      "id": "BJ-V003987",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003982",
+      "level": 3,
+      "name": {
+        "local": "Zoungoudo",
+        "en": "Zoungoudo",
+        "slug": "zoungoudo-003982"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      },
+      {
+        "id": "BJ-A003982",
+        "level": 3,
+        "name": {
+          "local": "Zoungoudo",
+          "en": "Zoungoudo",
+          "slug": "zoungoudo-003982"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

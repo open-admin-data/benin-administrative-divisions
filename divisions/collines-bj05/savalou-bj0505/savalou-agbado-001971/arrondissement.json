@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001971",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Savalou Agbado",
+    "en": "Savalou Agbado",
+    "slug": "savalou-agbado-001971"
+  },
+  "code": {
+    "id": "BJ-A001971",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0505",
+    "level": 2,
+    "name": {
+      "local": "Savalou",
+      "en": "Savalou",
+      "slug": "savalou-bj0505"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0505",
+      "level": 2,
+      "name": {
+        "local": "Savalou",
+        "en": "Savalou",
+        "slug": "savalou-bj0505"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.885",
+    "lon": "1.866"
+  },
+  "metadata": {},
+  "source": {}
+}

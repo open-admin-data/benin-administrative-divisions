@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000504",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Nodi",
+    "en": "Nodi",
+    "slug": "nodi-000504"
+  },
+  "code": {
+    "id": "BJ-A000504",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0205",
+    "level": 2,
+    "name": {
+      "local": "Materi",
+      "en": "Materi",
+      "slug": "materi-bj0205"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0205",
+      "level": 2,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-bj0205"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.815",
+    "lon": "1.058"
+  },
+  "metadata": {},
+  "source": {}
+}

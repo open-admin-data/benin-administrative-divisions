@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A002619",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Badjoude",
+      "en": "Badjoude",
+      "slug": "badjoude-002619"
+    },
+    "code": {
+      "id": "BJ-A002619",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0704",
+      "level": 2,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-bj0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.717",
+      "lon": "1.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002630",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Konde",
+      "en": "Konde",
+      "slug": "konde-002630"
+    },
+    "code": {
+      "id": "BJ-A002630",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0704",
+      "level": 2,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-bj0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.608",
+      "lon": "1.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002658",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ouake",
+      "en": "Ouake",
+      "slug": "ouake-002658"
+    },
+    "code": {
+      "id": "BJ-A002658",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0704",
+      "level": 2,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-bj0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "1.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002637",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Semere I",
+      "en": "Semere I",
+      "slug": "semere-i-002637"
+    },
+    "code": {
+      "id": "BJ-A002637",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0704",
+      "level": 2,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-bj0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.559",
+      "lon": "1.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002645",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Semere Ii",
+      "en": "Semere Ii",
+      "slug": "semere-ii-002645"
+    },
+    "code": {
+      "id": "BJ-A002645",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0704",
+      "level": 2,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-bj0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.554",
+      "lon": "1.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002653",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tchalinga",
+      "en": "Tchalinga",
+      "slug": "tchalinga-002653"
+    },
+    "code": {
+      "id": "BJ-A002653",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0704",
+      "level": 2,
+      "name": {
+        "local": "Ouake",
+        "en": "Ouake",
+        "slug": "ouake-bj0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0704",
+        "level": 2,
+        "name": {
+          "local": "Ouake",
+          "en": "Ouake",
+          "slug": "ouake-bj0704"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.809",
+      "lon": "1.398"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

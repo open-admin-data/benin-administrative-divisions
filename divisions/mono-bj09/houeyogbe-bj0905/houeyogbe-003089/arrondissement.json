@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003089",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Houeyogbe",
+    "en": "Houeyogbe",
+    "slug": "houeyogbe-003089"
+  },
+  "code": {
+    "id": "BJ-A003089",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0905",
+    "level": 2,
+    "name": {
+      "local": "Houeyogbe",
+      "en": "Houeyogbe",
+      "slug": "houeyogbe-bj0905"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0905",
+      "level": 2,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-bj0905"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.564",
+    "lon": "1.852"
+  },
+  "metadata": {},
+  "source": {}
+}

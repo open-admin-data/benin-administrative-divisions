@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000245",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Libante",
+    "en": "Libante",
+    "slug": "libante-000245"
+  },
+  "code": {
+    "id": "BJ-A000245",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0106",
+    "level": 2,
+    "name": {
+      "local": "Segbana",
+      "en": "Segbana",
+      "slug": "segbana-bj0106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.787",
+    "lon": "3.585"
+  },
+  "metadata": {},
+  "source": {}
+}

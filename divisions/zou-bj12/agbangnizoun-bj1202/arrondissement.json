@@ -1,0 +1,562 @@
+[
+  {
+    "id": "BJ-A003934",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adahondjigon",
+      "en": "Adahondjigon",
+      "slug": "adahondjigon-003934"
+    },
+    "code": {
+      "id": "BJ-A003934",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.007",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003939",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adingningon",
+      "en": "Adingningon",
+      "slug": "adingningon-003939"
+    },
+    "code": {
+      "id": "BJ-A003939",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003988",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agbangnizoun",
+      "en": "Agbangnizoun",
+      "slug": "agbangnizoun-003988"
+    },
+    "code": {
+      "id": "BJ-A003988",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.088",
+      "lon": "1.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003943",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kinta",
+      "en": "Kinta",
+      "slug": "kinta-003943"
+    },
+    "code": {
+      "id": "BJ-A003943",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "2.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003963",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpota",
+      "en": "Kpota",
+      "slug": "kpota-003963"
+    },
+    "code": {
+      "id": "BJ-A003963",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.032",
+      "lon": "1.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003949",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lissazounme",
+      "en": "Lissazounme",
+      "slug": "lissazounme-003949"
+    },
+    "code": {
+      "id": "BJ-A003949",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003956",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sahe",
+      "en": "Sahe",
+      "slug": "sahe-003956"
+    },
+    "code": {
+      "id": "BJ-A003956",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003969",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Siwe",
+      "en": "Siwe",
+      "slug": "siwe-003969"
+    },
+    "code": {
+      "id": "BJ-A003969",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003974",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tanve",
+      "en": "Tanve",
+      "slug": "tanve-003974"
+    },
+    "code": {
+      "id": "BJ-A003974",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.135",
+      "lon": "1.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003982",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zoungoudo",
+      "en": "Zoungoudo",
+      "slug": "zoungoudo-003982"
+    },
+    "code": {
+      "id": "BJ-A003982",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1202",
+      "level": 2,
+      "name": {
+        "local": "Agbangnizoun",
+        "en": "Agbangnizoun",
+        "slug": "agbangnizoun-bj1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1202",
+        "level": 2,
+        "name": {
+          "local": "Agbangnizoun",
+          "en": "Agbangnizoun",
+          "slug": "agbangnizoun-bj1202"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

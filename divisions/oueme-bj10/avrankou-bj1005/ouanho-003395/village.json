@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003396",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbakpo Yenouacle",
+      "en": "Gbakpo Yenouacle",
+      "slug": "gbakpo-yenouacle-003396"
+    },
+    "code": {
+      "id": "BJ-V003396",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003395",
+      "level": 3,
+      "name": {
+        "local": "Ouanho",
+        "en": "Ouanho",
+        "slug": "ouanho-003395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003395",
+        "level": 3,
+        "name": {
+          "local": "Ouanho",
+          "en": "Ouanho",
+          "slug": "ouanho-003395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003397",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hehoun",
+      "en": "Hehoun",
+      "slug": "hehoun-003397"
+    },
+    "code": {
+      "id": "BJ-V003397",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003395",
+      "level": 3,
+      "name": {
+        "local": "Ouanho",
+        "en": "Ouanho",
+        "slug": "ouanho-003395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003395",
+        "level": 3,
+        "name": {
+          "local": "Ouanho",
+          "en": "Ouanho",
+          "slug": "ouanho-003395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003398",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouanho",
+      "en": "Ouanho",
+      "slug": "ouanho-003398"
+    },
+    "code": {
+      "id": "BJ-V003398",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003395",
+      "level": 3,
+      "name": {
+        "local": "Ouanho",
+        "en": "Ouanho",
+        "slug": "ouanho-003395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003395",
+        "level": 3,
+        "name": {
+          "local": "Ouanho",
+          "en": "Ouanho",
+          "slug": "ouanho-003395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003399",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchakla",
+      "en": "Tchakla",
+      "slug": "tchakla-003399"
+    },
+    "code": {
+      "id": "BJ-V003399",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003395",
+      "level": 3,
+      "name": {
+        "local": "Ouanho",
+        "en": "Ouanho",
+        "slug": "ouanho-003395"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003395",
+        "level": 3,
+        "name": {
+          "local": "Ouanho",
+          "en": "Ouanho",
+          "slug": "ouanho-003395"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.649"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

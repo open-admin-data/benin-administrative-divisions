@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000060",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeniki",
+      "en": "Gbeniki",
+      "slug": "gbeniki-000060"
+    },
+    "code": {
+      "id": "BJ-V000060",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000059",
+      "level": 3,
+      "name": {
+        "local": "Soroko",
+        "en": "Soroko",
+        "slug": "soroko-000059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000059",
+        "level": 3,
+        "name": {
+          "local": "Soroko",
+          "en": "Soroko",
+          "slug": "soroko-000059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000061",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soroko A",
+      "en": "Soroko A",
+      "slug": "soroko-a-000061"
+    },
+    "code": {
+      "id": "BJ-V000061",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000059",
+      "level": 3,
+      "name": {
+        "local": "Soroko",
+        "en": "Soroko",
+        "slug": "soroko-000059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000059",
+        "level": 3,
+        "name": {
+          "local": "Soroko",
+          "en": "Soroko",
+          "slug": "soroko-000059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000062",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soroko B",
+      "en": "Soroko B",
+      "slug": "soroko-b-000062"
+    },
+    "code": {
+      "id": "BJ-V000062",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000059",
+      "level": 3,
+      "name": {
+        "local": "Soroko",
+        "en": "Soroko",
+        "slug": "soroko-000059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000059",
+        "level": 3,
+        "name": {
+          "local": "Soroko",
+          "en": "Soroko",
+          "slug": "soroko-000059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000063",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soroko Peulh",
+      "en": "Soroko Peulh",
+      "slug": "soroko-peulh-000063"
+    },
+    "code": {
+      "id": "BJ-V000063",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000059",
+      "level": 3,
+      "name": {
+        "local": "Soroko",
+        "en": "Soroko",
+        "slug": "soroko-000059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000059",
+        "level": 3,
+        "name": {
+          "local": "Soroko",
+          "en": "Soroko",
+          "slug": "soroko-000059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

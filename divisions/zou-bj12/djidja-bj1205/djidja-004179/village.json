@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V004180",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonhohoun",
+      "en": "Agonhohoun",
+      "slug": "agonhohoun-004180"
+    },
+    "code": {
+      "id": "BJ-V004180",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004181",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djidja Aligoudo",
+      "en": "Djidja Aligoudo",
+      "slug": "djidja-aligoudo-004181"
+    },
+    "code": {
+      "id": "BJ-V004181",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004182",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djidja Mandjavi",
+      "en": "Djidja Mandjavi",
+      "slug": "djidja-mandjavi-004182"
+    },
+    "code": {
+      "id": "BJ-V004182",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004183",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dona",
+      "en": "Dona",
+      "slug": "dona-004183"
+    },
+    "code": {
+      "id": "BJ-V004183",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004184",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounvi",
+      "en": "Hounvi",
+      "slug": "hounvi-004184"
+    },
+    "code": {
+      "id": "BJ-V004184",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004185",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kome",
+      "en": "Kome",
+      "slug": "kome-004185"
+    },
+    "code": {
+      "id": "BJ-V004185",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004186",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sawlakpa",
+      "en": "Sawlakpa",
+      "slug": "sawlakpa-004186"
+    },
+    "code": {
+      "id": "BJ-V004186",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004187",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sovlegni",
+      "en": "Sovlegni",
+      "slug": "sovlegni-004187"
+    },
+    "code": {
+      "id": "BJ-V004187",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004188",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wo Gbaye",
+      "en": "Wo Gbaye",
+      "slug": "wo-gbaye-004188"
+    },
+    "code": {
+      "id": "BJ-V004188",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004189",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ye",
+      "en": "Ye",
+      "slug": "ye-004189"
+    },
+    "code": {
+      "id": "BJ-V004189",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004190",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zinkanme",
+      "en": "Zinkanme",
+      "slug": "zinkanme-004190"
+    },
+    "code": {
+      "id": "BJ-V004190",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004179",
+      "level": 3,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-004179"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004179",
+        "level": 3,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-004179"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

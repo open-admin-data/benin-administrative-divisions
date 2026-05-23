@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000445",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Guilmaro",
+    "en": "Guilmaro",
+    "slug": "guilmaro-000445"
+  },
+  "code": {
+    "id": "BJ-A000445",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0204",
+    "level": 2,
+    "name": {
+      "local": "Kouande",
+      "en": "Kouande",
+      "slug": "kouande-bj0204"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0204",
+      "level": 2,
+      "name": {
+        "local": "Kouande",
+        "en": "Kouande",
+        "slug": "kouande-bj0204"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.566",
+    "lon": "1.724"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A003745",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Adakplame",
+      "en": "Adakplame",
+      "slug": "adakplame-003745"
+    },
+    "code": {
+      "id": "BJ-A003745",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1103",
+      "level": 2,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-bj1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "2.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003751",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Idigny",
+      "en": "Idigny",
+      "slug": "idigny-003751"
+    },
+    "code": {
+      "id": "BJ-A003751",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1103",
+      "level": 2,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-bj1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.477",
+      "lon": "2.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003778",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ketou",
+      "en": "Ketou",
+      "slug": "ketou-003778"
+    },
+    "code": {
+      "id": "BJ-A003778",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1103",
+      "level": 2,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-bj1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003760",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Kpankou",
+      "en": "Kpankou",
+      "slug": "kpankou-003760"
+    },
+    "code": {
+      "id": "BJ-A003760",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1103",
+      "level": 2,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-bj1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.331",
+      "lon": "2.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003768",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Odometa",
+      "en": "Odometa",
+      "slug": "odometa-003768"
+    },
+    "code": {
+      "id": "BJ-A003768",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1103",
+      "level": 2,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-bj1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.395",
+      "lon": "2.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003773",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Okpometa",
+      "en": "Okpometa",
+      "slug": "okpometa-003773"
+    },
+    "code": {
+      "id": "BJ-A003773",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1103",
+      "level": 2,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-bj1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.396",
+      "lon": "2.671"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

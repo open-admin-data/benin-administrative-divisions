@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000534",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boutouhoun Pingou",
+      "en": "Boutouhoun Pingou",
+      "slug": "boutouhoun-pingou-000534"
+    },
+    "code": {
+      "id": "BJ-V000534",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000535",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kankini Seri",
+      "en": "Kankini Seri",
+      "slug": "kankini-seri-000535"
+    },
+    "code": {
+      "id": "BJ-V000535",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000536",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Materi",
+      "en": "Materi",
+      "slug": "materi-000536"
+    },
+    "code": {
+      "id": "BJ-V000536",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000537",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Merihoun",
+      "en": "Merihoun",
+      "slug": "merihoun-000537"
+    },
+    "code": {
+      "id": "BJ-V000537",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000538",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nagassega Kani",
+      "en": "Nagassega Kani",
+      "slug": "nagassega-kani-000538"
+    },
+    "code": {
+      "id": "BJ-V000538",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000539",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pingou",
+      "en": "Pingou",
+      "slug": "pingou-000539"
+    },
+    "code": {
+      "id": "BJ-V000539",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000540",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Somou",
+      "en": "Somou",
+      "slug": "somou-000540"
+    },
+    "code": {
+      "id": "BJ-V000540",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000541",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tankpinti Yerou",
+      "en": "Tankpinti Yerou",
+      "slug": "tankpinti-yerou-000541"
+    },
+    "code": {
+      "id": "BJ-V000541",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000542",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Titonsi",
+      "en": "Titonsi",
+      "slug": "titonsi-000542"
+    },
+    "code": {
+      "id": "BJ-V000542",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000543",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yondisseri",
+      "en": "Yondisseri",
+      "slug": "yondisseri-000543"
+    },
+    "code": {
+      "id": "BJ-V000543",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000533",
+      "level": 3,
+      "name": {
+        "local": "Materi",
+        "en": "Materi",
+        "slug": "materi-000533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0205",
+        "level": 2,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-bj0205"
+        }
+      },
+      {
+        "id": "BJ-A000533",
+        "level": 3,
+        "name": {
+          "local": "Materi",
+          "en": "Materi",
+          "slug": "materi-000533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.696",
+      "lon": "1.063"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003467",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Houedomey",
+    "en": "Houedomey",
+    "slug": "houedomey-003467"
+  },
+  "code": {
+    "id": "BJ-A003467",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1007",
+    "level": 2,
+    "name": {
+      "local": "Dangbo",
+      "en": "Dangbo",
+      "slug": "dangbo-bj1007"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1007",
+      "level": 2,
+      "name": {
+        "local": "Dangbo",
+        "en": "Dangbo",
+        "slug": "dangbo-bj1007"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.572",
+    "lon": "2.502"
+  },
+  "metadata": {},
+  "source": {}
+}

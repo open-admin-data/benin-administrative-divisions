@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000567",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kouandata",
+    "en": "Kouandata",
+    "slug": "kouandata-000567"
+  },
+  "code": {
+    "id": "BJ-A000567",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0206",
+    "level": 2,
+    "name": {
+      "local": "Natitingou",
+      "en": "Natitingou",
+      "slug": "natitingou-bj0206"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.1",
+    "lon": "1.333"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003147",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Lokossa",
+    "en": "Lokossa",
+    "slug": "lokossa-003147"
+  },
+  "code": {
+    "id": "BJ-A003147",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0906",
+    "level": 2,
+    "name": {
+      "local": "Lokossa",
+      "en": "Lokossa",
+      "slug": "lokossa-bj0906"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0906",
+      "level": 2,
+      "name": {
+        "local": "Lokossa",
+        "en": "Lokossa",
+        "slug": "lokossa-bj0906"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.676",
+    "lon": "1.777"
+  },
+  "metadata": {},
+  "source": {}
+}

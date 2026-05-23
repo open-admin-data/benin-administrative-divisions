@@ -1,0 +1,674 @@
+[
+  {
+    "id": "BJ-A004102",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agondji",
+      "en": "Agondji",
+      "slug": "agondji-004102"
+    },
+    "code": {
+      "id": "BJ-A004102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004108",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Agouna",
+      "en": "Agouna",
+      "slug": "agouna-004108"
+    },
+    "code": {
+      "id": "BJ-A004108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.567",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004115",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dan",
+      "en": "Dan",
+      "slug": "dan-004115"
+    },
+    "code": {
+      "id": "BJ-A004115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.35",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004179",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Djidja",
+      "en": "Djidja",
+      "slug": "djidja-004179"
+    },
+    "code": {
+      "id": "BJ-A004179",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.345",
+      "lon": "1.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004124",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Dohouime",
+      "en": "Dohouime",
+      "slug": "dohouime-004124"
+    },
+    "code": {
+      "id": "BJ-A004124",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004130",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Gobe",
+      "en": "Gobe",
+      "slug": "gobe-004130"
+    },
+    "code": {
+      "id": "BJ-A004130",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004145",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Monsourou",
+      "en": "Monsourou",
+      "slug": "monsourou-004145"
+    },
+    "code": {
+      "id": "BJ-A004145",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004153",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Mougnon",
+      "en": "Mougnon",
+      "slug": "mougnon-004153"
+    },
+    "code": {
+      "id": "BJ-A004153",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004136",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Oungbegame",
+      "en": "Oungbegame",
+      "slug": "oungbegame-004136"
+    },
+    "code": {
+      "id": "BJ-A004136",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004160",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Outo",
+      "en": "Outo",
+      "slug": "outo-004160"
+    },
+    "code": {
+      "id": "BJ-A004160",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004167",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Setto",
+      "en": "Setto",
+      "slug": "setto-004167"
+    },
+    "code": {
+      "id": "BJ-A004167",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A004174",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Zoukou",
+      "en": "Zoukou",
+      "slug": "zoukou-004174"
+    },
+    "code": {
+      "id": "BJ-A004174",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.402",
+      "lon": "1.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

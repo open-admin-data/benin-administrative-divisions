@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004225",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Agonli Houegbo",
+    "en": "Agonli Houegbo",
+    "slug": "agonli-houegbo-004225"
+  },
+  "code": {
+    "id": "BJ-A004225",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1208",
+    "level": 2,
+    "name": {
+      "local": "Zagnanado",
+      "en": "Zagnanado",
+      "slug": "zagnanado-bj1208"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1208",
+      "level": 2,
+      "name": {
+        "local": "Zagnanado",
+        "en": "Zagnanado",
+        "slug": "zagnanado-bj1208"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.258",
+    "lon": "2.421"
+  },
+  "metadata": {},
+  "source": {}
+}

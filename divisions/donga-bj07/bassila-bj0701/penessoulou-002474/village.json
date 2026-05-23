@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002475",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bayakou",
+      "en": "Bayakou",
+      "slug": "bayakou-002475"
+    },
+    "code": {
+      "id": "BJ-V002475",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002476",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bodi",
+      "en": "Bodi",
+      "slug": "bodi-002476"
+    },
+    "code": {
+      "id": "BJ-V002476",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002477",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kodowari",
+      "en": "Kodowari",
+      "slug": "kodowari-002477"
+    },
+    "code": {
+      "id": "BJ-V002477",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002478",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nagayile",
+      "en": "Nagayile",
+      "slug": "nagayile-002478"
+    },
+    "code": {
+      "id": "BJ-V002478",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002479",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nioro",
+      "en": "Nioro",
+      "slug": "nioro-002479"
+    },
+    "code": {
+      "id": "BJ-V002479",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002480",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Penelan",
+      "en": "Penelan",
+      "slug": "penelan-002480"
+    },
+    "code": {
+      "id": "BJ-V002480",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002481",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Penessoulou",
+      "en": "Penessoulou",
+      "slug": "penessoulou-002481"
+    },
+    "code": {
+      "id": "BJ-V002481",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002482",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Salmanga",
+      "en": "Salmanga",
+      "slug": "salmanga-002482"
+    },
+    "code": {
+      "id": "BJ-V002482",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002474",
+      "level": 3,
+      "name": {
+        "local": "Penessoulou",
+        "en": "Penessoulou",
+        "slug": "penessoulou-002474"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002474",
+        "level": 3,
+        "name": {
+          "local": "Penessoulou",
+          "en": "Penessoulou",
+          "slug": "penessoulou-002474"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "1.911"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

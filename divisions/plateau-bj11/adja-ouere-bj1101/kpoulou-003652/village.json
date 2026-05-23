@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003653",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedame",
+      "en": "Houedame",
+      "slug": "houedame-003653"
+    },
+    "code": {
+      "id": "BJ-V003653",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003652",
+      "level": 3,
+      "name": {
+        "local": "Kpoulou",
+        "en": "Kpoulou",
+        "slug": "kpoulou-003652"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003652",
+        "level": 3,
+        "name": {
+          "local": "Kpoulou",
+          "en": "Kpoulou",
+          "slug": "kpoulou-003652"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.997",
+      "lon": "2.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003656",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpouilou Itchakpo",
+      "en": "Kpouilou Itchakpo",
+      "slug": "kpouilou-itchakpo-003656"
+    },
+    "code": {
+      "id": "BJ-V003656",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003652",
+      "level": 3,
+      "name": {
+        "local": "Kpoulou",
+        "en": "Kpoulou",
+        "slug": "kpoulou-003652"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003652",
+        "level": 3,
+        "name": {
+          "local": "Kpoulou",
+          "en": "Kpoulou",
+          "slug": "kpoulou-003652"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.997",
+      "lon": "2.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003655",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoulou Idi Ekpe",
+      "en": "Kpoulou Idi Ekpe",
+      "slug": "kpoulou-idi-ekpe-003655"
+    },
+    "code": {
+      "id": "BJ-V003655",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003652",
+      "level": 3,
+      "name": {
+        "local": "Kpoulou",
+        "en": "Kpoulou",
+        "slug": "kpoulou-003652"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003652",
+        "level": 3,
+        "name": {
+          "local": "Kpoulou",
+          "en": "Kpoulou",
+          "slug": "kpoulou-003652"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.997",
+      "lon": "2.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003657",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpoulou Itchougan",
+      "en": "Kpoulou Itchougan",
+      "slug": "kpoulou-itchougan-003657"
+    },
+    "code": {
+      "id": "BJ-V003657",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003652",
+      "level": 3,
+      "name": {
+        "local": "Kpoulou",
+        "en": "Kpoulou",
+        "slug": "kpoulou-003652"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003652",
+        "level": 3,
+        "name": {
+          "local": "Kpoulou",
+          "en": "Kpoulou",
+          "slug": "kpoulou-003652"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.997",
+      "lon": "2.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003654",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohoui",
+      "en": "Tohoui",
+      "slug": "tohoui-003654"
+    },
+    "code": {
+      "id": "BJ-V003654",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003652",
+      "level": 3,
+      "name": {
+        "local": "Kpoulou",
+        "en": "Kpoulou",
+        "slug": "kpoulou-003652"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003652",
+        "level": 3,
+        "name": {
+          "local": "Kpoulou",
+          "en": "Kpoulou",
+          "slug": "kpoulou-003652"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.997",
+      "lon": "2.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003658",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Trobossi",
+      "en": "Trobossi",
+      "slug": "trobossi-003658"
+    },
+    "code": {
+      "id": "BJ-V003658",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003652",
+      "level": 3,
+      "name": {
+        "local": "Kpoulou",
+        "en": "Kpoulou",
+        "slug": "kpoulou-003652"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003652",
+        "level": 3,
+        "name": {
+          "local": "Kpoulou",
+          "en": "Kpoulou",
+          "slug": "kpoulou-003652"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.997",
+      "lon": "2.538"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

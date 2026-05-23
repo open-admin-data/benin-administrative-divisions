@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V002163",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akodebakou",
+      "en": "Akodebakou",
+      "slug": "akodebakou-002163"
+    },
+    "code": {
+      "id": "BJ-V002163",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002169",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assogbahoue",
+      "en": "Assogbahoue",
+      "slug": "assogbahoue-002169"
+    },
+    "code": {
+      "id": "BJ-V002169",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002164",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avodjihoue",
+      "en": "Avodjihoue",
+      "slug": "avodjihoue-002164"
+    },
+    "code": {
+      "id": "BJ-V002164",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002165",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avonnouhoue",
+      "en": "Avonnouhoue",
+      "slug": "avonnouhoue-002165"
+    },
+    "code": {
+      "id": "BJ-V002165",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002166",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbekehoue",
+      "en": "Gbekehoue",
+      "slug": "gbekehoue-002166"
+    },
+    "code": {
+      "id": "BJ-V002166",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002167",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounkemey",
+      "en": "Hounkemey",
+      "slug": "hounkemey-002167"
+    },
+    "code": {
+      "id": "BJ-V002167",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002170",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sahousohoue",
+      "en": "Sahousohoue",
+      "slug": "sahousohoue-002170"
+    },
+    "code": {
+      "id": "BJ-V002170",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002168",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokouhoue",
+      "en": "Sokouhoue",
+      "slug": "sokouhoue-002168"
+    },
+    "code": {
+      "id": "BJ-V002168",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002171",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpohoue",
+      "en": "Tokpohoue",
+      "slug": "tokpohoue-002171"
+    },
+    "code": {
+      "id": "BJ-V002171",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002172",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zouzouvou",
+      "en": "Zouzouvou",
+      "slug": "zouzouvou-002172"
+    },
+    "code": {
+      "id": "BJ-V002172",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002162",
+      "level": 3,
+      "name": {
+        "local": "Sokouhoue",
+        "en": "Sokouhoue",
+        "slug": "sokouhoue-002162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0602",
+        "level": 2,
+        "name": {
+          "local": "Djakotomey",
+          "en": "Djakotomey",
+          "slug": "djakotomey-bj0602"
+        }
+      },
+      {
+        "id": "BJ-A002162",
+        "level": 3,
+        "name": {
+          "local": "Sokouhoue",
+          "en": "Sokouhoue",
+          "slug": "sokouhoue-002162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.904",
+      "lon": "1.685"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

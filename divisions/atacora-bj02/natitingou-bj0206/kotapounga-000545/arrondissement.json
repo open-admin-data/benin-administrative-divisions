@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000545",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kotapounga",
+    "en": "Kotapounga",
+    "slug": "kotapounga-000545"
+  },
+  "code": {
+    "id": "BJ-A000545",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0206",
+    "level": 2,
+    "name": {
+      "local": "Natitingou",
+      "en": "Natitingou",
+      "slug": "natitingou-bj0206"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0206",
+      "level": 2,
+      "name": {
+        "local": "Natitingou",
+        "en": "Natitingou",
+        "slug": "natitingou-bj0206"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.226",
+    "lon": "1.377"
+  },
+  "metadata": {},
+  "source": {}
+}

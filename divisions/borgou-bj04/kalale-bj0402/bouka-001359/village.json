@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001360",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouka",
+      "en": "Bouka",
+      "slug": "bouka-001360"
+    },
+    "code": {
+      "id": "BJ-V001360",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001361",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouka Gando",
+      "en": "Bouka Gando",
+      "slug": "bouka-gando-001361"
+    },
+    "code": {
+      "id": "BJ-V001361",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001362",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouka Peulh",
+      "en": "Bouka Peulh",
+      "slug": "bouka-peulh-001362"
+    },
+    "code": {
+      "id": "BJ-V001362",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001363",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbassi",
+      "en": "Gbassi",
+      "slug": "gbassi-001363"
+    },
+    "code": {
+      "id": "BJ-V001363",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001364",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gberougbassi",
+      "en": "Gberougbassi",
+      "slug": "gberougbassi-001364"
+    },
+    "code": {
+      "id": "BJ-V001364",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001365",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbessassi Bouka",
+      "en": "Gbessassi Bouka",
+      "slug": "gbessassi-bouka-001365"
+    },
+    "code": {
+      "id": "BJ-V001365",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001366",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnelboukatou",
+      "en": "Gnelboukatou",
+      "slug": "gnelboukatou-001366"
+    },
+    "code": {
+      "id": "BJ-V001366",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001367",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kourei",
+      "en": "Kourei",
+      "slug": "kourei-001367"
+    },
+    "code": {
+      "id": "BJ-V001367",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001368",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Seregourou",
+      "en": "Seregourou",
+      "slug": "seregourou-001368"
+    },
+    "code": {
+      "id": "BJ-V001368",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001359",
+      "level": 3,
+      "name": {
+        "local": "Bouka",
+        "en": "Bouka",
+        "slug": "bouka-001359"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0402",
+        "level": 2,
+        "name": {
+          "local": "Kalale",
+          "en": "Kalale",
+          "slug": "kalale-bj0402"
+        }
+      },
+      {
+        "id": "BJ-A001359",
+        "level": 3,
+        "name": {
+          "local": "Bouka",
+          "en": "Bouka",
+          "slug": "bouka-001359"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "3.137"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

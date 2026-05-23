@@ -1,0 +1,821 @@
+[
+  {
+    "id": "BJ-V002936",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonsa",
+      "en": "Agonsa",
+      "slug": "agonsa-002936"
+    },
+    "code": {
+      "id": "BJ-V002936",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002937",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bopa Gbedji",
+      "en": "Bopa Gbedji",
+      "slug": "bopa-gbedji-002937"
+    },
+    "code": {
+      "id": "BJ-V002937",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002938",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bopatchanhoue",
+      "en": "Bopatchanhoue",
+      "slug": "bopatchanhoue-002938"
+    },
+    "code": {
+      "id": "BJ-V002938",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002939",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dado",
+      "en": "Dado",
+      "slug": "dado-002939"
+    },
+    "code": {
+      "id": "BJ-V002939",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002940",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dansatigo",
+      "en": "Dansatigo",
+      "slug": "dansatigo-002940"
+    },
+    "code": {
+      "id": "BJ-V002940",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002941",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Doguia",
+      "en": "Doguia",
+      "slug": "doguia-002941"
+    },
+    "code": {
+      "id": "BJ-V002941",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002942",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gantitomey",
+      "en": "Gantitomey",
+      "slug": "gantitomey-002942"
+    },
+    "code": {
+      "id": "BJ-V002942",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002943",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpindjicome",
+      "en": "Kpindjicome",
+      "slug": "kpindjicome-002943"
+    },
+    "code": {
+      "id": "BJ-V002943",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002944",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpindjigbedji",
+      "en": "Kpindjigbedji",
+      "slug": "kpindjigbedji-002944"
+    },
+    "code": {
+      "id": "BJ-V002944",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002945",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Masse",
+      "en": "Masse",
+      "slug": "masse-002945"
+    },
+    "code": {
+      "id": "BJ-V002945",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002946",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sehougbato",
+      "en": "Sehougbato",
+      "slug": "sehougbato-002946"
+    },
+    "code": {
+      "id": "BJ-V002946",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002947",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohonou",
+      "en": "Tohonou",
+      "slug": "tohonou-002947"
+    },
+    "code": {
+      "id": "BJ-V002947",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002948",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpoe",
+      "en": "Tokpoe",
+      "slug": "tokpoe-002948"
+    },
+    "code": {
+      "id": "BJ-V002948",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002935",
+      "level": 3,
+      "name": {
+        "local": "Bopa",
+        "en": "Bopa",
+        "slug": "bopa-002935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002935",
+        "level": 3,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-002935"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.593",
+      "lon": "1.96"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

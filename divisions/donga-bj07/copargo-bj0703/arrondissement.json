@@ -1,0 +1,226 @@
+[
+  {
+    "id": "BJ-A002497",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Anandana",
+      "en": "Anandana",
+      "slug": "anandana-002497"
+    },
+    "code": {
+      "id": "BJ-A002497",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0703",
+      "level": 2,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-bj0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.955",
+      "lon": "1.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002523",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Copargo",
+      "en": "Copargo",
+      "slug": "copargo-002523"
+    },
+    "code": {
+      "id": "BJ-A002523",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0703",
+      "level": 2,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-bj0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.84",
+      "lon": "1.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002505",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Pabegou",
+      "en": "Pabegou",
+      "slug": "pabegou-002505"
+    },
+    "code": {
+      "id": "BJ-A002505",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0703",
+      "level": 2,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-bj0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002512",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Singre",
+      "en": "Singre",
+      "slug": "singre-002512"
+    },
+    "code": {
+      "id": "BJ-A002512",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0703",
+      "level": 2,
+      "name": {
+        "local": "Copargo",
+        "en": "Copargo",
+        "slug": "copargo-bj0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

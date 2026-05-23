@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001249",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbata(gbozounme)",
+      "en": "Agbata(gbozounme)",
+      "slug": "agbatagbozounme-001249"
+    },
+    "code": {
+      "id": "BJ-V001249",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001248",
+      "level": 3,
+      "name": {
+        "local": "Hekanme",
+        "en": "Hekanme",
+        "slug": "hekanme-001248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001248",
+        "level": 3,
+        "name": {
+          "local": "Hekanme",
+          "en": "Hekanme",
+          "slug": "hekanme-001248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.779",
+      "lon": "2.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001250",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awokpa",
+      "en": "Awokpa",
+      "slug": "awokpa-001250"
+    },
+    "code": {
+      "id": "BJ-V001250",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001248",
+      "level": 3,
+      "name": {
+        "local": "Hekanme",
+        "en": "Hekanme",
+        "slug": "hekanme-001248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001248",
+        "level": 3,
+        "name": {
+          "local": "Hekanme",
+          "en": "Hekanme",
+          "slug": "hekanme-001248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.779",
+      "lon": "2.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001251",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hekanme",
+      "en": "Hekanme",
+      "slug": "hekanme-001251"
+    },
+    "code": {
+      "id": "BJ-V001251",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001248",
+      "level": 3,
+      "name": {
+        "local": "Hekanme",
+        "en": "Hekanme",
+        "slug": "hekanme-001248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001248",
+        "level": 3,
+        "name": {
+          "local": "Hekanme",
+          "en": "Hekanme",
+          "slug": "hekanme-001248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.779",
+      "lon": "2.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001252",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hekanme Houehounta",
+      "en": "Hekanme Houehounta",
+      "slug": "hekanme-houehounta-001252"
+    },
+    "code": {
+      "id": "BJ-V001252",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001248",
+      "level": 3,
+      "name": {
+        "local": "Hekanme",
+        "en": "Hekanme",
+        "slug": "hekanme-001248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001248",
+        "level": 3,
+        "name": {
+          "local": "Hekanme",
+          "en": "Hekanme",
+          "slug": "hekanme-001248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.779",
+      "lon": "2.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001253",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedota",
+      "en": "Houedota",
+      "slug": "houedota-001253"
+    },
+    "code": {
+      "id": "BJ-V001253",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001248",
+      "level": 3,
+      "name": {
+        "local": "Hekanme",
+        "en": "Hekanme",
+        "slug": "hekanme-001248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001248",
+        "level": 3,
+        "name": {
+          "local": "Hekanme",
+          "en": "Hekanme",
+          "slug": "hekanme-001248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.779",
+      "lon": "2.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001254",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togoudo",
+      "en": "Togoudo",
+      "slug": "togoudo-001254"
+    },
+    "code": {
+      "id": "BJ-V001254",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001248",
+      "level": 3,
+      "name": {
+        "local": "Hekanme",
+        "en": "Hekanme",
+        "slug": "hekanme-001248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001248",
+        "level": 3,
+        "name": {
+          "local": "Hekanme",
+          "en": "Hekanme",
+          "slug": "hekanme-001248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.779",
+      "lon": "2.32"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

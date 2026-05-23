@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003714",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Ko Koumolou",
+    "en": "Ko Koumolou",
+    "slug": "ko-koumolou-003714"
+  },
+  "code": {
+    "id": "BJ-A003714",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1102",
+    "level": 2,
+    "name": {
+      "local": "Ifangni",
+      "en": "Ifangni",
+      "slug": "ifangni-bj1102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ11",
+      "level": 1,
+      "name": {
+        "local": "Plateau",
+        "en": "Plateau",
+        "slug": "plateau-bj11"
+      }
+    },
+    {
+      "id": "BJ1102",
+      "level": 2,
+      "name": {
+        "local": "Ifangni",
+        "en": "Ifangni",
+        "slug": "ifangni-bj1102"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.638",
+    "lon": "2.699"
+  },
+  "metadata": {},
+  "source": {}
+}

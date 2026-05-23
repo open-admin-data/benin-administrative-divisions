@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000046",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ounet A",
+      "en": "Ounet A",
+      "slug": "ounet-a-000046"
+    },
+    "code": {
+      "id": "BJ-V000046",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000045",
+      "level": 3,
+      "name": {
+        "local": "Ounet",
+        "en": "Ounet",
+        "slug": "ounet-000045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000045",
+        "level": 3,
+        "name": {
+          "local": "Ounet",
+          "en": "Ounet",
+          "slug": "ounet-000045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000047",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ounet B",
+      "en": "Ounet B",
+      "slug": "ounet-b-000047"
+    },
+    "code": {
+      "id": "BJ-V000047",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000045",
+      "level": 3,
+      "name": {
+        "local": "Ounet",
+        "en": "Ounet",
+        "slug": "ounet-000045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000045",
+        "level": 3,
+        "name": {
+          "local": "Ounet",
+          "en": "Ounet",
+          "slug": "ounet-000045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000048",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ounet Peulh",
+      "en": "Ounet Peulh",
+      "slug": "ounet-peulh-000048"
+    },
+    "code": {
+      "id": "BJ-V000048",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000045",
+      "level": 3,
+      "name": {
+        "local": "Ounet",
+        "en": "Ounet",
+        "slug": "ounet-000045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000045",
+        "level": 3,
+        "name": {
+          "local": "Ounet",
+          "en": "Ounet",
+          "slug": "ounet-000045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000049",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonnou Bariba",
+      "en": "Sonnou Bariba",
+      "slug": "sonnou-bariba-000049"
+    },
+    "code": {
+      "id": "BJ-V000049",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000045",
+      "level": 3,
+      "name": {
+        "local": "Ounet",
+        "en": "Ounet",
+        "slug": "ounet-000045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000045",
+        "level": 3,
+        "name": {
+          "local": "Ounet",
+          "en": "Ounet",
+          "slug": "ounet-000045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000050",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonnou Peulh",
+      "en": "Sonnou Peulh",
+      "slug": "sonnou-peulh-000050"
+    },
+    "code": {
+      "id": "BJ-V000050",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000045",
+      "level": 3,
+      "name": {
+        "local": "Ounet",
+        "en": "Ounet",
+        "slug": "ounet-000045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000045",
+        "level": 3,
+        "name": {
+          "local": "Ounet",
+          "en": "Ounet",
+          "slug": "ounet-000045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

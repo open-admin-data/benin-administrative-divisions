@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001672",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agoua N'tchotche",
+      "en": "Agoua N'tchotche",
+      "slug": "agoua-ntchotche-001672"
+    },
+    "code": {
+      "id": "BJ-V001672",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001669",
+      "level": 3,
+      "name": {
+        "local": "Agoua",
+        "en": "Agoua",
+        "slug": "agoua-001669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001669",
+        "level": 3,
+        "name": {
+          "local": "Agoua",
+          "en": "Agoua",
+          "slug": "agoua-001669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.292",
+      "lon": "1.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001670",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kloubou",
+      "en": "Kloubou",
+      "slug": "kloubou-001670"
+    },
+    "code": {
+      "id": "BJ-V001670",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001669",
+      "level": 3,
+      "name": {
+        "local": "Agoua",
+        "en": "Agoua",
+        "slug": "agoua-001669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001669",
+        "level": 3,
+        "name": {
+          "local": "Agoua",
+          "en": "Agoua",
+          "slug": "agoua-001669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.292",
+      "lon": "1.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001671",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "N'tchon",
+      "en": "N'tchon",
+      "slug": "ntchon-001671"
+    },
+    "code": {
+      "id": "BJ-V001671",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001669",
+      "level": 3,
+      "name": {
+        "local": "Agoua",
+        "en": "Agoua",
+        "slug": "agoua-001669"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0501",
+        "level": 2,
+        "name": {
+          "local": "Bante",
+          "en": "Bante",
+          "slug": "bante-bj0501"
+        }
+      },
+      {
+        "id": "BJ-A001669",
+        "level": 3,
+        "name": {
+          "local": "Agoua",
+          "en": "Agoua",
+          "slug": "agoua-001669"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.292",
+      "lon": "1.961"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

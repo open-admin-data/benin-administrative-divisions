@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003660",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abadago",
+      "en": "Abadago",
+      "slug": "abadago-003660"
+    },
+    "code": {
+      "id": "BJ-V003660",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003662",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ichougbo",
+      "en": "Ichougbo",
+      "slug": "ichougbo-003662"
+    },
+    "code": {
+      "id": "BJ-V003662",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003661",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Ikoko",
+      "en": "Igbo Ikoko",
+      "slug": "igbo-ikoko-003661"
+    },
+    "code": {
+      "id": "BJ-V003661",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003663",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Masse",
+      "en": "Masse",
+      "slug": "masse-003663"
+    },
+    "code": {
+      "id": "BJ-V003663",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003664",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mowobani",
+      "en": "Mowobani",
+      "slug": "mowobani-003664"
+    },
+    "code": {
+      "id": "BJ-V003664",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003665",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ogouro",
+      "en": "Ogouro",
+      "slug": "ogouro-003665"
+    },
+    "code": {
+      "id": "BJ-V003665",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003667",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oke Ola",
+      "en": "Oke Ola",
+      "slug": "oke-ola-003667"
+    },
+    "code": {
+      "id": "BJ-V003667",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003668",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oko Djeguede",
+      "en": "Oko Djeguede",
+      "slug": "oko-djeguede-003668"
+    },
+    "code": {
+      "id": "BJ-V003668",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003666",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tefi Oke Igbala",
+      "en": "Tefi Oke Igbala",
+      "slug": "tefi-oke-igbala-003666"
+    },
+    "code": {
+      "id": "BJ-V003666",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003659",
+      "level": 3,
+      "name": {
+        "local": "Masse",
+        "en": "Masse",
+        "slug": "masse-003659"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003659",
+        "level": 3,
+        "name": {
+          "local": "Masse",
+          "en": "Masse",
+          "slug": "masse-003659"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.17",
+      "lon": "2.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

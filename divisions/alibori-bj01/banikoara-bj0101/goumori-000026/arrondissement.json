@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000026",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Goumori",
+    "en": "Goumori",
+    "slug": "goumori-000026"
+  },
+  "code": {
+    "id": "BJ-A000026",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0101",
+    "level": 2,
+    "name": {
+      "local": "Banikoara",
+      "en": "Banikoara",
+      "slug": "banikoara-bj0101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0101",
+      "level": 2,
+      "name": {
+        "local": "Banikoara",
+        "en": "Banikoara",
+        "slug": "banikoara-bj0101"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.183",
+    "lon": "2.297"
+  },
+  "metadata": {},
+  "source": {}
+}

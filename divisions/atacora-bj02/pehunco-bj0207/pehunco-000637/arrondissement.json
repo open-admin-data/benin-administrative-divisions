@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000637",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Pehunco",
+    "en": "Pehunco",
+    "slug": "pehunco-000637"
+  },
+  "code": {
+    "id": "BJ-A000637",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0207",
+    "level": 2,
+    "name": {
+      "local": "Pehunco",
+      "en": "Pehunco",
+      "slug": "pehunco-bj0207"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0207",
+      "level": 2,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-bj0207"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.255",
+    "lon": "2.019"
+  },
+  "metadata": {},
+  "source": {}
+}

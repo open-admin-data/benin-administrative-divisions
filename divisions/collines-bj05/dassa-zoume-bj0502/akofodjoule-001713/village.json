@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001714",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agondokpo",
+      "en": "Agondokpo",
+      "slug": "agondokpo-001714"
+    },
+    "code": {
+      "id": "BJ-V001714",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001713",
+      "level": 3,
+      "name": {
+        "local": "Akofodjoule",
+        "en": "Akofodjoule",
+        "slug": "akofodjoule-001713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001713",
+        "level": 3,
+        "name": {
+          "local": "Akofodjoule",
+          "en": "Akofodjoule",
+          "slug": "akofodjoule-001713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.764",
+      "lon": "2.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001715",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akofodjoule",
+      "en": "Akofodjoule",
+      "slug": "akofodjoule-001715"
+    },
+    "code": {
+      "id": "BJ-V001715",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001713",
+      "level": 3,
+      "name": {
+        "local": "Akofodjoule",
+        "en": "Akofodjoule",
+        "slug": "akofodjoule-001713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001713",
+        "level": 3,
+        "name": {
+          "local": "Akofodjoule",
+          "en": "Akofodjoule",
+          "slug": "akofodjoule-001713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.764",
+      "lon": "2.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001716",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atinkpaye",
+      "en": "Atinkpaye",
+      "slug": "atinkpaye-001716"
+    },
+    "code": {
+      "id": "BJ-V001716",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001713",
+      "level": 3,
+      "name": {
+        "local": "Akofodjoule",
+        "en": "Akofodjoule",
+        "slug": "akofodjoule-001713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001713",
+        "level": 3,
+        "name": {
+          "local": "Akofodjoule",
+          "en": "Akofodjoule",
+          "slug": "akofodjoule-001713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.764",
+      "lon": "2.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001717",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigbe",
+      "en": "Banigbe",
+      "slug": "banigbe-001717"
+    },
+    "code": {
+      "id": "BJ-V001717",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001713",
+      "level": 3,
+      "name": {
+        "local": "Akofodjoule",
+        "en": "Akofodjoule",
+        "slug": "akofodjoule-001713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001713",
+        "level": 3,
+        "name": {
+          "local": "Akofodjoule",
+          "en": "Akofodjoule",
+          "slug": "akofodjoule-001713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.764",
+      "lon": "2.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001718",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Betekoukou",
+      "en": "Betekoukou",
+      "slug": "betekoukou-001718"
+    },
+    "code": {
+      "id": "BJ-V001718",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001713",
+      "level": 3,
+      "name": {
+        "local": "Akofodjoule",
+        "en": "Akofodjoule",
+        "slug": "akofodjoule-001713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001713",
+        "level": 3,
+        "name": {
+          "local": "Akofodjoule",
+          "en": "Akofodjoule",
+          "slug": "akofodjoule-001713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.764",
+      "lon": "2.365"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

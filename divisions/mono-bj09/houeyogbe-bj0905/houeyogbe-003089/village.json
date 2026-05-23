@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003090",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dincome",
+      "en": "Dincome",
+      "slug": "dincome-003090"
+    },
+    "code": {
+      "id": "BJ-V003090",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003089",
+      "level": 3,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-003089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003089",
+        "level": 3,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-003089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.564",
+      "lon": "1.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003091",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounvi",
+      "en": "Hounvi",
+      "slug": "hounvi-003091"
+    },
+    "code": {
+      "id": "BJ-V003091",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003089",
+      "level": 3,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-003089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003089",
+        "level": 3,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-003089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.564",
+      "lon": "1.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003092",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kedji",
+      "en": "Kedji",
+      "slug": "kedji-003092"
+    },
+    "code": {
+      "id": "BJ-V003092",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003089",
+      "level": 3,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-003089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003089",
+        "level": 3,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-003089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.564",
+      "lon": "1.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003093",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji",
+      "en": "Kpodji",
+      "slug": "kpodji-003093"
+    },
+    "code": {
+      "id": "BJ-V003093",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003089",
+      "level": 3,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-003089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003089",
+        "level": 3,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-003089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.564",
+      "lon": "1.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003094",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tohon",
+      "en": "Tohon",
+      "slug": "tohon-003094"
+    },
+    "code": {
+      "id": "BJ-V003094",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003089",
+      "level": 3,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-003089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003089",
+        "level": 3,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-003089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.564",
+      "lon": "1.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003095",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vegodoe",
+      "en": "Vegodoe",
+      "slug": "vegodoe-003095"
+    },
+    "code": {
+      "id": "BJ-V003095",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003089",
+      "level": 3,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-003089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003089",
+        "level": 3,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-003089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.564",
+      "lon": "1.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003096",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zindjihoue",
+      "en": "Zindjihoue",
+      "slug": "zindjihoue-003096"
+    },
+    "code": {
+      "id": "BJ-V003096",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003089",
+      "level": 3,
+      "name": {
+        "local": "Houeyogbe",
+        "en": "Houeyogbe",
+        "slug": "houeyogbe-003089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0905",
+        "level": 2,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-bj0905"
+        }
+      },
+      {
+        "id": "BJ-A003089",
+        "level": 3,
+        "name": {
+          "local": "Houeyogbe",
+          "en": "Houeyogbe",
+          "slug": "houeyogbe-003089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.564",
+      "lon": "1.852"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

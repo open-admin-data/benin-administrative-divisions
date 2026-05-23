@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V003274",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abato",
+      "en": "Abato",
+      "slug": "abato-003274"
+    },
+    "code": {
+      "id": "BJ-V003274",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003275",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbakon",
+      "en": "Agbakon",
+      "slug": "agbakon-003275"
+    },
+    "code": {
+      "id": "BJ-V003275",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003276",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allanzounme",
+      "en": "Allanzounme",
+      "slug": "allanzounme-003276"
+    },
+    "code": {
+      "id": "BJ-V003276",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003277",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aname Kindji",
+      "en": "Aname Kindji",
+      "slug": "aname-kindji-003277"
+    },
+    "code": {
+      "id": "BJ-V003277",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003278",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assrossa",
+      "en": "Assrossa",
+      "slug": "assrossa-003278"
+    },
+    "code": {
+      "id": "BJ-V003278",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003279",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goutin",
+      "en": "Goutin",
+      "slug": "goutin-003279"
+    },
+    "code": {
+      "id": "BJ-V003279",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003280",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houekpa Dogbame",
+      "en": "Houekpa Dogbame",
+      "slug": "houekpa-dogbame-003280"
+    },
+    "code": {
+      "id": "BJ-V003280",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003281",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houekpa Kpota",
+      "en": "Houekpa Kpota",
+      "slug": "houekpa-kpota-003281"
+    },
+    "code": {
+      "id": "BJ-V003281",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003282",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokossa",
+      "en": "Lokossa",
+      "slug": "lokossa-003282"
+    },
+    "code": {
+      "id": "BJ-V003282",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003284",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wadon",
+      "en": "Wadon",
+      "slug": "wadon-003284"
+    },
+    "code": {
+      "id": "BJ-V003284",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003283",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbome",
+      "en": "Zoungbome",
+      "slug": "zoungbome-003283"
+    },
+    "code": {
+      "id": "BJ-V003283",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003285",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungome",
+      "en": "Zoungome",
+      "slug": "zoungome-003285"
+    },
+    "code": {
+      "id": "BJ-V003285",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003273",
+      "level": 3,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-003273"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1002",
+        "level": 2,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-bj1002"
+        }
+      },
+      {
+        "id": "BJ-A003273",
+        "level": 3,
+        "name": {
+          "local": "Adjohoun",
+          "en": "Adjohoun",
+          "slug": "adjohoun-003273"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.477"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

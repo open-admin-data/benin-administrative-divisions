@@ -1,0 +1,338 @@
+[
+  {
+    "id": "BJ-A003840",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Aguidi",
+      "en": "Aguidi",
+      "slug": "aguidi-003840"
+    },
+    "code": {
+      "id": "BJ-A003840",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003850",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ita Djebou",
+      "en": "Ita Djebou",
+      "slug": "ita-djebou-003850"
+    },
+    "code": {
+      "id": "BJ-A003850",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.823",
+      "lon": "2.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003871",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sakete I",
+      "en": "Sakete I",
+      "slug": "sakete-i-003871"
+    },
+    "code": {
+      "id": "BJ-A003871",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003884",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Sakete Ii",
+      "en": "Sakete Ii",
+      "slug": "sakete-ii-003884"
+    },
+    "code": {
+      "id": "BJ-A003884",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.738",
+      "lon": "2.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003855",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Takon",
+      "en": "Takon",
+      "slug": "takon-003855"
+    },
+    "code": {
+      "id": "BJ-A003855",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A003863",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Yoko",
+      "en": "Yoko",
+      "slug": "yoko-003863"
+    },
+    "code": {
+      "id": "BJ-A003863",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ1105",
+      "level": 2,
+      "name": {
+        "local": "Sakete",
+        "en": "Sakete",
+        "slug": "sakete-bj1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.7",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

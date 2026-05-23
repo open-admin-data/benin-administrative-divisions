@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003408",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avaligbo",
+      "en": "Avaligbo",
+      "slug": "avaligbo-003408"
+    },
+    "code": {
+      "id": "BJ-V003408",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003409",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dangbodji",
+      "en": "Dangbodji",
+      "slug": "dangbodji-003409"
+    },
+    "code": {
+      "id": "BJ-V003409",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003410",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegodo",
+      "en": "Gbegodo",
+      "slug": "gbegodo-003410"
+    },
+    "code": {
+      "id": "BJ-V003410",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003411",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedakome",
+      "en": "Houedakome",
+      "slug": "houedakome-003411"
+    },
+    "code": {
+      "id": "BJ-V003411",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003412",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeze",
+      "en": "Houeze",
+      "slug": "houeze-003412"
+    },
+    "code": {
+      "id": "BJ-V003412",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003413",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houndome Aligo",
+      "en": "Houndome Aligo",
+      "slug": "houndome-aligo-003413"
+    },
+    "code": {
+      "id": "BJ-V003413",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003414",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kogbome",
+      "en": "Kogbome",
+      "slug": "kogbome-003414"
+    },
+    "code": {
+      "id": "BJ-V003414",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003415",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Latche Ouezounme",
+      "en": "Latche Ouezounme",
+      "slug": "latche-ouezounme-003415"
+    },
+    "code": {
+      "id": "BJ-V003415",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003416",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje",
+      "en": "Sedje",
+      "slug": "sedje-003416"
+    },
+    "code": {
+      "id": "BJ-V003416",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003407",
+      "level": 3,
+      "name": {
+        "local": "Avrankou",
+        "en": "Avrankou",
+        "slug": "avrankou-003407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1005",
+        "level": 2,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-bj1005"
+        }
+      },
+      {
+        "id": "BJ-A003407",
+        "level": 3,
+        "name": {
+          "local": "Avrankou",
+          "en": "Avrankou",
+          "slug": "avrankou-003407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.555",
+      "lon": "2.663"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

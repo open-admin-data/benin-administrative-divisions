@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000236",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Malanville",
+    "en": "Malanville",
+    "slug": "malanville-000236"
+  },
+  "code": {
+    "id": "BJ-A000236",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0105",
+    "level": 2,
+    "name": {
+      "local": "Malanville",
+      "en": "Malanville",
+      "slug": "malanville-bj0105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.866",
+    "lon": "3.393"
+  },
+  "metadata": {},
+  "source": {}
+}

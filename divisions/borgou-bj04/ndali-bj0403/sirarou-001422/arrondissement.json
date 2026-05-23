@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001422",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Sirarou",
+    "en": "Sirarou",
+    "slug": "sirarou-001422"
+  },
+  "code": {
+    "id": "BJ-A001422",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0403",
+    "level": 2,
+    "name": {
+      "local": "N'Dali",
+      "en": "N'Dali",
+      "slug": "ndali-bj0403"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0403",
+      "level": 2,
+      "name": {
+        "local": "N'Dali",
+        "en": "N'Dali",
+        "slug": "ndali-bj0403"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.684",
+    "lon": "2.465"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004243",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dizigo",
+      "en": "Dizigo",
+      "slug": "dizigo-004243"
+    },
+    "code": {
+      "id": "BJ-V004243",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004242",
+      "level": 3,
+      "name": {
+        "local": "Dovi",
+        "en": "Dovi",
+        "slug": "dovi-004242"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004242",
+        "level": 3,
+        "name": {
+          "local": "Dovi",
+          "en": "Dovi",
+          "slug": "dovi-004242"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004244",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dove",
+      "en": "Dove",
+      "slug": "dove-004244"
+    },
+    "code": {
+      "id": "BJ-V004244",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004242",
+      "level": 3,
+      "name": {
+        "local": "Dovi",
+        "en": "Dovi",
+        "slug": "dovi-004242"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004242",
+        "level": 3,
+        "name": {
+          "local": "Dovi",
+          "en": "Dovi",
+          "slug": "dovi-004242"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004245",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Legbado",
+      "en": "Legbado",
+      "slug": "legbado-004245"
+    },
+    "code": {
+      "id": "BJ-V004245",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004242",
+      "level": 3,
+      "name": {
+        "local": "Dovi",
+        "en": "Dovi",
+        "slug": "dovi-004242"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004242",
+        "level": 3,
+        "name": {
+          "local": "Dovi",
+          "en": "Dovi",
+          "slug": "dovi-004242"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004246",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sagboni",
+      "en": "Sagboni",
+      "slug": "sagboni-004246"
+    },
+    "code": {
+      "id": "BJ-V004246",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004242",
+      "level": 3,
+      "name": {
+        "local": "Dovi",
+        "en": "Dovi",
+        "slug": "dovi-004242"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004242",
+        "level": 3,
+        "name": {
+          "local": "Dovi",
+          "en": "Dovi",
+          "slug": "dovi-004242"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004247",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vodo",
+      "en": "Vodo",
+      "slug": "vodo-004247"
+    },
+    "code": {
+      "id": "BJ-V004247",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004242",
+      "level": 3,
+      "name": {
+        "local": "Dovi",
+        "en": "Dovi",
+        "slug": "dovi-004242"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004242",
+        "level": 3,
+        "name": {
+          "local": "Dovi",
+          "en": "Dovi",
+          "slug": "dovi-004242"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004248",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounou",
+      "en": "Zounou",
+      "slug": "zounou-004248"
+    },
+    "code": {
+      "id": "BJ-V004248",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004242",
+      "level": 3,
+      "name": {
+        "local": "Dovi",
+        "en": "Dovi",
+        "slug": "dovi-004242"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004242",
+        "level": 3,
+        "name": {
+          "local": "Dovi",
+          "en": "Dovi",
+          "slug": "dovi-004242"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

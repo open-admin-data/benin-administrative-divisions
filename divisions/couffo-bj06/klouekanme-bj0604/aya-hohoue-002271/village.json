@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V002272",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahoudji",
+      "en": "Ahoudji",
+      "slug": "ahoudji-002272"
+    },
+    "code": {
+      "id": "BJ-V002272",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002271",
+      "level": 3,
+      "name": {
+        "local": "Aya Hohoue",
+        "en": "Aya Hohoue",
+        "slug": "aya-hohoue-002271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002271",
+        "level": 3,
+        "name": {
+          "local": "Aya Hohoue",
+          "en": "Aya Hohoue",
+          "slug": "aya-hohoue-002271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.967",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002273",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avegandji",
+      "en": "Avegandji",
+      "slug": "avegandji-002273"
+    },
+    "code": {
+      "id": "BJ-V002273",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002271",
+      "level": 3,
+      "name": {
+        "local": "Aya Hohoue",
+        "en": "Aya Hohoue",
+        "slug": "aya-hohoue-002271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002271",
+        "level": 3,
+        "name": {
+          "local": "Aya Hohoue",
+          "en": "Aya Hohoue",
+          "slug": "aya-hohoue-002271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.967",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002274",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aya Hohoue",
+      "en": "Aya Hohoue",
+      "slug": "aya-hohoue-002274"
+    },
+    "code": {
+      "id": "BJ-V002274",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002271",
+      "level": 3,
+      "name": {
+        "local": "Aya Hohoue",
+        "en": "Aya Hohoue",
+        "slug": "aya-hohoue-002271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002271",
+        "level": 3,
+        "name": {
+          "local": "Aya Hohoue",
+          "en": "Aya Hohoue",
+          "slug": "aya-hohoue-002271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.967",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002275",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kedji",
+      "en": "Kedji",
+      "slug": "kedji-002275"
+    },
+    "code": {
+      "id": "BJ-V002275",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002271",
+      "level": 3,
+      "name": {
+        "local": "Aya Hohoue",
+        "en": "Aya Hohoue",
+        "slug": "aya-hohoue-002271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002271",
+        "level": 3,
+        "name": {
+          "local": "Aya Hohoue",
+          "en": "Aya Hohoue",
+          "slug": "aya-hohoue-002271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.967",
+      "lon": "1.825"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

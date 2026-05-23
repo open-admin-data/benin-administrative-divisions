@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V004232",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assiangbomey",
+      "en": "Assiangbomey",
+      "slug": "assiangbomey-004232"
+    },
+    "code": {
+      "id": "BJ-V004232",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004231",
+      "level": 3,
+      "name": {
+        "local": "Baname",
+        "en": "Baname",
+        "slug": "baname-004231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004231",
+        "level": 3,
+        "name": {
+          "local": "Baname",
+          "en": "Baname",
+          "slug": "baname-004231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004233",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbate Zoume",
+      "en": "Gbate Zoume",
+      "slug": "gbate-zoume-004233"
+    },
+    "code": {
+      "id": "BJ-V004233",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004231",
+      "level": 3,
+      "name": {
+        "local": "Baname",
+        "en": "Baname",
+        "slug": "baname-004231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004231",
+        "level": 3,
+        "name": {
+          "local": "Baname",
+          "en": "Baname",
+          "slug": "baname-004231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004234",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "N'dokpo",
+      "en": "N'dokpo",
+      "slug": "ndokpo-004234"
+    },
+    "code": {
+      "id": "BJ-V004234",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004231",
+      "level": 3,
+      "name": {
+        "local": "Baname",
+        "en": "Baname",
+        "slug": "baname-004231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004231",
+        "level": 3,
+        "name": {
+          "local": "Baname",
+          "en": "Baname",
+          "slug": "baname-004231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004235",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sowe",
+      "en": "Sowe",
+      "slug": "sowe-004235"
+    },
+    "code": {
+      "id": "BJ-V004235",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004231",
+      "level": 3,
+      "name": {
+        "local": "Baname",
+        "en": "Baname",
+        "slug": "baname-004231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004231",
+        "level": 3,
+        "name": {
+          "local": "Baname",
+          "en": "Baname",
+          "slug": "baname-004231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004236",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zingon",
+      "en": "Zingon",
+      "slug": "zingon-004236"
+    },
+    "code": {
+      "id": "BJ-V004236",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004231",
+      "level": 3,
+      "name": {
+        "local": "Baname",
+        "en": "Baname",
+        "slug": "baname-004231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004231",
+        "level": 3,
+        "name": {
+          "local": "Baname",
+          "en": "Baname",
+          "slug": "baname-004231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

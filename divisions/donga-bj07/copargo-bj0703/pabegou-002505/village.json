@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002506",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bamisso",
+      "en": "Bamisso",
+      "slug": "bamisso-002506"
+    },
+    "code": {
+      "id": "BJ-V002506",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002505",
+      "level": 3,
+      "name": {
+        "local": "Pabegou",
+        "en": "Pabegou",
+        "slug": "pabegou-002505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002505",
+        "level": 3,
+        "name": {
+          "local": "Pabegou",
+          "en": "Pabegou",
+          "slug": "pabegou-002505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002507",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnanfounoun",
+      "en": "Gnanfounoun",
+      "slug": "gnanfounoun-002507"
+    },
+    "code": {
+      "id": "BJ-V002507",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002505",
+      "level": 3,
+      "name": {
+        "local": "Pabegou",
+        "en": "Pabegou",
+        "slug": "pabegou-002505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002505",
+        "level": 3,
+        "name": {
+          "local": "Pabegou",
+          "en": "Pabegou",
+          "slug": "pabegou-002505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002508",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pabegou",
+      "en": "Pabegou",
+      "slug": "pabegou-002508"
+    },
+    "code": {
+      "id": "BJ-V002508",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002505",
+      "level": 3,
+      "name": {
+        "local": "Pabegou",
+        "en": "Pabegou",
+        "slug": "pabegou-002505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002505",
+        "level": 3,
+        "name": {
+          "local": "Pabegou",
+          "en": "Pabegou",
+          "slug": "pabegou-002505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002509",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Palampagou",
+      "en": "Palampagou",
+      "slug": "palampagou-002509"
+    },
+    "code": {
+      "id": "BJ-V002509",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002505",
+      "level": 3,
+      "name": {
+        "local": "Pabegou",
+        "en": "Pabegou",
+        "slug": "pabegou-002505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002505",
+        "level": 3,
+        "name": {
+          "local": "Pabegou",
+          "en": "Pabegou",
+          "slug": "pabegou-002505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002510",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchaklero I",
+      "en": "Tchaklero I",
+      "slug": "tchaklero-i-002510"
+    },
+    "code": {
+      "id": "BJ-V002510",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002505",
+      "level": 3,
+      "name": {
+        "local": "Pabegou",
+        "en": "Pabegou",
+        "slug": "pabegou-002505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002505",
+        "level": 3,
+        "name": {
+          "local": "Pabegou",
+          "en": "Pabegou",
+          "slug": "pabegou-002505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002511",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tigninoun",
+      "en": "Tigninoun",
+      "slug": "tigninoun-002511"
+    },
+    "code": {
+      "id": "BJ-V002511",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002505",
+      "level": 3,
+      "name": {
+        "local": "Pabegou",
+        "en": "Pabegou",
+        "slug": "pabegou-002505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0703",
+        "level": 2,
+        "name": {
+          "local": "Copargo",
+          "en": "Copargo",
+          "slug": "copargo-bj0703"
+        }
+      },
+      {
+        "id": "BJ-A002505",
+        "level": 3,
+        "name": {
+          "local": "Pabegou",
+          "en": "Pabegou",
+          "slug": "pabegou-002505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.877",
+      "lon": "1.549"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

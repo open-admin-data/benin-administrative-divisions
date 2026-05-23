@@ -1,0 +1,48 @@
+{
+  "id": "BJ0209",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Toucountouna",
+    "en": "Toucountouna",
+    "slug": "toucountouna-bj0209"
+  },
+  "code": {
+    "id": "BJ0209",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ02",
+    "level": 1,
+    "name": {
+      "local": "Atacora",
+      "en": "Atacora",
+      "slug": "atacora-bj02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 3,
+    "village": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.499",
+    "lon": "1.376"
+  },
+  "metadata": {},
+  "source": {}
+}

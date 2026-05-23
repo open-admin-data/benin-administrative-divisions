@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V002907",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjame",
+      "en": "Adjame",
+      "slug": "adjame-002907"
+    },
+    "code": {
+      "id": "BJ-V002907",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002915",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atohoue",
+      "en": "Atohoue",
+      "slug": "atohoue-002915"
+    },
+    "code": {
+      "id": "BJ-V002915",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002908",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Devedji",
+      "en": "Devedji",
+      "slug": "devedji-002908"
+    },
+    "code": {
+      "id": "BJ-V002908",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002910",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dhodho",
+      "en": "Dhodho",
+      "slug": "dhodho-002910"
+    },
+    "code": {
+      "id": "BJ-V002910",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002909",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djofoun",
+      "en": "Djofoun",
+      "slug": "djofoun-002909"
+    },
+    "code": {
+      "id": "BJ-V002909",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002913",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbozehoue",
+      "en": "Gbozehoue",
+      "slug": "gbozehoue-002913"
+    },
+    "code": {
+      "id": "BJ-V002913",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002914",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hangnanmee",
+      "en": "Hangnanmee",
+      "slug": "hangnanmee-002914"
+    },
+    "code": {
+      "id": "BJ-V002914",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002911",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lobogo Gbede Come",
+      "en": "Lobogo Gbede Come",
+      "slug": "lobogo-gbede-come-002911"
+    },
+    "code": {
+      "id": "BJ-V002911",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002912",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lobogo Gbetocome",
+      "en": "Lobogo Gbetocome",
+      "slug": "lobogo-gbetocome-002912"
+    },
+    "code": {
+      "id": "BJ-V002912",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002917",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanve",
+      "en": "Tanve",
+      "slug": "tanve-002917"
+    },
+    "code": {
+      "id": "BJ-V002917",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002916",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yonouhoue",
+      "en": "Yonouhoue",
+      "slug": "yonouhoue-002916"
+    },
+    "code": {
+      "id": "BJ-V002916",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002906",
+      "level": 3,
+      "name": {
+        "local": "Lobogo",
+        "en": "Lobogo",
+        "slug": "lobogo-002906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0902",
+        "level": 2,
+        "name": {
+          "local": "Bopa",
+          "en": "Bopa",
+          "slug": "bopa-bj0902"
+        }
+      },
+      {
+        "id": "BJ-A002906",
+        "level": 3,
+        "name": {
+          "local": "Lobogo",
+          "en": "Lobogo",
+          "slug": "lobogo-002906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.633",
+      "lon": "1.9"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

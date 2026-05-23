@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001024",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abata I",
+      "en": "Abata I",
+      "slug": "abata-i-001024"
+    },
+    "code": {
+      "id": "BJ-V001024",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001023",
+      "level": 3,
+      "name": {
+        "local": "Ouidah I",
+        "en": "Ouidah I",
+        "slug": "ouidah-i-001023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001023",
+        "level": 3,
+        "name": {
+          "local": "Ouidah I",
+          "en": "Ouidah I",
+          "slug": "ouidah-i-001023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001025",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Abata Ii",
+      "en": "Abata Ii",
+      "slug": "abata-ii-001025"
+    },
+    "code": {
+      "id": "BJ-V001025",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001023",
+      "level": 3,
+      "name": {
+        "local": "Ouidah I",
+        "en": "Ouidah I",
+        "slug": "ouidah-i-001023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001023",
+        "level": 3,
+        "name": {
+          "local": "Ouidah I",
+          "en": "Ouidah I",
+          "slug": "ouidah-i-001023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001026",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dangbehoue",
+      "en": "Dangbehoue",
+      "slug": "dangbehoue-001026"
+    },
+    "code": {
+      "id": "BJ-V001026",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001023",
+      "level": 3,
+      "name": {
+        "local": "Ouidah I",
+        "en": "Ouidah I",
+        "slug": "ouidah-i-001023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001023",
+        "level": 3,
+        "name": {
+          "local": "Ouidah I",
+          "en": "Ouidah I",
+          "slug": "ouidah-i-001023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001027",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sogbadji",
+      "en": "Sogbadji",
+      "slug": "sogbadji-001027"
+    },
+    "code": {
+      "id": "BJ-V001027",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001023",
+      "level": 3,
+      "name": {
+        "local": "Ouidah I",
+        "en": "Ouidah I",
+        "slug": "ouidah-i-001023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001023",
+        "level": 3,
+        "name": {
+          "local": "Ouidah I",
+          "en": "Ouidah I",
+          "slug": "ouidah-i-001023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001028",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zomai",
+      "en": "Zomai",
+      "slug": "zomai-001028"
+    },
+    "code": {
+      "id": "BJ-V001028",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001023",
+      "level": 3,
+      "name": {
+        "local": "Ouidah I",
+        "en": "Ouidah I",
+        "slug": "ouidah-i-001023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001023",
+        "level": 3,
+        "name": {
+          "local": "Ouidah I",
+          "en": "Ouidah I",
+          "slug": "ouidah-i-001023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001029",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungbodji",
+      "en": "Zoungbodji",
+      "slug": "zoungbodji-001029"
+    },
+    "code": {
+      "id": "BJ-V001029",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001023",
+      "level": 3,
+      "name": {
+        "local": "Ouidah I",
+        "en": "Ouidah I",
+        "slug": "ouidah-i-001023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A001023",
+        "level": 3,
+        "name": {
+          "local": "Ouidah I",
+          "en": "Ouidah I",
+          "slug": "ouidah-i-001023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

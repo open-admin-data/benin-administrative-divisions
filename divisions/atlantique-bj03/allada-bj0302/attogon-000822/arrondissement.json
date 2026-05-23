@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000822",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Attogon",
+    "en": "Attogon",
+    "slug": "attogon-000822"
+  },
+  "code": {
+    "id": "BJ-A000822",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0302",
+    "level": 2,
+    "name": {
+      "local": "Allada",
+      "en": "Allada",
+      "slug": "allada-bj0302"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0302",
+      "level": 2,
+      "name": {
+        "local": "Allada",
+        "en": "Allada",
+        "slug": "allada-bj0302"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.717",
+    "lon": "2.15"
+  },
+  "metadata": {},
+  "source": {}
+}

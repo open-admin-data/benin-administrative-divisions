@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000319",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dipokor Fontri",
+      "en": "Dipokor Fontri",
+      "slug": "dipokor-fontri-000319"
+    },
+    "code": {
+      "id": "BJ-V000319",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000320",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koucointiegou",
+      "en": "Koucointiegou",
+      "slug": "koucointiegou-000320"
+    },
+    "code": {
+      "id": "BJ-V000320",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000321",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koudogou",
+      "en": "Koudogou",
+      "slug": "koudogou-000321"
+    },
+    "code": {
+      "id": "BJ-V000321",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000322",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukoua",
+      "en": "Koukoua",
+      "slug": "koukoua-000322"
+    },
+    "code": {
+      "id": "BJ-V000322",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000323",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koumagou B",
+      "en": "Koumagou B",
+      "slug": "koumagou-b-000323"
+    },
+    "code": {
+      "id": "BJ-V000323",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000324",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kounagnigou",
+      "en": "Kounagnigou",
+      "slug": "kounagnigou-000324"
+    },
+    "code": {
+      "id": "BJ-V000324",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000325",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kounakogou",
+      "en": "Kounakogou",
+      "slug": "kounakogou-000325"
+    },
+    "code": {
+      "id": "BJ-V000325",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000326",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouporgou",
+      "en": "Kouporgou",
+      "slug": "kouporgou-000326"
+    },
+    "code": {
+      "id": "BJ-V000326",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000327",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutangou",
+      "en": "Koutangou",
+      "slug": "koutangou-000327"
+    },
+    "code": {
+      "id": "BJ-V000327",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000328",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouwonatougou",
+      "en": "Kouwonatougou",
+      "slug": "kouwonatougou-000328"
+    },
+    "code": {
+      "id": "BJ-V000328",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000329",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouwotchirgou",
+      "en": "Kouwotchirgou",
+      "slug": "kouwotchirgou-000329"
+    },
+    "code": {
+      "id": "BJ-V000329",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000318",
+      "level": 3,
+      "name": {
+        "local": "Natta",
+        "en": "Natta",
+        "slug": "natta-000318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000318",
+        "level": 3,
+        "name": {
+          "local": "Natta",
+          "en": "Natta",
+          "slug": "natta-000318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.222",
+      "lon": "1.116"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

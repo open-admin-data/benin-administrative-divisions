@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000754",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adovie",
+      "en": "Adovie",
+      "slug": "adovie-000754"
+    },
+    "code": {
+      "id": "BJ-V000754",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000753",
+      "level": 3,
+      "name": {
+        "local": "Hevie",
+        "en": "Hevie",
+        "slug": "hevie-000753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000753",
+        "level": 3,
+        "name": {
+          "local": "Hevie",
+          "en": "Hevie",
+          "slug": "hevie-000753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.414",
+      "lon": "2.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000755",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akossavie",
+      "en": "Akossavie",
+      "slug": "akossavie-000755"
+    },
+    "code": {
+      "id": "BJ-V000755",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000753",
+      "level": 3,
+      "name": {
+        "local": "Hevie",
+        "en": "Hevie",
+        "slug": "hevie-000753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000753",
+        "level": 3,
+        "name": {
+          "local": "Hevie",
+          "en": "Hevie",
+          "slug": "hevie-000753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.414",
+      "lon": "2.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000756",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dossounou",
+      "en": "Dossounou",
+      "slug": "dossounou-000756"
+    },
+    "code": {
+      "id": "BJ-V000756",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000753",
+      "level": 3,
+      "name": {
+        "local": "Hevie",
+        "en": "Hevie",
+        "slug": "hevie-000753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000753",
+        "level": 3,
+        "name": {
+          "local": "Hevie",
+          "en": "Hevie",
+          "slug": "hevie-000753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.414",
+      "lon": "2.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000757",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houinme",
+      "en": "Houinme",
+      "slug": "houinme-000757"
+    },
+    "code": {
+      "id": "BJ-V000757",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000753",
+      "level": 3,
+      "name": {
+        "local": "Hevie",
+        "en": "Hevie",
+        "slug": "hevie-000753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000753",
+        "level": 3,
+        "name": {
+          "local": "Hevie",
+          "en": "Hevie",
+          "slug": "hevie-000753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.414",
+      "lon": "2.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000758",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungo",
+      "en": "Zoungo",
+      "slug": "zoungo-000758"
+    },
+    "code": {
+      "id": "BJ-V000758",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000753",
+      "level": 3,
+      "name": {
+        "local": "Hevie",
+        "en": "Hevie",
+        "slug": "hevie-000753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000753",
+        "level": 3,
+        "name": {
+          "local": "Hevie",
+          "en": "Hevie",
+          "slug": "hevie-000753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.414",
+      "lon": "2.257"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

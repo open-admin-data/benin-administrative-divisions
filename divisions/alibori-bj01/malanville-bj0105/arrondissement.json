@@ -1,0 +1,282 @@
+[
+  {
+    "id": "BJ-A000208",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Garou",
+      "en": "Garou",
+      "slug": "garou-000208"
+    },
+    "code": {
+      "id": "BJ-A000208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "2.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000214",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Guene",
+      "en": "Guene",
+      "slug": "guene-000214"
+    },
+    "code": {
+      "id": "BJ-A000214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000225",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Madecali",
+      "en": "Madecali",
+      "slug": "madecali-000225"
+    },
+    "code": {
+      "id": "BJ-A000225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000236",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Malanville",
+      "en": "Malanville",
+      "slug": "malanville-000236"
+    },
+    "code": {
+      "id": "BJ-A000236",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.866",
+      "lon": "3.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A000230",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tomboutou",
+      "en": "Tomboutou",
+      "slug": "tomboutou-000230"
+    },
+    "code": {
+      "id": "BJ-A000230",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0105",
+      "level": 2,
+      "name": {
+        "local": "Malanville",
+        "en": "Malanville",
+        "slug": "malanville-bj0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

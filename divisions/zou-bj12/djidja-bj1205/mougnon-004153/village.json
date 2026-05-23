@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V004154",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame Houeglo",
+      "en": "Adame Houeglo",
+      "slug": "adame-houeglo-004154"
+    },
+    "code": {
+      "id": "BJ-V004154",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004153",
+      "level": 3,
+      "name": {
+        "local": "Mougnon",
+        "en": "Mougnon",
+        "slug": "mougnon-004153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004153",
+        "level": 3,
+        "name": {
+          "local": "Mougnon",
+          "en": "Mougnon",
+          "slug": "mougnon-004153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004155",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpakpanene",
+      "en": "Kpakpanene",
+      "slug": "kpakpanene-004155"
+    },
+    "code": {
+      "id": "BJ-V004155",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004153",
+      "level": 3,
+      "name": {
+        "local": "Mougnon",
+        "en": "Mougnon",
+        "slug": "mougnon-004153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004153",
+        "level": 3,
+        "name": {
+          "local": "Mougnon",
+          "en": "Mougnon",
+          "slug": "mougnon-004153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004156",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lele Adato",
+      "en": "Lele Adato",
+      "slug": "lele-adato-004156"
+    },
+    "code": {
+      "id": "BJ-V004156",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004153",
+      "level": 3,
+      "name": {
+        "local": "Mougnon",
+        "en": "Mougnon",
+        "slug": "mougnon-004153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004153",
+        "level": 3,
+        "name": {
+          "local": "Mougnon",
+          "en": "Mougnon",
+          "slug": "mougnon-004153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004157",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mougnon Ake",
+      "en": "Mougnon Ake",
+      "slug": "mougnon-ake-004157"
+    },
+    "code": {
+      "id": "BJ-V004157",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004153",
+      "level": 3,
+      "name": {
+        "local": "Mougnon",
+        "en": "Mougnon",
+        "slug": "mougnon-004153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004153",
+        "level": 3,
+        "name": {
+          "local": "Mougnon",
+          "en": "Mougnon",
+          "slug": "mougnon-004153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004158",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mougnon Kossou",
+      "en": "Mougnon Kossou",
+      "slug": "mougnon-kossou-004158"
+    },
+    "code": {
+      "id": "BJ-V004158",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004153",
+      "level": 3,
+      "name": {
+        "local": "Mougnon",
+        "en": "Mougnon",
+        "slug": "mougnon-004153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004153",
+        "level": 3,
+        "name": {
+          "local": "Mougnon",
+          "en": "Mougnon",
+          "slug": "mougnon-004153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004159",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tossata",
+      "en": "Tossata",
+      "slug": "tossata-004159"
+    },
+    "code": {
+      "id": "BJ-V004159",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004153",
+      "level": 3,
+      "name": {
+        "local": "Mougnon",
+        "en": "Mougnon",
+        "slug": "mougnon-004153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1205",
+        "level": 2,
+        "name": {
+          "local": "Djidja",
+          "en": "Djidja",
+          "slug": "djidja-bj1205"
+        }
+      },
+      {
+        "id": "BJ-A004153",
+        "level": 3,
+        "name": {
+          "local": "Mougnon",
+          "en": "Mougnon",
+          "slug": "mougnon-004153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

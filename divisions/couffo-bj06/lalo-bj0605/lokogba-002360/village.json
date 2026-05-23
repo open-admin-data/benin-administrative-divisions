@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002365",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnamame",
+      "en": "Gnamame",
+      "slug": "gnamame-002365"
+    },
+    "code": {
+      "id": "BJ-V002365",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002360",
+      "level": 3,
+      "name": {
+        "local": "Lokogba",
+        "en": "Lokogba",
+        "slug": "lokogba-002360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002360",
+        "level": 3,
+        "name": {
+          "local": "Lokogba",
+          "en": "Lokogba",
+          "slug": "lokogba-002360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002361",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kaïhoue",
+      "en": "Kaïhoue",
+      "slug": "kahoue-002361"
+    },
+    "code": {
+      "id": "BJ-V002361",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002360",
+      "level": 3,
+      "name": {
+        "local": "Lokogba",
+        "en": "Lokogba",
+        "slug": "lokogba-002360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002360",
+        "level": 3,
+        "name": {
+          "local": "Lokogba",
+          "en": "Lokogba",
+          "slug": "lokogba-002360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002362",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouivonhoue",
+      "en": "Kouivonhoue",
+      "slug": "kouivonhoue-002362"
+    },
+    "code": {
+      "id": "BJ-V002362",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002360",
+      "level": 3,
+      "name": {
+        "local": "Lokogba",
+        "en": "Lokogba",
+        "slug": "lokogba-002360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002360",
+        "level": 3,
+        "name": {
+          "local": "Lokogba",
+          "en": "Lokogba",
+          "slug": "lokogba-002360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002363",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokogba Centre",
+      "en": "Lokogba Centre",
+      "slug": "lokogba-centre-002363"
+    },
+    "code": {
+      "id": "BJ-V002363",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002360",
+      "level": 3,
+      "name": {
+        "local": "Lokogba",
+        "en": "Lokogba",
+        "slug": "lokogba-002360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002360",
+        "level": 3,
+        "name": {
+          "local": "Lokogba",
+          "en": "Lokogba",
+          "slug": "lokogba-002360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002364",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Toulehoudji",
+      "en": "Toulehoudji",
+      "slug": "toulehoudji-002364"
+    },
+    "code": {
+      "id": "BJ-V002364",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002360",
+      "level": 3,
+      "name": {
+        "local": "Lokogba",
+        "en": "Lokogba",
+        "slug": "lokogba-002360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002360",
+        "level": 3,
+        "name": {
+          "local": "Lokogba",
+          "en": "Lokogba",
+          "slug": "lokogba-002360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002366",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yobohoue",
+      "en": "Yobohoue",
+      "slug": "yobohoue-002366"
+    },
+    "code": {
+      "id": "BJ-V002366",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002360",
+      "level": 3,
+      "name": {
+        "local": "Lokogba",
+        "en": "Lokogba",
+        "slug": "lokogba-002360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002360",
+        "level": 3,
+        "name": {
+          "local": "Lokogba",
+          "en": "Lokogba",
+          "slug": "lokogba-002360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002367",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoundjame",
+      "en": "Zoundjame",
+      "slug": "zoundjame-002367"
+    },
+    "code": {
+      "id": "BJ-V002367",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002360",
+      "level": 3,
+      "name": {
+        "local": "Lokogba",
+        "en": "Lokogba",
+        "slug": "lokogba-002360"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002360",
+        "level": 3,
+        "name": {
+          "local": "Lokogba",
+          "en": "Lokogba",
+          "slug": "lokogba-002360"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.873",
+      "lon": "1.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

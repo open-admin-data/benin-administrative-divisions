@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V001082",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbetigao",
+      "en": "Gbetigao",
+      "slug": "gbetigao-001082"
+    },
+    "code": {
+      "id": "BJ-V001082",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001083",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hlouazoumey",
+      "en": "Hlouazoumey",
+      "slug": "hlouazoumey-001083"
+    },
+    "code": {
+      "id": "BJ-V001083",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001084",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounhoue",
+      "en": "Hounhoue",
+      "slug": "hounhoue-001084"
+    },
+    "code": {
+      "id": "BJ-V001084",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001085",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpacomey",
+      "en": "Kpacomey",
+      "slug": "kpacomey-001085"
+    },
+    "code": {
+      "id": "BJ-V001085",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001086",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lokpodji",
+      "en": "Lokpodji",
+      "slug": "lokpodji-001086"
+    },
+    "code": {
+      "id": "BJ-V001086",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001087",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Nonhoueto",
+      "en": "Nonhoueto",
+      "slug": "nonhoueto-001087"
+    },
+    "code": {
+      "id": "BJ-V001087",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001088",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Somai",
+      "en": "Somai",
+      "slug": "somai-001088"
+    },
+    "code": {
+      "id": "BJ-V001088",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001089",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchinancomey",
+      "en": "Tchinancomey",
+      "slug": "tchinancomey-001089"
+    },
+    "code": {
+      "id": "BJ-V001089",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001090",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Todo",
+      "en": "Todo",
+      "slug": "todo-001090"
+    },
+    "code": {
+      "id": "BJ-V001090",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001091",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vekky Daho",
+      "en": "Vekky Daho",
+      "slug": "vekky-daho-001091"
+    },
+    "code": {
+      "id": "BJ-V001091",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001092",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vekky Dogbodji",
+      "en": "Vekky Dogbodji",
+      "slug": "vekky-dogbodji-001092"
+    },
+    "code": {
+      "id": "BJ-V001092",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001093",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounhomey",
+      "en": "Zounhomey",
+      "slug": "zounhomey-001093"
+    },
+    "code": {
+      "id": "BJ-V001093",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001081",
+      "level": 3,
+      "name": {
+        "local": "Vekky",
+        "en": "Vekky",
+        "slug": "vekky-001081"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001081",
+        "level": 3,
+        "name": {
+          "local": "Vekky",
+          "en": "Vekky",
+          "slug": "vekky-001081"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.486",
+      "lon": "2.42"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

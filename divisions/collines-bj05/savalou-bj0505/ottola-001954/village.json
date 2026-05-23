@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001955",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpaki",
+      "en": "Akpaki",
+      "slug": "akpaki-001955"
+    },
+    "code": {
+      "id": "BJ-V001955",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001954",
+      "level": 3,
+      "name": {
+        "local": "Ottola",
+        "en": "Ottola",
+        "slug": "ottola-001954"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001954",
+        "level": 3,
+        "name": {
+          "local": "Ottola",
+          "en": "Ottola",
+          "slug": "ottola-001954"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.154",
+      "lon": "1.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001956",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igberi",
+      "en": "Igberi",
+      "slug": "igberi-001956"
+    },
+    "code": {
+      "id": "BJ-V001956",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001954",
+      "level": 3,
+      "name": {
+        "local": "Ottola",
+        "en": "Ottola",
+        "slug": "ottola-001954"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001954",
+        "level": 3,
+        "name": {
+          "local": "Ottola",
+          "en": "Ottola",
+          "slug": "ottola-001954"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.154",
+      "lon": "1.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001957",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Issale",
+      "en": "Issale",
+      "slug": "issale-001957"
+    },
+    "code": {
+      "id": "BJ-V001957",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001954",
+      "level": 3,
+      "name": {
+        "local": "Ottola",
+        "en": "Ottola",
+        "slug": "ottola-001954"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0505",
+        "level": 2,
+        "name": {
+          "local": "Savalou",
+          "en": "Savalou",
+          "slug": "savalou-bj0505"
+        }
+      },
+      {
+        "id": "BJ-A001954",
+        "level": 3,
+        "name": {
+          "local": "Ottola",
+          "en": "Ottola",
+          "slug": "ottola-001954"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.154",
+      "lon": "1.658"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

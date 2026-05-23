@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001876",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Laminou",
+    "en": "Laminou",
+    "slug": "laminou-001876"
+  },
+  "code": {
+    "id": "BJ-A001876",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0504",
+    "level": 2,
+    "name": {
+      "local": "Ouesse",
+      "en": "Ouesse",
+      "slug": "ouesse-bj0504"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0504",
+      "level": 2,
+      "name": {
+        "local": "Ouesse",
+        "en": "Ouesse",
+        "slug": "ouesse-bj0504"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.494",
+    "lon": "2.422"
+  },
+  "metadata": {},
+  "source": {}
+}

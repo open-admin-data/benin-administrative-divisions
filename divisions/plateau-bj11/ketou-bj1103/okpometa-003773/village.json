@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003774",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idjou",
+      "en": "Idjou",
+      "slug": "idjou-003774"
+    },
+    "code": {
+      "id": "BJ-V003774",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003773",
+      "level": 3,
+      "name": {
+        "local": "Okpometa",
+        "en": "Okpometa",
+        "slug": "okpometa-003773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003773",
+        "level": 3,
+        "name": {
+          "local": "Okpometa",
+          "en": "Okpometa",
+          "slug": "okpometa-003773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.396",
+      "lon": "2.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003775",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ofia",
+      "en": "Ofia",
+      "slug": "ofia-003775"
+    },
+    "code": {
+      "id": "BJ-V003775",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003773",
+      "level": 3,
+      "name": {
+        "local": "Okpometa",
+        "en": "Okpometa",
+        "slug": "okpometa-003773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003773",
+        "level": 3,
+        "name": {
+          "local": "Okpometa",
+          "en": "Okpometa",
+          "slug": "okpometa-003773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.396",
+      "lon": "2.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003776",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Okpometa",
+      "en": "Okpometa",
+      "slug": "okpometa-003776"
+    },
+    "code": {
+      "id": "BJ-V003776",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003773",
+      "level": 3,
+      "name": {
+        "local": "Okpometa",
+        "en": "Okpometa",
+        "slug": "okpometa-003773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003773",
+        "level": 3,
+        "name": {
+          "local": "Okpometa",
+          "en": "Okpometa",
+          "slug": "okpometa-003773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.396",
+      "lon": "2.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003777",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Omou",
+      "en": "Omou",
+      "slug": "omou-003777"
+    },
+    "code": {
+      "id": "BJ-V003777",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003773",
+      "level": 3,
+      "name": {
+        "local": "Okpometa",
+        "en": "Okpometa",
+        "slug": "okpometa-003773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003773",
+        "level": 3,
+        "name": {
+          "local": "Okpometa",
+          "en": "Okpometa",
+          "slug": "okpometa-003773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.396",
+      "lon": "2.671"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

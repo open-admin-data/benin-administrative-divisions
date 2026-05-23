@@ -1,0 +1,48 @@
+{
+  "id": "BJ0203",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Kobli",
+    "en": "Kobli",
+    "slug": "kobli-bj0203"
+  },
+  "code": {
+    "id": "BJ0203",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ02",
+    "level": 1,
+    "name": {
+      "local": "Atacora",
+      "en": "Atacora",
+      "slug": "atacora-bj02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 4,
+    "village": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.486",
+    "lon": "1.009"
+  },
+  "metadata": {},
+  "source": {}
+}

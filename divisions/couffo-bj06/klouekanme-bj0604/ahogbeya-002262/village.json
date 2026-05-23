@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BJ-V002263",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aglali",
+      "en": "Aglali",
+      "slug": "aglali-002263"
+    },
+    "code": {
+      "id": "BJ-V002263",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002264",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahogbeya",
+      "en": "Ahogbeya",
+      "slug": "ahogbeya-002264"
+    },
+    "code": {
+      "id": "BJ-V002264",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002265",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dadji",
+      "en": "Dadji",
+      "slug": "dadji-002265"
+    },
+    "code": {
+      "id": "BJ-V002265",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002266",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djihami",
+      "en": "Djihami",
+      "slug": "djihami-002266"
+    },
+    "code": {
+      "id": "BJ-V002266",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002267",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganhayadji",
+      "en": "Ganhayadji",
+      "slug": "ganhayadji-002267"
+    },
+    "code": {
+      "id": "BJ-V002267",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002268",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Klossou",
+      "en": "Klossou",
+      "slug": "klossou-002268"
+    },
+    "code": {
+      "id": "BJ-V002268",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002269",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kplakatagon",
+      "en": "Kplakatagon",
+      "slug": "kplakatagon-002269"
+    },
+    "code": {
+      "id": "BJ-V002269",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002270",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mademe",
+      "en": "Mademe",
+      "slug": "mademe-002270"
+    },
+    "code": {
+      "id": "BJ-V002270",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002262",
+      "level": 3,
+      "name": {
+        "local": "Ahogbeya",
+        "en": "Ahogbeya",
+        "slug": "ahogbeya-002262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002262",
+        "level": 3,
+        "name": {
+          "local": "Ahogbeya",
+          "en": "Ahogbeya",
+          "slug": "ahogbeya-002262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "1.895"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

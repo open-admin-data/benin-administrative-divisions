@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V002052",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adame",
+      "en": "Adame",
+      "slug": "adame-002052"
+    },
+    "code": {
+      "id": "BJ-V002052",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002053",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adandehoue",
+      "en": "Adandehoue",
+      "slug": "adandehoue-002053"
+    },
+    "code": {
+      "id": "BJ-V002053",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002054",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Attohoue",
+      "en": "Attohoue",
+      "slug": "attohoue-002054"
+    },
+    "code": {
+      "id": "BJ-V002054",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002055",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bozinkpe",
+      "en": "Bozinkpe",
+      "slug": "bozinkpe-002055"
+    },
+    "code": {
+      "id": "BJ-V002055",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002056",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekandji",
+      "en": "Dekandji",
+      "slug": "dekandji-002056"
+    },
+    "code": {
+      "id": "BJ-V002056",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002057",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekpo",
+      "en": "Dekpo",
+      "slug": "dekpo-002057"
+    },
+    "code": {
+      "id": "BJ-V002057",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002058",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnonfihoue",
+      "en": "Gnonfihoue",
+      "slug": "gnonfihoue-002058"
+    },
+    "code": {
+      "id": "BJ-V002058",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002059",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hontome",
+      "en": "Hontome",
+      "slug": "hontome-002059"
+    },
+    "code": {
+      "id": "BJ-V002059",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002060",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koyohoue",
+      "en": "Koyohoue",
+      "slug": "koyohoue-002060"
+    },
+    "code": {
+      "id": "BJ-V002060",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002061",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lagbave",
+      "en": "Lagbave",
+      "slug": "lagbave-002061"
+    },
+    "code": {
+      "id": "BJ-V002061",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002062",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sehonouhoue",
+      "en": "Sehonouhoue",
+      "slug": "sehonouhoue-002062"
+    },
+    "code": {
+      "id": "BJ-V002062",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002063",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchatehoue",
+      "en": "Tchatehoue",
+      "slug": "tchatehoue-002063"
+    },
+    "code": {
+      "id": "BJ-V002063",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002051",
+      "level": 3,
+      "name": {
+        "local": "Dekpo",
+        "en": "Dekpo",
+        "slug": "dekpo-002051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002051",
+        "level": 3,
+        "name": {
+          "local": "Dekpo",
+          "en": "Dekpo",
+          "slug": "dekpo-002051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7",
+      "lon": "1.681"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

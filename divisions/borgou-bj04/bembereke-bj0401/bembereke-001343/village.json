@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001344",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bembereke Est",
+      "en": "Bembereke Est",
+      "slug": "bembereke-est-001344"
+    },
+    "code": {
+      "id": "BJ-V001344",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001345",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bembereke Ouest",
+      "en": "Bembereke Ouest",
+      "slug": "bembereke-ouest-001345"
+    },
+    "code": {
+      "id": "BJ-V001345",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001346",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gando",
+      "en": "Gando",
+      "slug": "gando-001346"
+    },
+    "code": {
+      "id": "BJ-V001346",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001347",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guere",
+      "en": "Guere",
+      "slug": "guere-001347"
+    },
+    "code": {
+      "id": "BJ-V001347",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001348",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokabo",
+      "en": "Kokabo",
+      "slug": "kokabo-001348"
+    },
+    "code": {
+      "id": "BJ-V001348",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001349",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kossou",
+      "en": "Kossou",
+      "slug": "kossou-001349"
+    },
+    "code": {
+      "id": "BJ-V001349",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001350",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pedarou",
+      "en": "Pedarou",
+      "slug": "pedarou-001350"
+    },
+    "code": {
+      "id": "BJ-V001350",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001351",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Saore",
+      "en": "Saore",
+      "slug": "saore-001351"
+    },
+    "code": {
+      "id": "BJ-V001351",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001352",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wanrarou",
+      "en": "Wanrarou",
+      "slug": "wanrarou-001352"
+    },
+    "code": {
+      "id": "BJ-V001352",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001343",
+      "level": 3,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-001343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001343",
+        "level": 3,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-001343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "2.668"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

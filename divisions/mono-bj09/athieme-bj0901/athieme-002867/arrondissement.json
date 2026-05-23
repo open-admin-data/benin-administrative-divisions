@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002867",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Athieme",
+    "en": "Athieme",
+    "slug": "athieme-002867"
+  },
+  "code": {
+    "id": "BJ-A002867",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0901",
+    "level": 2,
+    "name": {
+      "local": "Athieme",
+      "en": "Athieme",
+      "slug": "athieme-bj0901"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0901",
+      "level": 2,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-bj0901"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.581",
+    "lon": "1.668"
+  },
+  "metadata": {},
+  "source": {}
+}

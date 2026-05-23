@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V004193",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonkon",
+      "en": "Agonkon",
+      "slug": "agonkon-004193"
+    },
+    "code": {
+      "id": "BJ-V004193",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004194",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bossa I",
+      "en": "Bossa I",
+      "slug": "bossa-i-004194"
+    },
+    "code": {
+      "id": "BJ-V004194",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004195",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bossa Ii",
+      "en": "Bossa Ii",
+      "slug": "bossa-ii-004195"
+    },
+    "code": {
+      "id": "BJ-V004195",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004197",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbokpago",
+      "en": "Gbokpago",
+      "slug": "gbokpago-004197"
+    },
+    "code": {
+      "id": "BJ-V004197",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004198",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnanli",
+      "en": "Gnanli",
+      "slug": "gnanli-004198"
+    },
+    "code": {
+      "id": "BJ-V004198",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004199",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houanve",
+      "en": "Houanve",
+      "slug": "houanve-004199"
+    },
+    "code": {
+      "id": "BJ-V004199",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004196",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tozoungo",
+      "en": "Tozoungo",
+      "slug": "tozoungo-004196"
+    },
+    "code": {
+      "id": "BJ-V004196",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004200",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yaago",
+      "en": "Yaago",
+      "slug": "yaago-004200"
+    },
+    "code": {
+      "id": "BJ-V004200",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004201",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungue",
+      "en": "Zoungue",
+      "slug": "zoungue-004201"
+    },
+    "code": {
+      "id": "BJ-V004201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004192",
+      "level": 3,
+      "name": {
+        "local": "Dasso",
+        "en": "Dasso",
+        "slug": "dasso-004192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1206",
+        "level": 2,
+        "name": {
+          "local": "Ouinhi",
+          "en": "Ouinhi",
+          "slug": "ouinhi-bj1206"
+        }
+      },
+      {
+        "id": "BJ-A004192",
+        "level": 3,
+        "name": {
+          "local": "Dasso",
+          "en": "Dasso",
+          "slug": "dasso-004192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "2.05"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

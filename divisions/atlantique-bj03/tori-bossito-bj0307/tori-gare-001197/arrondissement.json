@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001197",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Tori Gare",
+    "en": "Tori Gare",
+    "slug": "tori-gare-001197"
+  },
+  "code": {
+    "id": "BJ-A001197",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0307",
+    "level": 2,
+    "name": {
+      "local": "Tori-Bossito",
+      "en": "Tori-Bossito",
+      "slug": "tori-bossito-bj0307"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0307",
+      "level": 2,
+      "name": {
+        "local": "Tori-Bossito",
+        "en": "Tori-Bossito",
+        "slug": "tori-bossito-bj0307"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.512",
+    "lon": "2.175"
+  },
+  "metadata": {},
+  "source": {}
+}

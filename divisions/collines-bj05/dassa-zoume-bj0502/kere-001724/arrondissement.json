@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001724",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Kere",
+    "en": "Kere",
+    "slug": "kere-001724"
+  },
+  "code": {
+    "id": "BJ-A001724",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0502",
+    "level": 2,
+    "name": {
+      "local": "Dassa-Zoume",
+      "en": "Dassa-Zoume",
+      "slug": "dassa-zoume-bj0502"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0502",
+      "level": 2,
+      "name": {
+        "local": "Dassa-Zoume",
+        "en": "Dassa-Zoume",
+        "slug": "dassa-zoume-bj0502"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.834",
+    "lon": "2.193"
+  },
+  "metadata": {},
+  "source": {}
+}

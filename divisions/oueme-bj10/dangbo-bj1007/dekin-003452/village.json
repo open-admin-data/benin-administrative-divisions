@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V003453",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affio",
+      "en": "Affio",
+      "slug": "affio-003453"
+    },
+    "code": {
+      "id": "BJ-V003453",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003452",
+      "level": 3,
+      "name": {
+        "local": "Dekin",
+        "en": "Dekin",
+        "slug": "dekin-003452"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003452",
+        "level": 3,
+        "name": {
+          "local": "Dekin",
+          "en": "Dekin",
+          "slug": "dekin-003452"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003454",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounhoue",
+      "en": "Hounhoue",
+      "slug": "hounhoue-003454"
+    },
+    "code": {
+      "id": "BJ-V003454",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003452",
+      "level": 3,
+      "name": {
+        "local": "Dekin",
+        "en": "Dekin",
+        "slug": "dekin-003452"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003452",
+        "level": 3,
+        "name": {
+          "local": "Dekin",
+          "en": "Dekin",
+          "slug": "dekin-003452"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003455",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kodekpeme",
+      "en": "Kodekpeme",
+      "slug": "kodekpeme-003455"
+    },
+    "code": {
+      "id": "BJ-V003455",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003452",
+      "level": 3,
+      "name": {
+        "local": "Dekin",
+        "en": "Dekin",
+        "slug": "dekin-003452"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003452",
+        "level": 3,
+        "name": {
+          "local": "Dekin",
+          "en": "Dekin",
+          "slug": "dekin-003452"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003456",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togbohounsou",
+      "en": "Togbohounsou",
+      "slug": "togbohounsou-003456"
+    },
+    "code": {
+      "id": "BJ-V003456",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003452",
+      "level": 3,
+      "name": {
+        "local": "Dekin",
+        "en": "Dekin",
+        "slug": "dekin-003452"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003452",
+        "level": 3,
+        "name": {
+          "local": "Dekin",
+          "en": "Dekin",
+          "slug": "dekin-003452"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.502"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

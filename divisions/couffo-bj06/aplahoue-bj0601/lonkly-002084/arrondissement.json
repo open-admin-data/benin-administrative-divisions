@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002084",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Lonkly",
+    "en": "Lonkly",
+    "slug": "lonkly-002084"
+  },
+  "code": {
+    "id": "BJ-A002084",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0601",
+    "level": 2,
+    "name": {
+      "local": "Aplahoue",
+      "en": "Aplahoue",
+      "slug": "aplahoue-bj0601"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ06",
+      "level": 1,
+      "name": {
+        "local": "Couffo",
+        "en": "Couffo",
+        "slug": "couffo-bj06"
+      }
+    },
+    {
+      "id": "BJ0601",
+      "level": 2,
+      "name": {
+        "local": "Aplahoue",
+        "en": "Aplahoue",
+        "slug": "aplahoue-bj0601"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.14",
+    "lon": "1.665"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004393",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Zoukou",
+    "en": "Zoukou",
+    "slug": "zoukou-004393"
+  },
+  "code": {
+    "id": "BJ-A004393",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1209",
+    "level": 2,
+    "name": {
+      "local": "Zogbodomey",
+      "en": "Zogbodomey",
+      "slug": "zogbodomey-bj1209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1209",
+      "level": 2,
+      "name": {
+        "local": "Zogbodomey",
+        "en": "Zogbodomey",
+        "slug": "zogbodomey-bj1209"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.025",
+    "lon": "2.168"
+  },
+  "metadata": {},
+  "source": {}
+}

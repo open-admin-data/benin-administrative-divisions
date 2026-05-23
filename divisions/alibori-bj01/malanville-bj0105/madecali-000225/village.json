@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000226",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kassa",
+      "en": "Kassa",
+      "slug": "kassa-000226"
+    },
+    "code": {
+      "id": "BJ-V000226",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000225",
+      "level": 3,
+      "name": {
+        "local": "Madecali",
+        "en": "Madecali",
+        "slug": "madecali-000225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000225",
+        "level": 3,
+        "name": {
+          "local": "Madecali",
+          "en": "Madecali",
+          "slug": "madecali-000225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000227",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouara Tedji",
+      "en": "Kouara Tedji",
+      "slug": "kouara-tedji-000227"
+    },
+    "code": {
+      "id": "BJ-V000227",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000225",
+      "level": 3,
+      "name": {
+        "local": "Madecali",
+        "en": "Madecali",
+        "slug": "madecali-000225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000225",
+        "level": 3,
+        "name": {
+          "local": "Madecali",
+          "en": "Madecali",
+          "slug": "madecali-000225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000228",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Madecali",
+      "en": "Madecali",
+      "slug": "madecali-000228"
+    },
+    "code": {
+      "id": "BJ-V000228",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000225",
+      "level": 3,
+      "name": {
+        "local": "Madecali",
+        "en": "Madecali",
+        "slug": "madecali-000225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000225",
+        "level": 3,
+        "name": {
+          "local": "Madecali",
+          "en": "Madecali",
+          "slug": "madecali-000225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000229",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sende",
+      "en": "Sende",
+      "slug": "sende-000229"
+    },
+    "code": {
+      "id": "BJ-V000229",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000225",
+      "level": 3,
+      "name": {
+        "local": "Madecali",
+        "en": "Madecali",
+        "slug": "madecali-000225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0105",
+        "level": 2,
+        "name": {
+          "local": "Malanville",
+          "en": "Malanville",
+          "slug": "malanville-bj0105"
+        }
+      },
+      {
+        "id": "BJ-A000225",
+        "level": 3,
+        "name": {
+          "local": "Madecali",
+          "en": "Madecali",
+          "slug": "madecali-000225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.642",
+      "lon": "3.248"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

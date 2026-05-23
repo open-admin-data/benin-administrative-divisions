@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V004239",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Don Aliho",
+      "en": "Don Aliho",
+      "slug": "don-aliho-004239"
+    },
+    "code": {
+      "id": "BJ-V004239",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004237",
+      "level": 3,
+      "name": {
+        "local": "Don Tan",
+        "en": "Don Tan",
+        "slug": "don-tan-004237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004237",
+        "level": 3,
+        "name": {
+          "local": "Don Tan",
+          "en": "Don Tan",
+          "slug": "don-tan-004237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004241",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Don Tohome",
+      "en": "Don Tohome",
+      "slug": "don-tohome-004241"
+    },
+    "code": {
+      "id": "BJ-V004241",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004237",
+      "level": 3,
+      "name": {
+        "local": "Don Tan",
+        "en": "Don Tan",
+        "slug": "don-tan-004237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004237",
+        "level": 3,
+        "name": {
+          "local": "Don Tan",
+          "en": "Don Tan",
+          "slug": "don-tan-004237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004238",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tan Adja",
+      "en": "Tan Adja",
+      "slug": "tan-adja-004238"
+    },
+    "code": {
+      "id": "BJ-V004238",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004237",
+      "level": 3,
+      "name": {
+        "local": "Don Tan",
+        "en": "Don Tan",
+        "slug": "don-tan-004237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004237",
+        "level": 3,
+        "name": {
+          "local": "Don Tan",
+          "en": "Don Tan",
+          "slug": "don-tan-004237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004240",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tan Houegbo",
+      "en": "Tan Houegbo",
+      "slug": "tan-houegbo-004240"
+    },
+    "code": {
+      "id": "BJ-V004240",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004237",
+      "level": 3,
+      "name": {
+        "local": "Don Tan",
+        "en": "Don Tan",
+        "slug": "don-tan-004237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1208",
+        "level": 2,
+        "name": {
+          "local": "Zagnanado",
+          "en": "Zagnanado",
+          "slug": "zagnanado-bj1208"
+        }
+      },
+      {
+        "id": "BJ-A004237",
+        "level": 3,
+        "name": {
+          "local": "Don Tan",
+          "en": "Don Tan",
+          "slug": "don-tan-004237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.258",
+      "lon": "2.421"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

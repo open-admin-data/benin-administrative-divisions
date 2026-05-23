@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001999",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchakpa I",
+      "en": "Atchakpa I",
+      "slug": "atchakpa-i-001999"
+    },
+    "code": {
+      "id": "BJ-V001999",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001998",
+      "level": 3,
+      "name": {
+        "local": "Offe",
+        "en": "Offe",
+        "slug": "offe-001998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001998",
+        "level": 3,
+        "name": {
+          "local": "Offe",
+          "en": "Offe",
+          "slug": "offe-001998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002000",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchakpa Ii",
+      "en": "Atchakpa Ii",
+      "slug": "atchakpa-ii-002000"
+    },
+    "code": {
+      "id": "BJ-V002000",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001998",
+      "level": 3,
+      "name": {
+        "local": "Offe",
+        "en": "Offe",
+        "slug": "offe-001998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001998",
+        "level": 3,
+        "name": {
+          "local": "Offe",
+          "en": "Offe",
+          "slug": "offe-001998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002001",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayedjoko",
+      "en": "Ayedjoko",
+      "slug": "ayedjoko-002001"
+    },
+    "code": {
+      "id": "BJ-V002001",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001998",
+      "level": 3,
+      "name": {
+        "local": "Offe",
+        "en": "Offe",
+        "slug": "offe-001998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001998",
+        "level": 3,
+        "name": {
+          "local": "Offe",
+          "en": "Offe",
+          "slug": "offe-001998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002002",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dani",
+      "en": "Dani",
+      "slug": "dani-002002"
+    },
+    "code": {
+      "id": "BJ-V002002",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001998",
+      "level": 3,
+      "name": {
+        "local": "Offe",
+        "en": "Offe",
+        "slug": "offe-001998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001998",
+        "level": 3,
+        "name": {
+          "local": "Offe",
+          "en": "Offe",
+          "slug": "offe-001998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002003",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gobe",
+      "en": "Gobe",
+      "slug": "gobe-002003"
+    },
+    "code": {
+      "id": "BJ-V002003",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001998",
+      "level": 3,
+      "name": {
+        "local": "Offe",
+        "en": "Offe",
+        "slug": "offe-001998"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0506",
+        "level": 2,
+        "name": {
+          "local": "Save",
+          "en": "Save",
+          "slug": "save-bj0506"
+        }
+      },
+      {
+        "id": "BJ-A001998",
+        "level": 3,
+        "name": {
+          "local": "Offe",
+          "en": "Offe",
+          "slug": "offe-001998"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.008",
+      "lon": "2.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

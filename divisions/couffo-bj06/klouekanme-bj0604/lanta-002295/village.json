@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V002298",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekandji",
+      "en": "Dekandji",
+      "slug": "dekandji-002298"
+    },
+    "code": {
+      "id": "BJ-V002298",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002295",
+      "level": 3,
+      "name": {
+        "local": "Lanta",
+        "en": "Lanta",
+        "slug": "lanta-002295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002295",
+        "level": 3,
+        "name": {
+          "local": "Lanta",
+          "en": "Lanta",
+          "slug": "lanta-002295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002296",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbowime",
+      "en": "Gbowime",
+      "slug": "gbowime-002296"
+    },
+    "code": {
+      "id": "BJ-V002296",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002295",
+      "level": 3,
+      "name": {
+        "local": "Lanta",
+        "en": "Lanta",
+        "slug": "lanta-002295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002295",
+        "level": 3,
+        "name": {
+          "local": "Lanta",
+          "en": "Lanta",
+          "slug": "lanta-002295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002297",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lanta",
+      "en": "Lanta",
+      "slug": "lanta-002297"
+    },
+    "code": {
+      "id": "BJ-V002297",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002295",
+      "level": 3,
+      "name": {
+        "local": "Lanta",
+        "en": "Lanta",
+        "slug": "lanta-002295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002295",
+        "level": 3,
+        "name": {
+          "local": "Lanta",
+          "en": "Lanta",
+          "slug": "lanta-002295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002299",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sawame Houeyiho",
+      "en": "Sawame Houeyiho",
+      "slug": "sawame-houeyiho-002299"
+    },
+    "code": {
+      "id": "BJ-V002299",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002295",
+      "level": 3,
+      "name": {
+        "local": "Lanta",
+        "en": "Lanta",
+        "slug": "lanta-002295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002295",
+        "level": 3,
+        "name": {
+          "local": "Lanta",
+          "en": "Lanta",
+          "slug": "lanta-002295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002301",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tikanme Kpodji",
+      "en": "Tikanme Kpodji",
+      "slug": "tikanme-kpodji-002301"
+    },
+    "code": {
+      "id": "BJ-V002301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002295",
+      "level": 3,
+      "name": {
+        "local": "Lanta",
+        "en": "Lanta",
+        "slug": "lanta-002295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002295",
+        "level": 3,
+        "name": {
+          "local": "Lanta",
+          "en": "Lanta",
+          "slug": "lanta-002295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002300",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokanme Aliho",
+      "en": "Tokanme Aliho",
+      "slug": "tokanme-aliho-002300"
+    },
+    "code": {
+      "id": "BJ-V002300",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002295",
+      "level": 3,
+      "name": {
+        "local": "Lanta",
+        "en": "Lanta",
+        "slug": "lanta-002295"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0604",
+        "level": 2,
+        "name": {
+          "local": "Klouekanme",
+          "en": "Klouekanme",
+          "slug": "klouekanme-bj0604"
+        }
+      },
+      {
+        "id": "BJ-A002295",
+        "level": 3,
+        "name": {
+          "local": "Lanta",
+          "en": "Lanta",
+          "slug": "lanta-002295"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.867"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004179",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Djidja",
+    "en": "Djidja",
+    "slug": "djidja-004179"
+  },
+  "code": {
+    "id": "BJ-A004179",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1205",
+    "level": 2,
+    "name": {
+      "local": "Djidja",
+      "en": "Djidja",
+      "slug": "djidja-bj1205"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1205",
+      "level": 2,
+      "name": {
+        "local": "Djidja",
+        "en": "Djidja",
+        "slug": "djidja-bj1205"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.345",
+    "lon": "1.934"
+  },
+  "metadata": {},
+  "source": {}
+}

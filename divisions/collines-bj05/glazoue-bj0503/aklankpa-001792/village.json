@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001793",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affizoungo I",
+      "en": "Affizoungo I",
+      "slug": "affizoungo-i-001793"
+    },
+    "code": {
+      "id": "BJ-V001793",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001792",
+      "level": 3,
+      "name": {
+        "local": "Aklankpa",
+        "en": "Aklankpa",
+        "slug": "aklankpa-001792"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001792",
+        "level": 3,
+        "name": {
+          "local": "Aklankpa",
+          "en": "Aklankpa",
+          "slug": "aklankpa-001792"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.984",
+      "lon": "2.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001794",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Affizoungo Ii",
+      "en": "Affizoungo Ii",
+      "slug": "affizoungo-ii-001794"
+    },
+    "code": {
+      "id": "BJ-V001794",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001792",
+      "level": 3,
+      "name": {
+        "local": "Aklankpa",
+        "en": "Aklankpa",
+        "slug": "aklankpa-001792"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001792",
+        "level": 3,
+        "name": {
+          "local": "Aklankpa",
+          "en": "Aklankpa",
+          "slug": "aklankpa-001792"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.984",
+      "lon": "2.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001795",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allawenoussa I",
+      "en": "Allawenoussa I",
+      "slug": "allawenoussa-i-001795"
+    },
+    "code": {
+      "id": "BJ-V001795",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001792",
+      "level": 3,
+      "name": {
+        "local": "Aklankpa",
+        "en": "Aklankpa",
+        "slug": "aklankpa-001792"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001792",
+        "level": 3,
+        "name": {
+          "local": "Aklankpa",
+          "en": "Aklankpa",
+          "slug": "aklankpa-001792"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.984",
+      "lon": "2.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001796",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Allawenoussa Ii",
+      "en": "Allawenoussa Ii",
+      "slug": "allawenoussa-ii-001796"
+    },
+    "code": {
+      "id": "BJ-V001796",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001792",
+      "level": 3,
+      "name": {
+        "local": "Aklankpa",
+        "en": "Aklankpa",
+        "slug": "aklankpa-001792"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001792",
+        "level": 3,
+        "name": {
+          "local": "Aklankpa",
+          "en": "Aklankpa",
+          "slug": "aklankpa-001792"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.984",
+      "lon": "2.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001797",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lagbo",
+      "en": "Lagbo",
+      "slug": "lagbo-001797"
+    },
+    "code": {
+      "id": "BJ-V001797",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001792",
+      "level": 3,
+      "name": {
+        "local": "Aklankpa",
+        "en": "Aklankpa",
+        "slug": "aklankpa-001792"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001792",
+        "level": 3,
+        "name": {
+          "local": "Aklankpa",
+          "en": "Aklankpa",
+          "slug": "aklankpa-001792"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.984",
+      "lon": "2.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001798",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sowignandji",
+      "en": "Sowignandji",
+      "slug": "sowignandji-001798"
+    },
+    "code": {
+      "id": "BJ-V001798",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001792",
+      "level": 3,
+      "name": {
+        "local": "Aklankpa",
+        "en": "Aklankpa",
+        "slug": "aklankpa-001792"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0503",
+        "level": 2,
+        "name": {
+          "local": "Glazoue",
+          "en": "Glazoue",
+          "slug": "glazoue-bj0503"
+        }
+      },
+      {
+        "id": "BJ-A001792",
+        "level": 3,
+        "name": {
+          "local": "Aklankpa",
+          "en": "Aklankpa",
+          "slug": "aklankpa-001792"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.984",
+      "lon": "2.228"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

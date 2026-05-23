@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001178",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azongo",
+      "en": "Azongo",
+      "slug": "azongo-001178"
+    },
+    "code": {
+      "id": "BJ-V001178",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001175",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Cada",
+        "en": "Azohoue Cada",
+        "slug": "azohoue-cada-001175"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001175",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Cada",
+          "en": "Azohoue Cada",
+          "slug": "azohoue-cada-001175"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001177",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Cada Ii",
+      "en": "Cada Ii",
+      "slug": "cada-ii-001177"
+    },
+    "code": {
+      "id": "BJ-V001177",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001175",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Cada",
+        "en": "Azohoue Cada",
+        "slug": "azohoue-cada-001175"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001175",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Cada",
+          "en": "Azohoue Cada",
+          "slug": "azohoue-cada-001175"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001176",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngo",
+      "en": "Houngo",
+      "slug": "houngo-001176"
+    },
+    "code": {
+      "id": "BJ-V001176",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001175",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Cada",
+        "en": "Azohoue Cada",
+        "slug": "azohoue-cada-001175"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001175",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Cada",
+          "en": "Azohoue Cada",
+          "slug": "azohoue-cada-001175"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001179",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ketessa Agladji",
+      "en": "Ketessa Agladji",
+      "slug": "ketessa-agladji-001179"
+    },
+    "code": {
+      "id": "BJ-V001179",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001175",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Cada",
+        "en": "Azohoue Cada",
+        "slug": "azohoue-cada-001175"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001175",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Cada",
+          "en": "Azohoue Cada",
+          "slug": "azohoue-cada-001175"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001180",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Satre",
+      "en": "Satre",
+      "slug": "satre-001180"
+    },
+    "code": {
+      "id": "BJ-V001180",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001175",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Cada",
+        "en": "Azohoue Cada",
+        "slug": "azohoue-cada-001175"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001175",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Cada",
+          "en": "Azohoue Cada",
+          "slug": "azohoue-cada-001175"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001181",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongbome",
+      "en": "Zongbome",
+      "slug": "zongbome-001181"
+    },
+    "code": {
+      "id": "BJ-V001181",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001175",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Cada",
+        "en": "Azohoue Cada",
+        "slug": "azohoue-cada-001175"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001175",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Cada",
+          "en": "Azohoue Cada",
+          "slug": "azohoue-cada-001175"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001182",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounvessehou",
+      "en": "Zounvessehou",
+      "slug": "zounvessehou-001182"
+    },
+    "code": {
+      "id": "BJ-V001182",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001175",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Cada",
+        "en": "Azohoue Cada",
+        "slug": "azohoue-cada-001175"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001175",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Cada",
+          "en": "Azohoue Cada",
+          "slug": "azohoue-cada-001175"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.558",
+      "lon": "2.099"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

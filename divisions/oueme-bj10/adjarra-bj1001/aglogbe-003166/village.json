@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003167",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbomey Takplikpo",
+      "en": "Agbomey Takplikpo",
+      "slug": "agbomey-takplikpo-003167"
+    },
+    "code": {
+      "id": "BJ-V003167",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003168",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aglogbe",
+      "en": "Aglogbe",
+      "slug": "aglogbe-003168"
+    },
+    "code": {
+      "id": "BJ-V003168",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003169",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayihounzo",
+      "en": "Ayihounzo",
+      "slug": "ayihounzo-003169"
+    },
+    "code": {
+      "id": "BJ-V003169",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003170",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bocovi Tchaka",
+      "en": "Bocovi Tchaka",
+      "slug": "bocovi-tchaka-003170"
+    },
+    "code": {
+      "id": "BJ-V003170",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003171",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Do Hongla",
+      "en": "Do Hongla",
+      "slug": "do-hongla-003171"
+    },
+    "code": {
+      "id": "BJ-V003171",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003172",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hahame",
+      "en": "Hahame",
+      "slug": "hahame-003172"
+    },
+    "code": {
+      "id": "BJ-V003172",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003173",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sedje",
+      "en": "Sedje",
+      "slug": "sedje-003173"
+    },
+    "code": {
+      "id": "BJ-V003173",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003174",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokome",
+      "en": "Tokome",
+      "slug": "tokome-003174"
+    },
+    "code": {
+      "id": "BJ-V003174",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003175",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vidjinan",
+      "en": "Vidjinan",
+      "slug": "vidjinan-003175"
+    },
+    "code": {
+      "id": "BJ-V003175",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003166",
+      "level": 3,
+      "name": {
+        "local": "Aglogbe",
+        "en": "Aglogbe",
+        "slug": "aglogbe-003166"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1001",
+        "level": 2,
+        "name": {
+          "local": "Adjarra",
+          "en": "Adjarra",
+          "slug": "adjarra-bj1001"
+        }
+      },
+      {
+        "id": "BJ-A003166",
+        "level": 3,
+        "name": {
+          "local": "Aglogbe",
+          "en": "Aglogbe",
+          "slug": "aglogbe-003166"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.485",
+      "lon": "2.688"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

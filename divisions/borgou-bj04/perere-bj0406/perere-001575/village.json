@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001576",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bawera (perere I)",
+      "en": "Bawera (perere I)",
+      "slug": "bawera-perere-i-001576"
+    },
+    "code": {
+      "id": "BJ-V001576",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001575",
+      "level": 3,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-001575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001575",
+        "level": 3,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-001575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001577",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mima Bery (perere Ii)",
+      "en": "Mima Bery (perere Ii)",
+      "slug": "mima-bery-perere-ii-001577"
+    },
+    "code": {
+      "id": "BJ-V001577",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001575",
+      "level": 3,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-001575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001575",
+        "level": 3,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-001575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001578",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ourarou",
+      "en": "Ourarou",
+      "slug": "ourarou-001578"
+    },
+    "code": {
+      "id": "BJ-V001578",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001575",
+      "level": 3,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-001575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001575",
+        "level": 3,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-001575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001579",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Peregourou",
+      "en": "Peregourou",
+      "slug": "peregourou-001579"
+    },
+    "code": {
+      "id": "BJ-V001579",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001575",
+      "level": 3,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-001575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001575",
+        "level": 3,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-001575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001580",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Perere Peulh",
+      "en": "Perere Peulh",
+      "slug": "perere-peulh-001580"
+    },
+    "code": {
+      "id": "BJ-V001580",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001575",
+      "level": 3,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-001575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001575",
+        "level": 3,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-001575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001581",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Soubado",
+      "en": "Soubado",
+      "slug": "soubado-001581"
+    },
+    "code": {
+      "id": "BJ-V001581",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001575",
+      "level": 3,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-001575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001575",
+        "level": 3,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-001575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001582",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Worokpo",
+      "en": "Worokpo",
+      "slug": "worokpo-001582"
+    },
+    "code": {
+      "id": "BJ-V001582",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001575",
+      "level": 3,
+      "name": {
+        "local": "Perere",
+        "en": "Perere",
+        "slug": "perere-001575"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0406",
+        "level": 2,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-bj0406"
+        }
+      },
+      {
+        "id": "BJ-A001575",
+        "level": 3,
+        "name": {
+          "local": "Perere",
+          "en": "Perere",
+          "slug": "perere-001575"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.798",
+      "lon": "2.991"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002034",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agname",
+      "en": "Agname",
+      "slug": "agname-002034"
+    },
+    "code": {
+      "id": "BJ-V002034",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002033",
+      "level": 3,
+      "name": {
+        "local": "Atome",
+        "en": "Atome",
+        "slug": "atome-002033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002033",
+        "level": 3,
+        "name": {
+          "local": "Atome",
+          "en": "Atome",
+          "slug": "atome-002033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.316",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002035",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agodogoui",
+      "en": "Agodogoui",
+      "slug": "agodogoui-002035"
+    },
+    "code": {
+      "id": "BJ-V002035",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002033",
+      "level": 3,
+      "name": {
+        "local": "Atome",
+        "en": "Atome",
+        "slug": "atome-002033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002033",
+        "level": 3,
+        "name": {
+          "local": "Atome",
+          "en": "Atome",
+          "slug": "atome-002033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.316",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002036",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avegame",
+      "en": "Avegame",
+      "slug": "avegame-002036"
+    },
+    "code": {
+      "id": "BJ-V002036",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002033",
+      "level": 3,
+      "name": {
+        "local": "Atome",
+        "en": "Atome",
+        "slug": "atome-002033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002033",
+        "level": 3,
+        "name": {
+          "local": "Atome",
+          "en": "Atome",
+          "slug": "atome-002033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.316",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002037",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gougouta",
+      "en": "Gougouta",
+      "slug": "gougouta-002037"
+    },
+    "code": {
+      "id": "BJ-V002037",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002033",
+      "level": 3,
+      "name": {
+        "local": "Atome",
+        "en": "Atome",
+        "slug": "atome-002033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002033",
+        "level": 3,
+        "name": {
+          "local": "Atome",
+          "en": "Atome",
+          "slug": "atome-002033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.316",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002038",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hevi",
+      "en": "Hevi",
+      "slug": "hevi-002038"
+    },
+    "code": {
+      "id": "BJ-V002038",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002033",
+      "level": 3,
+      "name": {
+        "local": "Atome",
+        "en": "Atome",
+        "slug": "atome-002033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002033",
+        "level": 3,
+        "name": {
+          "local": "Atome",
+          "en": "Atome",
+          "slug": "atome-002033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.316",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002039",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hontonou",
+      "en": "Hontonou",
+      "slug": "hontonou-002039"
+    },
+    "code": {
+      "id": "BJ-V002039",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002033",
+      "level": 3,
+      "name": {
+        "local": "Atome",
+        "en": "Atome",
+        "slug": "atome-002033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002033",
+        "level": 3,
+        "name": {
+          "local": "Atome",
+          "en": "Atome",
+          "slug": "atome-002033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.316",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002040",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Volly Latadji",
+      "en": "Volly Latadji",
+      "slug": "volly-latadji-002040"
+    },
+    "code": {
+      "id": "BJ-V002040",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002033",
+      "level": 3,
+      "name": {
+        "local": "Atome",
+        "en": "Atome",
+        "slug": "atome-002033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0601",
+        "level": 2,
+        "name": {
+          "local": "Aplahoue",
+          "en": "Aplahoue",
+          "slug": "aplahoue-bj0601"
+        }
+      },
+      {
+        "id": "BJ-A002033",
+        "level": 3,
+        "name": {
+          "local": "Atome",
+          "en": "Atome",
+          "slug": "atome-002033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.316",
+      "lon": "1.7"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001837",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Zaffe",
+    "en": "Zaffe",
+    "slug": "zaffe-001837"
+  },
+  "code": {
+    "id": "BJ-A001837",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0503",
+    "level": 2,
+    "name": {
+      "local": "Glazoue",
+      "en": "Glazoue",
+      "slug": "glazoue-bj0503"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0503",
+      "level": 2,
+      "name": {
+        "local": "Glazoue",
+        "en": "Glazoue",
+        "slug": "glazoue-bj0503"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.944",
+    "lon": "2.24"
+  },
+  "metadata": {},
+  "source": {}
+}

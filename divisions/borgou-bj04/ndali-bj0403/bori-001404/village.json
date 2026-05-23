@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V001405",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bori",
+      "en": "Bori",
+      "slug": "bori-001405"
+    },
+    "code": {
+      "id": "BJ-V001405",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001404",
+      "level": 3,
+      "name": {
+        "local": "Bori",
+        "en": "Bori",
+        "slug": "bori-001404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001404",
+        "level": 3,
+        "name": {
+          "local": "Bori",
+          "en": "Bori",
+          "slug": "bori-001404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.75",
+      "lon": "2.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001407",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kori",
+      "en": "Kori",
+      "slug": "kori-001407"
+    },
+    "code": {
+      "id": "BJ-V001407",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001404",
+      "level": 3,
+      "name": {
+        "local": "Bori",
+        "en": "Bori",
+        "slug": "bori-001404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001404",
+        "level": 3,
+        "name": {
+          "local": "Bori",
+          "en": "Bori",
+          "slug": "bori-001404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.75",
+      "lon": "2.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001406",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maregourou",
+      "en": "Maregourou",
+      "slug": "maregourou-001406"
+    },
+    "code": {
+      "id": "BJ-V001406",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001404",
+      "level": 3,
+      "name": {
+        "local": "Bori",
+        "en": "Bori",
+        "slug": "bori-001404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001404",
+        "level": 3,
+        "name": {
+          "local": "Bori",
+          "en": "Bori",
+          "slug": "bori-001404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.75",
+      "lon": "2.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001408",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sonnoumon",
+      "en": "Sonnoumon",
+      "slug": "sonnoumon-001408"
+    },
+    "code": {
+      "id": "BJ-V001408",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001404",
+      "level": 3,
+      "name": {
+        "local": "Bori",
+        "en": "Bori",
+        "slug": "bori-001404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001404",
+        "level": 3,
+        "name": {
+          "local": "Bori",
+          "en": "Bori",
+          "slug": "bori-001404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.75",
+      "lon": "2.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001409",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Teme",
+      "en": "Teme",
+      "slug": "teme-001409"
+    },
+    "code": {
+      "id": "BJ-V001409",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001404",
+      "level": 3,
+      "name": {
+        "local": "Bori",
+        "en": "Bori",
+        "slug": "bori-001404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0403",
+        "level": 2,
+        "name": {
+          "local": "N'Dali",
+          "en": "N'Dali",
+          "slug": "ndali-bj0403"
+        }
+      },
+      {
+        "id": "BJ-A001404",
+        "level": 3,
+        "name": {
+          "local": "Bori",
+          "en": "Bori",
+          "slug": "bori-001404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.75",
+      "lon": "2.434"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

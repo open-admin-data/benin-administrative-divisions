@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V000574",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koka",
+      "en": "Koka",
+      "slug": "koka-000574"
+    },
+    "code": {
+      "id": "BJ-V000574",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000575",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kouatena",
+      "en": "Kouatena",
+      "slug": "kouatena-000575"
+    },
+    "code": {
+      "id": "BJ-V000575",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000576",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koubirgou",
+      "en": "Koubirgou",
+      "slug": "koubirgou-000576"
+    },
+    "code": {
+      "id": "BJ-V000576",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000578",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koupeico",
+      "en": "Koupeico",
+      "slug": "koupeico-000578"
+    },
+    "code": {
+      "id": "BJ-V000578",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000579",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koussigou",
+      "en": "Koussigou",
+      "slug": "koussigou-000579"
+    },
+    "code": {
+      "id": "BJ-V000579",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000580",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Pam Pam",
+      "en": "Pam Pam",
+      "slug": "pam-pam-000580"
+    },
+    "code": {
+      "id": "BJ-V000580",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000577",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Perma",
+      "en": "Perma",
+      "slug": "perma-000577"
+    },
+    "code": {
+      "id": "BJ-V000577",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000581",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinaicire",
+      "en": "Sinaicire",
+      "slug": "sinaicire-000581"
+    },
+    "code": {
+      "id": "BJ-V000581",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000582",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tignapeti",
+      "en": "Tignapeti",
+      "slug": "tignapeti-000582"
+    },
+    "code": {
+      "id": "BJ-V000582",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000573",
+      "level": 3,
+      "name": {
+        "local": "Perma",
+        "en": "Perma",
+        "slug": "perma-000573"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0206",
+        "level": 2,
+        "name": {
+          "local": "Natitingou",
+          "en": "Natitingou",
+          "slug": "natitingou-bj0206"
+        }
+      },
+      {
+        "id": "BJ-A000573",
+        "level": 3,
+        "name": {
+          "local": "Perma",
+          "en": "Perma",
+          "slug": "perma-000573"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "1.438"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

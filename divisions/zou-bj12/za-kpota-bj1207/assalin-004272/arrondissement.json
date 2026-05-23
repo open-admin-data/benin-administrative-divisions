@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A004272",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Assalin",
+    "en": "Assalin",
+    "slug": "assalin-004272"
+  },
+  "code": {
+    "id": "BJ-A004272",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1207",
+    "level": 2,
+    "name": {
+      "local": "Za-Kpota",
+      "en": "Za-Kpota",
+      "slug": "za-kpota-bj1207"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    {
+      "id": "BJ1207",
+      "level": 2,
+      "name": {
+        "local": "Za-Kpota",
+        "en": "Za-Kpota",
+        "slug": "za-kpota-bj1207"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.232",
+    "lon": "2.186"
+  },
+  "metadata": {},
+  "source": {}
+}

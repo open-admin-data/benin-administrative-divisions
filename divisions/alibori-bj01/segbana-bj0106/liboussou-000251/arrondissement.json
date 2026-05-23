@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000251",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Liboussou",
+    "en": "Liboussou",
+    "slug": "liboussou-000251"
+  },
+  "code": {
+    "id": "BJ-A000251",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0106",
+    "level": 2,
+    "name": {
+      "local": "Segbana",
+      "en": "Segbana",
+      "slug": "segbana-bj0106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0106",
+      "level": 2,
+      "name": {
+        "local": "Segbana",
+        "en": "Segbana",
+        "slug": "segbana-bj0106"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.917",
+    "lon": "3.483"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000331",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dikouani",
+      "en": "Dikouani",
+      "slug": "dikouani-000331"
+    },
+    "code": {
+      "id": "BJ-V000331",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000332",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dipintakouani",
+      "en": "Dipintakouani",
+      "slug": "dipintakouani-000332"
+    },
+    "code": {
+      "id": "BJ-V000332",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000333",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koubegou",
+      "en": "Koubegou",
+      "slug": "koubegou-000333"
+    },
+    "code": {
+      "id": "BJ-V000333",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000334",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koubintiegou",
+      "en": "Koubintiegou",
+      "slug": "koubintiegou-000334"
+    },
+    "code": {
+      "id": "BJ-V000334",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000336",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koudadagou",
+      "en": "Koudadagou",
+      "slug": "koudadagou-000336"
+    },
+    "code": {
+      "id": "BJ-V000336",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000335",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukogou",
+      "en": "Koukogou",
+      "slug": "koukogou-000335"
+    },
+    "code": {
+      "id": "BJ-V000335",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000337",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukouatougou",
+      "en": "Koukouatougou",
+      "slug": "koukouatougou-000337"
+    },
+    "code": {
+      "id": "BJ-V000337",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000338",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tabota",
+      "en": "Tabota",
+      "slug": "tabota-000338"
+    },
+    "code": {
+      "id": "BJ-V000338",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000339",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takotchienta",
+      "en": "Takotchienta",
+      "slug": "takotchienta-000339"
+    },
+    "code": {
+      "id": "BJ-V000339",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000340",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tatouta",
+      "en": "Tatouta",
+      "slug": "tatouta-000340"
+    },
+    "code": {
+      "id": "BJ-V000340",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000341",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yatie",
+      "en": "Yatie",
+      "slug": "yatie-000341"
+    },
+    "code": {
+      "id": "BJ-V000341",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000330",
+      "level": 3,
+      "name": {
+        "local": "Tabota",
+        "en": "Tabota",
+        "slug": "tabota-000330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000330",
+        "level": 3,
+        "name": {
+          "local": "Tabota",
+          "en": "Tabota",
+          "slug": "tabota-000330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "1.046"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

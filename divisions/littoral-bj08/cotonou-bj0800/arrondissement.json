@@ -1,0 +1,730 @@
+[
+  {
+    "id": "BJ-A002783",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "10ème Arrondissement",
+      "en": "10ème Arrondissement",
+      "slug": "10me-arrondissement-002783"
+    },
+    "code": {
+      "id": "BJ-A002783",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002791",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "11ème Arrondissement",
+      "en": "11ème Arrondissement",
+      "slug": "11me-arrondissement-002791"
+    },
+    "code": {
+      "id": "BJ-A002791",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.367",
+      "lon": "2.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002805",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "12ème Arrondissement",
+      "en": "12ème Arrondissement",
+      "slug": "12me-arrondissement-002805"
+    },
+    "code": {
+      "id": "BJ-A002805",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002820",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "13ème Arrondissement",
+      "en": "13ème Arrondissement",
+      "slug": "13me-arrondissement-002820"
+    },
+    "code": {
+      "id": "BJ-A002820",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.372",
+      "lon": "2.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002671",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "1er Arrondissement",
+      "en": "1er Arrondissement",
+      "slug": "1er-arrondissement-002671"
+    },
+    "code": {
+      "id": "BJ-A002671",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.368",
+      "lon": "2.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002682",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "2ème Arrondissement",
+      "en": "2ème Arrondissement",
+      "slug": "2me-arrondissement-002682"
+    },
+    "code": {
+      "id": "BJ-A002682",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002695",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "3ème Arrondissement",
+      "en": "3ème Arrondissement",
+      "slug": "3me-arrondissement-002695"
+    },
+    "code": {
+      "id": "BJ-A002695",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.384",
+      "lon": "2.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002709",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "4ème Arrondissement",
+      "en": "4ème Arrondissement",
+      "slug": "4me-arrondissement-002709"
+    },
+    "code": {
+      "id": "BJ-A002709",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.363",
+      "lon": "2.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002721",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "5ème Arrondissement",
+      "en": "5ème Arrondissement",
+      "slug": "5me-arrondissement-002721"
+    },
+    "code": {
+      "id": "BJ-A002721",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.354",
+      "lon": "2.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002737",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "6ème Arrondissement",
+      "en": "6ème Arrondissement",
+      "slug": "6me-arrondissement-002737"
+    },
+    "code": {
+      "id": "BJ-A002737",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "2.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002756",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "7ème Arrondissement",
+      "en": "7ème Arrondissement",
+      "slug": "7me-arrondissement-002756"
+    },
+    "code": {
+      "id": "BJ-A002756",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.37",
+      "lon": "2.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002769",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "8ème Arrondissement",
+      "en": "8ème Arrondissement",
+      "slug": "8me-arrondissement-002769"
+    },
+    "code": {
+      "id": "BJ-A002769",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.378",
+      "lon": "2.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002778",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "9ème Arrondissement",
+      "en": "9ème Arrondissement",
+      "slug": "9me-arrondissement-002778"
+    },
+    "code": {
+      "id": "BJ-A002778",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ08",
+        "level": 1,
+        "name": {
+          "local": "Littoral",
+          "en": "Littoral",
+          "slug": "littoral-bj08"
+        }
+      },
+      {
+        "id": "BJ0800",
+        "level": 2,
+        "name": {
+          "local": "Cotonou",
+          "en": "Cotonou",
+          "slug": "cotonou-bj0800"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.391",
+      "lon": "2.386"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

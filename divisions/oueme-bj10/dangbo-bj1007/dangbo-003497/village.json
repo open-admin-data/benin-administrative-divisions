@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V003498",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dangbo Centre",
+      "en": "Dangbo Centre",
+      "slug": "dangbo-centre-003498"
+    },
+    "code": {
+      "id": "BJ-V003498",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003497",
+      "level": 3,
+      "name": {
+        "local": "Dangbo",
+        "en": "Dangbo",
+        "slug": "dangbo-003497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003497",
+        "level": 3,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-003497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.585",
+      "lon": "2.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003499",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogla",
+      "en": "Dogla",
+      "slug": "dogla-003499"
+    },
+    "code": {
+      "id": "BJ-V003499",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003497",
+      "level": 3,
+      "name": {
+        "local": "Dangbo",
+        "en": "Dangbo",
+        "slug": "dangbo-003497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003497",
+        "level": 3,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-003497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.585",
+      "lon": "2.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003500",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dokome",
+      "en": "Dokome",
+      "slug": "dokome-003500"
+    },
+    "code": {
+      "id": "BJ-V003500",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003497",
+      "level": 3,
+      "name": {
+        "local": "Dangbo",
+        "en": "Dangbo",
+        "slug": "dangbo-003497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003497",
+        "level": 3,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-003497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.585",
+      "lon": "2.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003501",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ke",
+      "en": "Ke",
+      "slug": "ke-003501"
+    },
+    "code": {
+      "id": "BJ-V003501",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003497",
+      "level": 3,
+      "name": {
+        "local": "Dangbo",
+        "en": "Dangbo",
+        "slug": "dangbo-003497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003497",
+        "level": 3,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-003497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.585",
+      "lon": "2.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003502",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mondotokpa",
+      "en": "Mondotokpa",
+      "slug": "mondotokpa-003502"
+    },
+    "code": {
+      "id": "BJ-V003502",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003497",
+      "level": 3,
+      "name": {
+        "local": "Dangbo",
+        "en": "Dangbo",
+        "slug": "dangbo-003497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003497",
+        "level": 3,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-003497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.585",
+      "lon": "2.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003503",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tove",
+      "en": "Tove",
+      "slug": "tove-003503"
+    },
+    "code": {
+      "id": "BJ-V003503",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003497",
+      "level": 3,
+      "name": {
+        "local": "Dangbo",
+        "en": "Dangbo",
+        "slug": "dangbo-003497"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      },
+      {
+        "id": "BJ1007",
+        "level": 2,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-bj1007"
+        }
+      },
+      {
+        "id": "BJ-A003497",
+        "level": 3,
+        "name": {
+          "local": "Dangbo",
+          "en": "Dangbo",
+          "slug": "dangbo-003497"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.585",
+      "lon": "2.551"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

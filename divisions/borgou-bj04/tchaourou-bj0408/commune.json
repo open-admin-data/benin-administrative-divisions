@@ -1,0 +1,48 @@
+{
+  "id": "BJ0408",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Tchaourou",
+    "en": "Tchaourou",
+    "slug": "tchaourou-bj0408"
+  },
+  "code": {
+    "id": "BJ0408",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ04",
+    "level": 1,
+    "name": {
+      "local": "Borgou",
+      "en": "Borgou",
+      "slug": "borgou-bj04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 7,
+    "village": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.225",
+    "lon": "2.548"
+  },
+  "metadata": {},
+  "source": {}
+}

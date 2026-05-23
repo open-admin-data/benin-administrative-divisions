@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003231",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Awonou",
+    "en": "Awonou",
+    "slug": "awonou-003231"
+  },
+  "code": {
+    "id": "BJ-A003231",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1002",
+    "level": 2,
+    "name": {
+      "local": "Adjohoun",
+      "en": "Adjohoun",
+      "slug": "adjohoun-bj1002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1002",
+      "level": 2,
+      "name": {
+        "local": "Adjohoun",
+        "en": "Adjohoun",
+        "slug": "adjohoun-bj1002"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.705",
+    "lon": "2.496"
+  },
+  "metadata": {},
+  "source": {}
+}

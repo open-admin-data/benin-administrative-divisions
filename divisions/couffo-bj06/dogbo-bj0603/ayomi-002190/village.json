@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V002191",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbedranfo",
+      "en": "Agbedranfo",
+      "slug": "agbedranfo-002191"
+    },
+    "code": {
+      "id": "BJ-V002191",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002193",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Avedjin",
+      "en": "Avedjin",
+      "slug": "avedjin-002193"
+    },
+    "code": {
+      "id": "BJ-V002193",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002192",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ayomi",
+      "en": "Ayomi",
+      "slug": "ayomi-002192"
+    },
+    "code": {
+      "id": "BJ-V002192",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002194",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbannave",
+      "en": "Gbannave",
+      "slug": "gbannave-002194"
+    },
+    "code": {
+      "id": "BJ-V002194",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002195",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodaha 1",
+      "en": "Kpodaha 1",
+      "slug": "kpodaha-1-002195"
+    },
+    "code": {
+      "id": "BJ-V002195",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002196",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodaha 2",
+      "en": "Kpodaha 2",
+      "slug": "kpodaha-2-002196"
+    },
+    "code": {
+      "id": "BJ-V002196",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002197",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpota",
+      "en": "Tokpota",
+      "slug": "tokpota-002197"
+    },
+    "code": {
+      "id": "BJ-V002197",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002198",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zohoudji",
+      "en": "Zohoudji",
+      "slug": "zohoudji-002198"
+    },
+    "code": {
+      "id": "BJ-V002198",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002199",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zokpedji",
+      "en": "Zokpedji",
+      "slug": "zokpedji-002199"
+    },
+    "code": {
+      "id": "BJ-V002199",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002190",
+      "level": 3,
+      "name": {
+        "local": "Ayomi",
+        "en": "Ayomi",
+        "slug": "ayomi-002190"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      },
+      {
+        "id": "BJ-A002190",
+        "level": 3,
+        "name": {
+          "local": "Ayomi",
+          "en": "Ayomi",
+          "slug": "ayomi-002190"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

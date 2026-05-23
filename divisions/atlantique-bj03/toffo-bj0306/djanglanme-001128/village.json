@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001129",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dame I",
+      "en": "Dame I",
+      "slug": "dame-i-001129"
+    },
+    "code": {
+      "id": "BJ-V001129",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001128",
+      "level": 3,
+      "name": {
+        "local": "Djanglanme",
+        "en": "Djanglanme",
+        "slug": "djanglanme-001128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001128",
+        "level": 3,
+        "name": {
+          "local": "Djanglanme",
+          "en": "Djanglanme",
+          "slug": "djanglanme-001128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001130",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dame Ii",
+      "en": "Dame Ii",
+      "slug": "dame-ii-001130"
+    },
+    "code": {
+      "id": "BJ-V001130",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001128",
+      "level": 3,
+      "name": {
+        "local": "Djanglanme",
+        "en": "Djanglanme",
+        "slug": "djanglanme-001128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001128",
+        "level": 3,
+        "name": {
+          "local": "Djanglanme",
+          "en": "Djanglanme",
+          "slug": "djanglanme-001128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001131",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houngo Gove",
+      "en": "Houngo Gove",
+      "slug": "houngo-gove-001131"
+    },
+    "code": {
+      "id": "BJ-V001131",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001128",
+      "level": 3,
+      "name": {
+        "local": "Djanglanme",
+        "en": "Djanglanme",
+        "slug": "djanglanme-001128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001128",
+        "level": 3,
+        "name": {
+          "local": "Djanglanme",
+          "en": "Djanglanme",
+          "slug": "djanglanme-001128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001132",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpokpa",
+      "en": "Kpokpa",
+      "slug": "kpokpa-001132"
+    },
+    "code": {
+      "id": "BJ-V001132",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001128",
+      "level": 3,
+      "name": {
+        "local": "Djanglanme",
+        "en": "Djanglanme",
+        "slug": "djanglanme-001128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001128",
+        "level": 3,
+        "name": {
+          "local": "Djanglanme",
+          "en": "Djanglanme",
+          "slug": "djanglanme-001128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001133",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togoudo",
+      "en": "Togoudo",
+      "slug": "togoudo-001133"
+    },
+    "code": {
+      "id": "BJ-V001133",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001128",
+      "level": 3,
+      "name": {
+        "local": "Djanglanme",
+        "en": "Djanglanme",
+        "slug": "djanglanme-001128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001128",
+        "level": 3,
+        "name": {
+          "local": "Djanglanme",
+          "en": "Djanglanme",
+          "slug": "djanglanme-001128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001134",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Togoun",
+      "en": "Togoun",
+      "slug": "togoun-001134"
+    },
+    "code": {
+      "id": "BJ-V001134",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001128",
+      "level": 3,
+      "name": {
+        "local": "Djanglanme",
+        "en": "Djanglanme",
+        "slug": "djanglanme-001128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001128",
+        "level": 3,
+        "name": {
+          "local": "Djanglanme",
+          "en": "Djanglanme",
+          "slug": "djanglanme-001128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001135",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoundji",
+      "en": "Zoundji",
+      "slug": "zoundji-001135"
+    },
+    "code": {
+      "id": "BJ-V001135",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001128",
+      "level": 3,
+      "name": {
+        "local": "Djanglanme",
+        "en": "Djanglanme",
+        "slug": "djanglanme-001128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0306",
+        "level": 2,
+        "name": {
+          "local": "Toffo",
+          "en": "Toffo",
+          "slug": "toffo-bj0306"
+        }
+      },
+      {
+        "id": "BJ-A001128",
+        "level": 3,
+        "name": {
+          "local": "Djanglanme",
+          "en": "Djanglanme",
+          "slug": "djanglanme-001128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.845",
+      "lon": "2.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

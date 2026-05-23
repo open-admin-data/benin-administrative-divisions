@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V000409",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kaobagou",
+      "en": "Kaobagou",
+      "slug": "kaobagou-000409"
+    },
+    "code": {
+      "id": "BJ-V000409",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000406",
+      "level": 3,
+      "name": {
+        "local": "Koabagou",
+        "en": "Koabagou",
+        "slug": "koabagou-000406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000406",
+        "level": 3,
+        "name": {
+          "local": "Koabagou",
+          "en": "Koabagou",
+          "slug": "koabagou-000406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.968",
+      "lon": "2.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000408",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yampoli",
+      "en": "Yampoli",
+      "slug": "yampoli-000408"
+    },
+    "code": {
+      "id": "BJ-V000408",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000406",
+      "level": 3,
+      "name": {
+        "local": "Koabagou",
+        "en": "Koabagou",
+        "slug": "koabagou-000406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000406",
+        "level": 3,
+        "name": {
+          "local": "Koabagou",
+          "en": "Koabagou",
+          "slug": "koabagou-000406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.968",
+      "lon": "2.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000407",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yinsiga",
+      "en": "Yinsiga",
+      "slug": "yinsiga-000407"
+    },
+    "code": {
+      "id": "BJ-V000407",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000406",
+      "level": 3,
+      "name": {
+        "local": "Koabagou",
+        "en": "Koabagou",
+        "slug": "koabagou-000406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0202",
+        "level": 2,
+        "name": {
+          "local": "Kerou",
+          "en": "Kerou",
+          "slug": "kerou-bj0202"
+        }
+      },
+      {
+        "id": "BJ-A000406",
+        "level": 3,
+        "name": {
+          "local": "Koabagou",
+          "en": "Koabagou",
+          "slug": "koabagou-000406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.968",
+      "lon": "2.003"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V004347",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Degueli",
+      "en": "Degueli",
+      "slug": "degueli-004347"
+    },
+    "code": {
+      "id": "BJ-V004347",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004346",
+      "level": 3,
+      "name": {
+        "local": "Cana I",
+        "en": "Cana I",
+        "slug": "cana-i-004346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004346",
+        "level": 3,
+        "name": {
+          "local": "Cana I",
+          "en": "Cana I",
+          "slug": "cana-i-004346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004348",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dodome",
+      "en": "Dodome",
+      "slug": "dodome-004348"
+    },
+    "code": {
+      "id": "BJ-V004348",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004346",
+      "level": 3,
+      "name": {
+        "local": "Cana I",
+        "en": "Cana I",
+        "slug": "cana-i-004346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004346",
+        "level": 3,
+        "name": {
+          "local": "Cana I",
+          "en": "Cana I",
+          "slug": "cana-i-004346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004349",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogoudo",
+      "en": "Dogoudo",
+      "slug": "dogoudo-004349"
+    },
+    "code": {
+      "id": "BJ-V004349",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004346",
+      "level": 3,
+      "name": {
+        "local": "Cana I",
+        "en": "Cana I",
+        "slug": "cana-i-004346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004346",
+        "level": 3,
+        "name": {
+          "local": "Cana I",
+          "en": "Cana I",
+          "slug": "cana-i-004346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004350",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gandjekpindji",
+      "en": "Gandjekpindji",
+      "slug": "gandjekpindji-004350"
+    },
+    "code": {
+      "id": "BJ-V004350",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004346",
+      "level": 3,
+      "name": {
+        "local": "Cana I",
+        "en": "Cana I",
+        "slug": "cana-i-004346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004346",
+        "level": 3,
+        "name": {
+          "local": "Cana I",
+          "en": "Cana I",
+          "slug": "cana-i-004346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004351",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbame",
+      "en": "Gbame",
+      "slug": "gbame-004351"
+    },
+    "code": {
+      "id": "BJ-V004351",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004346",
+      "level": 3,
+      "name": {
+        "local": "Cana I",
+        "en": "Cana I",
+        "slug": "cana-i-004346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004346",
+        "level": 3,
+        "name": {
+          "local": "Cana I",
+          "en": "Cana I",
+          "slug": "cana-i-004346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004352",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpota",
+      "en": "Kpota",
+      "slug": "kpota-004352"
+    },
+    "code": {
+      "id": "BJ-V004352",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004346",
+      "level": 3,
+      "name": {
+        "local": "Cana I",
+        "en": "Cana I",
+        "slug": "cana-i-004346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004346",
+        "level": 3,
+        "name": {
+          "local": "Cana I",
+          "en": "Cana I",
+          "slug": "cana-i-004346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004353",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Malle",
+      "en": "Malle",
+      "slug": "malle-004353"
+    },
+    "code": {
+      "id": "BJ-V004353",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004346",
+      "level": 3,
+      "name": {
+        "local": "Cana I",
+        "en": "Cana I",
+        "slug": "cana-i-004346"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004346",
+        "level": 3,
+        "name": {
+          "local": "Cana I",
+          "en": "Cana I",
+          "slug": "cana-i-004346"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

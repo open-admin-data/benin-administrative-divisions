@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000679",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Batia",
+      "en": "Batia",
+      "slug": "batia-000679"
+    },
+    "code": {
+      "id": "BJ-V000679",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000678",
+      "level": 3,
+      "name": {
+        "local": "Tanongou",
+        "en": "Tanongou",
+        "slug": "tanongou-000678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000678",
+        "level": 3,
+        "name": {
+          "local": "Tanongou",
+          "en": "Tanongou",
+          "slug": "tanongou-000678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000680",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tannongou",
+      "en": "Tannongou",
+      "slug": "tannongou-000680"
+    },
+    "code": {
+      "id": "BJ-V000680",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000678",
+      "level": 3,
+      "name": {
+        "local": "Tanongou",
+        "en": "Tanongou",
+        "slug": "tanongou-000678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000678",
+        "level": 3,
+        "name": {
+          "local": "Tanongou",
+          "en": "Tanongou",
+          "slug": "tanongou-000678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000681",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchafarga",
+      "en": "Tchafarga",
+      "slug": "tchafarga-000681"
+    },
+    "code": {
+      "id": "BJ-V000681",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000678",
+      "level": 3,
+      "name": {
+        "local": "Tanongou",
+        "en": "Tanongou",
+        "slug": "tanongou-000678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000678",
+        "level": 3,
+        "name": {
+          "local": "Tanongou",
+          "en": "Tanongou",
+          "slug": "tanongou-000678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000682",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchanwassaga",
+      "en": "Tchanwassaga",
+      "slug": "tchanwassaga-000682"
+    },
+    "code": {
+      "id": "BJ-V000682",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000678",
+      "level": 3,
+      "name": {
+        "local": "Tanongou",
+        "en": "Tanongou",
+        "slug": "tanongou-000678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000678",
+        "level": 3,
+        "name": {
+          "local": "Tanongou",
+          "en": "Tanongou",
+          "slug": "tanongou-000678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000683",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchatingou",
+      "en": "Tchatingou",
+      "slug": "tchatingou-000683"
+    },
+    "code": {
+      "id": "BJ-V000683",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000678",
+      "level": 3,
+      "name": {
+        "local": "Tanongou",
+        "en": "Tanongou",
+        "slug": "tanongou-000678"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0208",
+        "level": 2,
+        "name": {
+          "local": "Tanguieta",
+          "en": "Tanguieta",
+          "slug": "tanguieta-bj0208"
+        }
+      },
+      {
+        "id": "BJ-A000678",
+        "level": 3,
+        "name": {
+          "local": "Tanongou",
+          "en": "Tanongou",
+          "slug": "tanongou-000678"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.949",
+      "lon": "1.397"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

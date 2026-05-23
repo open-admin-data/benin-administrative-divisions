@@ -1,0 +1,434 @@
+[
+  {
+    "id": "BJ1201",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Abomey",
+      "en": "Abomey",
+      "slug": "abomey-bj1201"
+    },
+    "code": {
+      "id": "BJ1201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.18",
+      "lon": "1.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1202",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Agbangnizoun",
+      "en": "Agbangnizoun",
+      "slug": "agbangnizoun-bj1202"
+    },
+    "code": {
+      "id": "BJ1202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 10,
+      "village": 51
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "1.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1203",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bohicon",
+      "en": "Bohicon",
+      "slug": "bohicon-bj1203"
+    },
+    "code": {
+      "id": "BJ1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 9,
+      "village": 51
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1204",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cove",
+      "en": "Cove",
+      "slug": "cove-bj1204"
+    },
+    "code": {
+      "id": "BJ1204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 8,
+      "village": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.322",
+      "lon": "2.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1205",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Djidja",
+      "en": "Djidja",
+      "slug": "djidja-bj1205"
+    },
+    "code": {
+      "id": "BJ1205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 12,
+      "village": 73
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.333",
+      "lon": "1.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1206",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ouinhi",
+      "en": "Ouinhi",
+      "slug": "ouinhi-bj1206"
+    },
+    "code": {
+      "id": "BJ1206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 4,
+      "village": 37
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.076",
+      "lon": "2.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1207",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Za-Kpota",
+      "en": "Za-Kpota",
+      "slug": "za-kpota-bj1207"
+    },
+    "code": {
+      "id": "BJ1207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 8,
+      "village": 56
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.232",
+      "lon": "2.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1208",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Zagnanado",
+      "en": "Zagnanado",
+      "slug": "zagnanado-bj1208"
+    },
+    "code": {
+      "id": "BJ1208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.267",
+      "lon": "2.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1209",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Zogbodomey",
+      "en": "Zogbodomey",
+      "slug": "zogbodomey-bj1209"
+    },
+    "code": {
+      "id": "BJ1209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ12",
+      "level": 1,
+      "name": {
+        "local": "Zou",
+        "en": "Zou",
+        "slug": "zou-bj12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 11,
+      "village": 69
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.026",
+      "lon": "2.197"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

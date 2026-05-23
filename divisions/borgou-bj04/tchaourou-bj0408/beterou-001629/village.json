@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001630",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Banigri",
+      "en": "Banigri",
+      "slug": "banigri-001630"
+    },
+    "code": {
+      "id": "BJ-V001630",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001629",
+      "level": 3,
+      "name": {
+        "local": "Beterou",
+        "en": "Beterou",
+        "slug": "beterou-001629"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001629",
+        "level": 3,
+        "name": {
+          "local": "Beterou",
+          "en": "Beterou",
+          "slug": "beterou-001629"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.202",
+      "lon": "2.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001631",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Beterou",
+      "en": "Beterou",
+      "slug": "beterou-001631"
+    },
+    "code": {
+      "id": "BJ-V001631",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001629",
+      "level": 3,
+      "name": {
+        "local": "Beterou",
+        "en": "Beterou",
+        "slug": "beterou-001629"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001629",
+        "level": 3,
+        "name": {
+          "local": "Beterou",
+          "en": "Beterou",
+          "slug": "beterou-001629"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.202",
+      "lon": "2.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001632",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpessou",
+      "en": "Kpessou",
+      "slug": "kpessou-001632"
+    },
+    "code": {
+      "id": "BJ-V001632",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001629",
+      "level": 3,
+      "name": {
+        "local": "Beterou",
+        "en": "Beterou",
+        "slug": "beterou-001629"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001629",
+        "level": 3,
+        "name": {
+          "local": "Beterou",
+          "en": "Beterou",
+          "slug": "beterou-001629"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.202",
+      "lon": "2.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001633",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sinahou",
+      "en": "Sinahou",
+      "slug": "sinahou-001633"
+    },
+    "code": {
+      "id": "BJ-V001633",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001629",
+      "level": 3,
+      "name": {
+        "local": "Beterou",
+        "en": "Beterou",
+        "slug": "beterou-001629"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001629",
+        "level": 3,
+        "name": {
+          "local": "Beterou",
+          "en": "Beterou",
+          "slug": "beterou-001629"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.202",
+      "lon": "2.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001634",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wari Maro",
+      "en": "Wari Maro",
+      "slug": "wari-maro-001634"
+    },
+    "code": {
+      "id": "BJ-V001634",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001629",
+      "level": 3,
+      "name": {
+        "local": "Beterou",
+        "en": "Beterou",
+        "slug": "beterou-001629"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001629",
+        "level": 3,
+        "name": {
+          "local": "Beterou",
+          "en": "Beterou",
+          "slug": "beterou-001629"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.202",
+      "lon": "2.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001635",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Yebessi",
+      "en": "Yebessi",
+      "slug": "yebessi-001635"
+    },
+    "code": {
+      "id": "BJ-V001635",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001629",
+      "level": 3,
+      "name": {
+        "local": "Beterou",
+        "en": "Beterou",
+        "slug": "beterou-001629"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001629",
+        "level": 3,
+        "name": {
+          "local": "Beterou",
+          "en": "Beterou",
+          "slug": "beterou-001629"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.202",
+      "lon": "2.274"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

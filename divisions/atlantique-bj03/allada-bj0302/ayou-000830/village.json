@@ -1,0 +1,695 @@
+[
+  {
+    "id": "BJ-V000831",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahota",
+      "en": "Ahota",
+      "slug": "ahota-000831"
+    },
+    "code": {
+      "id": "BJ-V000831",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000832",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbeova",
+      "en": "Gbeova",
+      "slug": "gbeova-000832"
+    },
+    "code": {
+      "id": "BJ-V000832",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000833",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Govie",
+      "en": "Govie",
+      "slug": "govie-000833"
+    },
+    "code": {
+      "id": "BJ-V000833",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000834",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hangnan",
+      "en": "Hangnan",
+      "slug": "hangnan-000834"
+    },
+    "code": {
+      "id": "BJ-V000834",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000835",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hounkpa",
+      "en": "Hounkpa",
+      "slug": "hounkpa-000835"
+    },
+    "code": {
+      "id": "BJ-V000835",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000836",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lanmandji",
+      "en": "Lanmandji",
+      "slug": "lanmandji-000836"
+    },
+    "code": {
+      "id": "BJ-V000836",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000837",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sebo",
+      "en": "Sebo",
+      "slug": "sebo-000837"
+    },
+    "code": {
+      "id": "BJ-V000837",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000838",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tanme",
+      "en": "Tanme",
+      "slug": "tanme-000838"
+    },
+    "code": {
+      "id": "BJ-V000838",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000839",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokpa",
+      "en": "Tokpa",
+      "slug": "tokpa-000839"
+    },
+    "code": {
+      "id": "BJ-V000839",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000840",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zindagba",
+      "en": "Zindagba",
+      "slug": "zindagba-000840"
+    },
+    "code": {
+      "id": "BJ-V000840",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000841",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zoungoudo",
+      "en": "Zoungoudo",
+      "slug": "zoungoudo-000841"
+    },
+    "code": {
+      "id": "BJ-V000841",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000830",
+      "level": 3,
+      "name": {
+        "local": "Ayou",
+        "en": "Ayou",
+        "slug": "ayou-000830"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0302",
+        "level": 2,
+        "name": {
+          "local": "Allada",
+          "en": "Allada",
+          "slug": "allada-bj0302"
+        }
+      },
+      {
+        "id": "BJ-A000830",
+        "level": 3,
+        "name": {
+          "local": "Ayou",
+          "en": "Ayou",
+          "slug": "ayou-000830"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.717",
+      "lon": "2.117"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

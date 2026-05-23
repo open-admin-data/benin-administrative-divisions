@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001520",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "2ème Arrondissement",
+    "en": "2ème Arrondissement",
+    "slug": "2me-arrondissement-001520"
+  },
+  "code": {
+    "id": "BJ-A001520",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0405",
+    "level": 2,
+    "name": {
+      "local": "Parakou",
+      "en": "Parakou",
+      "slug": "parakou-bj0405"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0405",
+      "level": 2,
+      "name": {
+        "local": "Parakou",
+        "en": "Parakou",
+        "slug": "parakou-bj0405"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.351",
+    "lon": "2.601"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000723",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Adjagbo",
+      "en": "Adjagbo",
+      "slug": "adjagbo-000723"
+    },
+    "code": {
+      "id": "BJ-V000723",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000724",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agassa Godomey",
+      "en": "Agassa Godomey",
+      "slug": "agassa-godomey-000724"
+    },
+    "code": {
+      "id": "BJ-V000724",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000725",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agonsoudja",
+      "en": "Agonsoudja",
+      "slug": "agonsoudja-000725"
+    },
+    "code": {
+      "id": "BJ-V000725",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000726",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akassato Centre",
+      "en": "Akassato Centre",
+      "slug": "akassato-centre-000726"
+    },
+    "code": {
+      "id": "BJ-V000726",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000727",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbetagbo",
+      "en": "Gbetagbo",
+      "slug": "gbetagbo-000727"
+    },
+    "code": {
+      "id": "BJ-V000727",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000728",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Glotokpa",
+      "en": "Glotokpa",
+      "slug": "glotokpa-000728"
+    },
+    "code": {
+      "id": "BJ-V000728",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000729",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houekegbo",
+      "en": "Houekegbo",
+      "slug": "houekegbo-000729"
+    },
+    "code": {
+      "id": "BJ-V000729",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000730",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houekehonou",
+      "en": "Houekehonou",
+      "slug": "houekehonou-000730"
+    },
+    "code": {
+      "id": "BJ-V000730",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000732",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji Les Monts",
+      "en": "Kpodji Les Monts",
+      "slug": "kpodji-les-monts-000732"
+    },
+    "code": {
+      "id": "BJ-V000732",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000731",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Missessinto",
+      "en": "Missessinto",
+      "slug": "missessinto-000731"
+    },
+    "code": {
+      "id": "BJ-V000731",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000722",
+      "level": 3,
+      "name": {
+        "local": "Akassato",
+        "en": "Akassato",
+        "slug": "akassato-000722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000722",
+        "level": 3,
+        "name": {
+          "local": "Akassato",
+          "en": "Akassato",
+          "slug": "akassato-000722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.367"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

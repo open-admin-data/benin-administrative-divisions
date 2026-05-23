@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000929",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aclome",
+      "en": "Aclome",
+      "slug": "aclome-000929"
+    },
+    "code": {
+      "id": "BJ-V000929",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000925",
+      "level": 3,
+      "name": {
+        "local": "Dedome",
+        "en": "Dedome",
+        "slug": "dedome-000925"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000925",
+        "level": 3,
+        "name": {
+          "local": "Dedome",
+          "en": "Dedome",
+          "slug": "dedome-000925"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.576",
+      "lon": "2.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000930",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbodoho",
+      "en": "Agbodoho",
+      "slug": "agbodoho-000930"
+    },
+    "code": {
+      "id": "BJ-V000930",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000925",
+      "level": 3,
+      "name": {
+        "local": "Dedome",
+        "en": "Dedome",
+        "slug": "dedome-000925"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000925",
+        "level": 3,
+        "name": {
+          "local": "Dedome",
+          "en": "Dedome",
+          "slug": "dedome-000925"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.576",
+      "lon": "2.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000926",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouya Teloko I",
+      "en": "Ahouya Teloko I",
+      "slug": "ahouya-teloko-i-000926"
+    },
+    "code": {
+      "id": "BJ-V000926",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000925",
+      "level": 3,
+      "name": {
+        "local": "Dedome",
+        "en": "Dedome",
+        "slug": "dedome-000925"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000925",
+        "level": 3,
+        "name": {
+          "local": "Dedome",
+          "en": "Dedome",
+          "slug": "dedome-000925"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.576",
+      "lon": "2.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000927",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Couffonou",
+      "en": "Couffonou",
+      "slug": "couffonou-000927"
+    },
+    "code": {
+      "id": "BJ-V000927",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000925",
+      "level": 3,
+      "name": {
+        "local": "Dedome",
+        "en": "Dedome",
+        "slug": "dedome-000925"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000925",
+        "level": 3,
+        "name": {
+          "local": "Dedome",
+          "en": "Dedome",
+          "slug": "dedome-000925"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.576",
+      "lon": "2.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000928",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dedome I (kpodji)",
+      "en": "Dedome I (kpodji)",
+      "slug": "dedome-i-kpodji-000928"
+    },
+    "code": {
+      "id": "BJ-V000928",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000925",
+      "level": 3,
+      "name": {
+        "local": "Dedome",
+        "en": "Dedome",
+        "slug": "dedome-000925"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000925",
+        "level": 3,
+        "name": {
+          "local": "Dedome",
+          "en": "Dedome",
+          "slug": "dedome-000925"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.576",
+      "lon": "2.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000931",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpindjakanme",
+      "en": "Kpindjakanme",
+      "slug": "kpindjakanme-000931"
+    },
+    "code": {
+      "id": "BJ-V000931",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000925",
+      "level": 3,
+      "name": {
+        "local": "Dedome",
+        "en": "Dedome",
+        "slug": "dedome-000925"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000925",
+        "level": 3,
+        "name": {
+          "local": "Dedome",
+          "en": "Dedome",
+          "slug": "dedome-000925"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.576",
+      "lon": "2.01"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

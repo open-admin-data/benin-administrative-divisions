@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001673",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Akpassi",
+    "en": "Akpassi",
+    "slug": "akpassi-001673"
+  },
+  "code": {
+    "id": "BJ-A001673",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0501",
+    "level": 2,
+    "name": {
+      "local": "Bante",
+      "en": "Bante",
+      "slug": "bante-bj0501"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ05",
+      "level": 1,
+      "name": {
+        "local": "Collines",
+        "en": "Collines",
+        "slug": "collines-bj05"
+      }
+    },
+    {
+      "id": "BJ0501",
+      "level": 2,
+      "name": {
+        "local": "Bante",
+        "en": "Bante",
+        "slug": "bante-bj0501"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.433",
+    "lon": "1.883"
+  },
+  "metadata": {},
+  "source": {}
+}

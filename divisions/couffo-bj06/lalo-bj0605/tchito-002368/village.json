@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V002369",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aboti",
+      "en": "Aboti",
+      "slug": "aboti-002369"
+    },
+    "code": {
+      "id": "BJ-V002369",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002368",
+      "level": 3,
+      "name": {
+        "local": "Tchito",
+        "en": "Tchito",
+        "slug": "tchito-002368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002368",
+        "level": 3,
+        "name": {
+          "local": "Tchito",
+          "en": "Tchito",
+          "slug": "tchito-002368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.917",
+      "lon": "2.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002370",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouinfa",
+      "en": "Ouinfa",
+      "slug": "ouinfa-002370"
+    },
+    "code": {
+      "id": "BJ-V002370",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002368",
+      "level": 3,
+      "name": {
+        "local": "Tchito",
+        "en": "Tchito",
+        "slug": "tchito-002368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002368",
+        "level": 3,
+        "name": {
+          "local": "Tchito",
+          "en": "Tchito",
+          "slug": "tchito-002368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.917",
+      "lon": "2.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002371",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchito",
+      "en": "Tchito",
+      "slug": "tchito-002371"
+    },
+    "code": {
+      "id": "BJ-V002371",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002368",
+      "level": 3,
+      "name": {
+        "local": "Tchito",
+        "en": "Tchito",
+        "slug": "tchito-002368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002368",
+        "level": 3,
+        "name": {
+          "local": "Tchito",
+          "en": "Tchito",
+          "slug": "tchito-002368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.917",
+      "lon": "2.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002372",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zounhomey",
+      "en": "Zounhomey",
+      "slug": "zounhomey-002372"
+    },
+    "code": {
+      "id": "BJ-V002372",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002368",
+      "level": 3,
+      "name": {
+        "local": "Tchito",
+        "en": "Tchito",
+        "slug": "tchito-002368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002368",
+        "level": 3,
+        "name": {
+          "local": "Tchito",
+          "en": "Tchito",
+          "slug": "tchito-002368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.917",
+      "lon": "2.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002373",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zountokpa Codji",
+      "en": "Zountokpa Codji",
+      "slug": "zountokpa-codji-002373"
+    },
+    "code": {
+      "id": "BJ-V002373",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002368",
+      "level": 3,
+      "name": {
+        "local": "Tchito",
+        "en": "Tchito",
+        "slug": "tchito-002368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0605",
+        "level": 2,
+        "name": {
+          "local": "Lalo",
+          "en": "Lalo",
+          "slug": "lalo-bj0605"
+        }
+      },
+      {
+        "id": "BJ-A002368",
+        "level": 3,
+        "name": {
+          "local": "Tchito",
+          "en": "Tchito",
+          "slug": "tchito-002368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.917",
+      "lon": "2.033"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

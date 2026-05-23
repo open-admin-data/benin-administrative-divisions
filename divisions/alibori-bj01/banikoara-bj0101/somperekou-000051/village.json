@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000058",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kegamonrou",
+      "en": "Kegamonrou",
+      "slug": "kegamonrou-000058"
+    },
+    "code": {
+      "id": "BJ-V000058",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000051",
+      "level": 3,
+      "name": {
+        "local": "Somperekou",
+        "en": "Somperekou",
+        "slug": "somperekou-000051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000051",
+        "level": 3,
+        "name": {
+          "local": "Somperekou",
+          "en": "Somperekou",
+          "slug": "somperekou-000051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000052",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Poto",
+      "en": "Poto",
+      "slug": "poto-000052"
+    },
+    "code": {
+      "id": "BJ-V000052",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000051",
+      "level": 3,
+      "name": {
+        "local": "Somperekou",
+        "en": "Somperekou",
+        "slug": "somperekou-000051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000051",
+        "level": 3,
+        "name": {
+          "local": "Somperekou",
+          "en": "Somperekou",
+          "slug": "somperekou-000051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000053",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Simperou",
+      "en": "Simperou",
+      "slug": "simperou-000053"
+    },
+    "code": {
+      "id": "BJ-V000053",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000051",
+      "level": 3,
+      "name": {
+        "local": "Somperekou",
+        "en": "Somperekou",
+        "slug": "somperekou-000051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000051",
+        "level": 3,
+        "name": {
+          "local": "Somperekou",
+          "en": "Somperekou",
+          "slug": "somperekou-000051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000054",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Simperou Peulh",
+      "en": "Simperou Peulh",
+      "slug": "simperou-peulh-000054"
+    },
+    "code": {
+      "id": "BJ-V000054",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000051",
+      "level": 3,
+      "name": {
+        "local": "Somperekou",
+        "en": "Somperekou",
+        "slug": "somperekou-000051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000051",
+        "level": 3,
+        "name": {
+          "local": "Somperekou",
+          "en": "Somperekou",
+          "slug": "somperekou-000051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000055",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Somperekou A",
+      "en": "Somperekou A",
+      "slug": "somperekou-a-000055"
+    },
+    "code": {
+      "id": "BJ-V000055",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000051",
+      "level": 3,
+      "name": {
+        "local": "Somperekou",
+        "en": "Somperekou",
+        "slug": "somperekou-000051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000051",
+        "level": 3,
+        "name": {
+          "local": "Somperekou",
+          "en": "Somperekou",
+          "slug": "somperekou-000051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000056",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Somperekou B",
+      "en": "Somperekou B",
+      "slug": "somperekou-b-000056"
+    },
+    "code": {
+      "id": "BJ-V000056",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000051",
+      "level": 3,
+      "name": {
+        "local": "Somperekou",
+        "en": "Somperekou",
+        "slug": "somperekou-000051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000051",
+        "level": 3,
+        "name": {
+          "local": "Somperekou",
+          "en": "Somperekou",
+          "slug": "somperekou-000051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000057",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Somperekou Peulh",
+      "en": "Somperekou Peulh",
+      "slug": "somperekou-peulh-000057"
+    },
+    "code": {
+      "id": "BJ-V000057",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000051",
+      "level": 3,
+      "name": {
+        "local": "Somperekou",
+        "en": "Somperekou",
+        "slug": "somperekou-000051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ01",
+        "level": 1,
+        "name": {
+          "local": "Alibori",
+          "en": "Alibori",
+          "slug": "alibori-bj01"
+        }
+      },
+      {
+        "id": "BJ0101",
+        "level": 2,
+        "name": {
+          "local": "Banikoara",
+          "en": "Banikoara",
+          "slug": "banikoara-bj0101"
+        }
+      },
+      {
+        "id": "BJ-A000051",
+        "level": 3,
+        "name": {
+          "local": "Somperekou",
+          "en": "Somperekou",
+          "slug": "somperekou-000051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.324",
+      "lon": "2.483"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

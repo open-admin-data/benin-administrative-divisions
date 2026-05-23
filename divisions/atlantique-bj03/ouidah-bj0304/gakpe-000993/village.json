@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V000994",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amoulehoue",
+      "en": "Amoulehoue",
+      "slug": "amoulehoue-000994"
+    },
+    "code": {
+      "id": "BJ-V000994",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000993",
+      "level": 3,
+      "name": {
+        "local": "Gakpe",
+        "en": "Gakpe",
+        "slug": "gakpe-000993"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000993",
+        "level": 3,
+        "name": {
+          "local": "Gakpe",
+          "en": "Gakpe",
+          "slug": "gakpe-000993"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000995",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fonkounme",
+      "en": "Fonkounme",
+      "slug": "fonkounme-000995"
+    },
+    "code": {
+      "id": "BJ-V000995",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000993",
+      "level": 3,
+      "name": {
+        "local": "Gakpe",
+        "en": "Gakpe",
+        "slug": "gakpe-000993"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000993",
+        "level": 3,
+        "name": {
+          "local": "Gakpe",
+          "en": "Gakpe",
+          "slug": "gakpe-000993"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000996",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gakpe",
+      "en": "Gakpe",
+      "slug": "gakpe-000996"
+    },
+    "code": {
+      "id": "BJ-V000996",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000993",
+      "level": 3,
+      "name": {
+        "local": "Gakpe",
+        "en": "Gakpe",
+        "slug": "gakpe-000993"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000993",
+        "level": 3,
+        "name": {
+          "local": "Gakpe",
+          "en": "Gakpe",
+          "slug": "gakpe-000993"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000997",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchakpecodji",
+      "en": "Tchakpecodji",
+      "slug": "tchakpecodji-000997"
+    },
+    "code": {
+      "id": "BJ-V000997",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000993",
+      "level": 3,
+      "name": {
+        "local": "Gakpe",
+        "en": "Gakpe",
+        "slug": "gakpe-000993"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0304",
+        "level": 2,
+        "name": {
+          "local": "Ouidah",
+          "en": "Ouidah",
+          "slug": "ouidah-bj0304"
+        }
+      },
+      {
+        "id": "BJ-A000993",
+        "level": 3,
+        "name": {
+          "local": "Gakpe",
+          "en": "Gakpe",
+          "slug": "gakpe-000993"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.389",
+      "lon": "2.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

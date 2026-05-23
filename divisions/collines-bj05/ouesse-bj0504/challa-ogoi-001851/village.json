@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001855",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agboro Idouya",
+      "en": "Agboro Idouya",
+      "slug": "agboro-idouya-001855"
+    },
+    "code": {
+      "id": "BJ-V001855",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001851",
+      "level": 3,
+      "name": {
+        "local": "Challa Ogoi",
+        "en": "Challa Ogoi",
+        "slug": "challa-ogoi-001851"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001851",
+        "level": 3,
+        "name": {
+          "local": "Challa Ogoi",
+          "en": "Challa Ogoi",
+          "slug": "challa-ogoi-001851"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.403",
+      "lon": "2.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001857",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agboro Kombon",
+      "en": "Agboro Kombon",
+      "slug": "agboro-kombon-001857"
+    },
+    "code": {
+      "id": "BJ-V001857",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001851",
+      "level": 3,
+      "name": {
+        "local": "Challa Ogoi",
+        "en": "Challa Ogoi",
+        "slug": "challa-ogoi-001851"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001851",
+        "level": 3,
+        "name": {
+          "local": "Challa Ogoi",
+          "en": "Challa Ogoi",
+          "slug": "challa-ogoi-001851"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.403",
+      "lon": "2.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001852",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Botti Houegbo",
+      "en": "Botti Houegbo",
+      "slug": "botti-houegbo-001852"
+    },
+    "code": {
+      "id": "BJ-V001852",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001851",
+      "level": 3,
+      "name": {
+        "local": "Challa Ogoi",
+        "en": "Challa Ogoi",
+        "slug": "challa-ogoi-001851"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001851",
+        "level": 3,
+        "name": {
+          "local": "Challa Ogoi",
+          "en": "Challa Ogoi",
+          "slug": "challa-ogoi-001851"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.403",
+      "lon": "2.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001853",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Challa Ogoi",
+      "en": "Challa Ogoi",
+      "slug": "challa-ogoi-001853"
+    },
+    "code": {
+      "id": "BJ-V001853",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001851",
+      "level": 3,
+      "name": {
+        "local": "Challa Ogoi",
+        "en": "Challa Ogoi",
+        "slug": "challa-ogoi-001851"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001851",
+        "level": 3,
+        "name": {
+          "local": "Challa Ogoi",
+          "en": "Challa Ogoi",
+          "slug": "challa-ogoi-001851"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.403",
+      "lon": "2.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001854",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbede",
+      "en": "Gbede",
+      "slug": "gbede-001854"
+    },
+    "code": {
+      "id": "BJ-V001854",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001851",
+      "level": 3,
+      "name": {
+        "local": "Challa Ogoi",
+        "en": "Challa Ogoi",
+        "slug": "challa-ogoi-001851"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001851",
+        "level": 3,
+        "name": {
+          "local": "Challa Ogoi",
+          "en": "Challa Ogoi",
+          "slug": "challa-ogoi-001851"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.403",
+      "lon": "2.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001856",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kokoro",
+      "en": "Kokoro",
+      "slug": "kokoro-001856"
+    },
+    "code": {
+      "id": "BJ-V001856",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001851",
+      "level": 3,
+      "name": {
+        "local": "Challa Ogoi",
+        "en": "Challa Ogoi",
+        "slug": "challa-ogoi-001851"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001851",
+        "level": 3,
+        "name": {
+          "local": "Challa Ogoi",
+          "en": "Challa Ogoi",
+          "slug": "challa-ogoi-001851"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.403",
+      "lon": "2.59"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000620",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Gnemasson",
+    "en": "Gnemasson",
+    "slug": "gnemasson-000620"
+  },
+  "code": {
+    "id": "BJ-A000620",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0207",
+    "level": 2,
+    "name": {
+      "local": "Pehunco",
+      "en": "Pehunco",
+      "slug": "pehunco-bj0207"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ02",
+      "level": 1,
+      "name": {
+        "local": "Atacora",
+        "en": "Atacora",
+        "slug": "atacora-bj02"
+      }
+    },
+    {
+      "id": "BJ0207",
+      "level": 2,
+      "name": {
+        "local": "Pehunco",
+        "en": "Pehunco",
+        "slug": "pehunco-bj0207"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.289",
+    "lon": "2.037"
+  },
+  "metadata": {},
+  "source": {}
+}

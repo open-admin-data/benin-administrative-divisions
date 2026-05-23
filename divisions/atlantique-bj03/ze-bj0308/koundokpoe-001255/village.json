@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V001256",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aifa",
+      "en": "Aifa",
+      "slug": "aifa-001256"
+    },
+    "code": {
+      "id": "BJ-V001256",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001255",
+      "level": 3,
+      "name": {
+        "local": "Koundokpoe",
+        "en": "Koundokpoe",
+        "slug": "koundokpoe-001255"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001255",
+        "level": 3,
+        "name": {
+          "local": "Koundokpoe",
+          "en": "Koundokpoe",
+          "slug": "koundokpoe-001255"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001257",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houegnonkpa",
+      "en": "Houegnonkpa",
+      "slug": "houegnonkpa-001257"
+    },
+    "code": {
+      "id": "BJ-V001257",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001255",
+      "level": 3,
+      "name": {
+        "local": "Koundokpoe",
+        "en": "Koundokpoe",
+        "slug": "koundokpoe-001255"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001255",
+        "level": 3,
+        "name": {
+          "local": "Koundokpoe",
+          "en": "Koundokpoe",
+          "slug": "koundokpoe-001255"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001258",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houehounta Tozounkpa",
+      "en": "Houehounta Tozounkpa",
+      "slug": "houehounta-tozounkpa-001258"
+    },
+    "code": {
+      "id": "BJ-V001258",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001255",
+      "level": 3,
+      "name": {
+        "local": "Koundokpoe",
+        "en": "Koundokpoe",
+        "slug": "koundokpoe-001255"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001255",
+        "level": 3,
+        "name": {
+          "local": "Koundokpoe",
+          "en": "Koundokpoe",
+          "slug": "koundokpoe-001255"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001259",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koundokpoe Centre",
+      "en": "Koundokpoe Centre",
+      "slug": "koundokpoe-centre-001259"
+    },
+    "code": {
+      "id": "BJ-V001259",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001255",
+      "level": 3,
+      "name": {
+        "local": "Koundokpoe",
+        "en": "Koundokpoe",
+        "slug": "koundokpoe-001255"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001255",
+        "level": 3,
+        "name": {
+          "local": "Koundokpoe",
+          "en": "Koundokpoe",
+          "slug": "koundokpoe-001255"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001261",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koundokpoe(togbonou)",
+      "en": "Koundokpoe(togbonou)",
+      "slug": "koundokpoetogbonou-001261"
+    },
+    "code": {
+      "id": "BJ-V001261",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001255",
+      "level": 3,
+      "name": {
+        "local": "Koundokpoe",
+        "en": "Koundokpoe",
+        "slug": "koundokpoe-001255"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001255",
+        "level": 3,
+        "name": {
+          "local": "Koundokpoe",
+          "en": "Koundokpoe",
+          "slug": "koundokpoe-001255"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001260",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tangnigbadji",
+      "en": "Tangnigbadji",
+      "slug": "tangnigbadji-001260"
+    },
+    "code": {
+      "id": "BJ-V001260",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001255",
+      "level": 3,
+      "name": {
+        "local": "Koundokpoe",
+        "en": "Koundokpoe",
+        "slug": "koundokpoe-001255"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001255",
+        "level": 3,
+        "name": {
+          "local": "Koundokpoe",
+          "en": "Koundokpoe",
+          "slug": "koundokpoe-001255"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001262",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wedjame",
+      "en": "Wedjame",
+      "slug": "wedjame-001262"
+    },
+    "code": {
+      "id": "BJ-V001262",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001255",
+      "level": 3,
+      "name": {
+        "local": "Koundokpoe",
+        "en": "Koundokpoe",
+        "slug": "koundokpoe-001255"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0308",
+        "level": 2,
+        "name": {
+          "local": "Ze",
+          "en": "Ze",
+          "slug": "ze-bj0308"
+        }
+      },
+      {
+        "id": "BJ-A001255",
+        "level": 3,
+        "name": {
+          "local": "Koundokpoe",
+          "en": "Koundokpoe",
+          "slug": "koundokpoe-001255"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.765",
+      "lon": "2.26"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

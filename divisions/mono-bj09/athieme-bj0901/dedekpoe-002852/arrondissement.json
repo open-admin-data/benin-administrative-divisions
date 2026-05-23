@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002852",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Dedekpoe",
+    "en": "Dedekpoe",
+    "slug": "dedekpoe-002852"
+  },
+  "code": {
+    "id": "BJ-A002852",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0901",
+    "level": 2,
+    "name": {
+      "local": "Athieme",
+      "en": "Athieme",
+      "slug": "athieme-bj0901"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0901",
+      "level": 2,
+      "name": {
+        "local": "Athieme",
+        "en": "Athieme",
+        "slug": "athieme-bj0901"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.562",
+    "lon": "1.717"
+  },
+  "metadata": {},
+  "source": {}
+}

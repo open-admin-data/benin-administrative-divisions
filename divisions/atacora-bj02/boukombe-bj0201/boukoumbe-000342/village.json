@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "BJ-V000343",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ditchindia",
+      "en": "Ditchindia",
+      "slug": "ditchindia-000343"
+    },
+    "code": {
+      "id": "BJ-V000343",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000344",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koudahongou",
+      "en": "Koudahongou",
+      "slug": "koudahongou-000344"
+    },
+    "code": {
+      "id": "BJ-V000344",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000345",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukouangou",
+      "en": "Koukouangou",
+      "slug": "koukouangou-000345"
+    },
+    "code": {
+      "id": "BJ-V000345",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000346",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koukouwantchiengou",
+      "en": "Koukouwantchiengou",
+      "slug": "koukouwantchiengou-000346"
+    },
+    "code": {
+      "id": "BJ-V000346",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000347",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koumagou",
+      "en": "Koumagou",
+      "slug": "koumagou-000347"
+    },
+    "code": {
+      "id": "BJ-V000347",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000348",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koumontchigou",
+      "en": "Koumontchigou",
+      "slug": "koumontchigou-000348"
+    },
+    "code": {
+      "id": "BJ-V000348",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000349",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kounadogou",
+      "en": "Kounadogou",
+      "slug": "kounadogou-000349"
+    },
+    "code": {
+      "id": "BJ-V000349",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000350",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kountchougou",
+      "en": "Kountchougou",
+      "slug": "kountchougou-000350"
+    },
+    "code": {
+      "id": "BJ-V000350",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000351",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koupargou",
+      "en": "Koupargou",
+      "slug": "koupargou-000351"
+    },
+    "code": {
+      "id": "BJ-V000351",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000352",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koussetiegou",
+      "en": "Koussetiegou",
+      "slug": "koussetiegou-000352"
+    },
+    "code": {
+      "id": "BJ-V000352",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000353",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koussoucoingou",
+      "en": "Koussoucoingou",
+      "slug": "koussoucoingou-000353"
+    },
+    "code": {
+      "id": "BJ-V000353",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000354",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutagou",
+      "en": "Koutagou",
+      "slug": "koutagou-000354"
+    },
+    "code": {
+      "id": "BJ-V000354",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000355",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutatiegou",
+      "en": "Koutatiegou",
+      "slug": "koutatiegou-000355"
+    },
+    "code": {
+      "id": "BJ-V000355",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000356",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutchata",
+      "en": "Koutchata",
+      "slug": "koutchata-000356"
+    },
+    "code": {
+      "id": "BJ-V000356",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000357",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koutchatahongou",
+      "en": "Koutchatahongou",
+      "slug": "koutchatahongou-000357"
+    },
+    "code": {
+      "id": "BJ-V000357",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000358",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongo",
+      "en": "Zongo",
+      "slug": "zongo-000358"
+    },
+    "code": {
+      "id": "BJ-V000358",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000342",
+      "level": 3,
+      "name": {
+        "local": "Boukoumbe",
+        "en": "Boukoumbe",
+        "slug": "boukoumbe-000342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0201",
+        "level": 2,
+        "name": {
+          "local": "Boukombe",
+          "en": "Boukombe",
+          "slug": "boukombe-bj0201"
+        }
+      },
+      {
+        "id": "BJ-A000342",
+        "level": 3,
+        "name": {
+          "local": "Boukoumbe",
+          "en": "Boukoumbe",
+          "slug": "boukoumbe-000342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.183",
+      "lon": "1.1"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A000136",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Donwari",
+    "en": "Donwari",
+    "slug": "donwari-000136"
+  },
+  "code": {
+    "id": "BJ-A000136",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0103",
+    "level": 2,
+    "name": {
+      "local": "Kandi",
+      "en": "Kandi",
+      "slug": "kandi-bj0103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    },
+    {
+      "id": "BJ0103",
+      "level": 2,
+      "name": {
+        "local": "Kandi",
+        "en": "Kandi",
+        "slug": "kandi-bj0103"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.12",
+    "lon": "2.856"
+  },
+  "metadata": {},
+  "source": {}
+}

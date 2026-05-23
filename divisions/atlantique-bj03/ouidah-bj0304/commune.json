@@ -1,0 +1,48 @@
+{
+  "id": "BJ0304",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Ouidah",
+    "en": "Ouidah",
+    "slug": "ouidah-bj0304"
+  },
+  "code": {
+    "id": "BJ0304",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ03",
+    "level": 1,
+    "name": {
+      "local": "Atlantique",
+      "en": "Atlantique",
+      "slug": "atlantique-bj03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 10,
+    "village": 60
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.367",
+    "lon": "2.083"
+  },
+  "metadata": {},
+  "source": {}
+}

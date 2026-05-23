@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V003841",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agada Hounme",
+      "en": "Agada Hounme",
+      "slug": "agada-hounme-003841"
+    },
+    "code": {
+      "id": "BJ-V003841",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003843",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Akpechi",
+      "en": "Akpechi",
+      "slug": "akpechi-003843"
+    },
+    "code": {
+      "id": "BJ-V003843",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003844",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Assa Idi Otche",
+      "en": "Assa Idi Otche",
+      "slug": "assa-idi-otche-003844"
+    },
+    "code": {
+      "id": "BJ-V003844",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003845",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idjigboro",
+      "en": "Idjigboro",
+      "slug": "idjigboro-003845"
+    },
+    "code": {
+      "id": "BJ-V003845",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003846",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ikpedjile",
+      "en": "Ikpedjile",
+      "slug": "ikpedjile-003846"
+    },
+    "code": {
+      "id": "BJ-V003846",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003847",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ilako Idi Oro",
+      "en": "Ilako Idi Oro",
+      "slug": "ilako-idi-oro-003847"
+    },
+    "code": {
+      "id": "BJ-V003847",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003842",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Iloro Aguidi",
+      "en": "Iloro Aguidi",
+      "slug": "iloro-aguidi-003842"
+    },
+    "code": {
+      "id": "BJ-V003842",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003848",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kobedjo",
+      "en": "Kobedjo",
+      "slug": "kobedjo-003848"
+    },
+    "code": {
+      "id": "BJ-V003848",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003849",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Modogan",
+      "en": "Modogan",
+      "slug": "modogan-003849"
+    },
+    "code": {
+      "id": "BJ-V003849",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003840",
+      "level": 3,
+      "name": {
+        "local": "Aguidi",
+        "en": "Aguidi",
+        "slug": "aguidi-003840"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1105",
+        "level": 2,
+        "name": {
+          "local": "Sakete",
+          "en": "Sakete",
+          "slug": "sakete-bj1105"
+        }
+      },
+      {
+        "id": "BJ-A003840",
+        "level": 3,
+        "name": {
+          "local": "Aguidi",
+          "en": "Aguidi",
+          "slug": "aguidi-003840"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "2.684"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

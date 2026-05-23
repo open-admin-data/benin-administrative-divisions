@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002778",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "9ème Arrondissement",
+    "en": "9ème Arrondissement",
+    "slug": "9me-arrondissement-002778"
+  },
+  "code": {
+    "id": "BJ-A002778",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0800",
+    "level": 2,
+    "name": {
+      "local": "Cotonou",
+      "en": "Cotonou",
+      "slug": "cotonou-bj0800"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ08",
+      "level": 1,
+      "name": {
+        "local": "Littoral",
+        "en": "Littoral",
+        "slug": "littoral-bj08"
+      }
+    },
+    {
+      "id": "BJ0800",
+      "level": 2,
+      "name": {
+        "local": "Cotonou",
+        "en": "Cotonou",
+        "slug": "cotonou-bj0800"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.391",
+    "lon": "2.386"
+  },
+  "metadata": {},
+  "source": {}
+}

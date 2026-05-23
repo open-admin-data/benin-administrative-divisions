@@ -1,0 +1,569 @@
+[
+  {
+    "id": "BJ-V001316",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gando Borou",
+      "en": "Gando Borou",
+      "slug": "gando-borou-001316"
+    },
+    "code": {
+      "id": "BJ-V001316",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001318",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gberou Daba",
+      "en": "Gberou Daba",
+      "slug": "gberou-daba-001318"
+    },
+    "code": {
+      "id": "BJ-V001318",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001314",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gourou (bouanri Ii)",
+      "en": "Gourou (bouanri Ii)",
+      "slug": "gourou-bouanri-ii-001314"
+    },
+    "code": {
+      "id": "BJ-V001314",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001317",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Guerran Kali (gbekou)",
+      "en": "Guerran Kali (gbekou)",
+      "slug": "guerran-kali-gbekou-001317"
+    },
+    "code": {
+      "id": "BJ-V001317",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001319",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kassarou",
+      "en": "Kassarou",
+      "slug": "kassarou-001319"
+    },
+    "code": {
+      "id": "BJ-V001319",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001313",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maro (bouari I)",
+      "en": "Maro (bouari I)",
+      "slug": "maro-bouari-i-001313"
+    },
+    "code": {
+      "id": "BJ-V001313",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001320",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sissigourou",
+      "en": "Sissigourou",
+      "slug": "sissigourou-001320"
+    },
+    "code": {
+      "id": "BJ-V001320",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001315",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Songoura (bouanri Iii)",
+      "en": "Songoura (bouanri Iii)",
+      "slug": "songoura-bouanri-iii-001315"
+    },
+    "code": {
+      "id": "BJ-V001315",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001321",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Teme",
+      "en": "Teme",
+      "slug": "teme-001321"
+    },
+    "code": {
+      "id": "BJ-V001321",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001312",
+      "level": 3,
+      "name": {
+        "local": "Bouanri",
+        "en": "Bouanri",
+        "slug": "bouanri-001312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0401",
+        "level": 2,
+        "name": {
+          "local": "Bembereke",
+          "en": "Bembereke",
+          "slug": "bembereke-bj0401"
+        }
+      },
+      {
+        "id": "BJ-A001312",
+        "level": 3,
+        "name": {
+          "local": "Bouanri",
+          "en": "Bouanri",
+          "slug": "bouanri-001312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "2.867"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

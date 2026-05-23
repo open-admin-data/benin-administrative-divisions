@@ -1,0 +1,48 @@
+{
+  "id": "BJ0703",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Copargo",
+    "en": "Copargo",
+    "slug": "copargo-bj0703"
+  },
+  "code": {
+    "id": "BJ0703",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ07",
+    "level": 1,
+    "name": {
+      "local": "Donga",
+      "en": "Donga",
+      "slug": "donga-bj07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ07",
+      "level": 1,
+      "name": {
+        "local": "Donga",
+        "en": "Donga",
+        "slug": "donga-bj07"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 4,
+    "village": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.838",
+    "lon": "1.548"
+  },
+  "metadata": {},
+  "source": {}
+}

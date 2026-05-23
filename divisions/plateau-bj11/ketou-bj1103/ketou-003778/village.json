@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V003779",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchoubi",
+      "en": "Atchoubi",
+      "slug": "atchoubi-003779"
+    },
+    "code": {
+      "id": "BJ-V003779",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003780",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dagbandji",
+      "en": "Dagbandji",
+      "slug": "dagbandji-003780"
+    },
+    "code": {
+      "id": "BJ-V003780",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003781",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idadje",
+      "en": "Idadje",
+      "slug": "idadje-003781"
+    },
+    "code": {
+      "id": "BJ-V003781",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003782",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idenan",
+      "en": "Idenan",
+      "slug": "idenan-003782"
+    },
+    "code": {
+      "id": "BJ-V003782",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003783",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idjabo",
+      "en": "Idjabo",
+      "slug": "idjabo-003783"
+    },
+    "code": {
+      "id": "BJ-V003783",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003784",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igui Ollou",
+      "en": "Igui Ollou",
+      "slug": "igui-ollou-003784"
+    },
+    "code": {
+      "id": "BJ-V003784",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003785",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Irandigban",
+      "en": "Irandigban",
+      "slug": "irandigban-003785"
+    },
+    "code": {
+      "id": "BJ-V003785",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003786",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Massafe",
+      "en": "Massafe",
+      "slug": "massafe-003786"
+    },
+    "code": {
+      "id": "BJ-V003786",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003787",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Odi Aro",
+      "en": "Odi Aro",
+      "slug": "odi-aro-003787"
+    },
+    "code": {
+      "id": "BJ-V003787",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003788",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oguidigbo",
+      "en": "Oguidigbo",
+      "slug": "oguidigbo-003788"
+    },
+    "code": {
+      "id": "BJ-V003788",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003778",
+      "level": 3,
+      "name": {
+        "local": "Ketou",
+        "en": "Ketou",
+        "slug": "ketou-003778"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1103",
+        "level": 2,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-bj1103"
+        }
+      },
+      {
+        "id": "BJ-A003778",
+        "level": 3,
+        "name": {
+          "local": "Ketou",
+          "en": "Ketou",
+          "slug": "ketou-003778"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.364",
+      "lon": "2.607"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

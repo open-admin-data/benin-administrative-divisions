@@ -1,0 +1,317 @@
+[
+  {
+    "id": "BJ-V000440",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danri",
+      "en": "Danri",
+      "slug": "danri-000440"
+    },
+    "code": {
+      "id": "BJ-V000440",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000439",
+      "level": 3,
+      "name": {
+        "local": "Fo Tance",
+        "en": "Fo Tance",
+        "slug": "fo-tance-000439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000439",
+        "level": 3,
+        "name": {
+          "local": "Fo Tance",
+          "en": "Fo Tance",
+          "slug": "fo-tance-000439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000441",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fo Tance",
+      "en": "Fo Tance",
+      "slug": "fo-tance-000441"
+    },
+    "code": {
+      "id": "BJ-V000441",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000439",
+      "level": 3,
+      "name": {
+        "local": "Fo Tance",
+        "en": "Fo Tance",
+        "slug": "fo-tance-000439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000439",
+        "level": 3,
+        "name": {
+          "local": "Fo Tance",
+          "en": "Fo Tance",
+          "slug": "fo-tance-000439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000442",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kabare",
+      "en": "Kabare",
+      "slug": "kabare-000442"
+    },
+    "code": {
+      "id": "BJ-V000442",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000439",
+      "level": 3,
+      "name": {
+        "local": "Fo Tance",
+        "en": "Fo Tance",
+        "slug": "fo-tance-000439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000439",
+        "level": 3,
+        "name": {
+          "local": "Fo Tance",
+          "en": "Fo Tance",
+          "slug": "fo-tance-000439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000443",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maka",
+      "en": "Maka",
+      "slug": "maka-000443"
+    },
+    "code": {
+      "id": "BJ-V000443",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000439",
+      "level": 3,
+      "name": {
+        "local": "Fo Tance",
+        "en": "Fo Tance",
+        "slug": "fo-tance-000439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000439",
+        "level": 3,
+        "name": {
+          "local": "Fo Tance",
+          "en": "Fo Tance",
+          "slug": "fo-tance-000439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000444",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tikou",
+      "en": "Tikou",
+      "slug": "tikou-000444"
+    },
+    "code": {
+      "id": "BJ-V000444",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000439",
+      "level": 3,
+      "name": {
+        "local": "Fo Tance",
+        "en": "Fo Tance",
+        "slug": "fo-tance-000439"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ02",
+        "level": 1,
+        "name": {
+          "local": "Atacora",
+          "en": "Atacora",
+          "slug": "atacora-bj02"
+        }
+      },
+      {
+        "id": "BJ0204",
+        "level": 2,
+        "name": {
+          "local": "Kouande",
+          "en": "Kouande",
+          "slug": "kouande-bj0204"
+        }
+      },
+      {
+        "id": "BJ-A000439",
+        "level": 3,
+        "name": {
+          "local": "Fo Tance",
+          "en": "Fo Tance",
+          "slug": "fo-tance-000439"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.424",
+      "lon": "1.765"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

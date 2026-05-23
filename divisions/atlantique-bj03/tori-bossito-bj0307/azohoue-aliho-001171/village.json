@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001172",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Denou (azohoue)",
+      "en": "Denou (azohoue)",
+      "slug": "denou-azohoue-001172"
+    },
+    "code": {
+      "id": "BJ-V001172",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001171",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Aliho",
+        "en": "Azohoue Aliho",
+        "slug": "azohoue-aliho-001171"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001171",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Aliho",
+          "en": "Azohoue Aliho",
+          "slug": "azohoue-aliho-001171"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.59",
+      "lon": "2.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001173",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hayakpa",
+      "en": "Hayakpa",
+      "slug": "hayakpa-001173"
+    },
+    "code": {
+      "id": "BJ-V001173",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001171",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Aliho",
+        "en": "Azohoue Aliho",
+        "slug": "azohoue-aliho-001171"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001171",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Aliho",
+          "en": "Azohoue Aliho",
+          "slug": "azohoue-aliho-001171"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.59",
+      "lon": "2.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001174",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tandahota",
+      "en": "Tandahota",
+      "slug": "tandahota-001174"
+    },
+    "code": {
+      "id": "BJ-V001174",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001171",
+      "level": 3,
+      "name": {
+        "local": "Azohoue Aliho",
+        "en": "Azohoue Aliho",
+        "slug": "azohoue-aliho-001171"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0307",
+        "level": 2,
+        "name": {
+          "local": "Tori-Bossito",
+          "en": "Tori-Bossito",
+          "slug": "tori-bossito-bj0307"
+        }
+      },
+      {
+        "id": "BJ-A001171",
+        "level": 3,
+        "name": {
+          "local": "Azohoue Aliho",
+          "en": "Azohoue Aliho",
+          "slug": "azohoue-aliho-001171"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.59",
+      "lon": "2.126"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

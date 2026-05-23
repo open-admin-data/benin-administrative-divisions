@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001720",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Awava",
+      "en": "Awava",
+      "slug": "awava-001720"
+    },
+    "code": {
+      "id": "BJ-V001720",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001719",
+      "level": 3,
+      "name": {
+        "local": "Gbaffo",
+        "en": "Gbaffo",
+        "slug": "gbaffo-001719"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001719",
+        "level": 3,
+        "name": {
+          "local": "Gbaffo",
+          "en": "Gbaffo",
+          "slug": "gbaffo-001719"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001721",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dovi Some",
+      "en": "Dovi Some",
+      "slug": "dovi-some-001721"
+    },
+    "code": {
+      "id": "BJ-V001721",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001719",
+      "level": 3,
+      "name": {
+        "local": "Gbaffo",
+        "en": "Gbaffo",
+        "slug": "gbaffo-001719"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001719",
+        "level": 3,
+        "name": {
+          "local": "Gbaffo",
+          "en": "Gbaffo",
+          "slug": "gbaffo-001719"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001722",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbaffo",
+      "en": "Gbaffo",
+      "slug": "gbaffo-001722"
+    },
+    "code": {
+      "id": "BJ-V001722",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001719",
+      "level": 3,
+      "name": {
+        "local": "Gbaffo",
+        "en": "Gbaffo",
+        "slug": "gbaffo-001719"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001719",
+        "level": 3,
+        "name": {
+          "local": "Gbaffo",
+          "en": "Gbaffo",
+          "slug": "gbaffo-001719"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001723",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gnonkpingnon",
+      "en": "Gnonkpingnon",
+      "slug": "gnonkpingnon-001723"
+    },
+    "code": {
+      "id": "BJ-V001723",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001719",
+      "level": 3,
+      "name": {
+        "local": "Gbaffo",
+        "en": "Gbaffo",
+        "slug": "gbaffo-001719"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001719",
+        "level": 3,
+        "name": {
+          "local": "Gbaffo",
+          "en": "Gbaffo",
+          "slug": "gbaffo-001719"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.691",
+      "lon": "2.264"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

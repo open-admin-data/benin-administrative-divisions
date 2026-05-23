@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003636",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Seme Kpodji",
+    "en": "Seme Kpodji",
+    "slug": "seme-kpodji-003636"
+  },
+  "code": {
+    "id": "BJ-A003636",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ1009",
+    "level": 2,
+    "name": {
+      "local": "Seme-Kpodji",
+      "en": "Seme-Kpodji",
+      "slug": "seme-kpodji-bj1009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    {
+      "id": "BJ1009",
+      "level": 2,
+      "name": {
+        "local": "Seme-Kpodji",
+        "en": "Seme-Kpodji",
+        "slug": "seme-kpodji-bj1009"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.382",
+    "lon": "2.604"
+  },
+  "metadata": {},
+  "source": {}
+}

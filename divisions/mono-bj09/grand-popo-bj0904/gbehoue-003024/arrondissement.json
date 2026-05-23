@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A003024",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Gbehoue",
+    "en": "Gbehoue",
+    "slug": "gbehoue-003024"
+  },
+  "code": {
+    "id": "BJ-A003024",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0904",
+    "level": 2,
+    "name": {
+      "local": "Grand-Popo",
+      "en": "Grand-Popo",
+      "slug": "grand-popo-bj0904"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ09",
+      "level": 1,
+      "name": {
+        "local": "Mono",
+        "en": "Mono",
+        "slug": "mono-bj09"
+      }
+    },
+    {
+      "id": "BJ0904",
+      "level": 2,
+      "name": {
+        "local": "Grand-Popo",
+        "en": "Grand-Popo",
+        "slug": "grand-popo-bj0904"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.355",
+    "lon": "1.895"
+  },
+  "metadata": {},
+  "source": {}
+}

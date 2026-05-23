@@ -1,0 +1,31 @@
+{
+  "id": "BJ10",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Oueme",
+    "en": "Oueme",
+    "slug": "oueme-bj10"
+  },
+  "code": {
+    "id": "BJ10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 9,
+    "village": 503,
+    "arrondissement": 51
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.653",
+    "lon": "2.49"
+  },
+  "metadata": {},
+  "source": {}
+}

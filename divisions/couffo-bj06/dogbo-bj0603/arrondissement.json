@@ -1,0 +1,394 @@
+[
+  {
+    "id": "BJ-A002190",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Ayomi",
+      "en": "Ayomi",
+      "slug": "ayomi-002190"
+    },
+    "code": {
+      "id": "BJ-A002190",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002200",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Deve",
+      "en": "Deve",
+      "slug": "deve-002200"
+    },
+    "code": {
+      "id": "BJ-A002200",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002206",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Honton",
+      "en": "Honton",
+      "slug": "honton-002206"
+    },
+    "code": {
+      "id": "BJ-A002206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002212",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Lokogohoue",
+      "en": "Lokogohoue",
+      "slug": "lokogohoue-002212"
+    },
+    "code": {
+      "id": "BJ-A002212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002220",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Madjre",
+      "en": "Madjre",
+      "slug": "madjre-002220"
+    },
+    "code": {
+      "id": "BJ-A002220",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002233",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Tota",
+      "en": "Tota",
+      "slug": "tota-002233"
+    },
+    "code": {
+      "id": "BJ-A002233",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-A002229",
+    "level": 3,
+    "level_name": {
+      "local": "Arrondissement",
+      "en": "Arrondissement"
+    },
+    "name": {
+      "local": "Totchangni",
+      "en": "Totchangni",
+      "slug": "totchangni-002229"
+    },
+    "code": {
+      "id": "BJ-A002229",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ0603",
+      "level": 2,
+      "name": {
+        "local": "Dogbo",
+        "en": "Dogbo",
+        "slug": "dogbo-bj0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ06",
+        "level": 1,
+        "name": {
+          "local": "Couffo",
+          "en": "Couffo",
+          "slug": "couffo-bj06"
+        }
+      },
+      {
+        "id": "BJ0603",
+        "level": 2,
+        "name": {
+          "local": "Dogbo",
+          "en": "Dogbo",
+          "slug": "dogbo-bj0603"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.783",
+      "lon": "1.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

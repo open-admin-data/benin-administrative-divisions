@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "BJ-V001479",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouassi",
+      "en": "Bouassi",
+      "slug": "bouassi-001479"
+    },
+    "code": {
+      "id": "BJ-V001479",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001480",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Boukanere",
+      "en": "Boukanere",
+      "slug": "boukanere-001480"
+    },
+    "code": {
+      "id": "BJ-V001480",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001481",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danri",
+      "en": "Danri",
+      "slug": "danri-001481"
+    },
+    "code": {
+      "id": "BJ-V001481",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001483",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gah Maro Peulh",
+      "en": "Gah Maro Peulh",
+      "slug": "gah-maro-peulh-001483"
+    },
+    "code": {
+      "id": "BJ-V001483",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001482",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gan Maro",
+      "en": "Gan Maro",
+      "slug": "gan-maro-001482"
+    },
+    "code": {
+      "id": "BJ-V001482",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001484",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gori",
+      "en": "Gori",
+      "slug": "gori-001484"
+    },
+    "code": {
+      "id": "BJ-V001484",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001485",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gourou",
+      "en": "Gourou",
+      "slug": "gourou-001485"
+    },
+    "code": {
+      "id": "BJ-V001485",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001486",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kali",
+      "en": "Kali",
+      "slug": "kali-001486"
+    },
+    "code": {
+      "id": "BJ-V001486",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001487",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpawolou",
+      "en": "Kpawolou",
+      "slug": "kpawolou-001487"
+    },
+    "code": {
+      "id": "BJ-V001487",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001488",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maro",
+      "en": "Maro",
+      "slug": "maro-001488"
+    },
+    "code": {
+      "id": "BJ-V001488",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001489",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Monnon",
+      "en": "Monnon",
+      "slug": "monnon-001489"
+    },
+    "code": {
+      "id": "BJ-V001489",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001491",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sakabansi",
+      "en": "Sakabansi",
+      "slug": "sakabansi-001491"
+    },
+    "code": {
+      "id": "BJ-V001491",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001492",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Takou",
+      "en": "Takou",
+      "slug": "takou-001492"
+    },
+    "code": {
+      "id": "BJ-V001492",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001493",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tontarou",
+      "en": "Tontarou",
+      "slug": "tontarou-001493"
+    },
+    "code": {
+      "id": "BJ-V001493",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001494",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tontarou Peulh",
+      "en": "Tontarou Peulh",
+      "slug": "tontarou-peulh-001494"
+    },
+    "code": {
+      "id": "BJ-V001494",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001490",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wonko",
+      "en": "Wonko",
+      "slug": "wonko-001490"
+    },
+    "code": {
+      "id": "BJ-V001490",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001478",
+      "level": 3,
+      "name": {
+        "local": "Nikki",
+        "en": "Nikki",
+        "slug": "nikki-001478"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001478",
+        "level": 3,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-001478"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "3.209"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

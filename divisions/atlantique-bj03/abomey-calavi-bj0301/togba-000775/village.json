@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V000776",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahossou Gbeta",
+      "en": "Ahossou Gbeta",
+      "slug": "ahossou-gbeta-000776"
+    },
+    "code": {
+      "id": "BJ-V000776",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000775",
+      "level": 3,
+      "name": {
+        "local": "Togba",
+        "en": "Togba",
+        "slug": "togba-000775"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000775",
+        "level": 3,
+        "name": {
+          "local": "Togba",
+          "en": "Togba",
+          "slug": "togba-000775"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000777",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Drabo",
+      "en": "Drabo",
+      "slug": "drabo-000777"
+    },
+    "code": {
+      "id": "BJ-V000777",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000775",
+      "level": 3,
+      "name": {
+        "local": "Togba",
+        "en": "Togba",
+        "slug": "togba-000775"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000775",
+        "level": 3,
+        "name": {
+          "local": "Togba",
+          "en": "Togba",
+          "slug": "togba-000775"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000779",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houega Ague",
+      "en": "Houega Ague",
+      "slug": "houega-ague-000779"
+    },
+    "code": {
+      "id": "BJ-V000779",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000775",
+      "level": 3,
+      "name": {
+        "local": "Togba",
+        "en": "Togba",
+        "slug": "togba-000775"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000775",
+        "level": 3,
+        "name": {
+          "local": "Togba",
+          "en": "Togba",
+          "slug": "togba-000775"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000780",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houega Tokpa",
+      "en": "Houega Tokpa",
+      "slug": "houega-tokpa-000780"
+    },
+    "code": {
+      "id": "BJ-V000780",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000775",
+      "level": 3,
+      "name": {
+        "local": "Togba",
+        "en": "Togba",
+        "slug": "togba-000775"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000775",
+        "level": 3,
+        "name": {
+          "local": "Togba",
+          "en": "Togba",
+          "slug": "togba-000775"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000778",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeto",
+      "en": "Houeto",
+      "slug": "houeto-000778"
+    },
+    "code": {
+      "id": "BJ-V000778",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000775",
+      "level": 3,
+      "name": {
+        "local": "Togba",
+        "en": "Togba",
+        "slug": "togba-000775"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000775",
+        "level": 3,
+        "name": {
+          "local": "Togba",
+          "en": "Togba",
+          "slug": "togba-000775"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000781",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Some",
+      "en": "Some",
+      "slug": "some-000781"
+    },
+    "code": {
+      "id": "BJ-V000781",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000775",
+      "level": 3,
+      "name": {
+        "local": "Togba",
+        "en": "Togba",
+        "slug": "togba-000775"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000775",
+        "level": 3,
+        "name": {
+          "local": "Togba",
+          "en": "Togba",
+          "slug": "togba-000775"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000782",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokan",
+      "en": "Tokan",
+      "slug": "tokan-000782"
+    },
+    "code": {
+      "id": "BJ-V000782",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000775",
+      "level": 3,
+      "name": {
+        "local": "Togba",
+        "en": "Togba",
+        "slug": "togba-000775"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0301",
+        "level": 2,
+        "name": {
+          "local": "Abomey-Calavi",
+          "en": "Abomey-Calavi",
+          "slug": "abomey-calavi-bj0301"
+        }
+      },
+      {
+        "id": "BJ-A000775",
+        "level": 3,
+        "name": {
+          "local": "Togba",
+          "en": "Togba",
+          "slug": "togba-000775"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.1",
+      "lon": "1.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

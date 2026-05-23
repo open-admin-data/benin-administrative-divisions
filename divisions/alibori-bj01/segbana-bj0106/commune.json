@@ -1,0 +1,48 @@
+{
+  "id": "BJ0106",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Segbana",
+    "en": "Segbana",
+    "slug": "segbana-bj0106"
+  },
+  "code": {
+    "id": "BJ0106",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ01",
+    "level": 1,
+    "name": {
+      "local": "Alibori",
+      "en": "Alibori",
+      "slug": "alibori-bj01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ01",
+      "level": 1,
+      "name": {
+        "local": "Alibori",
+        "en": "Alibori",
+        "slug": "alibori-bj01"
+      }
+    }
+  ],
+  "children_count": {
+    "arrondissement": 5,
+    "village": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.969",
+    "lon": "3.504"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001075",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Domeguedji",
+      "en": "Domeguedji",
+      "slug": "domeguedji-001075"
+    },
+    "code": {
+      "id": "BJ-V001075",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001074",
+      "level": 3,
+      "name": {
+        "local": "Houedo Aguekon",
+        "en": "Houedo Aguekon",
+        "slug": "houedo-aguekon-001074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001074",
+        "level": 3,
+        "name": {
+          "local": "Houedo Aguekon",
+          "en": "Houedo Aguekon",
+          "slug": "houedo-aguekon-001074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.498",
+      "lon": "2.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001076",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ganviecomey",
+      "en": "Ganviecomey",
+      "slug": "ganviecomey-001076"
+    },
+    "code": {
+      "id": "BJ-V001076",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001074",
+      "level": 3,
+      "name": {
+        "local": "Houedo Aguekon",
+        "en": "Houedo Aguekon",
+        "slug": "houedo-aguekon-001074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001074",
+        "level": 3,
+        "name": {
+          "local": "Houedo Aguekon",
+          "en": "Houedo Aguekon",
+          "slug": "houedo-aguekon-001074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.498",
+      "lon": "2.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001077",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegbome Houekekome",
+      "en": "Gbegbome Houekekome",
+      "slug": "gbegbome-houekekome-001077"
+    },
+    "code": {
+      "id": "BJ-V001077",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001074",
+      "level": 3,
+      "name": {
+        "local": "Houedo Aguekon",
+        "en": "Houedo Aguekon",
+        "slug": "houedo-aguekon-001074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001074",
+        "level": 3,
+        "name": {
+          "local": "Houedo Aguekon",
+          "en": "Houedo Aguekon",
+          "slug": "houedo-aguekon-001074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.498",
+      "lon": "2.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001078",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbegodo",
+      "en": "Gbegodo",
+      "slug": "gbegodo-001078"
+    },
+    "code": {
+      "id": "BJ-V001078",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001074",
+      "level": 3,
+      "name": {
+        "local": "Houedo Aguekon",
+        "en": "Houedo Aguekon",
+        "slug": "houedo-aguekon-001074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001074",
+        "level": 3,
+        "name": {
+          "local": "Houedo Aguekon",
+          "en": "Houedo Aguekon",
+          "slug": "houedo-aguekon-001074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.498",
+      "lon": "2.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001079",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbessou",
+      "en": "Gbessou",
+      "slug": "gbessou-001079"
+    },
+    "code": {
+      "id": "BJ-V001079",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001074",
+      "level": 3,
+      "name": {
+        "local": "Houedo Aguekon",
+        "en": "Houedo Aguekon",
+        "slug": "houedo-aguekon-001074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001074",
+        "level": 3,
+        "name": {
+          "local": "Houedo Aguekon",
+          "en": "Houedo Aguekon",
+          "slug": "houedo-aguekon-001074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.498",
+      "lon": "2.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001080",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sokomey",
+      "en": "Sokomey",
+      "slug": "sokomey-001080"
+    },
+    "code": {
+      "id": "BJ-V001080",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001074",
+      "level": 3,
+      "name": {
+        "local": "Houedo Aguekon",
+        "en": "Houedo Aguekon",
+        "slug": "houedo-aguekon-001074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0305",
+        "level": 2,
+        "name": {
+          "local": "So-Ava",
+          "en": "So-Ava",
+          "slug": "so-ava-bj0305"
+        }
+      },
+      {
+        "id": "BJ-A001074",
+        "level": 3,
+        "name": {
+          "local": "Houedo Aguekon",
+          "en": "Houedo Aguekon",
+          "slug": "houedo-aguekon-001074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.498",
+      "lon": "2.458"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

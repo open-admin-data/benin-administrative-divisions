@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V002531",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Anoum",
+      "en": "Anoum",
+      "slug": "anoum-002531"
+    },
+    "code": {
+      "id": "BJ-V002531",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002530",
+      "level": 3,
+      "name": {
+        "local": "Barei",
+        "en": "Barei",
+        "slug": "barei-002530"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002530",
+        "level": 3,
+        "name": {
+          "local": "Barei",
+          "en": "Barei",
+          "slug": "barei-002530"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.683",
+      "lon": "1.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002532",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bandessar",
+      "en": "Bandessar",
+      "slug": "bandessar-002532"
+    },
+    "code": {
+      "id": "BJ-V002532",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002530",
+      "level": 3,
+      "name": {
+        "local": "Barei",
+        "en": "Barei",
+        "slug": "barei-002530"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002530",
+        "level": 3,
+        "name": {
+          "local": "Barei",
+          "en": "Barei",
+          "slug": "barei-002530"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.683",
+      "lon": "1.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002533",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bandetchouri",
+      "en": "Bandetchouri",
+      "slug": "bandetchouri-002533"
+    },
+    "code": {
+      "id": "BJ-V002533",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002530",
+      "level": 3,
+      "name": {
+        "local": "Barei",
+        "en": "Barei",
+        "slug": "barei-002530"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002530",
+        "level": 3,
+        "name": {
+          "local": "Barei",
+          "en": "Barei",
+          "slug": "barei-002530"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.683",
+      "lon": "1.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002534",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bare I",
+      "en": "Bare I",
+      "slug": "bare-i-002534"
+    },
+    "code": {
+      "id": "BJ-V002534",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002530",
+      "level": 3,
+      "name": {
+        "local": "Barei",
+        "en": "Barei",
+        "slug": "barei-002530"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002530",
+        "level": 3,
+        "name": {
+          "local": "Barei",
+          "en": "Barei",
+          "slug": "barei-002530"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.683",
+      "lon": "1.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002535",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dangoussar",
+      "en": "Dangoussar",
+      "slug": "dangoussar-002535"
+    },
+    "code": {
+      "id": "BJ-V002535",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002530",
+      "level": 3,
+      "name": {
+        "local": "Barei",
+        "en": "Barei",
+        "slug": "barei-002530"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002530",
+        "level": 3,
+        "name": {
+          "local": "Barei",
+          "en": "Barei",
+          "slug": "barei-002530"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.683",
+      "lon": "1.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002536",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gondessar",
+      "en": "Gondessar",
+      "slug": "gondessar-002536"
+    },
+    "code": {
+      "id": "BJ-V002536",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002530",
+      "level": 3,
+      "name": {
+        "local": "Barei",
+        "en": "Barei",
+        "slug": "barei-002530"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002530",
+        "level": 3,
+        "name": {
+          "local": "Barei",
+          "en": "Barei",
+          "slug": "barei-002530"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.683",
+      "lon": "1.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002537",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Selra",
+      "en": "Selra",
+      "slug": "selra-002537"
+    },
+    "code": {
+      "id": "BJ-V002537",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002530",
+      "level": 3,
+      "name": {
+        "local": "Barei",
+        "en": "Barei",
+        "slug": "barei-002530"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0702",
+        "level": 2,
+        "name": {
+          "local": "Djougou",
+          "en": "Djougou",
+          "slug": "djougou-bj0702"
+        }
+      },
+      {
+        "id": "BJ-A002530",
+        "level": 3,
+        "name": {
+          "local": "Barei",
+          "en": "Barei",
+          "slug": "barei-002530"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.683",
+      "lon": "1.567"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

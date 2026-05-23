@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001123",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Dame",
+    "en": "Dame",
+    "slug": "dame-001123"
+  },
+  "code": {
+    "id": "BJ-A001123",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0306",
+    "level": 2,
+    "name": {
+      "local": "Toffo",
+      "en": "Toffo",
+      "slug": "toffo-bj0306"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ03",
+      "level": 1,
+      "name": {
+        "local": "Atlantique",
+        "en": "Atlantique",
+        "slug": "atlantique-bj03"
+      }
+    },
+    {
+      "id": "BJ0306",
+      "level": 2,
+      "name": {
+        "local": "Toffo",
+        "en": "Toffo",
+        "slug": "toffo-bj0306"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.845",
+    "lon": "2.182"
+  },
+  "metadata": {},
+  "source": {}
+}

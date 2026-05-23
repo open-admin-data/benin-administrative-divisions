@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BJ-V001863",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbanlin",
+      "en": "Gbanlin",
+      "slug": "gbanlin-001863"
+    },
+    "code": {
+      "id": "BJ-V001863",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001862",
+      "level": 3,
+      "name": {
+        "local": "Gbanlin",
+        "en": "Gbanlin",
+        "slug": "gbanlin-001862"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001862",
+        "level": 3,
+        "name": {
+          "local": "Gbanlin",
+          "en": "Gbanlin",
+          "slug": "gbanlin-001862"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.495",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001864",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Idadjo",
+      "en": "Idadjo",
+      "slug": "idadjo-001864"
+    },
+    "code": {
+      "id": "BJ-V001864",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001862",
+      "level": 3,
+      "name": {
+        "local": "Gbanlin",
+        "en": "Gbanlin",
+        "slug": "gbanlin-001862"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001862",
+        "level": 3,
+        "name": {
+          "local": "Gbanlin",
+          "en": "Gbanlin",
+          "slug": "gbanlin-001862"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.495",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001865",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tosso",
+      "en": "Tosso",
+      "slug": "tosso-001865"
+    },
+    "code": {
+      "id": "BJ-V001865",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001862",
+      "level": 3,
+      "name": {
+        "local": "Gbanlin",
+        "en": "Gbanlin",
+        "slug": "gbanlin-001862"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001862",
+        "level": 3,
+        "name": {
+          "local": "Gbanlin",
+          "en": "Gbanlin",
+          "slug": "gbanlin-001862"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.495",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001866",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vossa",
+      "en": "Vossa",
+      "slug": "vossa-001866"
+    },
+    "code": {
+      "id": "BJ-V001866",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001862",
+      "level": 3,
+      "name": {
+        "local": "Gbanlin",
+        "en": "Gbanlin",
+        "slug": "gbanlin-001862"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0504",
+        "level": 2,
+        "name": {
+          "local": "Ouesse",
+          "en": "Ouesse",
+          "slug": "ouesse-bj0504"
+        }
+      },
+      {
+        "id": "BJ-A001862",
+        "level": 3,
+        "name": {
+          "local": "Gbanlin",
+          "en": "Gbanlin",
+          "slug": "gbanlin-001862"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.495",
+      "lon": "2.372"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

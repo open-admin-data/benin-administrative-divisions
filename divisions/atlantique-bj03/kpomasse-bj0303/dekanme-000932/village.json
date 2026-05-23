@@ -1,0 +1,632 @@
+[
+  {
+    "id": "BJ-V000933",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ahouango",
+      "en": "Ahouango",
+      "slug": "ahouango-000933"
+    },
+    "code": {
+      "id": "BJ-V000933",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000935",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azizionkanmi Ii",
+      "en": "Azizionkanmi Ii",
+      "slug": "azizionkanmi-ii-000935"
+    },
+    "code": {
+      "id": "BJ-V000935",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000934",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Azizonkanme I",
+      "en": "Azizonkanme I",
+      "slug": "azizonkanme-i-000934"
+    },
+    "code": {
+      "id": "BJ-V000934",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000942",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dekanme",
+      "en": "Dekanme",
+      "slug": "dekanme-000942"
+    },
+    "code": {
+      "id": "BJ-V000942",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000936",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houedjro",
+      "en": "Houedjro",
+      "slug": "houedjro-000936"
+    },
+    "code": {
+      "id": "BJ-V000936",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000937",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Houeyogbe",
+      "en": "Houeyogbe",
+      "slug": "houeyogbe-000937"
+    },
+    "code": {
+      "id": "BJ-V000937",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000938",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpago",
+      "en": "Kpago",
+      "slug": "kpago-000938"
+    },
+    "code": {
+      "id": "BJ-V000938",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000939",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji",
+      "en": "Kpodji",
+      "slug": "kpodji-000939"
+    },
+    "code": {
+      "id": "BJ-V000939",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000940",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpodji Ii",
+      "en": "Kpodji Ii",
+      "slug": "kpodji-ii-000940"
+    },
+    "code": {
+      "id": "BJ-V000940",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000941",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sebo",
+      "en": "Sebo",
+      "slug": "sebo-000941"
+    },
+    "code": {
+      "id": "BJ-V000941",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000932",
+      "level": 3,
+      "name": {
+        "local": "Dekanme",
+        "en": "Dekanme",
+        "slug": "dekanme-000932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000932",
+        "level": 3,
+        "name": {
+          "local": "Dekanme",
+          "en": "Dekanme",
+          "slug": "dekanme-000932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.567",
+      "lon": "1.996"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

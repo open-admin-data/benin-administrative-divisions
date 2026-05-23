@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A001322",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Gamia",
+    "en": "Gamia",
+    "slug": "gamia-001322"
+  },
+  "code": {
+    "id": "BJ-A001322",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0401",
+    "level": 2,
+    "name": {
+      "local": "Bembereke",
+      "en": "Bembereke",
+      "slug": "bembereke-bj0401"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ04",
+      "level": 1,
+      "name": {
+        "local": "Borgou",
+        "en": "Borgou",
+        "slug": "borgou-bj04"
+      }
+    },
+    {
+      "id": "BJ0401",
+      "level": 2,
+      "name": {
+        "local": "Bembereke",
+        "en": "Bembereke",
+        "slug": "bembereke-bj0401"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.389",
+    "lon": "2.724"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "BJ-A002609",
+  "level": 3,
+  "level_name": {
+    "local": "Arrondissement",
+    "en": "Arrondissement"
+  },
+  "name": {
+    "local": "Djougou Iii",
+    "en": "Djougou Iii",
+    "slug": "djougou-iii-002609"
+  },
+  "code": {
+    "id": "BJ-A002609",
+    "iso": null
+  },
+  "parent": {
+    "id": "BJ0702",
+    "level": 2,
+    "name": {
+      "local": "Djougou",
+      "en": "Djougou",
+      "slug": "djougou-bj0702"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BJ07",
+      "level": 1,
+      "name": {
+        "local": "Donga",
+        "en": "Donga",
+        "slug": "donga-bj07"
+      }
+    },
+    {
+      "id": "BJ0702",
+      "level": 2,
+      "name": {
+        "local": "Djougou",
+        "en": "Djougou",
+        "slug": "djougou-bj0702"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.695",
+    "lon": "1.822"
+  },
+  "metadata": {},
+  "source": {}
+}

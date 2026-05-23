@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003678",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djidagba",
+      "en": "Djidagba",
+      "slug": "djidagba-003678"
+    },
+    "code": {
+      "id": "BJ-V003678",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003677",
+      "level": 3,
+      "name": {
+        "local": "Tatonnoukon",
+        "en": "Tatonnoukon",
+        "slug": "tatonnoukon-003677"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003677",
+        "level": 3,
+        "name": {
+          "local": "Tatonnoukon",
+          "en": "Tatonnoukon",
+          "slug": "tatonnoukon-003677"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003680",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchagba Gbadodo",
+      "en": "Itchagba Gbadodo",
+      "slug": "itchagba-gbadodo-003680"
+    },
+    "code": {
+      "id": "BJ-V003680",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003677",
+      "level": 3,
+      "name": {
+        "local": "Tatonnoukon",
+        "en": "Tatonnoukon",
+        "slug": "tatonnoukon-003677"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003677",
+        "level": 3,
+        "name": {
+          "local": "Tatonnoukon",
+          "en": "Tatonnoukon",
+          "slug": "tatonnoukon-003677"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003679",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Itchangni",
+      "en": "Itchangni",
+      "slug": "itchangni-003679"
+    },
+    "code": {
+      "id": "BJ-V003679",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003677",
+      "level": 3,
+      "name": {
+        "local": "Tatonnoukon",
+        "en": "Tatonnoukon",
+        "slug": "tatonnoukon-003677"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003677",
+        "level": 3,
+        "name": {
+          "local": "Tatonnoukon",
+          "en": "Tatonnoukon",
+          "slug": "tatonnoukon-003677"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003681",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Logou",
+      "en": "Logou",
+      "slug": "logou-003681"
+    },
+    "code": {
+      "id": "BJ-V003681",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003677",
+      "level": 3,
+      "name": {
+        "local": "Tatonnoukon",
+        "en": "Tatonnoukon",
+        "slug": "tatonnoukon-003677"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003677",
+        "level": 3,
+        "name": {
+          "local": "Tatonnoukon",
+          "en": "Tatonnoukon",
+          "slug": "tatonnoukon-003677"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003682",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Olohoungbodje",
+      "en": "Olohoungbodje",
+      "slug": "olohoungbodje-003682"
+    },
+    "code": {
+      "id": "BJ-V003682",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003677",
+      "level": 3,
+      "name": {
+        "local": "Tatonnoukon",
+        "en": "Tatonnoukon",
+        "slug": "tatonnoukon-003677"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003677",
+        "level": 3,
+        "name": {
+          "local": "Tatonnoukon",
+          "en": "Tatonnoukon",
+          "slug": "tatonnoukon-003677"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003683",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouignan Gbadodo",
+      "en": "Ouignan Gbadodo",
+      "slug": "ouignan-gbadodo-003683"
+    },
+    "code": {
+      "id": "BJ-V003683",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003677",
+      "level": 3,
+      "name": {
+        "local": "Tatonnoukon",
+        "en": "Tatonnoukon",
+        "slug": "tatonnoukon-003677"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003677",
+        "level": 3,
+        "name": {
+          "local": "Tatonnoukon",
+          "en": "Tatonnoukon",
+          "slug": "tatonnoukon-003677"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003684",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tatonnoukon",
+      "en": "Tatonnoukon",
+      "slug": "tatonnoukon-003684"
+    },
+    "code": {
+      "id": "BJ-V003684",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003677",
+      "level": 3,
+      "name": {
+        "local": "Tatonnoukon",
+        "en": "Tatonnoukon",
+        "slug": "tatonnoukon-003677"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ11",
+        "level": 1,
+        "name": {
+          "local": "Plateau",
+          "en": "Plateau",
+          "slug": "plateau-bj11"
+        }
+      },
+      {
+        "id": "BJ1101",
+        "level": 2,
+        "name": {
+          "local": "Adja-Ouere",
+          "en": "Adja-Ouere",
+          "slug": "adja-ouere-bj1101"
+        }
+      },
+      {
+        "id": "BJ-A003677",
+        "level": 3,
+        "name": {
+          "local": "Tatonnoukon",
+          "en": "Tatonnoukon",
+          "slug": "tatonnoukon-003677"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.015",
+      "lon": "2.595"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

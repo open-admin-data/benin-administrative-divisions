@@ -1,0 +1,443 @@
+[
+  {
+    "id": "BJ-V003017",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Devicanmey",
+      "en": "Devicanmey",
+      "slug": "devicanmey-003017"
+    },
+    "code": {
+      "id": "BJ-V003017",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003016",
+      "level": 3,
+      "name": {
+        "local": "Djanglanmey",
+        "en": "Djanglanmey",
+        "slug": "djanglanmey-003016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003016",
+        "level": 3,
+        "name": {
+          "local": "Djanglanmey",
+          "en": "Djanglanmey",
+          "slug": "djanglanmey-003016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.413",
+      "lon": "1.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003018",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Djanglanmey",
+      "en": "Djanglanmey",
+      "slug": "djanglanmey-003018"
+    },
+    "code": {
+      "id": "BJ-V003018",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003016",
+      "level": 3,
+      "name": {
+        "local": "Djanglanmey",
+        "en": "Djanglanmey",
+        "slug": "djanglanmey-003016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003016",
+        "level": 3,
+        "name": {
+          "local": "Djanglanmey",
+          "en": "Djanglanmey",
+          "slug": "djanglanmey-003016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.413",
+      "lon": "1.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003020",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gountoeto",
+      "en": "Gountoeto",
+      "slug": "gountoeto-003020"
+    },
+    "code": {
+      "id": "BJ-V003020",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003016",
+      "level": 3,
+      "name": {
+        "local": "Djanglanmey",
+        "en": "Djanglanmey",
+        "slug": "djanglanmey-003016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003016",
+        "level": 3,
+        "name": {
+          "local": "Djanglanmey",
+          "en": "Djanglanmey",
+          "slug": "djanglanmey-003016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.413",
+      "lon": "1.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003019",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hanmlangni",
+      "en": "Hanmlangni",
+      "slug": "hanmlangni-003019"
+    },
+    "code": {
+      "id": "BJ-V003019",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003016",
+      "level": 3,
+      "name": {
+        "local": "Djanglanmey",
+        "en": "Djanglanmey",
+        "slug": "djanglanmey-003016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003016",
+        "level": 3,
+        "name": {
+          "local": "Djanglanmey",
+          "en": "Djanglanmey",
+          "slug": "djanglanmey-003016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.413",
+      "lon": "1.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003021",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kpatcha Condji",
+      "en": "Kpatcha Condji",
+      "slug": "kpatcha-condji-003021"
+    },
+    "code": {
+      "id": "BJ-V003021",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003016",
+      "level": 3,
+      "name": {
+        "local": "Djanglanmey",
+        "en": "Djanglanmey",
+        "slug": "djanglanmey-003016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003016",
+        "level": 3,
+        "name": {
+          "local": "Djanglanmey",
+          "en": "Djanglanmey",
+          "slug": "djanglanmey-003016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.413",
+      "lon": "1.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003022",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tolebekpa",
+      "en": "Tolebekpa",
+      "slug": "tolebekpa-003022"
+    },
+    "code": {
+      "id": "BJ-V003022",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003016",
+      "level": 3,
+      "name": {
+        "local": "Djanglanmey",
+        "en": "Djanglanmey",
+        "slug": "djanglanmey-003016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003016",
+        "level": 3,
+        "name": {
+          "local": "Djanglanmey",
+          "en": "Djanglanmey",
+          "slug": "djanglanmey-003016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.413",
+      "lon": "1.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V003023",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tomadjihoue",
+      "en": "Tomadjihoue",
+      "slug": "tomadjihoue-003023"
+    },
+    "code": {
+      "id": "BJ-V003023",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A003016",
+      "level": 3,
+      "name": {
+        "local": "Djanglanmey",
+        "en": "Djanglanmey",
+        "slug": "djanglanmey-003016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ09",
+        "level": 1,
+        "name": {
+          "local": "Mono",
+          "en": "Mono",
+          "slug": "mono-bj09"
+        }
+      },
+      {
+        "id": "BJ0904",
+        "level": 2,
+        "name": {
+          "local": "Grand-Popo",
+          "en": "Grand-Popo",
+          "slug": "grand-popo-bj0904"
+        }
+      },
+      {
+        "id": "BJ-A003016",
+        "level": 3,
+        "name": {
+          "local": "Djanglanmey",
+          "en": "Djanglanmey",
+          "slug": "djanglanmey-003016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.413",
+      "lon": "1.813"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

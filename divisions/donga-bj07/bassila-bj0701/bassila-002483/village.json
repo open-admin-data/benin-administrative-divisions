@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BJ-V002484",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aoro Lokpa",
+      "en": "Aoro Lokpa",
+      "slug": "aoro-lokpa-002484"
+    },
+    "code": {
+      "id": "BJ-V002484",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002485",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aoro Nago",
+      "en": "Aoro Nago",
+      "slug": "aoro-nago-002485"
+    },
+    "code": {
+      "id": "BJ-V002485",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002486",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bakabaka",
+      "en": "Bakabaka",
+      "slug": "bakabaka-002486"
+    },
+    "code": {
+      "id": "BJ-V002486",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002487",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bassila 1",
+      "en": "Bassila 1",
+      "slug": "bassila-1-002487"
+    },
+    "code": {
+      "id": "BJ-V002487",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002488",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bassila 2",
+      "en": "Bassila 2",
+      "slug": "bassila-2-002488"
+    },
+    "code": {
+      "id": "BJ-V002488",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002489",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Biguina",
+      "en": "Biguina",
+      "slug": "biguina-002489"
+    },
+    "code": {
+      "id": "BJ-V002489",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002490",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Diepani",
+      "en": "Diepani",
+      "slug": "diepani-002490"
+    },
+    "code": {
+      "id": "BJ-V002490",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002491",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Dogue",
+      "en": "Dogue",
+      "slug": "dogue-002491"
+    },
+    "code": {
+      "id": "BJ-V002491",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002493",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Firihoun",
+      "en": "Firihoun",
+      "slug": "firihoun-002493"
+    },
+    "code": {
+      "id": "BJ-V002493",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002492",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Igbo Macro",
+      "en": "Igbo Macro",
+      "slug": "igbo-macro-002492"
+    },
+    "code": {
+      "id": "BJ-V002492",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002494",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kikele",
+      "en": "Kikele",
+      "slug": "kikele-002494"
+    },
+    "code": {
+      "id": "BJ-V002494",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V002495",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kprekete",
+      "en": "Kprekete",
+      "slug": "kprekete-002495"
+    },
+    "code": {
+      "id": "BJ-V002495",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A002483",
+      "level": 3,
+      "name": {
+        "local": "Bassila",
+        "en": "Bassila",
+        "slug": "bassila-002483"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ07",
+        "level": 1,
+        "name": {
+          "local": "Donga",
+          "en": "Donga",
+          "slug": "donga-bj07"
+        }
+      },
+      {
+        "id": "BJ0701",
+        "level": 2,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-bj0701"
+        }
+      },
+      {
+        "id": "BJ-A002483",
+        "level": 3,
+        "name": {
+          "local": "Bassila",
+          "en": "Bassila",
+          "slug": "bassila-002483"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.008",
+      "lon": "1.664"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "BJ1001",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Adjarra",
+      "en": "Adjarra",
+      "slug": "adjarra-bj1001"
+    },
+    "code": {
+      "id": "BJ1001",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 48
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.533",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1002",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Adjohoun",
+      "en": "Adjohoun",
+      "slug": "adjohoun-bj1002"
+    },
+    "code": {
+      "id": "BJ1002",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 8,
+      "village": 57
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.65",
+      "lon": "2.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1003",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Aguegues",
+      "en": "Aguegues",
+      "slug": "aguegues-bj1003"
+    },
+    "code": {
+      "id": "BJ1003",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 3,
+      "village": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.476",
+      "lon": "2.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1004",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Akpo-Misserete",
+      "en": "Akpo-Misserete",
+      "slug": "akpo-misserete-bj1004"
+    },
+    "code": {
+      "id": "BJ1004",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 4,
+      "village": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.572",
+      "lon": "2.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1005",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Avrankou",
+      "en": "Avrankou",
+      "slug": "avrankou-bj1005"
+    },
+    "code": {
+      "id": "BJ1005",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 52
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.565",
+      "lon": "2.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1006",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bonou",
+      "en": "Bonou",
+      "slug": "bonou-bj1006"
+    },
+    "code": {
+      "id": "BJ1006",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.877",
+      "lon": "2.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1007",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Dangbo",
+      "en": "Dangbo",
+      "slug": "dangbo-bj1007"
+    },
+    "code": {
+      "id": "BJ1007",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 7,
+      "village": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.5",
+      "lon": "2.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1008",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Porto-Novo",
+      "en": "Porto-Novo",
+      "slug": "porto-novo-bj1008"
+    },
+    "code": {
+      "id": "BJ1008",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 5,
+      "village": 189
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.483",
+      "lon": "2.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ1009",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Seme-Kpodji",
+      "en": "Seme-Kpodji",
+      "slug": "seme-kpodji-bj1009"
+    },
+    "code": {
+      "id": "BJ1009",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ10",
+      "level": 1,
+      "name": {
+        "local": "Oueme",
+        "en": "Oueme",
+        "slug": "oueme-bj10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ10",
+        "level": 1,
+        "name": {
+          "local": "Oueme",
+          "en": "Oueme",
+          "slug": "oueme-bj10"
+        }
+      }
+    ],
+    "children_count": {
+      "arrondissement": 6,
+      "village": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.403",
+      "lon": "2.599"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

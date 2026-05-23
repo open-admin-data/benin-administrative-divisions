@@ -1,0 +1,821 @@
+[
+  {
+    "id": "BJ-V001417",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bouyerou",
+      "en": "Bouyerou",
+      "slug": "bouyerou-001417"
+    },
+    "code": {
+      "id": "BJ-V001417",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001449",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fombaoui",
+      "en": "Fombaoui",
+      "slug": "fombaoui-001449"
+    },
+    "code": {
+      "id": "BJ-V001449",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001450",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gothe Centre",
+      "en": "Gothe Centre",
+      "slug": "gothe-centre-001450"
+    },
+    "code": {
+      "id": "BJ-V001450",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001452",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lafiarou",
+      "en": "Lafiarou",
+      "slug": "lafiarou-001452"
+    },
+    "code": {
+      "id": "BJ-V001452",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001453",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oroumon",
+      "en": "Oroumon",
+      "slug": "oroumon-001453"
+    },
+    "code": {
+      "id": "BJ-V001453",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001454",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Oroumonsi Peulh",
+      "en": "Oroumonsi Peulh",
+      "slug": "oroumonsi-peulh-001454"
+    },
+    "code": {
+      "id": "BJ-V001454",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001418",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouenou",
+      "en": "Ouenou",
+      "slug": "ouenou-001418"
+    },
+    "code": {
+      "id": "BJ-V001418",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001451",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouenou Nikki",
+      "en": "Ouenou Nikki",
+      "slug": "ouenou-nikki-001451"
+    },
+    "code": {
+      "id": "BJ-V001451",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001419",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Ouenou Peulh",
+      "en": "Ouenou Peulh",
+      "slug": "ouenou-peulh-001419"
+    },
+    "code": {
+      "id": "BJ-V001419",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001456",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Sansi",
+      "en": "Sansi",
+      "slug": "sansi-001456"
+    },
+    "code": {
+      "id": "BJ-V001456",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001420",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tamarou",
+      "en": "Tamarou",
+      "slug": "tamarou-001420"
+    },
+    "code": {
+      "id": "BJ-V001420",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001455",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchicandou",
+      "en": "Tchicandou",
+      "slug": "tchicandou-001455"
+    },
+    "code": {
+      "id": "BJ-V001455",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001421",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Wereke",
+      "en": "Wereke",
+      "slug": "wereke-001421"
+    },
+    "code": {
+      "id": "BJ-V001421",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001448",
+      "level": 3,
+      "name": {
+        "local": "Ouenou",
+        "en": "Ouenou",
+        "slug": "ouenou-001448"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0404",
+        "level": 2,
+        "name": {
+          "local": "Nikki",
+          "en": "Nikki",
+          "slug": "nikki-bj0404"
+        }
+      },
+      {
+        "id": "BJ-A001448",
+        "level": 3,
+        "name": {
+          "local": "Ouenou",
+          "en": "Ouenou",
+          "slug": "ouenou-001448"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "3.218"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

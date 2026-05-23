@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001654",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Badekparou",
+      "en": "Badekparou",
+      "slug": "badekparou-001654"
+    },
+    "code": {
+      "id": "BJ-V001654",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001653",
+      "level": 3,
+      "name": {
+        "local": "Tchatchou",
+        "en": "Tchatchou",
+        "slug": "tchatchou-001653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001653",
+        "level": 3,
+        "name": {
+          "local": "Tchatchou",
+          "en": "Tchatchou",
+          "slug": "tchatchou-001653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.127",
+      "lon": "2.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001655",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Bah Maman Boni",
+      "en": "Bah Maman Boni",
+      "slug": "bah-maman-boni-001655"
+    },
+    "code": {
+      "id": "BJ-V001655",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001653",
+      "level": 3,
+      "name": {
+        "local": "Tchatchou",
+        "en": "Tchatchou",
+        "slug": "tchatchou-001653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001653",
+        "level": 3,
+        "name": {
+          "local": "Tchatchou",
+          "en": "Tchatchou",
+          "slug": "tchatchou-001653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.127",
+      "lon": "2.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001656",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Kinnou Kpannou",
+      "en": "Kinnou Kpannou",
+      "slug": "kinnou-kpannou-001656"
+    },
+    "code": {
+      "id": "BJ-V001656",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001653",
+      "level": 3,
+      "name": {
+        "local": "Tchatchou",
+        "en": "Tchatchou",
+        "slug": "tchatchou-001653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001653",
+        "level": 3,
+        "name": {
+          "local": "Tchatchou",
+          "en": "Tchatchou",
+          "slug": "tchatchou-001653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.127",
+      "lon": "2.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001657",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Koubou",
+      "en": "Koubou",
+      "slug": "koubou-001657"
+    },
+    "code": {
+      "id": "BJ-V001657",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001653",
+      "level": 3,
+      "name": {
+        "local": "Tchatchou",
+        "en": "Tchatchou",
+        "slug": "tchatchou-001653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001653",
+        "level": 3,
+        "name": {
+          "local": "Tchatchou",
+          "en": "Tchatchou",
+          "slug": "tchatchou-001653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.127",
+      "lon": "2.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001658",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tchatchou",
+      "en": "Tchatchou",
+      "slug": "tchatchou-001658"
+    },
+    "code": {
+      "id": "BJ-V001658",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001653",
+      "level": 3,
+      "name": {
+        "local": "Tchatchou",
+        "en": "Tchatchou",
+        "slug": "tchatchou-001653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001653",
+        "level": 3,
+        "name": {
+          "local": "Tchatchou",
+          "en": "Tchatchou",
+          "slug": "tchatchou-001653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.127",
+      "lon": "2.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001659",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tekparou",
+      "en": "Tekparou",
+      "slug": "tekparou-001659"
+    },
+    "code": {
+      "id": "BJ-V001659",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001653",
+      "level": 3,
+      "name": {
+        "local": "Tchatchou",
+        "en": "Tchatchou",
+        "slug": "tchatchou-001653"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001653",
+        "level": 3,
+        "name": {
+          "local": "Tchatchou",
+          "en": "Tchatchou",
+          "slug": "tchatchou-001653"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.127",
+      "lon": "2.558"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

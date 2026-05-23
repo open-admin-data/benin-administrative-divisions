@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V001637",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goro I",
+      "en": "Goro I",
+      "slug": "goro-i-001637"
+    },
+    "code": {
+      "id": "BJ-V001637",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001636",
+      "level": 3,
+      "name": {
+        "local": "Goro",
+        "en": "Goro",
+        "slug": "goro-001636"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001636",
+        "level": 3,
+        "name": {
+          "local": "Goro",
+          "en": "Goro",
+          "slug": "goro-001636"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.967",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001638",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goro Ii",
+      "en": "Goro Ii",
+      "slug": "goro-ii-001638"
+    },
+    "code": {
+      "id": "BJ-V001638",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001636",
+      "level": 3,
+      "name": {
+        "local": "Goro",
+        "en": "Goro",
+        "slug": "goro-001636"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001636",
+        "level": 3,
+        "name": {
+          "local": "Goro",
+          "en": "Goro",
+          "slug": "goro-001636"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.967",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001639",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Goro Iii",
+      "en": "Goro Iii",
+      "slug": "goro-iii-001639"
+    },
+    "code": {
+      "id": "BJ-V001639",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001636",
+      "level": 3,
+      "name": {
+        "local": "Goro",
+        "en": "Goro",
+        "slug": "goro-001636"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ04",
+        "level": 1,
+        "name": {
+          "local": "Borgou",
+          "en": "Borgou",
+          "slug": "borgou-bj04"
+        }
+      },
+      {
+        "id": "BJ0408",
+        "level": 2,
+        "name": {
+          "local": "Tchaourou",
+          "en": "Tchaourou",
+          "slug": "tchaourou-bj0408"
+        }
+      },
+      {
+        "id": "BJ-A001636",
+        "level": 3,
+        "name": {
+          "local": "Goro",
+          "en": "Goro",
+          "slug": "goro-001636"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.967",
+      "lon": "2.5"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

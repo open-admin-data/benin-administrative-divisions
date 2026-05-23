@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V000944",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Atchakanme",
+      "en": "Atchakanme",
+      "slug": "atchakanme-000944"
+    },
+    "code": {
+      "id": "BJ-V000944",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000943",
+      "level": 3,
+      "name": {
+        "local": "Segbeya",
+        "en": "Segbeya",
+        "slug": "segbeya-000943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000943",
+        "level": 3,
+        "name": {
+          "local": "Segbeya",
+          "en": "Segbeya",
+          "slug": "segbeya-000943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000945",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Danzounme",
+      "en": "Danzounme",
+      "slug": "danzounme-000945"
+    },
+    "code": {
+      "id": "BJ-V000945",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000943",
+      "level": 3,
+      "name": {
+        "local": "Segbeya",
+        "en": "Segbeya",
+        "slug": "segbeya-000943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000943",
+        "level": 3,
+        "name": {
+          "local": "Segbeya",
+          "en": "Segbeya",
+          "slug": "segbeya-000943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000946",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Gbefadji",
+      "en": "Gbefadji",
+      "slug": "gbefadji-000946"
+    },
+    "code": {
+      "id": "BJ-V000946",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000943",
+      "level": 3,
+      "name": {
+        "local": "Segbeya",
+        "en": "Segbeya",
+        "slug": "segbeya-000943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000943",
+        "level": 3,
+        "name": {
+          "local": "Segbeya",
+          "en": "Segbeya",
+          "slug": "segbeya-000943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000947",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbeya I",
+      "en": "Segbeya I",
+      "slug": "segbeya-i-000947"
+    },
+    "code": {
+      "id": "BJ-V000947",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000943",
+      "level": 3,
+      "name": {
+        "local": "Segbeya",
+        "en": "Segbeya",
+        "slug": "segbeya-000943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000943",
+        "level": 3,
+        "name": {
+          "local": "Segbeya",
+          "en": "Segbeya",
+          "slug": "segbeya-000943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000948",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbeya Ii",
+      "en": "Segbeya Ii",
+      "slug": "segbeya-ii-000948"
+    },
+    "code": {
+      "id": "BJ-V000948",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000943",
+      "level": 3,
+      "name": {
+        "local": "Segbeya",
+        "en": "Segbeya",
+        "slug": "segbeya-000943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000943",
+        "level": 3,
+        "name": {
+          "local": "Segbeya",
+          "en": "Segbeya",
+          "slug": "segbeya-000943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V000949",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Segbeya Iii",
+      "en": "Segbeya Iii",
+      "slug": "segbeya-iii-000949"
+    },
+    "code": {
+      "id": "BJ-V000949",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A000943",
+      "level": 3,
+      "name": {
+        "local": "Segbeya",
+        "en": "Segbeya",
+        "slug": "segbeya-000943"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ03",
+        "level": 1,
+        "name": {
+          "local": "Atlantique",
+          "en": "Atlantique",
+          "slug": "atlantique-bj03"
+        }
+      },
+      {
+        "id": "BJ0303",
+        "level": 2,
+        "name": {
+          "local": "Kpomasse",
+          "en": "Kpomasse",
+          "slug": "kpomasse-bj0303"
+        }
+      },
+      {
+        "id": "BJ-A000943",
+        "level": 3,
+        "name": {
+          "local": "Segbeya",
+          "en": "Segbeya",
+          "slug": "segbeya-000943"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.48",
+      "lon": "2.027"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

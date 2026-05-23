@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BJ-V001774",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Agbegbe",
+      "en": "Agbegbe",
+      "slug": "agbegbe-001774"
+    },
+    "code": {
+      "id": "BJ-V001774",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001773",
+      "level": 3,
+      "name": {
+        "local": "Dassa I",
+        "en": "Dassa I",
+        "slug": "dassa-i-001773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001773",
+        "level": 3,
+        "name": {
+          "local": "Dassa I",
+          "en": "Dassa I",
+          "slug": "dassa-i-001773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "2.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001775",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amangassa",
+      "en": "Amangassa",
+      "slug": "amangassa-001775"
+    },
+    "code": {
+      "id": "BJ-V001775",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001773",
+      "level": 3,
+      "name": {
+        "local": "Dassa I",
+        "en": "Dassa I",
+        "slug": "dassa-i-001773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001773",
+        "level": 3,
+        "name": {
+          "local": "Dassa I",
+          "en": "Dassa I",
+          "slug": "dassa-i-001773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "2.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001776",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Essebre",
+      "en": "Essebre",
+      "slug": "essebre-001776"
+    },
+    "code": {
+      "id": "BJ-V001776",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001773",
+      "level": 3,
+      "name": {
+        "local": "Dassa I",
+        "en": "Dassa I",
+        "slug": "dassa-i-001773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001773",
+        "level": 3,
+        "name": {
+          "local": "Dassa I",
+          "en": "Dassa I",
+          "slug": "dassa-i-001773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "2.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001777",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Essekpa",
+      "en": "Essekpa",
+      "slug": "essekpa-001777"
+    },
+    "code": {
+      "id": "BJ-V001777",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001773",
+      "level": 3,
+      "name": {
+        "local": "Dassa I",
+        "en": "Dassa I",
+        "slug": "dassa-i-001773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001773",
+        "level": 3,
+        "name": {
+          "local": "Dassa I",
+          "en": "Dassa I",
+          "slug": "dassa-i-001773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "2.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001778",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Latin",
+      "en": "Latin",
+      "slug": "latin-001778"
+    },
+    "code": {
+      "id": "BJ-V001778",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001773",
+      "level": 3,
+      "name": {
+        "local": "Dassa I",
+        "en": "Dassa I",
+        "slug": "dassa-i-001773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001773",
+        "level": 3,
+        "name": {
+          "local": "Dassa I",
+          "en": "Dassa I",
+          "slug": "dassa-i-001773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "2.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V001779",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Zongo",
+      "en": "Zongo",
+      "slug": "zongo-001779"
+    },
+    "code": {
+      "id": "BJ-V001779",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A001773",
+      "level": 3,
+      "name": {
+        "local": "Dassa I",
+        "en": "Dassa I",
+        "slug": "dassa-i-001773"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ05",
+        "level": 1,
+        "name": {
+          "local": "Collines",
+          "en": "Collines",
+          "slug": "collines-bj05"
+        }
+      },
+      {
+        "id": "BJ0502",
+        "level": 2,
+        "name": {
+          "local": "Dassa-Zoume",
+          "en": "Dassa-Zoume",
+          "slug": "dassa-zoume-bj0502"
+        }
+      },
+      {
+        "id": "BJ-A001773",
+        "level": 3,
+        "name": {
+          "local": "Dassa I",
+          "en": "Dassa I",
+          "slug": "dassa-i-001773"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "2.205"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

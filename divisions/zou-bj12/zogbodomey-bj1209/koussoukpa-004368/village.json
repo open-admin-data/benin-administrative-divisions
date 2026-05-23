@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BJ-V004369",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Deme",
+      "en": "Deme",
+      "slug": "deme-004369"
+    },
+    "code": {
+      "id": "BJ-V004369",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004368",
+      "level": 3,
+      "name": {
+        "local": "Koussoukpa",
+        "en": "Koussoukpa",
+        "slug": "koussoukpa-004368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004368",
+        "level": 3,
+        "name": {
+          "local": "Koussoukpa",
+          "en": "Koussoukpa",
+          "slug": "koussoukpa-004368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.062",
+      "lon": "2.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004370",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Housoukpa",
+      "en": "Housoukpa",
+      "slug": "housoukpa-004370"
+    },
+    "code": {
+      "id": "BJ-V004370",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004368",
+      "level": 3,
+      "name": {
+        "local": "Koussoukpa",
+        "en": "Koussoukpa",
+        "slug": "koussoukpa-004368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004368",
+        "level": 3,
+        "name": {
+          "local": "Koussoukpa",
+          "en": "Koussoukpa",
+          "slug": "koussoukpa-004368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.062",
+      "lon": "2.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BJ-V004371",
+    "level": 4,
+    "level_name": {
+      "local": "Village/Quartier",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Samionta",
+      "en": "Samionta",
+      "slug": "samionta-004371"
+    },
+    "code": {
+      "id": "BJ-V004371",
+      "iso": null
+    },
+    "parent": {
+      "id": "BJ-A004368",
+      "level": 3,
+      "name": {
+        "local": "Koussoukpa",
+        "en": "Koussoukpa",
+        "slug": "koussoukpa-004368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BJ12",
+        "level": 1,
+        "name": {
+          "local": "Zou",
+          "en": "Zou",
+          "slug": "zou-bj12"
+        }
+      },
+      {
+        "id": "BJ1209",
+        "level": 2,
+        "name": {
+          "local": "Zogbodomey",
+          "en": "Zogbodomey",
+          "slug": "zogbodomey-bj1209"
+        }
+      },
+      {
+        "id": "BJ-A004368",
+        "level": 3,
+        "name": {
+          "local": "Koussoukpa",
+          "en": "Koussoukpa",
+          "slug": "koussoukpa-004368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.062",
+      "lon": "2.272"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

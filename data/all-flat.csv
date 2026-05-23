@@ -1,0 +1,635 @@
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.department,children_count.commune,children_count.arrondissement,children_count.village,zip_codes,geo.lat,geo.lon
+BJ-A000004,3,Arrondissement,Arrondissement,Founougo,Founougo,founougo-000004,BJ-A000004,,BJ0101,Banikoara,Banikoara,,,,11,,11.324,2.483
+BJ-A000016,3,Arrondissement,Arrondissement,Gomparou,Gomparou,gomparou-000016,BJ-A000016,,BJ0101,Banikoara,Banikoara,,,,9,,11.329,2.472
+BJ-A000026,3,Arrondissement,Arrondissement,Goumori,Goumori,goumori-000026,BJ-A000026,,BJ0101,Banikoara,Banikoara,,,,8,,11.183,2.297
+BJ-A000035,3,Arrondissement,Arrondissement,Kokey,Kokey,kokey-000035,BJ-A000035,,BJ0101,Banikoara,Banikoara,,,,4,,11.324,2.483
+BJ-A000040,3,Arrondissement,Arrondissement,Kokiborou,Kokiborou,kokiborou-000040,BJ-A000040,,BJ0101,Banikoara,Banikoara,,,,4,,11.2,2.317
+BJ-A000045,3,Arrondissement,Arrondissement,Ounet,Ounet,ounet-000045,BJ-A000045,,BJ0101,Banikoara,Banikoara,,,,5,,11.324,2.483
+BJ-A000051,3,Arrondissement,Arrondissement,Somperekou,Somperekou,somperekou-000051,BJ-A000051,,BJ0101,Banikoara,Banikoara,,,,7,,11.324,2.483
+BJ-A000059,3,Arrondissement,Arrondissement,Soroko,Soroko,soroko-000059,BJ-A000059,,BJ0101,Banikoara,Banikoara,,,,4,,11.324,2.483
+BJ-A000064,3,Arrondissement,Arrondissement,Toura,Toura,toura-000064,BJ-A000064,,BJ0101,Banikoara,Banikoara,,,,6,,11.244,2.383
+BJ-A000071,3,Arrondissement,Arrondissement,Banikoara,Banikoara,banikoara-000071,BJ-A000071,,BJ0101,Banikoara,Banikoara,,,,11,,11.3,2.437
+BJ-A000084,3,Arrondissement,Arrondissement,Bagou,Bagou,bagou-000084,BJ-A000084,,BJ0102,Gogounou,Gogounou,,,,10,,10.815,2.716
+BJ-A000095,3,Arrondissement,Arrondissement,Gounarou,Gounarou,gounarou-000095,BJ-A000095,,BJ0102,Gogounou,Gogounou,,,,4,,10.872,2.845
+BJ-A000100,3,Arrondissement,Arrondissement,Ouara,Ouara,ouara-000100,BJ-A000100,,BJ0102,Gogounou,Gogounou,,,,4,,10.85,2.712
+BJ-A000105,3,Arrondissement,Arrondissement,Sori,Sori,sori-000105,BJ-A000105,,BJ0102,Gogounou,Gogounou,,,,8,,10.728,2.783
+BJ-A000114,3,Arrondissement,Arrondissement,Zoungou Pantrossi,Zoungou Pantrossi,zoungou-pantrossi-000114,BJ-A000114,,BJ0102,Gogounou,Gogounou,,,,4,,10.733,2.979
+BJ-A000119,3,Arrondissement,Arrondissement,Gogounou,Gogounou,gogounou-000119,BJ-A000119,,BJ0102,Gogounou,Gogounou,,,,4,,10.839,2.835
+BJ-A000125,3,Arrondissement,Arrondissement,Angaradebou,Angaradebou,angaradebou-000125,BJ-A000125,,BJ0103,Kandi,Kandi,,,,6,,10.25,3.25
+BJ-A000132,3,Arrondissement,Arrondissement,Bensekou,Bensekou,bensekou-000132,BJ-A000132,,BJ0103,Kandi,Kandi,,,,3,,10.986,3.151
+BJ-A000136,3,Arrondissement,Arrondissement,Donwari,Donwari,donwari-000136,BJ-A000136,,BJ0103,Kandi,Kandi,,,,7,,11.12,2.856
+BJ-A000144,3,Arrondissement,Arrondissement,Kassakou,Kassakou,kassakou-000144,BJ-A000144,,BJ0103,Kandi,Kandi,,,,3,,11.08,2.904
+BJ-A000148,3,Arrondissement,Arrondissement,Saah,Saah,saah-000148,BJ-A000148,,BJ0103,Kandi,Kandi,,,,4,,11.174,3.067
+BJ-A000153,3,Arrondissement,Arrondissement,Sam,Sam,sam-000153,BJ-A000153,,BJ0103,Kandi,Kandi,,,,5,,11.033,2.733
+BJ-A000159,3,Arrondissement,Arrondissement,Sonsoro,Sonsoro,sonsoro-000159,BJ-A000159,,BJ0103,Kandi,Kandi,,,,5,,11.086,2.759
+BJ-A000165,3,Arrondissement,Arrondissement,Kandi I,Kandi I,kandi-i-000165,BJ-A000165,,BJ0103,Kandi,Kandi,,,,5,,11.131,2.932
+BJ-A000171,3,Arrondissement,Arrondissement,Kandi Ii,Kandi Ii,kandi-ii-000171,BJ-A000171,,BJ0103,Kandi,Kandi,,,,3,,11.131,2.932
+BJ-A000175,3,Arrondissement,Arrondissement,Kandi Iii,Kandi Iii,kandi-iii-000175,BJ-A000175,,BJ0103,Kandi,Kandi,,,,7,,11.279,3.04
+BJ-A000184,3,Arrondissement,Arrondissement,Birni Lafia,Birni Lafia,birni-lafia-000184,BJ-A000184,,BJ0104,Karimama,Karimama,,,,3,,11.912,2.711
+BJ-A000188,3,Arrondissement,Arrondissement,Bogo Bogo,Bogo Bogo,bogo-bogo-000188,BJ-A000188,,BJ0104,Karimama,Karimama,,,,4,,11.912,2.711
+BJ-A000193,3,Arrondissement,Arrondissement,Kompa,Kompa,kompa-000193,BJ-A000193,,BJ0104,Karimama,Karimama,,,,3,,11.912,2.711
+BJ-A000197,3,Arrondissement,Arrondissement,Monsey,Monsey,monsey-000197,BJ-A000197,,BJ0104,Karimama,Karimama,,,,4,,11.912,2.711
+BJ-A000202,3,Arrondissement,Arrondissement,Karimama,Karimama,karimama-000202,BJ-A000202,,BJ0104,Karimama,Karimama,,,,4,,12.068,3.184
+BJ-A000208,3,Arrondissement,Arrondissement,Garou,Garou,garou-000208,BJ-A000208,,BJ0105,Malanville,Malanville,,,,5,,10.4,2.817
+BJ-A000214,3,Arrondissement,Arrondissement,Guene,Guene,guene-000214,BJ-A000214,,BJ0105,Malanville,Malanville,,,,10,,11.642,3.248
+BJ-A000225,3,Arrondissement,Arrondissement,Madecali,Madecali,madecali-000225,BJ-A000225,,BJ0105,Malanville,Malanville,,,,4,,11.642,3.248
+BJ-A000230,3,Arrondissement,Arrondissement,Tomboutou,Tomboutou,tomboutou-000230,BJ-A000230,,BJ0105,Malanville,Malanville,,,,5,,11.642,3.248
+BJ-A000236,3,Arrondissement,Arrondissement,Malanville,Malanville,malanville-000236,BJ-A000236,,BJ0105,Malanville,Malanville,,,,7,,11.866,3.393
+BJ-A000245,3,Arrondissement,Arrondissement,Libante,Libante,libante-000245,BJ-A000245,,BJ0106,Segbana,Segbana,,,,5,,10.787,3.585
+BJ-A000251,3,Arrondissement,Arrondissement,Liboussou,Liboussou,liboussou-000251,BJ-A000251,,BJ0106,Segbana,Segbana,,,,4,,10.917,3.483
+BJ-A000256,3,Arrondissement,Arrondissement,Lougou,Lougou,lougou-000256,BJ-A000256,,BJ0106,Segbana,Segbana,,,,9,,10.65,2.533
+BJ-A000266,3,Arrondissement,Arrondissement,Sokotindji,Sokotindji,sokotindji-000266,BJ-A000266,,BJ0106,Segbana,Segbana,,,,6,,10.849,3.428
+BJ-A000273,3,Arrondissement,Arrondissement,Segbana,Segbana,segbana-000273,BJ-A000273,,BJ0106,Segbana,Segbana,,,,5,,10.929,3.695
+BJ-A000281,3,Arrondissement,Arrondissement,Dipoli,Dipoli,dipoli-000281,BJ-A000281,,BJ0201,Boukombe,Boukombe,,,,6,,10.323,0.989
+BJ-A000288,3,Arrondissement,Arrondissement,Korontiere,Korontiere,korontiere-000288,BJ-A000288,,BJ0201,Boukombe,Boukombe,,,,7,,10.267,0.996
+BJ-A000296,3,Arrondissement,Arrondissement,Kossoucoingou,Kossoucoingou,kossoucoingou-000296,BJ-A000296,,BJ0201,Boukombe,Boukombe,,,,9,,10.22,1.105
+BJ-A000306,3,Arrondissement,Arrondissement,Manta,Manta,manta-000306,BJ-A000306,,BJ0201,Boukombe,Boukombe,,,,11,,10.356,1.106
+BJ-A000318,3,Arrondissement,Arrondissement,Natta,Natta,natta-000318,BJ-A000318,,BJ0201,Boukombe,Boukombe,,,,11,,10.222,1.116
+BJ-A000330,3,Arrondissement,Arrondissement,Tabota,Tabota,tabota-000330,BJ-A000330,,BJ0201,Boukombe,Boukombe,,,,11,,10.396,1.046
+BJ-A000342,3,Arrondissement,Arrondissement,Boukoumbe,Boukoumbe,boukoumbe-000342,BJ-A000342,,BJ0201,Boukombe,Boukombe,,,,16,,10.183,1.1
+BJ-A000360,3,Arrondissement,Arrondissement,Datori,Datori,datori-000360,BJ-A000360,,BJ0203,Kobli,Kobli,,,,4,,10.402,0.783
+BJ-A000365,3,Arrondissement,Arrondissement,Kountori,Kountori,kountori-000365,BJ-A000365,,BJ0203,Kobli,Kobli,,,,8,,10.405,0.943
+BJ-A000374,3,Arrondissement,Arrondissement,Tapoga,Tapoga,tapoga-000374,BJ-A000374,,BJ0203,Kobli,Kobli,,,,4,,10.472,0.93
+BJ-A000379,3,Arrondissement,Arrondissement,Cobly,Cobly,cobly-000379,BJ-A000379,,BJ0203,Kobli,Kobli,,,,10,,10.472,0.93
+BJ-A000391,3,Arrondissement,Arrondissement,Brignamaro,Brignamaro,brignamaro-000391,BJ-A000391,,BJ0202,Kerou,Kerou,,,,7,,10.741,2.072
+BJ-A000399,3,Arrondissement,Arrondissement,Firou,Firou,firou-000399,BJ-A000399,,BJ0202,Kerou,Kerou,,,,6,,10.919,1.939
+BJ-A000406,3,Arrondissement,Arrondissement,Koabagou,Koabagou,koabagou-000406,BJ-A000406,,BJ0202,Kerou,Kerou,,,,3,,10.968,2.003
+BJ-A000410,3,Arrondissement,Arrondissement,Kerou,Kerou,kerou-000410,BJ-A000410,,BJ0202,Kerou,Kerou,,,,12,,10.826,2.113
+BJ-A000424,3,Arrondissement,Arrondissement,Birni,Birni,birni-000424,BJ-A000424,,BJ0204,Kouande,Kouande,,,,7,,9.995,1.527
+BJ-A000432,3,Arrondissement,Arrondissement,Chabi Couma,Chabi Couma,chabi-couma-000432,BJ-A000432,,BJ0204,Kouande,Kouande,,,,6,,10.424,1.765
+BJ-A000439,3,Arrondissement,Arrondissement,Fo Tance,Fo Tance,fo-tance-000439,BJ-A000439,,BJ0204,Kouande,Kouande,,,,5,,10.424,1.765
+BJ-A000445,3,Arrondissement,Arrondissement,Guilmaro,Guilmaro,guilmaro-000445,BJ-A000445,,BJ0204,Kouande,Kouande,,,,11,,10.566,1.724
+BJ-A000457,3,Arrondissement,Arrondissement,Oroukayo,Oroukayo,oroukayo-000457,BJ-A000457,,BJ0204,Kouande,Kouande,,,,10,,10.302,1.653
+BJ-A000468,3,Arrondissement,Arrondissement,Kouande,Kouande,kouande-000468,BJ-A000468,,BJ0204,Kouande,Kouande,,,,12,,10.726,1.667
+BJ-A000482,3,Arrondissement,Arrondissement,Dassari,Dassari,dassari-000482,BJ-A000482,,BJ0205,Materi,Materi,,,,11,,10.816,1.141
+BJ-A000494,3,Arrondissement,Arrondissement,Gouande,Gouande,gouande-000494,BJ-A000494,,BJ0205,Materi,Materi,,,,9,,10.786,0.92
+BJ-A000504,3,Arrondissement,Arrondissement,Nodi,Nodi,nodi-000504,BJ-A000504,,BJ0205,Materi,Materi,,,,8,,10.815,1.058
+BJ-A000513,3,Arrondissement,Arrondissement,Tantega,Tantega,tantega-000513,BJ-A000513,,BJ0205,Materi,Materi,,,,12,,10.831,1.026
+BJ-A000526,3,Arrondissement,Arrondissement,Tchianhoun Cossi,Tchianhoun Cossi,tchianhoun-cossi-000526,BJ-A000526,,BJ0205,Materi,Materi,,,,6,,10.815,1.058
+BJ-A000533,3,Arrondissement,Arrondissement,Materi,Materi,materi-000533,BJ-A000533,,BJ0205,Materi,Materi,,,,10,,10.696,1.063
+BJ-A000545,3,Arrondissement,Arrondissement,Kotapounga,Kotapounga,kotapounga-000545,BJ-A000545,,BJ0206,Natitingou,Natitingou,,,,9,,10.226,1.377
+BJ-A000555,3,Arrondissement,Arrondissement,Kouaba,Kouaba,kouaba-000555,BJ-A000555,,BJ0206,Natitingou,Natitingou,,,,11,,10.25,1.233
+BJ-A000567,3,Arrondissement,Arrondissement,Kouandata,Kouandata,kouandata-000567,BJ-A000567,,BJ0206,Natitingou,Natitingou,,,,5,,10.1,1.333
+BJ-A000573,3,Arrondissement,Arrondissement,Perma,Perma,perma-000573,BJ-A000573,,BJ0206,Natitingou,Natitingou,,,,9,,10.121,1.438
+BJ-A000583,3,Arrondissement,Arrondissement,Tchoumi Tchoumi,Tchoumi Tchoumi,tchoumi-tchoumi-000583,BJ-A000583,,BJ0206,Natitingou,Natitingou,,,,5,,10.226,1.377
+BJ-A000589,3,Arrondissement,Arrondissement,Natitingou I,Natitingou I,natitingou-i-000589,BJ-A000589,,BJ0206,Natitingou,Natitingou,,,,6,,10.226,1.377
+BJ-A000596,3,Arrondissement,Arrondissement,Natitingou Ii,Natitingou Ii,natitingou-ii-000596,BJ-A000596,,BJ0206,Natitingou,Natitingou,,,,6,,10.226,1.377
+BJ-A000603,3,Arrondissement,Arrondissement,Natitingou Iii,Natitingou Iii,natitingou-iii-000603,BJ-A000603,,BJ0206,Natitingou,Natitingou,,,,7,,10.226,1.377
+BJ-A000611,3,Arrondissement,Arrondissement,Natitingou Iv,Natitingou Iv,natitingou-iv-000611,BJ-A000611,,BJ0206,Natitingou,Natitingou,,,,7,,10.226,1.377
+BJ-A000620,3,Arrondissement,Arrondissement,Gnemasson,Gnemasson,gnemasson-000620,BJ-A000620,,BJ0207,Pehunco,Pehunco,,,,5,,10.289,2.037
+BJ-A000626,3,Arrondissement,Arrondissement,Tobre,Tobre,tobre-000626,BJ-A000626,,BJ0207,Pehunco,Pehunco,,,,10,,10.289,2.037
+BJ-A000637,3,Arrondissement,Arrondissement,Pehunco,Pehunco,pehunco-000637,BJ-A000637,,BJ0207,Pehunco,Pehunco,,,,11,,10.255,2.019
+BJ-A000650,3,Arrondissement,Arrondissement,Cotiacou,Cotiacou,cotiacou-000650,BJ-A000650,,BJ0208,Tanguieta,Tanguieta,,,,6,,10.949,1.397
+BJ-A000657,3,Arrondissement,Arrondissement,N'dahonta,N'dahonta,ndahonta-000657,BJ-A000657,,BJ0208,Tanguieta,Tanguieta,,,,7,,10.526,1.117
+BJ-A000665,3,Arrondissement,Arrondissement,Taiakou,Taiakou,taiakou-000665,BJ-A000665,,BJ0208,Tanguieta,Tanguieta,,,,12,,10.546,1.213
+BJ-A000678,3,Arrondissement,Arrondissement,Tanongou,Tanongou,tanongou-000678,BJ-A000678,,BJ0208,Tanguieta,Tanguieta,,,,5,,10.949,1.397
+BJ-A000684,3,Arrondissement,Arrondissement,Tanguieta,Tanguieta,tanguieta-000684,BJ-A000684,,BJ0208,Tanguieta,Tanguieta,,,,9,,10.63,1.271
+BJ-A000695,3,Arrondissement,Arrondissement,Kouarfa,Kouarfa,kouarfa-000695,BJ-A000695,,BJ0209,Toucountouna,Toucountouna,,,,8,,10.483,1.517
+BJ-A000704,3,Arrondissement,Arrondissement,Tampegre,Tampegre,tampegre-000704,BJ-A000704,,BJ0209,Toucountouna,Toucountouna,,,,6,,10.543,1.48
+BJ-A000711,3,Arrondissement,Arrondissement,Toucountouna,Toucountouna,toucountouna-000711,BJ-A000711,,BJ0209,Toucountouna,Toucountouna,,,,8,,10.498,1.378
+BJ-A000722,3,Arrondissement,Arrondissement,Akassato,Akassato,akassato-000722,BJ-A000722,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,10,,6.5,2.367
+BJ-A000733,3,Arrondissement,Arrondissement,Godomey,Godomey,godomey-000733,BJ-A000733,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,9,,6.385,2.343
+BJ-A000743,3,Arrondissement,Arrondissement,Glo Djigbe,Glo Djigbe,glo-djigbe-000743,BJ-A000743,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,9,,6.522,2.325
+BJ-A000753,3,Arrondissement,Arrondissement,Hevie,Hevie,hevie-000753,BJ-A000753,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,5,,6.414,2.257
+BJ-A000759,3,Arrondissement,Arrondissement,Kpanroun,Kpanroun,kpanroun-000759,BJ-A000759,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,8,,6.674,2.367
+BJ-A000768,3,Arrondissement,Arrondissement,Ouedo,Ouedo,ouedo-000768,BJ-A000768,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,6,,6.452,2.267
+BJ-A000775,3,Arrondissement,Arrondissement,Togba,Togba,togba-000775,BJ-A000775,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,7,,7.1,1.667
+BJ-A000783,3,Arrondissement,Arrondissement,Zinvie,Zinvie,zinvie-000783,BJ-A000783,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,11,,6.613,2.357
+BJ-A000795,3,Arrondissement,Arrondissement,Abomey Calavi,Abomey Calavi,abomey-calavi-000795,BJ-A000795,,BJ0301,Abomey-Calavi,Abomey-Calavi,,,,6,,6.454,2.354
+BJ-A000803,3,Arrondissement,Arrondissement,Agbanou,Agbanou,agbanou-000803,BJ-A000803,,BJ0302,Allada,Allada,,,,11,,7.85,1.9
+BJ-A000815,3,Arrondissement,Arrondissement,Ahouannonzoun,Ahouannonzoun,ahouannonzoun-000815,BJ-A000815,,BJ0302,Allada,Allada,,,,6,,6.683,2.115
+BJ-A000822,3,Arrondissement,Arrondissement,Attogon,Attogon,attogon-000822,BJ-A000822,,BJ0302,Allada,Allada,,,,3,,6.717,2.15
+BJ-A000826,3,Arrondissement,Arrondissement,Avakpa,Avakpa,avakpa-000826,BJ-A000826,,BJ0302,Allada,Allada,,,,3,,6.65,2.05
+BJ-A000830,3,Arrondissement,Arrondissement,Ayou,Ayou,ayou-000830,BJ-A000830,,BJ0302,Allada,Allada,,,,11,,6.717,2.117
+BJ-A000842,3,Arrondissement,Arrondissement,Hinvi,Hinvi,hinvi-000842,BJ-A000842,,BJ0302,Allada,Allada,,,,4,,6.683,2.115
+BJ-A000847,3,Arrondissement,Arrondissement,Lissegazoun,Lissegazoun,lissegazoun-000847,BJ-A000847,,BJ0302,Allada,Allada,,,,9,,6.617,2.083
+BJ-A000857,3,Arrondissement,Arrondissement,Lon Agonmey,Lon Agonmey,lon-agonmey-000857,BJ-A000857,,BJ0302,Allada,Allada,,,,7,,6.683,2.115
+BJ-A000865,3,Arrondissement,Arrondissement,Sekou,Sekou,sekou-000865,BJ-A000865,,BJ0302,Allada,Allada,,,,12,,6.683,2.115
+BJ-A000878,3,Arrondissement,Arrondissement,Tokpa Avagoudo,Tokpa Avagoudo,tokpa-avagoudo-000878,BJ-A000878,,BJ0302,Allada,Allada,,,,5,,6.683,2.115
+BJ-A000884,3,Arrondissement,Arrondissement,Allada,Allada,allada-000884,BJ-A000884,,BJ0302,Allada,Allada,,,,11,,6.667,2.146
+BJ-A000896,3,Arrondissement,Arrondissement,Togoudo,Togoudo,togoudo-000896,BJ-A000896,,BJ0302,Allada,Allada,,,,3,,6.683,2.115
+BJ-A000901,3,Arrondissement,Arrondissement,Aganmalome,Aganmalome,aganmalome-000901,BJ-A000901,,BJ0303,Kpomasse,Kpomasse,,,,6,,6.48,2.027
+BJ-A000908,3,Arrondissement,Arrondissement,Agbanto,Agbanto,agbanto-000908,BJ-A000908,,BJ0303,Kpomasse,Kpomasse,,,,6,,6.39,1.946
+BJ-A000915,3,Arrondissement,Arrondissement,Agonkanme,Agonkanme,agonkanme-000915,BJ-A000915,,BJ0303,Kpomasse,Kpomasse,,,,9,,6.392,1.995
+BJ-A000925,3,Arrondissement,Arrondissement,Dedome,Dedome,dedome-000925,BJ-A000925,,BJ0303,Kpomasse,Kpomasse,,,,6,,6.576,2.01
+BJ-A000932,3,Arrondissement,Arrondissement,Dekanme,Dekanme,dekanme-000932,BJ-A000932,,BJ0303,Kpomasse,Kpomasse,,,,10,,6.567,1.996
+BJ-A000943,3,Arrondissement,Arrondissement,Segbeya,Segbeya,segbeya-000943,BJ-A000943,,BJ0303,Kpomasse,Kpomasse,,,,6,,6.48,2.027
+BJ-A000950,3,Arrondissement,Arrondissement,Segbohoue,Segbohoue,segbohoue-000950,BJ-A000950,,BJ0303,Kpomasse,Kpomasse,,,,5,,6.406,1.963
+BJ-A000956,3,Arrondissement,Arrondissement,Tokpa Dome,Tokpa Dome,tokpa-dome-000956,BJ-A000956,,BJ0303,Kpomasse,Kpomasse,,,,11,,6.487,2.005
+BJ-A000968,3,Arrondissement,Arrondissement,Kpomasse,Kpomasse,kpomasse-000968,BJ-A000968,,BJ0303,Kpomasse,Kpomasse,,,,9,,6.445,2.014
+BJ-A000979,3,Arrondissement,Arrondissement,Avlekete,Avlekete,avlekete-000979,BJ-A000979,,BJ0304,Ouidah,Ouidah,,,,6,,6.389,2.142
+BJ-A000986,3,Arrondissement,Arrondissement,Djegbadji,Djegbadji,djegbadji-000986,BJ-A000986,,BJ0304,Ouidah,Ouidah,,,,6,,6.389,2.142
+BJ-A000993,3,Arrondissement,Arrondissement,Gakpe,Gakpe,gakpe-000993,BJ-A000993,,BJ0304,Ouidah,Ouidah,,,,4,,6.389,2.142
+BJ-A000998,3,Arrondissement,Arrondissement,Ouakpe Daho,Ouakpe Daho,ouakpe-daho-000998,BJ-A000998,,BJ0304,Ouidah,Ouidah,,,,6,,6.389,2.142
+BJ-A001005,3,Arrondissement,Arrondissement,Pahou,Pahou,pahou-001005,BJ-A001005,,BJ0304,Ouidah,Ouidah,,,,9,,6.383,2.217
+BJ-A001015,3,Arrondissement,Arrondissement,Savi,Savi,savi-001015,BJ-A001015,,BJ0304,Ouidah,Ouidah,,,,7,,6.417,2.1
+BJ-A001023,3,Arrondissement,Arrondissement,Ouidah I,Ouidah I,ouidah-i-001023,BJ-A001023,,BJ0304,Ouidah,Ouidah,,,,6,,6.389,2.142
+BJ-A001030,3,Arrondissement,Arrondissement,Ouidah Ii,Ouidah Ii,ouidah-ii-001030,BJ-A001030,,BJ0304,Ouidah,Ouidah,,,,6,,6.389,2.142
+BJ-A001037,3,Arrondissement,Arrondissement,Ouidah Iii,Ouidah Iii,ouidah-iii-001037,BJ-A001037,,BJ0304,Ouidah,Ouidah,,,,6,,6.389,2.142
+BJ-A001044,3,Arrondissement,Arrondissement,Ouidah Iv,Ouidah Iv,ouidah-iv-001044,BJ-A001044,,BJ0304,Ouidah,Ouidah,,,,4,,6.389,2.142
+BJ-A001050,3,Arrondissement,Arrondissement,Ahomey Lokpo,Ahomey Lokpo,ahomey-lokpo-001050,BJ-A001050,,BJ0305,So-Ava,So-Ava,,,,6,,6.516,2.452
+BJ-A001057,3,Arrondissement,Arrondissement,Dekanmey,Dekanmey,dekanmey-001057,BJ-A001057,,BJ0305,So-Ava,So-Ava,,,,3,,6.516,2.452
+BJ-A001061,3,Arrondissement,Arrondissement,Ganvie I,Ganvie I,ganvie-i-001061,BJ-A001061,,BJ0305,So-Ava,So-Ava,,,,5,,6.468,2.39
+BJ-A001067,3,Arrondissement,Arrondissement,Ganvie Ii,Ganvie Ii,ganvie-ii-001067,BJ-A001067,,BJ0305,So-Ava,So-Ava,,,,6,,6.468,2.39
+BJ-A001074,3,Arrondissement,Arrondissement,Houedo Aguekon,Houedo Aguekon,houedo-aguekon-001074,BJ-A001074,,BJ0305,So-Ava,So-Ava,,,,6,,6.498,2.458
+BJ-A001081,3,Arrondissement,Arrondissement,Vekky,Vekky,vekky-001081,BJ-A001081,,BJ0305,So-Ava,So-Ava,,,,12,,6.486,2.42
+BJ-A001094,3,Arrondissement,Arrondissement,So Ava,So Ava,so-ava-001094,BJ-A001094,,BJ0305,So-Ava,So-Ava,,,,4,,6.497,2.401
+BJ-A001100,3,Arrondissement,Arrondissement,Ague,Ague,ague-001100,BJ-A001100,,BJ0306,Toffo,Toffo,,,,6,,6.845,2.182
+BJ-A001107,3,Arrondissement,Arrondissement,Colli Agbame,Colli Agbame,colli-agbame-001107,BJ-A001107,,BJ0306,Toffo,Toffo,,,,3,,6.845,2.182
+BJ-A001111,3,Arrondissement,Arrondissement,Coussi,Coussi,coussi-001111,BJ-A001111,,BJ0306,Toffo,Toffo,,,,11,,6.845,2.182
+BJ-A001123,3,Arrondissement,Arrondissement,Dame,Dame,dame-001123,BJ-A001123,,BJ0306,Toffo,Toffo,,,,4,,6.845,2.182
+BJ-A001128,3,Arrondissement,Arrondissement,Djanglanme,Djanglanme,djanglanme-001128,BJ-A001128,,BJ0306,Toffo,Toffo,,,,7,,6.845,2.182
+BJ-A001136,3,Arrondissement,Arrondissement,Houegbo,Houegbo,houegbo-001136,BJ-A001136,,BJ0306,Toffo,Toffo,,,,3,,6.845,2.182
+BJ-A001140,3,Arrondissement,Arrondissement,Kpome,Kpome,kpome-001140,BJ-A001140,,BJ0306,Toffo,Toffo,,,,4,,6.845,2.182
+BJ-A001145,3,Arrondissement,Arrondissement,Se,Se,se-001145,BJ-A001145,,BJ0306,Toffo,Toffo,,,,0,,6.845,2.182
+BJ-A001152,3,Arrondissement,Arrondissement,Sehoue,Sehoue,sehoue-001152,BJ-A001152,,BJ0306,Toffo,Toffo,,,,6,,6.845,2.182
+BJ-A001159,3,Arrondissement,Arrondissement,Toffo Ague,Toffo Ague,toffo-ague-001159,BJ-A001159,,BJ0306,Toffo,Toffo,,,,5,,6.845,2.182
+BJ-A001166,3,Arrondissement,Arrondissement,Avame,Avame,avame-001166,BJ-A001166,,BJ0307,Tori-Bossito,Tori-Bossito,,,,4,,6.506,2.211
+BJ-A001171,3,Arrondissement,Arrondissement,Azohoue Aliho,Azohoue Aliho,azohoue-aliho-001171,BJ-A001171,,BJ0307,Tori-Bossito,Tori-Bossito,,,,3,,6.59,2.126
+BJ-A001175,3,Arrondissement,Arrondissement,Azohoue Cada,Azohoue Cada,azohoue-cada-001175,BJ-A001175,,BJ0307,Tori-Bossito,Tori-Bossito,,,,7,,6.558,2.099
+BJ-A001183,3,Arrondissement,Arrondissement,Tori Cada,Tori Cada,tori-cada-001183,BJ-A001183,,BJ0307,Tori-Bossito,Tori-Bossito,,,,13,,6.559,2.19
+BJ-A001197,3,Arrondissement,Arrondissement,Tori Gare,Tori Gare,tori-gare-001197,BJ-A001197,,BJ0307,Tori-Bossito,Tori-Bossito,,,,7,,6.512,2.175
+BJ-A001205,3,Arrondissement,Arrondissement,Tori Bossito,Tori Bossito,tori-bossito-001205,BJ-A001205,,BJ0307,Tori-Bossito,Tori-Bossito,,,,13,,6.511,2.177
+BJ-A001220,3,Arrondissement,Arrondissement,Adjan,Adjan,adjan-001220,BJ-A001220,,BJ0308,Ze,Ze,,,,6,,6.708,2.269
+BJ-A001227,3,Arrondissement,Arrondissement,Dawe,Dawe,dawe-001227,BJ-A001227,,BJ0308,Ze,Ze,,,,4,,6.85,2.411
+BJ-A001232,3,Arrondissement,Arrondissement,Djigbe,Djigbe,djigbe-001232,BJ-A001232,,BJ0308,Ze,Ze,,,,5,,6.866,2.366
+BJ-A001238,3,Arrondissement,Arrondissement,Dodji Bata,Dodji Bata,dodji-bata-001238,BJ-A001238,,BJ0308,Ze,Ze,,,,9,,6.686,2.288
+BJ-A001248,3,Arrondissement,Arrondissement,Hekanme,Hekanme,hekanme-001248,BJ-A001248,,BJ0308,Ze,Ze,,,,6,,6.779,2.32
+BJ-A001255,3,Arrondissement,Arrondissement,Koundokpoe,Koundokpoe,koundokpoe-001255,BJ-A001255,,BJ0308,Ze,Ze,,,,7,,6.765,2.26
+BJ-A001263,3,Arrondissement,Arrondissement,Sedje Denou,Sedje Denou,sedje-denou-001263,BJ-A001263,,BJ0308,Ze,Ze,,,,6,,6.725,2.379
+BJ-A001270,3,Arrondissement,Arrondissement,Sedje Houegoudo,Sedje Houegoudo,sedje-houegoudo-001270,BJ-A001270,,BJ0308,Ze,Ze,,,,6,,6.743,2.372
+BJ-A001277,3,Arrondissement,Arrondissement,Tangbo Djevie,Tangbo Djevie,tangbo-djevie-001277,BJ-A001277,,BJ0308,Ze,Ze,,,,9,,6.589,2.279
+BJ-A001287,3,Arrondissement,Arrondissement,Yokpo,Yokpo,yokpo-001287,BJ-A001287,,BJ0308,Ze,Ze,,,,7,,6.609,2.298
+BJ-A001295,3,Arrondissement,Arrondissement,Ze,Ze,ze-001295,BJ-A001295,,BJ0308,Ze,Ze,,,,8,,6.722,2.288
+BJ-A001306,3,Arrondissement,Arrondissement,Beroubouay,Beroubouay,beroubouay-001306,BJ-A001306,,BJ0401,Bembereke,Bembereke,,,,5,,10.535,2.726
+BJ-A001312,3,Arrondissement,Arrondissement,Bouanri,Bouanri,bouanri-001312,BJ-A001312,,BJ0401,Bembereke,Bembereke,,,,9,,10.2,2.867
+BJ-A001322,3,Arrondissement,Arrondissement,Gamia,Gamia,gamia-001322,BJ-A001322,,BJ0401,Bembereke,Bembereke,,,,10,,10.389,2.724
+BJ-A001333,3,Arrondissement,Arrondissement,Ina,Ina,ina-001333,BJ-A001333,,BJ0401,Bembereke,Bembereke,,,,9,,9.964,2.726
+BJ-A001343,3,Arrondissement,Arrondissement,Bembereke,Bembereke,bembereke-001343,BJ-A001343,,BJ0401,Bembereke,Bembereke,,,,9,,10.224,2.668
+BJ-A001354,3,Arrondissement,Arrondissement,Basso,Basso,basso-001354,BJ-A001354,,BJ0402,Kalale,Kalale,,,,4,,10.496,3.689
+BJ-A001359,3,Arrondissement,Arrondissement,Bouka,Bouka,bouka-001359,BJ-A001359,,BJ0402,Kalale,Kalale,,,,9,,10.215,3.137
+BJ-A001369,3,Arrondissement,Arrondissement,Derassi,Derassi,derassi-001369,BJ-A001369,,BJ0402,Kalale,Kalale,,,,6,,10.162,3.262
+BJ-A001376,3,Arrondissement,Arrondissement,Dunkassa,Dunkassa,dunkassa-001376,BJ-A001376,,BJ0402,Kalale,Kalale,,,,8,,10.356,3.15
+BJ-A001385,3,Arrondissement,Arrondissement,Peonga,Peonga,peonga-001385,BJ-A001385,,BJ0402,Kalale,Kalale,,,,6,,10.34,3.268
+BJ-A001392,3,Arrondissement,Arrondissement,Kalale,Kalale,kalale-001392,BJ-A001392,,BJ0402,Kalale,Kalale,,,,10,,10.3,3.332
+BJ-A001404,3,Arrondissement,Arrondissement,Bori,Bori,bori-001404,BJ-A001404,,BJ0403,N'Dali,N'Dali,,,,5,,9.75,2.434
+BJ-A001410,3,Arrondissement,Arrondissement,Gbegourou,Gbegourou,gbegourou-001410,BJ-A001410,,BJ0403,N'Dali,N'Dali,,,,5,,9.684,2.465
+BJ-A001416,3,Arrondissement,Arrondissement,Ouenou,Ouenou,ouenou-001416,BJ-A001416,,BJ0403,N'Dali,N'Dali,,,,0,,9.684,2.465
+BJ-A001422,3,Arrondissement,Arrondissement,Sirarou,Sirarou,sirarou-001422,BJ-A001422,,BJ0403,N'Dali,N'Dali,,,,3,,9.684,2.465
+BJ-A001426,3,Arrondissement,Arrondissement,N'dali,N'dali,ndali-001426,BJ-A001426,,BJ0403,N'Dali,N'Dali,,,,6,,9.862,2.719
+BJ-A001434,3,Arrondissement,Arrondissement,Biro,Biro,biro-001434,BJ-A001434,,BJ0404,Nikki,Nikki,,,,5,,9.906,2.947
+BJ-A001440,3,Arrondissement,Arrondissement,Gnonkourakali,Gnonkourakali,gnonkourakali-001440,BJ-A001440,,BJ0404,Nikki,Nikki,,,,7,,9.941,3.218
+BJ-A001448,3,Arrondissement,Arrondissement,Ouenou,Ouenou,ouenou-001448,BJ-A001448,,BJ0404,Nikki,Nikki,,,,13,,9.941,3.218
+BJ-A001457,3,Arrondissement,Arrondissement,Serekale,Serekale,serekale-001457,BJ-A001457,,BJ0404,Nikki,Nikki,,,,6,,9.941,3.218
+BJ-A001464,3,Arrondissement,Arrondissement,Suya,Suya,suya-001464,BJ-A001464,,BJ0404,Nikki,Nikki,,,,5,,9.941,3.218
+BJ-A001470,3,Arrondissement,Arrondissement,Tasso,Tasso,tasso-001470,BJ-A001470,,BJ0404,Nikki,Nikki,,,,7,,9.667,3.233
+BJ-A001478,3,Arrondissement,Arrondissement,Nikki,Nikki,nikki-001478,BJ-A001478,,BJ0404,Nikki,Nikki,,,,16,,9.936,3.209
+BJ-A001496,3,Arrondissement,Arrondissement,1er Arrondissement,1er Arrondissement,1er-arrondissement-001496,BJ-A001496,,BJ0405,Parakou,Parakou,,,,0,,9.351,2.601
+BJ-A001520,3,Arrondissement,Arrondissement,2ème Arrondissement,2ème Arrondissement,2me-arrondissement-001520,BJ-A001520,,BJ0405,Parakou,Parakou,,,,0,,9.351,2.601
+BJ-A001531,3,Arrondissement,Arrondissement,3ème Arrondissement,3ème Arrondissement,3me-arrondissement-001531,BJ-A001531,,BJ0405,Parakou,Parakou,,,,0,,9.351,2.601
+BJ-A001542,3,Arrondissement,Arrondissement,Gninsy,Gninsy,gninsy-001542,BJ-A001542,,BJ0406,Perere,Perere,,,,7,,9.613,3.053
+BJ-A001550,3,Arrondissement,Arrondissement,Guinagourou,Guinagourou,guinagourou-001550,BJ-A001550,,BJ0406,Perere,Perere,,,,9,,9.566,2.95
+BJ-A001560,3,Arrondissement,Arrondissement,Kpane,Kpane,kpane-001560,BJ-A001560,,BJ0406,Perere,Perere,,,,3,,9.596,3.016
+BJ-A001564,3,Arrondissement,Arrondissement,Pebie,Pebie,pebie-001564,BJ-A001564,,BJ0406,Perere,Perere,,,,4,,9.596,3.016
+BJ-A001569,3,Arrondissement,Arrondissement,Sontou,Sontou,sontou-001569,BJ-A001569,,BJ0406,Perere,Perere,,,,5,,9.718,2.85
+BJ-A001575,3,Arrondissement,Arrondissement,Perere,Perere,perere-001575,BJ-A001575,,BJ0406,Perere,Perere,,,,7,,9.798,2.991
+BJ-A001584,3,Arrondissement,Arrondissement,Fo Boure,Fo Boure,fo-boure-001584,BJ-A001584,,BJ0407,Sinende,Sinende,,,,8,,10.113,2.402
+BJ-A001593,3,Arrondissement,Arrondissement,Sereke,Sereke,sereke-001593,BJ-A001593,,BJ0407,Sinende,Sinende,,,,8,,10.245,2.36
+BJ-A001602,3,Arrondissement,Arrondissement,Sikki,Sikki,sikki-001602,BJ-A001602,,BJ0407,Sinende,Sinende,,,,9,,10.18,2.388
+BJ-A001612,3,Arrondissement,Arrondissement,Sinende,Sinende,sinende-001612,BJ-A001612,,BJ0407,Sinende,Sinende,,,,10,,10.344,2.382
+BJ-A001624,3,Arrondissement,Arrondissement,Alafiarou,Alafiarou,alafiarou-001624,BJ-A001624,,BJ0408,Tchaourou,Tchaourou,,,,4,,10.317,3.233
+BJ-A001629,3,Arrondissement,Arrondissement,Beterou,Beterou,beterou-001629,BJ-A001629,,BJ0408,Tchaourou,Tchaourou,,,,6,,9.202,2.274
+BJ-A001636,3,Arrondissement,Arrondissement,Goro,Goro,goro-001636,BJ-A001636,,BJ0408,Tchaourou,Tchaourou,,,,3,,8.967,2.5
+BJ-A001640,3,Arrondissement,Arrondissement,Kika,Kika,kika-001640,BJ-A001640,,BJ0408,Tchaourou,Tchaourou,,,,7,,9.3,2.267
+BJ-A001648,3,Arrondissement,Arrondissement,Sanson,Sanson,sanson-001648,BJ-A001648,,BJ0408,Tchaourou,Tchaourou,,,,4,,9.267,2.433
+BJ-A001653,3,Arrondissement,Arrondissement,Tchatchou,Tchatchou,tchatchou-001653,BJ-A001653,,BJ0408,Tchaourou,Tchaourou,,,,6,,9.127,2.558
+BJ-A001660,3,Arrondissement,Arrondissement,Tchaourou,Tchaourou,tchaourou-001660,BJ-A001660,,BJ0408,Tchaourou,Tchaourou,,,,6,,8.883,2.602
+BJ-A001669,3,Arrondissement,Arrondissement,Agoua,Agoua,agoua-001669,BJ-A001669,,BJ0501,Bante,Bante,,,,3,,8.292,1.961
+BJ-A001673,3,Arrondissement,Arrondissement,Akpassi,Akpassi,akpassi-001673,BJ-A001673,,BJ0501,Bante,Bante,,,,4,,8.433,1.883
+BJ-A001678,3,Arrondissement,Arrondissement,Atokoligbe,Atokoligbe,atokoligbe-001678,BJ-A001678,,BJ0501,Bante,Bante,,,,4,,8.347,1.865
+BJ-A001683,3,Arrondissement,Arrondissement,Bobe,Bobe,bobe-001683,BJ-A001683,,BJ0501,Bante,Bante,,,,3,,8.428,1.997
+BJ-A001687,3,Arrondissement,Arrondissement,Gouka,Gouka,gouka-001687,BJ-A001687,,BJ0501,Bante,Bante,,,,7,,8.133,1.967
+BJ-A001695,3,Arrondissement,Arrondissement,Koko,Koko,koko-001695,BJ-A001695,,BJ0501,Bante,Bante,,,,3,,10.217,1.933
+BJ-A001699,3,Arrondissement,Arrondissement,Lougba,Lougba,lougba-001699,BJ-A001699,,BJ0501,Bante,Bante,,,,3,,8.379,1.789
+BJ-A001703,3,Arrondissement,Arrondissement,Pira,Pira,pira-001703,BJ-A001703,,BJ0501,Bante,Bante,,,,3,,8.5,1.733
+BJ-A001707,3,Arrondissement,Arrondissement,Bante,Bante,bante-001707,BJ-A001707,,BJ0501,Bante,Bante,,,,4,,8.411,1.887
+BJ-A001713,3,Arrondissement,Arrondissement,Akofodjoule,Akofodjoule,akofodjoule-001713,BJ-A001713,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,5,,7.764,2.365
+BJ-A001719,3,Arrondissement,Arrondissement,Gbaffo,Gbaffo,gbaffo-001719,BJ-A001719,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,4,,7.691,2.264
+BJ-A001724,3,Arrondissement,Arrondissement,Kere,Kere,kere-001724,BJ-A001724,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,7,,7.834,2.193
+BJ-A001732,3,Arrondissement,Arrondissement,Kpingni,Kpingni,kpingni-001732,BJ-A001732,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,5,,7.763,2.185
+BJ-A001738,3,Arrondissement,Arrondissement,Lema,Lema,lema-001738,BJ-A001738,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,0,,7.744,2.201
+BJ-A001743,3,Arrondissement,Arrondissement,Paouingnan,Paouingnan,paouingnan-001743,BJ-A001743,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,13,,7.691,2.264
+BJ-A001757,3,Arrondissement,Arrondissement,Soclogbo,Soclogbo,soclogbo-001757,BJ-A001757,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,6,,7.775,2.293
+BJ-A001764,3,Arrondissement,Arrondissement,Tre,Tre,tre-001764,BJ-A001764,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,8,,7.733,2.2
+BJ-A001773,3,Arrondissement,Arrondissement,Dassa I,Dassa I,dassa-i-001773,BJ-A001773,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,6,,7.788,2.205
+BJ-A001780,3,Arrondissement,Arrondissement,Dassa Ii,Dassa Ii,dassa-ii-001780,BJ-A001780,,BJ0502,Dassa-Zoume,Dassa-Zoume,,,,10,,7.774,2.192
+BJ-A001792,3,Arrondissement,Arrondissement,Aklankpa,Aklankpa,aklankpa-001792,BJ-A001792,,BJ0503,Glazoue,Glazoue,,,,6,,7.984,2.228
+BJ-A001799,3,Arrondissement,Arrondissement,Assante,Assante,assante-001799,BJ-A001799,,BJ0503,Glazoue,Glazoue,,,,3,,8.131,2.255
+BJ-A001803,3,Arrondissement,Arrondissement,Gome,Gome,gome-001803,BJ-A001803,,BJ0503,Glazoue,Glazoue,,,,4,,7.874,2.211
+BJ-A001808,3,Arrondissement,Arrondissement,Kpakpaza,Kpakpaza,kpakpaza-001808,BJ-A001808,,BJ0503,Glazoue,Glazoue,,,,4,,7.943,2.196
+BJ-A001813,3,Arrondissement,Arrondissement,Magoumi,Magoumi,magoumi-001813,BJ-A001813,,BJ0503,Glazoue,Glazoue,,,,5,,8.009,2.202
+BJ-A001819,3,Arrondissement,Arrondissement,Ouedeme,Ouedeme,ouedeme-001819,BJ-A001819,,BJ0503,Glazoue,Glazoue,,,,0,,8.014,2.174
+BJ-A001824,3,Arrondissement,Arrondissement,Sokponta,Sokponta,sokponta-001824,BJ-A001824,,BJ0503,Glazoue,Glazoue,,,,3,,7.9,2.2
+BJ-A001828,3,Arrondissement,Arrondissement,Thio,Thio,thio-001828,BJ-A001828,,BJ0503,Glazoue,Glazoue,,,,8,,7.998,2.298
+BJ-A001837,3,Arrondissement,Arrondissement,Zaffe,Zaffe,zaffe-001837,BJ-A001837,,BJ0503,Glazoue,Glazoue,,,,6,,7.944,2.24
+BJ-A001844,3,Arrondissement,Arrondissement,Glazoue,Glazoue,glazoue-001844,BJ-A001844,,BJ0503,Glazoue,Glazoue,,,,5,,7.973,2.241
+BJ-A001851,3,Arrondissement,Arrondissement,Challa Ogoi,Challa Ogoi,challa-ogoi-001851,BJ-A001851,,BJ0504,Ouesse,Ouesse,,,,6,,8.403,2.59
+BJ-A001858,3,Arrondissement,Arrondissement,Djegbe,Djegbe,djegbe-001858,BJ-A001858,,BJ0504,Ouesse,Ouesse,,,,0,,8.303,2.406
+BJ-A001862,3,Arrondissement,Arrondissement,Gbanlin,Gbanlin,gbanlin-001862,BJ-A001862,,BJ0504,Ouesse,Ouesse,,,,4,,8.495,2.372
+BJ-A001867,3,Arrondissement,Arrondissement,Kemon,Kemon,kemon-001867,BJ-A001867,,BJ0504,Ouesse,Ouesse,,,,3,,8.448,2.533
+BJ-A001871,3,Arrondissement,Arrondissement,Kilibo,Kilibo,kilibo-001871,BJ-A001871,,BJ0504,Ouesse,Ouesse,,,,4,,8.567,2.6
+BJ-A001876,3,Arrondissement,Arrondissement,Laminou,Laminou,laminou-001876,BJ-A001876,,BJ0504,Ouesse,Ouesse,,,,5,,8.494,2.422
+BJ-A001882,3,Arrondissement,Arrondissement,Odougba,Odougba,odougba-001882,BJ-A001882,,BJ0504,Ouesse,Ouesse,,,,5,,8.448,2.533
+BJ-A001888,3,Arrondissement,Arrondissement,Toui,Toui,toui-001888,BJ-A001888,,BJ0504,Ouesse,Ouesse,,,,4,,8.683,2.6
+BJ-A001893,3,Arrondissement,Arrondissement,Ouesse,Ouesse,ouesse-001893,BJ-A001893,,BJ0504,Ouesse,Ouesse,,,,0,,8.757,2.598
+BJ-A001900,3,Arrondissement,Arrondissement,Djaloukou,Djaloukou,djaloukou-001900,BJ-A001900,,BJ0505,Savalou,Savalou,,,,4,,7.885,1.866
+BJ-A001905,3,Arrondissement,Arrondissement,Doume,Doume,doume-001905,BJ-A001905,,BJ0505,Savalou,Savalou,,,,9,,8.017,1.645
+BJ-A001915,3,Arrondissement,Arrondissement,Gobada,Gobada,gobada-001915,BJ-A001915,,BJ0505,Savalou,Savalou,,,,4,,7.817,2.05
+BJ-A001920,3,Arrondissement,Arrondissement,Kpataba,Kpataba,kpataba-001920,BJ-A001920,,BJ0505,Savalou,Savalou,,,,6,,8.055,1.981
+BJ-A001927,3,Arrondissement,Arrondissement,Lahotan,Lahotan,lahotan-001927,BJ-A001927,,BJ0505,Savalou,Savalou,,,,6,,7.999,2.077
+BJ-A001934,3,Arrondissement,Arrondissement,Lema,Lema,lema-001934,BJ-A001934,,BJ0505,Savalou,Savalou,,,,7,,7.754,1.689
+BJ-A001938,3,Arrondissement,Arrondissement,Logozohoue,Logozohoue,logozohoue-001938,BJ-A001938,,BJ0505,Savalou,Savalou,,,,6,,7.885,1.866
+BJ-A001945,3,Arrondissement,Arrondissement,Monkpa,Monkpa,monkpa-001945,BJ-A001945,,BJ0505,Savalou,Savalou,,,,3,,7.923,2.067
+BJ-A001949,3,Arrondissement,Arrondissement,Ouesse,Ouesse,ouesse-001949,BJ-A001949,,BJ0505,Savalou,Savalou,,,,9,,7.938,1.962
+BJ-A001954,3,Arrondissement,Arrondissement,Ottola,Ottola,ottola-001954,BJ-A001954,,BJ0505,Savalou,Savalou,,,,3,,8.154,1.658
+BJ-A001958,3,Arrondissement,Arrondissement,Tchetti,Tchetti,tchetti-001958,BJ-A001958,,BJ0505,Savalou,Savalou,,,,5,,7.828,1.663
+BJ-A001964,3,Arrondissement,Arrondissement,Savalou Aga,Savalou Aga,savalou-aga-001964,BJ-A001964,,BJ0505,Savalou,Savalou,,,,6,,7.885,1.866
+BJ-A001971,3,Arrondissement,Arrondissement,Savalou Agbado,Savalou Agbado,savalou-agbado-001971,BJ-A001971,,BJ0505,Savalou,Savalou,,,,5,,7.885,1.866
+BJ-A001977,3,Arrondissement,Arrondissement,Savalou Attake,Savalou Attake,savalou-attake-001977,BJ-A001977,,BJ0505,Savalou,Savalou,,,,6,,7.885,1.866
+BJ-A001985,3,Arrondissement,Arrondissement,Besse,Besse,besse-001985,BJ-A001985,,BJ0506,Save,Save,,,,3,,8.033,2.491
+BJ-A001989,3,Arrondissement,Arrondissement,Kaboua,Kaboua,kaboua-001989,BJ-A001989,,BJ0506,Save,Save,,,,8,,8.25,2.683
+BJ-A001998,3,Arrondissement,Arrondissement,Offe,Offe,offe-001998,BJ-A001998,,BJ0506,Save,Save,,,,5,,8.008,2.543
+BJ-A002004,3,Arrondissement,Arrondissement,Okpara,Okpara,okpara-002004,BJ-A002004,,BJ0506,Save,Save,,,,4,,8.008,2.543
+BJ-A002009,3,Arrondissement,Arrondissement,Sakin,Sakin,sakin-002009,BJ-A002009,,BJ0506,Save,Save,,,,4,,8.008,2.543
+BJ-A002014,3,Arrondissement,Arrondissement,Adido,Adido,adido-002014,BJ-A002014,,BJ0506,Save,Save,,,,4,,8.008,2.543
+BJ-A002019,3,Arrondissement,Arrondissement,Boni,Boni,boni-002019,BJ-A002019,,BJ0506,Save,Save,,,,6,,8.008,2.543
+BJ-A002026,3,Arrondissement,Arrondissement,Plateau,Plateau,plateau-002026,BJ-A002026,,BJ0506,Save,Save,,,,4,,8.008,2.543
+BJ-A002033,3,Arrondissement,Arrondissement,Atome,Atome,atome-002033,BJ-A002033,,BJ0601,Aplahoue,Aplahoue,,,,7,,7.316,1.7
+BJ-A002041,3,Arrondissement,Arrondissement,Azove,Azove,azove-002041,BJ-A002041,,BJ0601,Aplahoue,Aplahoue,,,,9,,6.947,1.704
+BJ-A002051,3,Arrondissement,Arrondissement,Dekpo,Dekpo,dekpo-002051,BJ-A002051,,BJ0601,Aplahoue,Aplahoue,,,,12,,7,1.681
+BJ-A002064,3,Arrondissement,Arrondissement,Godohou,Godohou,godohou-002064,BJ-A002064,,BJ0601,Aplahoue,Aplahoue,,,,6,,7.033,1.783
+BJ-A002071,3,Arrondissement,Arrondissement,Kissamey,Kissamey,kissamey-002071,BJ-A002071,,BJ0601,Aplahoue,Aplahoue,,,,12,,6.993,1.729
+BJ-A002084,3,Arrondissement,Arrondissement,Lonkly,Lonkly,lonkly-002084,BJ-A002084,,BJ0601,Aplahoue,Aplahoue,,,,6,,7.14,1.665
+BJ-A002091,3,Arrondissement,Arrondissement,Aplahoue,Aplahoue,aplahoue-002091,BJ-A002091,,BJ0601,Aplahoue,Aplahoue,,,,14,,6.947,1.667
+BJ-A002107,3,Arrondissement,Arrondissement,Adjintimey,Adjintimey,adjintimey-002107,BJ-A002107,,BJ0602,Djakotomey,Djakotomey,,,,5,,6.832,1.678
+BJ-A002113,3,Arrondissement,Arrondissement,Betoumey,Betoumey,betoumey-002113,BJ-A002113,,BJ0602,Djakotomey,Djakotomey,,,,10,,6.939,1.716
+BJ-A002124,3,Arrondissement,Arrondissement,Gohomey,Gohomey,gohomey-002124,BJ-A002124,,BJ0602,Djakotomey,Djakotomey,,,,5,,6.842,1.741
+BJ-A002130,3,Arrondissement,Arrondissement,Houegamey,Houegamey,houegamey-002130,BJ-A002130,,BJ0602,Djakotomey,Djakotomey,,,,11,,6.872,1.682
+BJ-A002142,3,Arrondissement,Arrondissement,Kinkinhoue,Kinkinhoue,kinkinhoue-002142,BJ-A002142,,BJ0602,Djakotomey,Djakotomey,,,,6,,6.916,1.718
+BJ-A002149,3,Arrondissement,Arrondissement,Kokohoue,Kokohoue,kokohoue-002149,BJ-A002149,,BJ0602,Djakotomey,Djakotomey,,,,6,,6.873,1.739
+BJ-A002156,3,Arrondissement,Arrondissement,Kpoba,Kpoba,kpoba-002156,BJ-A002156,,BJ0602,Djakotomey,Djakotomey,,,,5,,6.817,1.633
+BJ-A002162,3,Arrondissement,Arrondissement,Sokouhoue,Sokouhoue,sokouhoue-002162,BJ-A002162,,BJ0602,Djakotomey,Djakotomey,,,,10,,6.904,1.685
+BJ-A002173,3,Arrondissement,Arrondissement,Djakotomey I,Djakotomey I,djakotomey-i-002173,BJ-A002173,,BJ0602,Djakotomey,Djakotomey,,,,7,,6.902,1.718
+BJ-A002181,3,Arrondissement,Arrondissement,Djakotomey Ii,Djakotomey Ii,djakotomey-ii-002181,BJ-A002181,,BJ0602,Djakotomey,Djakotomey,,,,7,,6.907,1.731
+BJ-A002190,3,Arrondissement,Arrondissement,Ayomi,Ayomi,ayomi-002190,BJ-A002190,,BJ0603,Dogbo,Dogbo,,,,9,,6.783,1.717
+BJ-A002200,3,Arrondissement,Arrondissement,Deve,Deve,deve-002200,BJ-A002200,,BJ0603,Dogbo,Dogbo,,,,5,,6.783,1.775
+BJ-A002206,3,Arrondissement,Arrondissement,Honton,Honton,honton-002206,BJ-A002206,,BJ0603,Dogbo,Dogbo,,,,5,,6.783,1.775
+BJ-A002212,3,Arrondissement,Arrondissement,Lokogohoue,Lokogohoue,lokogohoue-002212,BJ-A002212,,BJ0603,Dogbo,Dogbo,,,,7,,6.783,1.775
+BJ-A002220,3,Arrondissement,Arrondissement,Madjre,Madjre,madjre-002220,BJ-A002220,,BJ0603,Dogbo,Dogbo,,,,8,,6.783,1.775
+BJ-A002229,3,Arrondissement,Arrondissement,Totchangni,Totchangni,totchangni-002229,BJ-A002229,,BJ0603,Dogbo,Dogbo,,,,3,,6.783,1.775
+BJ-A002233,3,Arrondissement,Arrondissement,Tota,Tota,tota-002233,BJ-A002233,,BJ0603,Dogbo,Dogbo,,,,16,,6.783,1.775
+BJ-A002251,3,Arrondissement,Arrondissement,Adjahonme,Adjahonme,adjahonme-002251,BJ-A002251,,BJ0604,Klouekanme,Klouekanme,,,,10,,7.05,1.803
+BJ-A002262,3,Arrondissement,Arrondissement,Ahogbeya,Ahogbeya,ahogbeya-002262,BJ-A002262,,BJ0604,Klouekanme,Klouekanme,,,,8,,7.015,1.895
+BJ-A002271,3,Arrondissement,Arrondissement,Aya Hohoue,Aya Hohoue,aya-hohoue-002271,BJ-A002271,,BJ0604,Klouekanme,Klouekanme,,,,4,,6.967,1.825
+BJ-A002276,3,Arrondissement,Arrondissement,Djotto,Djotto,djotto-002276,BJ-A002276,,BJ0604,Klouekanme,Klouekanme,,,,11,,6.999,1.785
+BJ-A002289,3,Arrondissement,Arrondissement,Hondji,Hondji,hondji-002289,BJ-A002289,,BJ0604,Klouekanme,Klouekanme,,,,5,,7.007,1.825
+BJ-A002295,3,Arrondissement,Arrondissement,Lanta,Lanta,lanta-002295,BJ-A002295,,BJ0604,Klouekanme,Klouekanme,,,,6,,7.1,1.867
+BJ-A002302,3,Arrondissement,Arrondissement,Tchikpe,Tchikpe,tchikpe-002302,BJ-A002302,,BJ0604,Klouekanme,Klouekanme,,,,7,,6.97,1.89
+BJ-A002310,3,Arrondissement,Arrondissement,Klouekanme,Klouekanme,klouekanme-002310,BJ-A002310,,BJ0604,Klouekanme,Klouekanme,,,,10,,6.98,1.843
+BJ-A002322,3,Arrondissement,Arrondissement,Adoukandji,Adoukandji,adoukandji-002322,BJ-A002322,,BJ0605,Lalo,Lalo,,,,6,,6.873,1.966
+BJ-A002329,3,Arrondissement,Arrondissement,Ahodjinnako,Ahodjinnako,ahodjinnako-002329,BJ-A002329,,BJ0605,Lalo,Lalo,,,,5,,6.873,1.966
+BJ-A002335,3,Arrondissement,Arrondissement,Ahomadegbe,Ahomadegbe,ahomadegbe-002335,BJ-A002335,,BJ0605,Lalo,Lalo,,,,4,,6.873,1.966
+BJ-A002340,3,Arrondissement,Arrondissement,Banigbe,Banigbe,banigbe-002340,BJ-A002340,,BJ0605,Lalo,Lalo,,,,0,,6.873,1.966
+BJ-A002345,3,Arrondissement,Arrondissement,Gnizounme,Gnizounme,gnizounme-002345,BJ-A002345,,BJ0605,Lalo,Lalo,,,,5,,6.873,1.966
+BJ-A002351,3,Arrondissement,Arrondissement,Hlassame,Hlassame,hlassame-002351,BJ-A002351,,BJ0605,Lalo,Lalo,,,,8,,6.873,1.966
+BJ-A002360,3,Arrondissement,Arrondissement,Lokogba,Lokogba,lokogba-002360,BJ-A002360,,BJ0605,Lalo,Lalo,,,,7,,6.873,1.966
+BJ-A002368,3,Arrondissement,Arrondissement,Tchito,Tchito,tchito-002368,BJ-A002368,,BJ0605,Lalo,Lalo,,,,5,,6.917,2.033
+BJ-A002374,3,Arrondissement,Arrondissement,Tohou,Tohou,tohou-002374,BJ-A002374,,BJ0605,Lalo,Lalo,,,,6,,6.873,1.966
+BJ-A002381,3,Arrondissement,Arrondissement,Zalli,Zalli,zalli-002381,BJ-A002381,,BJ0605,Lalo,Lalo,,,,6,,6.873,1.966
+BJ-A002388,3,Arrondissement,Arrondissement,Lalo,Lalo,lalo-002388,BJ-A002388,,BJ0605,Lalo,Lalo,,,,5,,6.93,1.89
+BJ-A002395,3,Arrondissement,Arrondissement,Adjido,Adjido,adjido-002395,BJ-A002395,,BJ0606,Toviklin,Toviklin,,,,10,,7.033,1.983
+BJ-A002406,3,Arrondissement,Arrondissement,Avedjin,Avedjin,avedjin-002406,BJ-A002406,,BJ0606,Toviklin,Toviklin,,,,4,,6.9,1.815
+BJ-A002411,3,Arrondissement,Arrondissement,Doko,Doko,doko-002411,BJ-A002411,,BJ0606,Toviklin,Toviklin,,,,7,,6.863,1.814
+BJ-A002419,3,Arrondissement,Arrondissement,Houedogli,Houedogli,houedogli-002419,BJ-A002419,,BJ0606,Toviklin,Toviklin,,,,12,,6.9,1.815
+BJ-A002432,3,Arrondissement,Arrondissement,Missinko,Missinko,missinko-002432,BJ-A002432,,BJ0606,Toviklin,Toviklin,,,,6,,6.926,1.846
+BJ-A002439,3,Arrondissement,Arrondissement,Tannou Gola,Tannou Gola,tannou-gola-002439,BJ-A002439,,BJ0606,Toviklin,Toviklin,,,,7,,6.888,1.79
+BJ-A002447,3,Arrondissement,Arrondissement,Toviklin,Toviklin,toviklin-002447,BJ-A002447,,BJ0606,Toviklin,Toviklin,,,,11,,6.894,1.836
+BJ-A002461,3,Arrondissement,Arrondissement,Aledjo,Aledjo,aledjo-002461,BJ-A002461,,BJ0701,Bassila,Bassila,,,,7,,9.35,1.45
+BJ-A002469,3,Arrondissement,Arrondissement,Manigri,Manigri,manigri-002469,BJ-A002469,,BJ0701,Bassila,Bassila,,,,4,,8.969,1.911
+BJ-A002474,3,Arrondissement,Arrondissement,Penessoulou,Penessoulou,penessoulou-002474,BJ-A002474,,BJ0701,Bassila,Bassila,,,,8,,8.969,1.911
+BJ-A002483,3,Arrondissement,Arrondissement,Bassila,Bassila,bassila-002483,BJ-A002483,,BJ0701,Bassila,Bassila,,,,12,,9.008,1.664
+BJ-A002497,3,Arrondissement,Arrondissement,Anandana,Anandana,anandana-002497,BJ-A002497,,BJ0703,Copargo,Copargo,,,,7,,9.955,1.389
+BJ-A002505,3,Arrondissement,Arrondissement,Pabegou,Pabegou,pabegou-002505,BJ-A002505,,BJ0703,Copargo,Copargo,,,,6,,9.877,1.549
+BJ-A002512,3,Arrondissement,Arrondissement,Singre,Singre,singre-002512,BJ-A002512,,BJ0703,Copargo,Copargo,,,,10,,9.877,1.549
+BJ-A002523,3,Arrondissement,Arrondissement,Copargo,Copargo,copargo-002523,BJ-A002523,,BJ0703,Copargo,Copargo,,,,5,,9.84,1.547
+BJ-A002530,3,Arrondissement,Arrondissement,Barei,Barei,barei-002530,BJ-A002530,,BJ0702,Djougou,Djougou,,,,7,,9.683,1.567
+BJ-A002538,3,Arrondissement,Arrondissement,Barienou,Barienou,barienou-002538,BJ-A002538,,BJ0702,Djougou,Djougou,,,,8,,9.695,1.822
+BJ-A002547,3,Arrondissement,Arrondissement,Bellefoungou,Bellefoungou,bellefoungou-002547,BJ-A002547,,BJ0702,Djougou,Djougou,,,,4,,9.695,1.822
+BJ-A002552,3,Arrondissement,Arrondissement,Bougou,Bougou,bougou-002552,BJ-A002552,,BJ0702,Djougou,Djougou,,,,4,,10,1.467
+BJ-A002557,3,Arrondissement,Arrondissement,Kolokonde,Kolokonde,kolokonde-002557,BJ-A002557,,BJ0702,Djougou,Djougou,,,,6,,9.695,1.822
+BJ-A002564,3,Arrondissement,Arrondissement,Onklou,Onklou,onklou-002564,BJ-A002564,,BJ0702,Djougou,Djougou,,,,4,,9.5,1.983
+BJ-A002569,3,Arrondissement,Arrondissement,Patargo,Patargo,patargo-002569,BJ-A002569,,BJ0702,Djougou,Djougou,,,,5,,9.695,1.822
+BJ-A002575,3,Arrondissement,Arrondissement,Pelebina,Pelebina,pelebina-002575,BJ-A002575,,BJ0702,Djougou,Djougou,,,,3,,9.695,1.822
+BJ-A002579,3,Arrondissement,Arrondissement,Serou,Serou,serou-002579,BJ-A002579,,BJ0702,Djougou,Djougou,,,,5,,9.695,1.822
+BJ-A002585,3,Arrondissement,Arrondissement,Djougou I,Djougou I,djougou-i-002585,BJ-A002585,,BJ0702,Djougou,Djougou,,,,11,,9.695,1.822
+BJ-A002597,3,Arrondissement,Arrondissement,Djougou Ii,Djougou Ii,djougou-ii-002597,BJ-A002597,,BJ0702,Djougou,Djougou,,,,11,,9.695,1.822
+BJ-A002609,3,Arrondissement,Arrondissement,Djougou Iii,Djougou Iii,djougou-iii-002609,BJ-A002609,,BJ0702,Djougou,Djougou,,,,8,,9.695,1.822
+BJ-A002619,3,Arrondissement,Arrondissement,Badjoude,Badjoude,badjoude-002619,BJ-A002619,,BJ0704,Ouake,Ouake,,,,10,,9.717,1.414
+BJ-A002630,3,Arrondissement,Arrondissement,Konde,Konde,konde-002630,BJ-A002630,,BJ0704,Ouake,Ouake,,,,6,,9.608,1.44
+BJ-A002637,3,Arrondissement,Arrondissement,Semere I,Semere I,semere-i-002637,BJ-A002637,,BJ0704,Ouake,Ouake,,,,7,,9.559,1.378
+BJ-A002645,3,Arrondissement,Arrondissement,Semere Ii,Semere Ii,semere-ii-002645,BJ-A002645,,BJ0704,Ouake,Ouake,,,,7,,9.554,1.372
+BJ-A002653,3,Arrondissement,Arrondissement,Tchalinga,Tchalinga,tchalinga-002653,BJ-A002653,,BJ0704,Ouake,Ouake,,,,4,,9.809,1.398
+BJ-A002658,3,Arrondissement,Arrondissement,Ouake,Ouake,ouake-002658,BJ-A002658,,BJ0704,Ouake,Ouake,,,,10,,9.677,1.377
+BJ-A002671,3,Arrondissement,Arrondissement,1er Arrondissement,1er Arrondissement,1er-arrondissement-002671,BJ-A002671,,BJ0800,Cotonou,Cotonou,,,,0,,6.368,2.478
+BJ-A002682,3,Arrondissement,Arrondissement,2ème Arrondissement,2ème Arrondissement,2me-arrondissement-002682,BJ-A002682,,BJ0800,Cotonou,Cotonou,,,,0,,6.384,2.467
+BJ-A002695,3,Arrondissement,Arrondissement,3ème Arrondissement,3ème Arrondissement,3me-arrondissement-002695,BJ-A002695,,BJ0800,Cotonou,Cotonou,,,,0,,6.384,2.444
+BJ-A002709,3,Arrondissement,Arrondissement,4ème Arrondissement,4ème Arrondissement,4me-arrondissement-002709,BJ-A002709,,BJ0800,Cotonou,Cotonou,,,,0,,6.363,2.451
+BJ-A002721,3,Arrondissement,Arrondissement,5ème Arrondissement,5ème Arrondissement,5me-arrondissement-002721,BJ-A002721,,BJ0800,Cotonou,Cotonou,,,,0,,6.354,2.43
+BJ-A002737,3,Arrondissement,Arrondissement,6ème Arrondissement,6ème Arrondissement,6me-arrondissement-002737,BJ-A002737,,BJ0800,Cotonou,Cotonou,,,,18,,6.38,2.427
+BJ-A002756,3,Arrondissement,Arrondissement,7ème Arrondissement,7ème Arrondissement,7me-arrondissement-002756,BJ-A002756,,BJ0800,Cotonou,Cotonou,,,,12,,6.37,2.419
+BJ-A002769,3,Arrondissement,Arrondissement,8ème Arrondissement,8ème Arrondissement,8me-arrondissement-002769,BJ-A002769,,BJ0800,Cotonou,Cotonou,,,,8,,6.378,2.408
+BJ-A002778,3,Arrondissement,Arrondissement,9ème Arrondissement,9ème Arrondissement,9me-arrondissement-002778,BJ-A002778,,BJ0800,Cotonou,Cotonou,,,,4,,6.391,2.386
+BJ-A002783,3,Arrondissement,Arrondissement,10ème Arrondissement,10ème Arrondissement,10me-arrondissement-002783,BJ-A002783,,BJ0800,Cotonou,Cotonou,,,,7,,6.384,2.392
+BJ-A002791,3,Arrondissement,Arrondissement,11ème Arrondissement,11ème Arrondissement,11me-arrondissement-002791,BJ-A002791,,BJ0800,Cotonou,Cotonou,,,,13,,6.367,2.41
+BJ-A002805,3,Arrondissement,Arrondissement,12ème Arrondissement,12ème Arrondissement,12me-arrondissement-002805,BJ-A002805,,BJ0800,Cotonou,Cotonou,,,,14,,6.372,2.425
+BJ-A002820,3,Arrondissement,Arrondissement,13ème Arrondissement,13ème Arrondissement,13me-arrondissement-002820,BJ-A002820,,BJ0800,Cotonou,Cotonou,,,,6,,6.372,2.425
+BJ-A002829,3,Arrondissement,Arrondissement,Adohoun,Adohoun,adohoun-002829,BJ-A002829,,BJ0901,Athieme,Athieme,,,,11,,6.633,1.667
+BJ-A002841,3,Arrondissement,Arrondissement,Atchannou,Atchannou,atchannou-002841,BJ-A002841,,BJ0901,Athieme,Athieme,,,,10,,6.545,1.756
+BJ-A002852,3,Arrondissement,Arrondissement,Dedekpoe,Dedekpoe,dedekpoe-002852,BJ-A002852,,BJ0901,Athieme,Athieme,,,,5,,6.562,1.717
+BJ-A002858,3,Arrondissement,Arrondissement,Kpinnou,Kpinnou,kpinnou-002858,BJ-A002858,,BJ0901,Athieme,Athieme,,,,8,,6.584,1.771
+BJ-A002867,3,Arrondissement,Arrondissement,Athieme,Athieme,athieme-002867,BJ-A002867,,BJ0901,Athieme,Athieme,,,,13,,6.581,1.668
+BJ-A002882,3,Arrondissement,Arrondissement,Agbodji,Agbodji,agbodji-002882,BJ-A002882,,BJ0902,Bopa,Bopa,,,,7,,6.633,1.967
+BJ-A002890,3,Arrondissement,Arrondissement,Badazoui,Badazoui,badazoui-002890,BJ-A002890,,BJ0902,Bopa,Bopa,,,,9,,6.632,1.929
+BJ-A002900,3,Arrondissement,Arrondissement,Gbakpodji,Gbakpodji,gbakpodji-002900,BJ-A002900,,BJ0902,Bopa,Bopa,,,,5,,6.667,1.867
+BJ-A002906,3,Arrondissement,Arrondissement,Lobogo,Lobogo,lobogo-002906,BJ-A002906,,BJ0902,Bopa,Bopa,,,,11,,6.633,1.9
+BJ-A002918,3,Arrondissement,Arrondissement,Possotome,Possotome,possotome-002918,BJ-A002918,,BJ0902,Bopa,Bopa,,,,7,,6.632,1.929
+BJ-A002926,3,Arrondissement,Arrondissement,Yegodoe,Yegodoe,yegodoe-002926,BJ-A002926,,BJ0902,Bopa,Bopa,,,,8,,6.632,1.929
+BJ-A002935,3,Arrondissement,Arrondissement,Bopa,Bopa,bopa-002935,BJ-A002935,,BJ0902,Bopa,Bopa,,,,13,,6.593,1.96
+BJ-A002950,3,Arrondissement,Arrondissement,Agatogbo,Agatogbo,agatogbo-002950,BJ-A002950,,BJ0903,Come,Come,,,,11,,6.402,1.922
+BJ-A002962,3,Arrondissement,Arrondissement,Akodeha,Akodeha,akodeha-002962,BJ-A002962,,BJ0903,Come,Come,,,,8,,6.459,1.918
+BJ-A002971,3,Arrondissement,Arrondissement,Ouedeme Pedah,Ouedeme Pedah,ouedeme-pedah-002971,BJ-A002971,,BJ0903,Come,Come,,,,6,,6.487,1.95
+BJ-A002978,3,Arrondissement,Arrondissement,Oumako,Oumako,oumako-002978,BJ-A002978,,BJ0903,Come,Come,,,,3,,6.434,1.842
+BJ-A002982,3,Arrondissement,Arrondissement,Come,Come,come-002982,BJ-A002982,,BJ0903,Come,Come,,,,10,,6.404,1.884
+BJ-A002994,3,Arrondissement,Arrondissement,Adjaha,Adjaha,adjaha-002994,BJ-A002994,,BJ0904,Grand-Popo,Grand-Popo,,,,7,,6.333,1.85
+BJ-A003002,3,Arrondissement,Arrondissement,Agoue,Agoue,agoue-003002,BJ-A003002,,BJ0904,Grand-Popo,Grand-Popo,,,,6,,6.25,1.682
+BJ-A003009,3,Arrondissement,Arrondissement,Avloh,Avloh,avloh-003009,BJ-A003009,,BJ0904,Grand-Popo,Grand-Popo,,,,6,,6.295,1.895
+BJ-A003016,3,Arrondissement,Arrondissement,Djanglanmey,Djanglanmey,djanglanmey-003016,BJ-A003016,,BJ0904,Grand-Popo,Grand-Popo,,,,7,,6.413,1.813
+BJ-A003024,3,Arrondissement,Arrondissement,Gbehoue,Gbehoue,gbehoue-003024,BJ-A003024,,BJ0904,Grand-Popo,Grand-Popo,,,,6,,6.355,1.895
+BJ-A003031,3,Arrondissement,Arrondissement,Sazoue,Sazoue,sazoue-003031,BJ-A003031,,BJ0904,Grand-Popo,Grand-Popo,,,,4,,6.354,1.868
+BJ-A003036,3,Arrondissement,Arrondissement,Grand Popo,Grand Popo,grand-popo-003036,BJ-A003036,,BJ0904,Grand-Popo,Grand-Popo,,,,8,,6.24,1.629
+BJ-A003046,3,Arrondissement,Arrondissement,Dahe,Dahe,dahe-003046,BJ-A003046,,BJ0905,Houeyogbe,Houeyogbe,,,,10,,6.516,1.943
+BJ-A003057,3,Arrondissement,Arrondissement,Doutou,Doutou,doutou-003057,BJ-A003057,,BJ0905,Houeyogbe,Houeyogbe,,,,17,,6.55,1.883
+BJ-A003075,3,Arrondissement,Arrondissement,Honhoue,Honhoue,honhoue-003075,BJ-A003075,,BJ0905,Houeyogbe,Houeyogbe,,,,6,,6.552,1.916
+BJ-A003082,3,Arrondissement,Arrondissement,Zoungbonou,Zoungbonou,zoungbonou-003082,BJ-A003082,,BJ0905,Houeyogbe,Houeyogbe,,,,6,,6.565,1.818
+BJ-A003089,3,Arrondissement,Arrondissement,Houeyogbe,Houeyogbe,houeyogbe-003089,BJ-A003089,,BJ0905,Houeyogbe,Houeyogbe,,,,7,,6.564,1.852
+BJ-A003097,3,Arrondissement,Arrondissement,Se,Se,se-003097,BJ-A003097,,BJ0905,Houeyogbe,Houeyogbe,,,,20,,6.517,1.823
+BJ-A003113,3,Arrondissement,Arrondissement,Agame,Agame,agame-003113,BJ-A003113,,BJ0906,Lokossa,Lokossa,,,,6,,6.726,1.766
+BJ-A003120,3,Arrondissement,Arrondissement,Houin,Houin,houin-003120,BJ-A003120,,BJ0906,Lokossa,Lokossa,,,,6,,6.617,1.75
+BJ-A003127,3,Arrondissement,Arrondissement,Koudo,Koudo,koudo-003127,BJ-A003127,,BJ0906,Lokossa,Lokossa,,,,6,,6.714,1.793
+BJ-A003134,3,Arrondissement,Arrondissement,Ouedeme,Ouedeme,ouedeme-003134,BJ-A003134,,BJ0906,Lokossa,Lokossa,,,,16,,6.71,1.677
+BJ-A003147,3,Arrondissement,Arrondissement,Lokossa,Lokossa,lokossa-003147,BJ-A003147,,BJ0906,Lokossa,Lokossa,,,,16,,6.676,1.777
+BJ-A003166,3,Arrondissement,Arrondissement,Aglogbe,Aglogbe,aglogbe-003166,BJ-A003166,,BJ1001,Adjarra,Adjarra,,,,9,,6.485,2.688
+BJ-A003176,3,Arrondissement,Arrondissement,Honvie,Honvie,honvie-003176,BJ-A003176,,BJ1001,Adjarra,Adjarra,,,,9,,6.485,2.688
+BJ-A003186,3,Arrondissement,Arrondissement,Malanhoui,Malanhoui,malanhoui-003186,BJ-A003186,,BJ1001,Adjarra,Adjarra,,,,8,,6.485,2.688
+BJ-A003195,3,Arrondissement,Arrondissement,Mededjonou,Mededjonou,mededjonou-003195,BJ-A003195,,BJ1001,Adjarra,Adjarra,,,,9,,6.485,2.688
+BJ-A003205,3,Arrondissement,Arrondissement,Adjarra I,Adjarra I,adjarra-i-003205,BJ-A003205,,BJ1001,Adjarra,Adjarra,,,,7,,6.485,2.688
+BJ-A003213,3,Arrondissement,Arrondissement,Adjarra Ii,Adjarra Ii,adjarra-ii-003213,BJ-A003213,,BJ1001,Adjarra,Adjarra,,,,6,,6.485,2.688
+BJ-A003221,3,Arrondissement,Arrondissement,Akpadanou,Akpadanou,akpadanou-003221,BJ-A003221,,BJ1002,Adjohoun,Adjohoun,,,,9,,6.783,2.483
+BJ-A003231,3,Arrondissement,Arrondissement,Awonou,Awonou,awonou-003231,BJ-A003231,,BJ1002,Adjohoun,Adjohoun,,,,4,,6.705,2.496
+BJ-A003236,3,Arrondissement,Arrondissement,Azowlisse,Azowlisse,azowlisse-003236,BJ-A003236,,BJ1002,Adjohoun,Adjohoun,,,,14,,6.705,2.496
+BJ-A003251,3,Arrondissement,Arrondissement,Deme,Deme,deme-003251,BJ-A003251,,BJ1002,Adjohoun,Adjohoun,,,,4,,6.705,2.496
+BJ-A003256,3,Arrondissement,Arrondissement,Gangban,Gangban,gangban-003256,BJ-A003256,,BJ1002,Adjohoun,Adjohoun,,,,6,,6.705,2.496
+BJ-A003263,3,Arrondissement,Arrondissement,Kode,Kode,kode-003263,BJ-A003263,,BJ1002,Adjohoun,Adjohoun,,,,6,,6.705,2.496
+BJ-A003270,3,Arrondissement,Arrondissement,Togbota,Togbota,togbota-003270,BJ-A003270,,BJ1002,Adjohoun,Adjohoun,,,,2,,6.667,2.433
+BJ-A003273,3,Arrondissement,Arrondissement,Adjohoun,Adjohoun,adjohoun-003273,BJ-A003273,,BJ1002,Adjohoun,Adjohoun,,,,12,,6.717,2.477
+BJ-A003287,3,Arrondissement,Arrondissement,Avagbodji,Avagbodji,avagbodji-003287,BJ-A003287,,BJ1003,Aguegues,Aguegues,,,,6,,6.476,2.54
+BJ-A003294,3,Arrondissement,Arrondissement,Houedome,Houedome,houedome-003294,BJ-A003294,,BJ1003,Aguegues,Aguegues,,,,7,,6.482,2.546
+BJ-A003302,3,Arrondissement,Arrondissement,Zoungame,Zoungame,zoungame-003302,BJ-A003302,,BJ1003,Aguegues,Aguegues,,,,8,,6.451,2.544
+BJ-A003312,3,Arrondissement,Arrondissement,Gome Sota,Gome Sota,gome-sota-003312,BJ-A003312,,BJ0602,Djakotomey,Djakotomey,,,,6,,6.872,1.682
+BJ-A003319,3,Arrondissement,Arrondissement,Katagon,Katagon,katagon-003319,BJ-A003319,,BJ1004,Akpo-Misserete,Akpo-Misserete,,,,12,,6.633,2.6
+BJ-A003332,3,Arrondissement,Arrondissement,Vakon,Vakon,vakon-003332,BJ-A003332,,BJ1004,Akpo-Misserete,Akpo-Misserete,,,,6,,6.572,2.591
+BJ-A003339,3,Arrondissement,Arrondissement,Zoungbome,Zoungbome,zoungbome-003339,BJ-A003339,,BJ1004,Akpo-Misserete,Akpo-Misserete,,,,6,,6.572,2.591
+BJ-A003346,3,Arrondissement,Arrondissement,Akpro Misserete,Akpro Misserete,akpro-misserete-003346,BJ-A003346,,BJ1004,Akpo-Misserete,Akpo-Misserete,,,,10,,6.572,2.591
+BJ-A003358,3,Arrondissement,Arrondissement,Atchoukpa,Atchoukpa,atchoukpa-003358,BJ-A003358,,BJ1005,Avrankou,Avrankou,,,,8,,6.565,2.652
+BJ-A003367,3,Arrondissement,Arrondissement,Djomon,Djomon,djomon-003367,BJ-A003367,,BJ1005,Avrankou,Avrankou,,,,12,,6.565,2.652
+BJ-A003380,3,Arrondissement,Arrondissement,Gbozounme,Gbozounme,gbozounme-003380,BJ-A003380,,BJ1005,Avrankou,Avrankou,,,,5,,6.58,2.674
+BJ-A003386,3,Arrondissement,Arrondissement,Kouty,Kouty,kouty-003386,BJ-A003386,,BJ1005,Avrankou,Avrankou,,,,8,,6.565,2.652
+BJ-A003395,3,Arrondissement,Arrondissement,Ouanho,Ouanho,ouanho-003395,BJ-A003395,,BJ1005,Avrankou,Avrankou,,,,4,,6.533,2.649
+BJ-A003400,3,Arrondissement,Arrondissement,Sado,Sado,sado-003400,BJ-A003400,,BJ1005,Avrankou,Avrankou,,,,6,,6.539,2.698
+BJ-A003407,3,Arrondissement,Arrondissement,Avrankou,Avrankou,avrankou-003407,BJ-A003407,,BJ1005,Avrankou,Avrankou,,,,9,,6.555,2.663
+BJ-A003418,3,Arrondissement,Arrondissement,Affame,Affame,affame-003418,BJ-A003418,,BJ1006,Bonou,Bonou,,,,6,,6.824,2.473
+BJ-A003425,3,Arrondissement,Arrondissement,Atchonsa,Atchonsa,atchonsa-003425,BJ-A003425,,BJ1006,Bonou,Bonou,,,,5,,6.856,2.465
+BJ-A003431,3,Arrondissement,Arrondissement,Dame Wogon,Dame Wogon,dame-wogon-003431,BJ-A003431,,BJ1006,Bonou,Bonou,,,,5,,6.946,2.419
+BJ-A003437,3,Arrondissement,Arrondissement,Hounvigue,Hounvigue,hounvigue-003437,BJ-A003437,,BJ1006,Bonou,Bonou,,,,5,,6.806,2.469
+BJ-A003443,3,Arrondissement,Arrondissement,Bonou,Bonou,bonou-003443,BJ-A003443,,BJ1006,Bonou,Bonou,,,,7,,6.905,2.454
+BJ-A003452,3,Arrondissement,Arrondissement,Dekin,Dekin,dekin-003452,BJ-A003452,,BJ1007,Dangbo,Dangbo,,,,4,,6.572,2.502
+BJ-A003457,3,Arrondissement,Arrondissement,Gbeko,Gbeko,gbeko-003457,BJ-A003457,,BJ1007,Dangbo,Dangbo,,,,9,,6.572,2.502
+BJ-A003467,3,Arrondissement,Arrondissement,Houedomey,Houedomey,houedomey-003467,BJ-A003467,,BJ1007,Dangbo,Dangbo,,,,8,,6.572,2.502
+BJ-A003476,3,Arrondissement,Arrondissement,Hozin,Hozin,hozin-003476,BJ-A003476,,BJ1007,Dangbo,Dangbo,,,,6,,6.533,2.55
+BJ-A003483,3,Arrondissement,Arrondissement,Kessounou,Kessounou,kessounou-003483,BJ-A003483,,BJ1007,Dangbo,Dangbo,,,,5,,6.572,2.502
+BJ-A003489,3,Arrondissement,Arrondissement,Zoungue,Zoungue,zoungue-003489,BJ-A003489,,BJ1007,Dangbo,Dangbo,,,,7,,6.572,2.502
+BJ-A003497,3,Arrondissement,Arrondissement,Dangbo,Dangbo,dangbo-003497,BJ-A003497,,BJ1007,Dangbo,Dangbo,,,,6,,6.585,2.551
+BJ-A003505,3,Arrondissement,Arrondissement,1er Arrondissement,1er Arrondissement,1er-arrondissement-003505,BJ-A003505,,BJ1008,Porto-Novo,Porto-Novo,,,,62,,6.484,2.62
+BJ-A003535,3,Arrondissement,Arrondissement,2ème Arrondissement,2ème Arrondissement,2me-arrondissement-003535,BJ-A003535,,BJ1008,Porto-Novo,Porto-Novo,,,,35,,6.484,2.62
+BJ-A003549,3,Arrondissement,Arrondissement,3ème Arrondissement,3ème Arrondissement,3me-arrondissement-003549,BJ-A003549,,BJ1008,Porto-Novo,Porto-Novo,,,,44,,6.484,2.62
+BJ-A003572,3,Arrondissement,Arrondissement,4ème Arrondissement,4ème Arrondissement,4me-arrondissement-003572,BJ-A003572,,BJ1008,Porto-Novo,Porto-Novo,,,,25,,6.484,2.62
+BJ-A003587,3,Arrondissement,Arrondissement,5ème Arrondissement,5ème Arrondissement,5me-arrondissement-003587,BJ-A003587,,BJ1008,Porto-Novo,Porto-Novo,,,,23,,6.484,2.62
+BJ-A003597,3,Arrondissement,Arrondissement,Agblangandan,Agblangandan,agblangandan-003597,BJ-A003597,,BJ1009,Seme-Kpodji,Seme-Kpodji,,,,9,,6.383,2.5
+BJ-A003607,3,Arrondissement,Arrondissement,Aholouyeme,Aholouyeme,aholouyeme-003607,BJ-A003607,,BJ1009,Seme-Kpodji,Seme-Kpodji,,,,5,,6.429,2.565
+BJ-A003613,3,Arrondissement,Arrondissement,Djeregbe,Djeregbe,djeregbe-003613,BJ-A003613,,BJ1009,Seme-Kpodji,Seme-Kpodji,,,,5,,6.428,2.625
+BJ-A003619,3,Arrondissement,Arrondissement,Ekpe,Ekpe,ekpe-003619,BJ-A003619,,BJ1009,Seme-Kpodji,Seme-Kpodji,,,,6,,6.388,2.542
+BJ-A003626,3,Arrondissement,Arrondissement,Tohoue,Tohoue,tohoue-003626,BJ-A003626,,BJ1009,Seme-Kpodji,Seme-Kpodji,,,,0,,6.431,2.663
+BJ-A003636,3,Arrondissement,Arrondissement,Seme Kpodji,Seme Kpodji,seme-kpodji-003636,BJ-A003636,,BJ1009,Seme-Kpodji,Seme-Kpodji,,,,4,,6.382,2.604
+BJ-A003643,3,Arrondissement,Arrondissement,Ikpinle,Ikpinle,ikpinle-003643,BJ-A003643,,BJ1101,Adja-Ouere,Adja-Ouere,,,,8,,6.893,2.621
+BJ-A003652,3,Arrondissement,Arrondissement,Kpoulou,Kpoulou,kpoulou-003652,BJ-A003652,,BJ1101,Adja-Ouere,Adja-Ouere,,,,6,,6.997,2.538
+BJ-A003659,3,Arrondissement,Arrondissement,Masse,Masse,masse-003659,BJ-A003659,,BJ1101,Adja-Ouere,Adja-Ouere,,,,9,,7.17,2.546
+BJ-A003669,3,Arrondissement,Arrondissement,Oko Akare,Oko Akare,oko-akare-003669,BJ-A003669,,BJ1101,Adja-Ouere,Adja-Ouere,,,,7,,6.935,2.662
+BJ-A003677,3,Arrondissement,Arrondissement,Tatonnoukon,Tatonnoukon,tatonnoukon-003677,BJ-A003677,,BJ1101,Adja-Ouere,Adja-Ouere,,,,7,,7.015,2.595
+BJ-A003685,3,Arrondissement,Arrondissement,Adja Ouere,Adja Ouere,adja-ouere-003685,BJ-A003685,,BJ1101,Adja-Ouere,Adja-Ouere,,,,10,,7.004,2.61
+BJ-A003697,3,Arrondissement,Arrondissement,Banigbe,Banigbe,banigbe-003697,BJ-A003697,,BJ1102,Ifangni,Ifangni,,,,12,,6.647,2.706
+BJ-A003706,3,Arrondissement,Arrondissement,Daagbe,Daagbe,daagbe-003706,BJ-A003706,,BJ1102,Ifangni,Ifangni,,,,7,,6.577,2.698
+BJ-A003714,3,Arrondissement,Arrondissement,Ko Koumolou,Ko Koumolou,ko-koumolou-003714,BJ-A003714,,BJ1102,Ifangni,Ifangni,,,,5,,6.638,2.699
+BJ-A003720,3,Arrondissement,Arrondissement,Lagbe,Lagbe,lagbe-003720,BJ-A003720,,BJ1102,Ifangni,Ifangni,,,,7,,6.683,2.693
+BJ-A003728,3,Arrondissement,Arrondissement,Tchaada,Tchaada,tchaada-003728,BJ-A003728,,BJ1102,Ifangni,Ifangni,,,,6,,6.591,2.686
+BJ-A003735,3,Arrondissement,Arrondissement,Ifangni,Ifangni,ifangni-003735,BJ-A003735,,BJ1102,Ifangni,Ifangni,,,,8,,6.592,2.678
+BJ-A003745,3,Arrondissement,Arrondissement,Adakplame,Adakplame,adakplame-003745,BJ-A003745,,BJ1103,Ketou,Ketou,,,,5,,7.433,2.606
+BJ-A003751,3,Arrondissement,Arrondissement,Idigny,Idigny,idigny-003751,BJ-A003751,,BJ1103,Ketou,Ketou,,,,8,,7.477,2.716
+BJ-A003760,3,Arrondissement,Arrondissement,Kpankou,Kpankou,kpankou-003760,BJ-A003760,,BJ1103,Ketou,Ketou,,,,7,,7.331,2.588
+BJ-A003768,3,Arrondissement,Arrondissement,Odometa,Odometa,odometa-003768,BJ-A003768,,BJ1103,Ketou,Ketou,,,,4,,7.395,2.67
+BJ-A003773,3,Arrondissement,Arrondissement,Okpometa,Okpometa,okpometa-003773,BJ-A003773,,BJ1103,Ketou,Ketou,,,,4,,7.396,2.671
+BJ-A003778,3,Arrondissement,Arrondissement,Ketou,Ketou,ketou-003778,BJ-A003778,,BJ1103,Ketou,Ketou,,,,10,,7.364,2.607
+BJ-A003790,3,Arrondissement,Arrondissement,Ahoyeye,Ahoyeye,ahoyeye-003790,BJ-A003790,,BJ1104,Pobe,Pobe,,,,6,,7.08,2.673
+BJ-A003797,3,Arrondissement,Arrondissement,Igana,Igana,igana-003797,BJ-A003797,,BJ1104,Pobe,Pobe,,,,6,,7.05,2.717
+BJ-A003804,3,Arrondissement,Arrondissement,Issaba,Issaba,issaba-003804,BJ-A003804,,BJ1104,Pobe,Pobe,,,,12,,7.117,2.617
+BJ-A003817,3,Arrondissement,Arrondissement,Towe,Towe,towe-003817,BJ-A003817,,BJ1104,Pobe,Pobe,,,,8,,7.08,2.673
+BJ-A003826,3,Arrondissement,Arrondissement,Pobe,Pobe,pobe-003826,BJ-A003826,,BJ1104,Pobe,Pobe,,,,12,,6.976,2.658
+BJ-A003840,3,Arrondissement,Arrondissement,Aguidi,Aguidi,aguidi-003840,BJ-A003840,,BJ1105,Sakete,Sakete,,,,9,,6.771,2.684
+BJ-A003850,3,Arrondissement,Arrondissement,Ita Djebou,Ita Djebou,ita-djebou-003850,BJ-A003850,,BJ1105,Sakete,Sakete,,,,4,,6.823,2.61
+BJ-A003855,3,Arrondissement,Arrondissement,Takon,Takon,takon-003855,BJ-A003855,,BJ1105,Sakete,Sakete,,,,7,,6.65,2.617
+BJ-A003863,3,Arrondissement,Arrondissement,Yoko,Yoko,yoko-003863,BJ-A003863,,BJ1105,Sakete,Sakete,,,,7,,6.7,2.617
+BJ-A003871,3,Arrondissement,Arrondissement,Sakete I,Sakete I,sakete-i-003871,BJ-A003871,,BJ1105,Sakete,Sakete,,,,12,,6.738,2.655
+BJ-A003884,3,Arrondissement,Arrondissement,Sakete Ii,Sakete Ii,sakete-ii-003884,BJ-A003884,,BJ1105,Sakete,Sakete,,,,10,,6.738,2.655
+BJ-A003897,3,Arrondissement,Arrondissement,Agbokpa,Agbokpa,agbokpa-003897,BJ-A003897,,BJ1201,Abomey,Abomey,,,,5,,7.215,2.023
+BJ-A003903,3,Arrondissement,Arrondissement,Detohou,Detohou,detohou-003903,BJ-A003903,,BJ1201,Abomey,Abomey,,,,4,,7.194,1.975
+BJ-A003908,3,Arrondissement,Arrondissement,Sehoun,Sehoun,sehoun-003908,BJ-A003908,,BJ1201,Abomey,Abomey,,,,4,,7.203,2.031
+BJ-A003913,3,Arrondissement,Arrondissement,Zounzonme,Zounzonme,zounzonme-003913,BJ-A003913,,BJ1201,Abomey,Abomey,,,,5,,7.141,2.008
+BJ-A003919,3,Arrondissement,Arrondissement,Djegbe,Djegbe,djegbe-003919,BJ-A003919,,BJ1201,Abomey,Abomey,,,,6,,7.17,2.008
+BJ-A003923,3,Arrondissement,Arrondissement,Hounli,Hounli,hounli-003923,BJ-A003923,,BJ1201,Abomey,Abomey,,,,4,,7.176,1.986
+BJ-A003928,3,Arrondissement,Arrondissement,Vidole,Vidole,vidole-003928,BJ-A003928,,BJ1201,Abomey,Abomey,,,,4,,7.19,1.984
+BJ-A003934,3,Arrondissement,Arrondissement,Adahondjigon,Adahondjigon,adahondjigon-003934,BJ-A003934,,BJ1202,Agbangnizoun,Agbangnizoun,,,,4,,7.007,1.825
+BJ-A003939,3,Arrondissement,Arrondissement,Adingningon,Adingningon,adingningon-003939,BJ-A003939,,BJ1202,Agbangnizoun,Agbangnizoun,,,,3,,7.076,1.962
+BJ-A003943,3,Arrondissement,Arrondissement,Kinta,Kinta,kinta-003943,BJ-A003943,,BJ1202,Agbangnizoun,Agbangnizoun,,,,5,,7.1,2.017
+BJ-A003949,3,Arrondissement,Arrondissement,Lissazounme,Lissazounme,lissazounme-003949,BJ-A003949,,BJ1202,Agbangnizoun,Agbangnizoun,,,,6,,7.076,1.962
+BJ-A003956,3,Arrondissement,Arrondissement,Sahe,Sahe,sahe-003956,BJ-A003956,,BJ1202,Agbangnizoun,Agbangnizoun,,,,6,,7.076,1.943
+BJ-A003963,3,Arrondissement,Arrondissement,Kpota,Kpota,kpota-003963,BJ-A003963,,BJ1202,Agbangnizoun,Agbangnizoun,,,,5,,7.032,1.979
+BJ-A003969,3,Arrondissement,Arrondissement,Siwe,Siwe,siwe-003969,BJ-A003969,,BJ1202,Agbangnizoun,Agbangnizoun,,,,4,,7.076,1.962
+BJ-A003974,3,Arrondissement,Arrondissement,Tanve,Tanve,tanve-003974,BJ-A003974,,BJ1202,Agbangnizoun,Agbangnizoun,,,,7,,7.135,1.963
+BJ-A003982,3,Arrondissement,Arrondissement,Zoungoudo,Zoungoudo,zoungoudo-003982,BJ-A003982,,BJ1202,Agbangnizoun,Agbangnizoun,,,,5,,7,1.983
+BJ-A003988,3,Arrondissement,Arrondissement,Agbangnizoun,Agbangnizoun,agbangnizoun-003988,BJ-A003988,,BJ1202,Agbangnizoun,Agbangnizoun,,,,6,,7.088,1.97
+BJ-A003996,3,Arrondissement,Arrondissement,Agongointo,Agongointo,agongointo-003996,BJ-A003996,,BJ1203,Bohicon,Bohicon,,,,4,,7.2,2.064
+BJ-A004001,3,Arrondissement,Arrondissement,Avogbana,Avogbana,avogbana-004001,BJ-A004001,,BJ1203,Bohicon,Bohicon,,,,5,,7.2,2.064
+BJ-A004007,3,Arrondissement,Arrondissement,Gnidjazoun,Gnidjazoun,gnidjazoun-004007,BJ-A004007,,BJ1203,Bohicon,Bohicon,,,,6,,7.2,2.064
+BJ-A004014,3,Arrondissement,Arrondissement,Ouassaho,Ouassaho,ouassaho-004014,BJ-A004014,,BJ1203,Bohicon,Bohicon,,,,5,,7.2,2.064
+BJ-A004020,3,Arrondissement,Arrondissement,Passagon,Passagon,passagon-004020,BJ-A004020,,BJ1203,Bohicon,Bohicon,,,,5,,7.3,2.067
+BJ-A004026,3,Arrondissement,Arrondissement,Saclo,Saclo,saclo-004026,BJ-A004026,,BJ1203,Bohicon,Bohicon,,,,2,,7.2,2.064
+BJ-A004029,3,Arrondissement,Arrondissement,Sodohome,Sodohome,sodohome-004029,BJ-A004029,,BJ1203,Bohicon,Bohicon,,,,7,,7.2,2.064
+BJ-A004037,3,Arrondissement,Arrondissement,Bohicon I,Bohicon I,bohicon-i-004037,BJ-A004037,,BJ1203,Bohicon,Bohicon,,,,9,,7.2,2.064
+BJ-A004047,3,Arrondissement,Arrondissement,Bohicon Ii,Bohicon Ii,bohicon-ii-004047,BJ-A004047,,BJ1203,Bohicon,Bohicon,,,,8,,7.2,2.064
+BJ-A004057,3,Arrondissement,Arrondissement,Houeko,Houeko,houeko-004057,BJ-A004057,,BJ1204,Cove,Cove,,,,4,,7.218,2.346
+BJ-A004062,3,Arrondissement,Arrondissement,Adogbe,Adogbe,adogbe-004062,BJ-A004062,,BJ1204,Cove,Cove,,,,3,,7.223,2.343
+BJ-A004066,3,Arrondissement,Arrondissement,Gounli,Gounli,gounli-004066,BJ-A004066,,BJ1204,Cove,Cove,,,,4,,7.219,2.339
+BJ-A004071,3,Arrondissement,Arrondissement,Houen Hounso,Houen Hounso,houen-hounso-004071,BJ-A004071,,BJ1204,Cove,Cove,,,,7,,7.322,2.286
+BJ-A004079,3,Arrondissement,Arrondissement,Lainta Cogbe,Lainta Cogbe,lainta-cogbe-004079,BJ-A004079,,BJ1204,Cove,Cove,,,,5,,7.171,2.345
+BJ-A004085,3,Arrondissement,Arrondissement,Naogon,Naogon,naogon-004085,BJ-A004085,,BJ1204,Cove,Cove,,,,5,,7.25,2.3
+BJ-A004091,3,Arrondissement,Arrondissement,Soli,Soli,soli-004091,BJ-A004091,,BJ1204,Cove,Cove,,,,4,,7.214,2.343
+BJ-A004096,3,Arrondissement,Arrondissement,Zogba,Zogba,zogba-004096,BJ-A004096,,BJ1204,Cove,Cove,,,,4,,7.22,2.343
+BJ-A004102,3,Arrondissement,Arrondissement,Agondji,Agondji,agondji-004102,BJ-A004102,,BJ1205,Djidja,Djidja,,,,5,,7.402,1.976
+BJ-A004108,3,Arrondissement,Arrondissement,Agouna,Agouna,agouna-004108,BJ-A004108,,BJ1205,Djidja,Djidja,,,,6,,7.567,1.7
+BJ-A004115,3,Arrondissement,Arrondissement,Dan,Dan,dan-004115,BJ-A004115,,BJ1205,Djidja,Djidja,,,,8,,7.35,2.05
+BJ-A004124,3,Arrondissement,Arrondissement,Dohouime,Dohouime,dohouime-004124,BJ-A004124,,BJ1205,Djidja,Djidja,,,,5,,7.402,1.976
+BJ-A004130,3,Arrondissement,Arrondissement,Gobe,Gobe,gobe-004130,BJ-A004130,,BJ1205,Djidja,Djidja,,,,5,,7.402,1.976
+BJ-A004136,3,Arrondissement,Arrondissement,Oungbegame,Oungbegame,oungbegame-004136,BJ-A004136,,BJ1205,Djidja,Djidja,,,,8,,7.402,1.976
+BJ-A004145,3,Arrondissement,Arrondissement,Monsourou,Monsourou,monsourou-004145,BJ-A004145,,BJ1205,Djidja,Djidja,,,,7,,7.402,1.976
+BJ-A004153,3,Arrondissement,Arrondissement,Mougnon,Mougnon,mougnon-004153,BJ-A004153,,BJ1205,Djidja,Djidja,,,,6,,7.267,2
+BJ-A004160,3,Arrondissement,Arrondissement,Outo,Outo,outo-004160,BJ-A004160,,BJ1205,Djidja,Djidja,,,,6,,7.402,1.976
+BJ-A004167,3,Arrondissement,Arrondissement,Setto,Setto,setto-004167,BJ-A004167,,BJ1205,Djidja,Djidja,,,,6,,7.5,2.067
+BJ-A004174,3,Arrondissement,Arrondissement,Zoukou,Zoukou,zoukou-004174,BJ-A004174,,BJ1205,Djidja,Djidja,,,,0,,7.402,1.976
+BJ-A004179,3,Arrondissement,Arrondissement,Djidja,Djidja,djidja-004179,BJ-A004179,,BJ1205,Djidja,Djidja,,,,11,,7.345,1.934
+BJ-A004192,3,Arrondissement,Arrondissement,Dasso,Dasso,dasso-004192,BJ-A004192,,BJ1206,Ouinhi,Ouinhi,,,,9,,10.217,2.05
+BJ-A004202,3,Arrondissement,Arrondissement,Sagon,Sagon,sagon-004202,BJ-A004202,,BJ1206,Ouinhi,Ouinhi,,,,6,,7.167,2.4
+BJ-A004209,3,Arrondissement,Arrondissement,Tohoue,Tohoue,tohoue-004209,BJ-A004209,,BJ1206,Ouinhi,Ouinhi,,,,14,,6.825,2.017
+BJ-A004215,3,Arrondissement,Arrondissement,Ouinhi,Ouinhi,ouinhi-004215,BJ-A004215,,BJ1206,Ouinhi,Ouinhi,,,,8,,7.091,2.51
+BJ-A004225,3,Arrondissement,Arrondissement,Agonli Houegbo,Agonli Houegbo,agonli-houegbo-004225,BJ-A004225,,BJ1208,Zagnanado,Zagnanado,,,,5,,7.258,2.421
+BJ-A004231,3,Arrondissement,Arrondissement,Baname,Baname,baname-004231,BJ-A004231,,BJ1208,Zagnanado,Zagnanado,,,,5,,7.258,2.421
+BJ-A004237,3,Arrondissement,Arrondissement,Don Tan,Don Tan,don-tan-004237,BJ-A004237,,BJ1208,Zagnanado,Zagnanado,,,,4,,7.258,2.421
+BJ-A004242,3,Arrondissement,Arrondissement,Dovi,Dovi,dovi-004242,BJ-A004242,,BJ1208,Zagnanado,Zagnanado,,,,6,,7.258,2.421
+BJ-A004249,3,Arrondissement,Arrondissement,Kpedekpo,Kpedekpo,kpedekpo-004249,BJ-A004249,,BJ1208,Zagnanado,Zagnanado,,,,7,,7.258,2.421
+BJ-A004257,3,Arrondissement,Arrondissement,Zagnanado,Zagnanado,zagnanado-004257,BJ-A004257,,BJ1208,Zagnanado,Zagnanado,,,,7,,7.267,2.35
+BJ-A004266,3,Arrondissement,Arrondissement,Allahe,Allahe,allahe-004266,BJ-A004266,,BJ1207,Za-Kpota,Za-Kpota,,,,5,,7.165,2.26
+BJ-A004272,3,Arrondissement,Arrondissement,Assalin,Assalin,assalin-004272,BJ-A004272,,BJ1207,Za-Kpota,Za-Kpota,,,,4,,7.232,2.186
+BJ-A004277,3,Arrondissement,Arrondissement,Houngomey,Houngomey,houngomey-004277,BJ-A004277,,BJ1207,Za-Kpota,Za-Kpota,,,,5,,7.232,2.186
+BJ-A004283,3,Arrondissement,Arrondissement,Kpakpame,Kpakpame,kpakpame-004283,BJ-A004283,,BJ1207,Za-Kpota,Za-Kpota,,,,7,,7.294,2.136
+BJ-A004291,3,Arrondissement,Arrondissement,Kpozoun,Kpozoun,kpozoun-004291,BJ-A004291,,BJ1207,Za-Kpota,Za-Kpota,,,,9,,7.232,2.186
+BJ-A004301,3,Arrondissement,Arrondissement,Za Tanta,Za Tanta,za-tanta-004301,BJ-A004301,,BJ1207,Za-Kpota,Za-Kpota,,,,9,,7.265,2.163
+BJ-A004311,3,Arrondissement,Arrondissement,Zeko,Zeko,zeko-004311,BJ-A004311,,BJ1207,Za-Kpota,Za-Kpota,,,,4,,7.232,2.186
+BJ-A004316,3,Arrondissement,Arrondissement,Za Kpota,Za Kpota,za-kpota-004316,BJ-A004316,,BJ1207,Za-Kpota,Za-Kpota,,,,13,,7.231,2.217
+BJ-A004331,3,Arrondissement,Arrondissement,Akiza,Akiza,akiza-004331,BJ-A004331,,BJ1209,Zogbodomey,Zogbodomey,,,,8,,6.95,2.017
+BJ-A004340,3,Arrondissement,Arrondissement,Avlame,Avlame,avlame-004340,BJ-A004340,,BJ1209,Zogbodomey,Zogbodomey,,,,5,,7.109,2.134
+BJ-A004346,3,Arrondissement,Arrondissement,Cana I,Cana I,cana-i-004346,BJ-A004346,,BJ1209,Zogbodomey,Zogbodomey,,,,7,,7.026,2.197
+BJ-A004354,3,Arrondissement,Arrondissement,Cana Ii,Cana Ii,cana-ii-004354,BJ-A004354,,BJ1209,Zogbodomey,Zogbodomey,,,,6,,7.125,2.077
+BJ-A004361,3,Arrondissement,Arrondissement,Dome,Dome,dome-004361,BJ-A004361,,BJ1209,Zogbodomey,Zogbodomey,,,,6,,7.096,2.309
+BJ-A004368,3,Arrondissement,Arrondissement,Koussoukpa,Koussoukpa,koussoukpa-004368,BJ-A004368,,BJ1209,Zogbodomey,Zogbodomey,,,,3,,7.062,2.272
+BJ-A004372,3,Arrondissement,Arrondissement,Kpokissa,Kpokissa,kpokissa-004372,BJ-A004372,,BJ1209,Zogbodomey,Zogbodomey,,,,6,,7.004,2.388
+BJ-A004379,3,Arrondissement,Arrondissement,Massi,Massi,massi-004379,BJ-A004379,,BJ1209,Zogbodomey,Zogbodomey,,,,7,,9.917,1.467
+BJ-A004387,3,Arrondissement,Arrondissement,Tanwe Hessou,Tanwe Hessou,tanwe-hessou-004387,BJ-A004387,,BJ1209,Zogbodomey,Zogbodomey,,,,5,,7.046,2.101
+BJ-A004393,3,Arrondissement,Arrondissement,Zoukou,Zoukou,zoukou-004393,BJ-A004393,,BJ1209,Zogbodomey,Zogbodomey,,,,10,,7.025,2.168
+BJ-A004400,3,Arrondissement,Arrondissement,Zogbodomey,Zogbodomey,zogbodomey-004400,BJ-A004400,,BJ1209,Zogbodomey,Zogbodomey,,,,6,,7.068,2.119
+BJ01,1,Département,Department,Alibori,Alibori,alibori-bj01,BJ01,,,,,,6,41,229,,11.459,2.763
+BJ0101,2,Commune,Commune,Banikoara,Banikoara,banikoara-bj0101,BJ0101,,BJ01,Alibori,Alibori,,,10,69,,11.3,2.433
+BJ0102,2,Commune,Commune,Gogounou,Gogounou,gogounou-bj0102,BJ0102,,BJ01,Alibori,Alibori,,,6,34,,10.85,2.712
+BJ0103,2,Commune,Commune,Kandi,Kandi,kandi-bj0103,BJ0103,,BJ01,Alibori,Alibori,,,10,48,,11.279,3.04
+BJ0104,2,Commune,Commune,Karimama,Karimama,karimama-bj0104,BJ0104,,BJ01,Alibori,Alibori,,,5,18,,12.065,3.191
+BJ0105,2,Commune,Commune,Malanville,Malanville,malanville-bj0105,BJ0105,,BJ01,Alibori,Alibori,,,5,31,,11.861,3.386
+BJ0106,2,Commune,Commune,Segbana,Segbana,segbana-bj0106,BJ0106,,BJ01,Alibori,Alibori,,,5,29,,10.969,3.504
+BJ02,1,Département,Department,Atacora,Atacora,atacora-bj02,BJ02,,,,,,9,47,384,,10.702,1.52
+BJ0201,2,Commune,Commune,Boukombe,Boukombe,boukombe-bj0201,BJ0201,,BJ02,Atacora,Atacora,,,7,71,,10.22,1.105
+BJ0202,2,Commune,Commune,Kerou,Kerou,kerou-bj0202,BJ0202,,BJ02,Atacora,Atacora,,,4,28,,10.968,2.003
+BJ0203,2,Commune,Commune,Kobli,Kobli,kobli-bj0203,BJ0203,,BJ02,Atacora,Atacora,,,4,26,,10.486,1.009
+BJ0204,2,Commune,Commune,Kouande,Kouande,kouande-bj0204,BJ0204,,BJ02,Atacora,Atacora,,,6,51,,10.424,1.765
+BJ0205,2,Commune,Commune,Materi,Materi,materi-bj0205,BJ0205,,BJ02,Atacora,Atacora,,,6,56,,10.815,1.058
+BJ0206,2,Commune,Commune,Natitingou,Natitingou,natitingou-bj0206,BJ0206,,BJ02,Atacora,Atacora,,,9,65,,10.307,1.375
+BJ0207,2,Commune,Commune,Pehunco,Pehunco,pehunco-bj0207,BJ0207,,BJ02,Atacora,Atacora,,,3,26,,10.289,2.037
+BJ0208,2,Commune,Commune,Tanguieta,Tanguieta,tanguieta-bj0208,BJ0208,,BJ02,Atacora,Atacora,,,5,39,,10.949,1.397
+BJ0209,2,Commune,Commune,Toucountouna,Toucountouna,toucountouna-bj0209,BJ0209,,BJ02,Atacora,Atacora,,,3,22,,10.499,1.376
+BJ03,1,Département,Department,Atlantique,Atlantique,atlantique-bj03,BJ03,,,,,,8,74,495,,6.63,2.202
+BJ0301,2,Commune,Commune,Abomey-Calavi,Abomey-Calavi,abomey-calavi-bj0301,BJ0301,,BJ03,Atlantique,Atlantique,,,9,71,,6.522,2.325
+BJ0302,2,Commune,Commune,Allada,Allada,allada-bj0302,BJ0302,,BJ03,Atlantique,Atlantique,,,12,85,,6.65,2.15
+BJ0303,2,Commune,Commune,Kpomasse,Kpomasse,kpomasse-bj0303,BJ0303,,BJ03,Atlantique,Atlantique,,,9,68,,6.48,2.027
+BJ0304,2,Commune,Commune,Ouidah,Ouidah,ouidah-bj0304,BJ0304,,BJ03,Atlantique,Atlantique,,,10,60,,6.367,2.083
+BJ0305,2,Commune,Commune,So-Ava,So-Ava,so-ava-bj0305,BJ0305,,BJ03,Atlantique,Atlantique,,,7,42,,6.516,2.452
+BJ0306,2,Commune,Commune,Toffo,Toffo,toffo-bj0306,BJ0306,,BJ03,Atlantique,Atlantique,,,10,49,,6.85,2.083
+BJ0307,2,Commune,Commune,Tori-Bossito,Tori-Bossito,tori-bossito-bj0307,BJ0307,,BJ03,Atlantique,Atlantique,,,6,47,,6.53,2.151
+BJ0308,2,Commune,Commune,Ze,Ze,ze-bj0308,BJ0308,,BJ03,Atlantique,Atlantique,,,11,73,,6.763,2.322
+BJ04,1,Département,Department,Borgou,Borgou,borgou-bj04,BJ04,,,,,,8,43,269,,9.706,2.761
+BJ0401,2,Commune,Commune,Bembereke,Bembereke,bembereke-bj0401,BJ0401,,BJ04,Borgou,Borgou,,,5,42,,10.243,2.748
+BJ0402,2,Commune,Commune,Kalale,Kalale,kalale-bj0402,BJ0402,,BJ04,Borgou,Borgou,,,6,43,,10.363,3.306
+BJ0403,2,Commune,Commune,N'Dali,N'Dali,ndali-bj0403,BJ0403,,BJ04,Borgou,Borgou,,,5,19,,9.861,2.718
+BJ0404,2,Commune,Commune,Nikki,Nikki,nikki-bj0404,BJ0404,,BJ04,Borgou,Borgou,,,7,59,,9.934,3.204
+BJ0405,2,Commune,Commune,Parakou,Parakou,parakou-bj0405,BJ0405,,BJ04,Borgou,Borgou,,,3,0,,9.35,2.617
+BJ0406,2,Commune,Commune,Perere,Perere,perere-bj0406,BJ0406,,BJ04,Borgou,Borgou,,,6,35,,9.596,3.016
+BJ0407,2,Commune,Commune,Sinende,Sinende,sinende-bj0407,BJ0407,,BJ04,Borgou,Borgou,,,4,35,,10.245,2.36
+BJ0408,2,Commune,Commune,Tchaourou,Tchaourou,tchaourou-bj0408,BJ0408,,BJ04,Borgou,Borgou,,,7,36,,9.225,2.548
+BJ05,1,Département,Department,Collines,Collines,collines-bj05,BJ05,,,,,,6,60,290,,8.111,2.183
+BJ0501,2,Commune,Commune,Bante,Bante,bante-bj0501,BJ0501,,BJ05,Collines,Collines,,,9,34,,8.347,1.865
+BJ0502,2,Commune,Commune,Dassa-Zoume,Dassa-Zoume,dassa-zoume-bj0502,BJ0502,,BJ05,Collines,Collines,,,10,64,,7.691,2.264
+BJ0503,2,Commune,Commune,Glazoue,Glazoue,glazoue-bj0503,BJ0503,,BJ05,Collines,Collines,,,10,44,,8.164,2.238
+BJ0504,2,Commune,Commune,Ouesse,Ouesse,ouesse-bj0504,BJ0504,,BJ05,Collines,Collines,,,9,31,,8.448,2.533
+BJ0505,2,Commune,Commune,Savalou,Savalou,savalou-bj0505,BJ0505,,BJ05,Collines,Collines,,,14,79,,7.885,1.866
+BJ0506,2,Commune,Commune,Save,Save,save-bj0506,BJ0506,,BJ05,Collines,Collines,,,8,38,,8.008,2.543
+BJ06,1,Département,Department,Couffo,Couffo,couffo-bj06,BJ06,,,,,,6,51,372,,7.098,1.758
+BJ0601,2,Commune,Commune,Aplahoue,Aplahoue,aplahoue-bj0601,BJ0601,,BJ06,Couffo,Couffo,,,7,66,,7.192,1.732
+BJ0602,2,Commune,Commune,Djakotomey,Djakotomey,djakotomey-bj0602,BJ0602,,BJ06,Couffo,Couffo,,,11,78,,6.872,1.682
+BJ0603,2,Commune,Commune,Dogbo,Dogbo,dogbo-bj0603,BJ0603,,BJ06,Couffo,Couffo,,,7,53,,6.817,1.783
+BJ0604,2,Commune,Commune,Klouekanme,Klouekanme,klouekanme-bj0604,BJ0604,,BJ06,Couffo,Couffo,,,8,61,,7.068,1.823
+BJ0605,2,Commune,Commune,Lalo,Lalo,lalo-bj0605,BJ0605,,BJ06,Couffo,Couffo,,,11,57,,6.917,1.883
+BJ0606,2,Commune,Commune,Toviklin,Toviklin,toviklin-bj0606,BJ0606,,BJ06,Couffo,Couffo,,,7,57,,6.9,1.815
+BJ07,1,Département,Department,Donga,Donga,donga-bj07,BJ07,,,,,,4,26,179,,9.257,1.713
+BJ0701,2,Commune,Commune,Bassila,Bassila,bassila-bj0701,BJ0701,,BJ07,Donga,Donga,,,4,31,,9.017,1.667
+BJ0702,2,Commune,Commune,Djougou,Djougou,djougou-bj0702,BJ0702,,BJ07,Donga,Donga,,,12,76,,9.705,1.667
+BJ0703,2,Commune,Commune,Copargo,Copargo,copargo-bj0703,BJ0703,,BJ07,Donga,Donga,,,4,28,,9.838,1.548
+BJ0704,2,Commune,Commune,Ouake,Ouake,ouake-bj0704,BJ0704,,BJ07,Donga,Donga,,,6,44,,9.608,1.44
+BJ08,1,Département,Department,Littoral,Littoral,littoral-bj08,BJ08,,,,,,1,13,82,,6.372,2.425
+BJ0800,2,Commune,Commune,Cotonou,Cotonou,cotonou-bj0800,BJ0800,,BJ08,Littoral,Littoral,,,13,82,,6.372,2.425
+BJ09,1,Département,Department,Mono,Mono,mono-bj09,BJ09,,,,,,6,35,305,,6.502,1.839
+BJ0901,2,Commune,Commune,Athieme,Athieme,athieme-bj0901,BJ0901,,BJ09,Mono,Mono,,,5,47,,6.562,1.717
+BJ0902,2,Commune,Commune,Bopa,Bopa,bopa-bj0902,BJ0902,,BJ09,Mono,Mono,,,7,60,,6.583,1.983
+BJ0903,2,Commune,Commune,Come,Come,come-bj0903,BJ0903,,BJ09,Mono,Mono,,,5,38,,6.421,1.885
+BJ0904,2,Commune,Commune,Grand-Popo,Grand-Popo,grand-popo-bj0904,BJ0904,,BJ09,Mono,Mono,,,7,44,,6.354,1.868
+BJ0905,2,Commune,Commune,Houeyogbe,Houeyogbe,houeyogbe-bj0905,BJ0905,,BJ09,Mono,Mono,,,6,66,,6.554,1.848
+BJ0906,2,Commune,Commune,Lokossa,Lokossa,lokossa-bj0906,BJ0906,,BJ09,Mono,Mono,,,5,50,,6.691,1.699
+BJ10,1,Département,Department,Oueme,Oueme,oueme-bj10,BJ10,,,,,,9,51,503,,6.653,2.49
+BJ1001,2,Commune,Commune,Adjarra,Adjarra,adjarra-bj1001,BJ1001,,BJ10,Oueme,Oueme,,,6,48,,6.533,2.617
+BJ1002,2,Commune,Commune,Adjohoun,Adjohoun,adjohoun-bj1002,BJ1002,,BJ10,Oueme,Oueme,,,8,57,,6.65,2.067
+BJ1003,2,Commune,Commune,Aguegues,Aguegues,aguegues-bj1003,BJ1003,,BJ10,Oueme,Oueme,,,3,21,,6.476,2.54
+BJ1004,2,Commune,Commune,Akpo-Misserete,Akpo-Misserete,akpo-misserete-bj1004,BJ1004,,BJ10,Oueme,Oueme,,,4,34,,6.572,2.591
+BJ1005,2,Commune,Commune,Avrankou,Avrankou,avrankou-bj1005,BJ1005,,BJ10,Oueme,Oueme,,,7,52,,6.565,2.652
+BJ1006,2,Commune,Commune,Bonou,Bonou,bonou-bj1006,BJ1006,,BJ10,Oueme,Oueme,,,5,28,,6.877,2.482
+BJ1007,2,Commune,Commune,Dangbo,Dangbo,dangbo-bj1007,BJ1007,,BJ10,Oueme,Oueme,,,7,45,,6.5,2.683
+BJ1008,2,Commune,Commune,Porto-Novo,Porto-Novo,porto-novo-bj1008,BJ1008,,BJ10,Oueme,Oueme,,,5,189,,6.483,2.617
+BJ1009,2,Commune,Commune,Seme-Kpodji,Seme-Kpodji,seme-kpodji-bj1009,BJ1009,,BJ10,Oueme,Oueme,,,6,29,,6.403,2.599
+BJ11,1,Département,Department,Plateau,Plateau,plateau-bj11,BJ11,,,,,,5,29,223,,7.099,2.641
+BJ1101,2,Commune,Commune,Adja-Ouere,Adja-Ouere,adja-ouere-bj1101,BJ1101,,BJ11,Plateau,Plateau,,,6,47,,7.015,2.595
+BJ1102,2,Commune,Commune,Ifangni,Ifangni,ifangni-bj1102,BJ1102,,BJ11,Plateau,Plateau,,,6,45,,6.638,2.699
+BJ1103,2,Commune,Commune,Ketou,Ketou,ketou-bj1103,BJ1103,,BJ11,Plateau,Plateau,,,6,38,,7.433,2.606
+BJ1104,2,Commune,Commune,Pobe,Pobe,pobe-bj1104,BJ1104,,BJ11,Plateau,Plateau,,,5,44,,7.08,2.673
+BJ1105,2,Commune,Commune,Sakete,Sakete,sakete-bj1105,BJ1105,,BJ11,Plateau,Plateau,,,6,49,,6.771,2.658
+BJ12,1,Département,Department,Zou,Zou,zou-bj12,BJ12,,,,,,9,75,439,,7.286,2.125
+BJ1201,2,Commune,Commune,Abomey,Abomey,abomey-bj1201,BJ1201,,BJ12,Zou,Zou,,,7,32,,7.18,1.973
+BJ1202,2,Commune,Commune,Agbangnizoun,Agbangnizoun,agbangnizoun-bj1202,BJ1202,,BJ12,Zou,Zou,,,10,51,,7.076,1.962
+BJ1203,2,Commune,Commune,Bohicon,Bohicon,bohicon-bj1203,BJ1203,,BJ12,Zou,Zou,,,9,51,,7.2,2.067
+BJ1204,2,Commune,Commune,Cove,Cove,cove-bj1204,BJ1204,,BJ12,Zou,Zou,,,8,36,,7.322,2.286
+BJ1205,2,Commune,Commune,Djidja,Djidja,djidja-bj1205,BJ1205,,BJ12,Zou,Zou,,,12,73,,7.333,1.933
+BJ1206,2,Commune,Commune,Ouinhi,Ouinhi,ouinhi-bj1206,BJ1206,,BJ12,Zou,Zou,,,4,37,,7.076,2.486
+BJ1207,2,Commune,Commune,Za-Kpota,Za-Kpota,za-kpota-bj1207,BJ1207,,BJ12,Zou,Zou,,,8,56,,7.232,2.186
+BJ1208,2,Commune,Commune,Zagnanado,Zagnanado,zagnanado-bj1208,BJ1208,,BJ12,Zou,Zou,,,6,34,,7.267,2.35
+BJ1209,2,Commune,Commune,Zogbodomey,Zogbodomey,zogbodomey-bj1209,BJ1209,,BJ12,Zou,Zou,,,11,69,,7.026,2.197
