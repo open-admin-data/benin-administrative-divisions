@@ -27,5 +27,9 @@
     "lon": "2.425"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/bj/departments/littoral-bj08/",
+    "api": "https://openadmindata.org/api/bj/"
+  }
 }

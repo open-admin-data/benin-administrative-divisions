@@ -15,7 +15,7 @@ Licensed under CC-BY-4.0. Browse the hierarchy through GitHub's folder navigatio
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-05-27 |
+| Last Updated | 2026-06-01 |
 | Website | [openadmindata.org/bj](https://openadmindata.org/bj/) |
 | API | [openadmindata.org/api/bj](https://openadmindata.org/api/bj/) |
 
@@ -125,3 +125,4 @@ See [CITATION.cff](CITATION.cff) for machine-readable citation.
 
 - [Open Admin Data](https://openadmindata.org) — Browse, search and explore administrative divisions for every country
 - [open-admin-data](https://github.com/open-admin-data) — GitHub organization with all country repos
+- [ListBase](https://www.listbase.org) — Structured reference data for every country

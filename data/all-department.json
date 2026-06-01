@@ -28,7 +28,11 @@
       "lon": "2.763"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/alibori-bj01/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ02",
@@ -59,7 +63,11 @@
       "lon": "1.52"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/atacora-bj02/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ03",
@@ -90,7 +98,11 @@
       "lon": "2.202"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/atlantique-bj03/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ04",
@@ -121,7 +133,11 @@
       "lon": "2.761"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/borgou-bj04/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ05",
@@ -152,7 +168,11 @@
       "lon": "2.183"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/collines-bj05/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ06",
@@ -183,7 +203,11 @@
       "lon": "1.758"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/couffo-bj06/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ07",
@@ -214,7 +238,11 @@
       "lon": "1.713"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/donga-bj07/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ08",
@@ -245,7 +273,11 @@
       "lon": "2.425"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/littoral-bj08/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ09",
@@ -276,7 +308,11 @@
       "lon": "1.839"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/mono-bj09/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ10",
@@ -307,7 +343,11 @@
       "lon": "2.49"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/oueme-bj10/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ11",
@@ -338,7 +378,11 @@
       "lon": "2.641"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/plateau-bj11/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   },
   {
     "id": "BJ12",
@@ -369,6 +413,10 @@
       "lon": "2.125"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bj/departments/zou-bj12/",
+      "api": "https://openadmindata.org/api/bj/"
+    }
   }
 ]

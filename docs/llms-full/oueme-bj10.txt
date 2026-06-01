@@ -3,7 +3,7 @@
 > 9 communes, 51 arrondissements, 503 villages
 > Code: BJ10
 > Coordinates: 6.653, 2.49
-> Last updated: 2026-05-27. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Communes
 

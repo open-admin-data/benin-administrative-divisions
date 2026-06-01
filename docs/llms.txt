@@ -11,7 +11,7 @@
 - Total arrondissements: 545
 - Total villages: 3,770
 - Coordinates: included (all levels)
-- Last updated: 2026-05-27
+- Last updated: 2026-06-01
 - License: CC-BY-4.0
 
 ## Aggregate Data Files
