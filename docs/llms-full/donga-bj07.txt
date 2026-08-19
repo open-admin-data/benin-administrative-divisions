@@ -3,7 +3,7 @@
 > 4 communes, 26 arrondissements, 179 villages
 > Code: BJ07
 > Coordinates: 9.257, 1.713
-> Last updated: 2026-06-01. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Communes
 
