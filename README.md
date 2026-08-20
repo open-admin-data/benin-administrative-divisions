@@ -15,9 +15,10 @@ Licensed under CC-BY-4.0. Browse the hierarchy through GitHub's folder navigatio
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-08-19 |
+| Last Updated | 2026-08-20 |
 | Website | [openadmindata.org/bj](https://openadmindata.org/bj/) |
 | API | [openadmindata.org/api/bj](https://openadmindata.org/api/bj/) |
+| Flag | [PNG](https://onlygames.me/flags-png/bj/) · [SVG](https://onlygames.me/flags-svg/bj/) · [PDF](https://onlygames.me/flags-pdf/bj/) |
 | National Anthem | [🎵 Listen & Download Benin National Anthem MP3](https://onlygames.me/national-anthems/bj/) |
 
 ## Browse by Department
